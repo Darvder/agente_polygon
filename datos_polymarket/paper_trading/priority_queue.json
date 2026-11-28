@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "3957123",
+    "pregunta": "Will OpenAI IPO by June 30, 2027?",
+    "ts": "2026-11-28T11:43:51.760252",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe84f2d5b33ff4939b89a260a285e752c85cf5684",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "567688",
+    "pregunta": "Netanyahu out by end of 2026?",
+    "ts": "2026-11-28T11:43:53.576030",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1fb754e41d32876a16e3f9a1d2d448b8006906a1",
+    "whale_signal": "COMPRAR NO"
+  }
+]
