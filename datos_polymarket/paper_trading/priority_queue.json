@@ -1,10 +1,26 @@
 [
   {
-    "id": "5336561",
-    "pregunta": "Will PP win the most seats in the 2026 Spanish general election?",
-    "ts": "2026-11-28T13:41:11.280928",
+    "id": "6027262",
+    "pregunta": "Will PSOE win 108-113 seats in the 2026 Spanish general election?",
+    "ts": "2026-11-28T13:50:21.475975",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x737d37214c5684087769dcf97e4d115306d7fa6e",
+    "whale_wallet": "0x4ab70deadfff04bab988fd72c9490568f8015b3e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6027326",
+    "pregunta": "Will BNG win exactly 3 seats in the 2026 Spanish general election?",
+    "ts": "2026-11-28T13:50:22.631330",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4ab70deadfff04bab988fd72c9490568f8015b3e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6027325",
+    "pregunta": "Will BNG win exactly 2 seats in the 2026 Spanish general election?",
+    "ts": "2026-11-28T13:50:23.784800",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4ab70deadfff04bab988fd72c9490568f8015b3e",
     "whale_signal": "COMPRAR NO"
   }
 ]
