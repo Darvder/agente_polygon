@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "7278071",
+    "pregunta": "Will the average Ornn H100 rental price in December 2028 be above $3.00?",
+    "ts": "2026-11-28T18:42:45.000641",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb7ef580a13f0463561170074bece5fb7bbd3812c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278070",
+    "pregunta": "Will the average Ornn H100 rental price in December 2028 be above $3.50?",
+    "ts": "2026-11-28T18:42:46.132260",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb7ef580a13f0463561170074bece5fb7bbd3812c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278069",
+    "pregunta": "Will the average Ornn H100 rental price in December 2028 be above $4.00?",
+    "ts": "2026-11-28T18:42:47.266341",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb7ef580a13f0463561170074bece5fb7bbd3812c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278068",
+    "pregunta": "Will the average Ornn H100 rental price in December 2028 be above $4.50?",
+    "ts": "2026-11-28T18:42:48.396235",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb7ef580a13f0463561170074bece5fb7bbd3812c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278067",
+    "pregunta": "Will the average Ornn H100 rental price in December 2028 be above $5.00?",
+    "ts": "2026-11-28T18:42:49.537338",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb7ef580a13f0463561170074bece5fb7bbd3812c",
+    "whale_signal": "COMPRAR NO"
+  }
+]
