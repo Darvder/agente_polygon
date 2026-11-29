@@ -1,8 +1,16 @@
 [
   {
+    "id": "5336561",
+    "pregunta": "Will PP win the most seats in the 2026 Spanish general election?",
+    "ts": "2026-11-29T14:23:31.267426",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2327d5eef7dc28be83babd98f191b89dd0c8718c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
     "id": "6027368",
     "pregunta": "Will Vox receive less than 16% of the vote in the 2026 Spanish general election?",
-    "ts": "2026-11-29T14:23:18.265111",
+    "ts": "2026-11-29T14:23:33.014381",
     "origen": "whale_copytrader",
     "whale_wallet": "0xc8b9a30184244d427169cf62485dde6041b2b836",
     "whale_signal": "COMPRAR NO"
@@ -10,25 +18,17 @@
   {
     "id": "5684938",
     "pregunta": "Spain General Election: PP + Vox get 50%+ of Vote?",
-    "ts": "2026-11-29T14:23:19.284251",
+    "ts": "2026-11-29T14:23:34.110478",
     "origen": "whale_copytrader",
     "whale_wallet": "0xc8b9a30184244d427169cf62485dde6041b2b836",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "6031068",
-    "pregunta": "Will PSOE win the most seats in Santa Cruz de Tenerife in the 2026 Spanish general election?",
-    "ts": "2026-11-29T14:23:22.064211",
+    "id": "5420004",
+    "pregunta": "Will Luka Mesec win the 2026 Ljubljana mayoral election?",
+    "ts": "2026-11-29T14:23:35.135498",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x73adb40105631964f24ce7489d1748de1b73118e",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "5420002",
-    "pregunta": "Will Zoran Jankovi\u0107 win the 2026 Ljubljana mayoral election?",
-    "ts": "2026-11-29T14:23:23.087115",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x73adb40105631964f24ce7489d1748de1b73118e",
+    "whale_wallet": "0xc8b9a30184244d427169cf62485dde6041b2b836",
     "whale_signal": "COMPRAR NO"
   }
 ]
