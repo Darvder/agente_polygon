@@ -2,9 +2,49 @@
   {
     "id": "7277922",
     "pregunta": "Will the average Ornn B200 rental price in February 2027 be above $7.00?",
-    "ts": "2026-11-29T05:01:52.266876",
+    "ts": "2026-11-29T05:03:06.176241",
     "origen": "whale_copytrader",
     "whale_wallet": "0x9c9fe391bf7ba8701bc97c9e561a46cbce11e2d2",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6027363",
+    "pregunta": "Will PSOE receive 30% or more of the vote in the 2026 Spanish general election?",
+    "ts": "2026-11-29T05:03:09.063930",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6031067",
+    "pregunta": "Will PP win the most seats in Santa Cruz de Tenerife in the 2026 Spanish general election?",
+    "ts": "2026-11-29T05:03:10.251863",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6031068",
+    "pregunta": "Will PSOE win the most seats in Santa Cruz de Tenerife in the 2026 Spanish general election?",
+    "ts": "2026-11-29T05:03:11.434694",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362305",
+    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $6.50?",
+    "ts": "2026-11-29T05:03:13.480730",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277992",
+    "pregunta": "Will the average Ornn B200 rental price in December 2028 be above $9.00?",
+    "ts": "2026-11-29T05:03:15.684792",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
     "whale_signal": "COMPRAR NO"
   }
 ]
