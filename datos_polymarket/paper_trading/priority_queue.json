@@ -1,18 +1,26 @@
 [
   {
-    "id": "7277663",
-    "pregunta": "Will the average Ornn B300 rental price in February 2027 be above $13.00?",
-    "ts": "2026-11-29T08:41:12.749145",
+    "id": "7260560",
+    "pregunta": "Will the price of Bitcoin be above $60,000 on November 29?",
+    "ts": "2026-11-29T08:53:33.553814",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277966",
-    "pregunta": "Will the average Ornn B200 rental price in June 2027 be above $5.00?",
-    "ts": "2026-11-29T08:41:14.958198",
+    "id": "7441292",
+    "pregunta": "Will Bitcoin dip to $58,000 on November 29?",
+    "ts": "2026-11-29T08:53:34.576942",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7351886",
+    "pregunta": "Will Bitcoin dip to $58,000 November 23-29?",
+    "ts": "2026-11-29T08:53:35.730706",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
     "whale_signal": "COMPRAR NO"
   }
 ]
