@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "5166857",
+    "pregunta": "Will the Ornn A100 Index be between $1.00 and $1.25 on November 30, 2026?",
+    "ts": "2026-11-28T20:50:53.298196",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbcdc6542f0250ab33763fe556b1379129b15e5b1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7276613",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $3.40?",
+    "ts": "2026-11-28T20:50:54.330863",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbcdc6542f0250ab33763fe556b1379129b15e5b1",
+    "whale_signal": "COMPRAR NO"
+  }
+]
