@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "5336560",
+    "pregunta": "Will PSOE win the most seats in the 2026 Spanish general election?",
+    "ts": "2026-11-29T08:22:08.964014",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf8692cd04a8264de4f91dbc1deb6be45f8d9e2b4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5336561",
+    "pregunta": "Will PP win the most seats in the 2026 Spanish general election?",
+    "ts": "2026-11-29T08:22:15.500350",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x511f9c771449162349795d17becf8b37031acbe1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7412123",
+    "pregunta": "Will the highest temperature in Seoul (Incheon) be 15\u00b0C on November 30?",
+    "ts": "2026-11-29T08:22:17.353659",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc1b5f266564e6d4907cf84bdf5a8f91621ef5d85",
+    "whale_signal": "COMPRAR NO"
+  }
+]
