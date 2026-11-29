@@ -1,26 +1,18 @@
 [
   {
-    "id": "6029653",
-    "pregunta": "Will PP win the most seats in C\u00e1ceres in the 2026 Spanish general election?",
-    "ts": "2026-11-29T17:03:33.813546",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x4d0121458bb2f96c6440c0f3835d675ad3ce1645",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
     "id": "6031067",
     "pregunta": "Will PP win the most seats in Santa Cruz de Tenerife in the 2026 Spanish general election?",
-    "ts": "2026-11-29T17:03:35.913087",
+    "ts": "2026-11-29T17:13:45.784658",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x4d0121458bb2f96c6440c0f3835d675ad3ce1645",
+    "whale_wallet": "0x2b9dbf4b6e0e11309a9d6d2a09b72f65f652adc0",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "6030041",
-    "pregunta": "Will PSOE win the most seats in Las Palmas in the 2026 Spanish general election?",
-    "ts": "2026-11-29T17:03:36.963992",
+    "id": "7278041",
+    "pregunta": "Will the average Ornn H100 rental price in June 2027 be above $2.20?",
+    "ts": "2026-11-29T17:13:47.744718",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x4d0121458bb2f96c6440c0f3835d675ad3ce1645",
+    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
     "whale_signal": "COMPRAR NO"
   }
 ]
