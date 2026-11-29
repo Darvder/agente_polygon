@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "7441292",
+    "pregunta": "Will Bitcoin dip to $58,000 on November 29?",
+    "ts": "2026-11-29T03:32:53.421394",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x58b3380f71bd6c706dd398a5e60bde55fa3a653c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7260537",
+    "pregunta": "Will the price of Bitcoin be between $56,000 and $58,000 on November 29?",
+    "ts": "2026-11-29T03:32:55.248168",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7260558",
+    "pregunta": "Will the price of Bitcoin be above $58,000 on November 29?",
+    "ts": "2026-11-29T03:32:56.296863",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7260561",
+    "pregunta": "Will the price of Ethereum be between $1,600 and $1,700 on November 29?",
+    "ts": "2026-11-29T03:32:57.358226",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7152893",
+    "pregunta": "Will \"Hershey\" 5-Day Opening Weekend Box Office be between 6m and 7m?",
+    "ts": "2026-11-29T03:33:00.023480",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x92b0297e91eec2a10373d20f4d7171367a82d7f5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5336561",
+    "pregunta": "Will PP win the most seats in the 2026 Spanish general election?",
+    "ts": "2026-11-29T03:33:01.187472",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x92b0297e91eec2a10373d20f4d7171367a82d7f5",
+    "whale_signal": "COMPRAR NO"
+  }
+]
