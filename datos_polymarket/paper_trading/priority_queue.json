@@ -1,42 +1,106 @@
 [
   {
-    "id": "6029246",
-    "pregunta": "Will PP win the most seats in Badajoz in the 2026 Spanish general election?",
-    "ts": "2026-11-29T17:22:55.043492",
+    "id": "7277915",
+    "pregunta": "Will the average Ornn B200 rental price in February 2027 be above $10.50?",
+    "ts": "2026-11-29T17:34:49.072939",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x52ebca459280966f4a56240a05e38df8527067ac",
+    "whale_wallet": "0x6ffdf781b9fabc368137c1d835644f12b9a6a637",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277961",
+    "pregunta": "Will the average Ornn B200 rental price in June 2027 be above $10.00?",
+    "ts": "2026-11-29T17:34:50.267972",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6ffdf781b9fabc368137c1d835644f12b9a6a637",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277971",
+    "pregunta": "Will the average Ornn B200 rental price in September 2027 be above $10.00?",
+    "ts": "2026-11-29T17:34:51.457809",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6ffdf781b9fabc368137c1d835644f12b9a6a637",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277981",
+    "pregunta": "Will the average Ornn B200 rental price in December 2027 be above $10.00?",
+    "ts": "2026-11-29T17:34:52.643448",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6ffdf781b9fabc368137c1d835644f12b9a6a637",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7289968",
+    "pregunta": "Will the average Ornn B200 rental price in December 2027 be above $16.00?",
+    "ts": "2026-11-29T17:34:53.664379",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6ffdf781b9fabc368137c1d835644f12b9a6a637",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277655",
+    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $10.50?",
+    "ts": "2026-11-29T17:34:54.848988",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6ffdf781b9fabc368137c1d835644f12b9a6a637",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277653",
+    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $11.50?",
+    "ts": "2026-11-29T17:34:55.872727",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6ffdf781b9fabc368137c1d835644f12b9a6a637",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277666",
+    "pregunta": "Will the average Ornn B300 rental price in February 2027 be above $10.00?",
+    "ts": "2026-11-29T17:34:57.052014",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6ffdf781b9fabc368137c1d835644f12b9a6a637",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277663",
+    "pregunta": "Will the average Ornn B300 rental price in February 2027 be above $13.00?",
+    "ts": "2026-11-29T17:34:58.241700",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6ffdf781b9fabc368137c1d835644f12b9a6a637",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7290151",
+    "pregunta": "Will the average Ornn B300 rental price in December 2027 be above $22.00?",
+    "ts": "2026-11-29T17:34:59.262674",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6ffdf781b9fabc368137c1d835644f12b9a6a637",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277879",
+    "pregunta": "Will the average Ornn B300 rental price in December 2027 be above $10.00?",
+    "ts": "2026-11-29T17:35:00.284713",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6ffdf781b9fabc368137c1d835644f12b9a6a637",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6909875",
+    "pregunta": "Supreme Court overturns federal ban on home distilleries?",
+    "ts": "2026-11-29T17:35:03.501954",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7e35a2a8cfd1eb1e69dacd043206db5a787f1a6c",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "6029653",
     "pregunta": "Will PP win the most seats in C\u00e1ceres in the 2026 Spanish general election?",
-    "ts": "2026-11-29T17:22:57.436934",
+    "ts": "2026-11-29T17:35:05.342367",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x3c46ad7364f7f9bdb424516987c1ae0f91dd7893",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "6031067",
-    "pregunta": "Will PP win the most seats in Santa Cruz de Tenerife in the 2026 Spanish general election?",
-    "ts": "2026-11-29T17:22:58.459423",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x3c46ad7364f7f9bdb424516987c1ae0f91dd7893",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "6029656",
-    "pregunta": "Will PSOE win the most seats in C\u00e1ceres in the 2026 Spanish general election?",
-    "ts": "2026-11-29T17:22:59.479214",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x3c46ad7364f7f9bdb424516987c1ae0f91dd7893",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "6030041",
-    "pregunta": "Will PSOE win the most seats in Las Palmas in the 2026 Spanish general election?",
-    "ts": "2026-11-29T17:23:00.519342",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x3c46ad7364f7f9bdb424516987c1ae0f91dd7893",
+    "whale_wallet": "0x269af8d4c4a275572ae030d5da54c7831efa190e",
     "whale_signal": "COMPRAR NO"
   }
 ]
