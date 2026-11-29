@@ -1,42 +1,58 @@
 [
   {
-    "id": "7278028",
-    "pregunta": "Will the average Ornn H100 rental price in March 2027 be above $2.60?",
-    "ts": "2026-11-29T15:20:59.964379",
+    "id": "6030976",
+    "pregunta": "Will PSOE win the most seats in Seville in the 2026 Spanish general election?",
+    "ts": "2026-11-29T15:35:33.311853",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
+    "whale_wallet": "0x629bc4a1e53e1d475beb7ea3d388791e96dd995a",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277654",
-    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $11.00?",
-    "ts": "2026-11-29T15:21:01.124567",
+    "id": "6029656",
+    "pregunta": "Will PSOE win the most seats in C\u00e1ceres in the 2026 Spanish general election?",
+    "ts": "2026-11-29T15:35:34.344510",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
+    "whale_wallet": "0x629bc4a1e53e1d475beb7ea3d388791e96dd995a",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277653",
-    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $11.50?",
-    "ts": "2026-11-29T15:21:02.279226",
+    "id": "6027363",
+    "pregunta": "Will PSOE receive 30% or more of the vote in the 2026 Spanish general election?",
+    "ts": "2026-11-29T15:35:35.377360",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
+    "whale_wallet": "0x629bc4a1e53e1d475beb7ea3d388791e96dd995a",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7278029",
-    "pregunta": "Will the average Ornn H100 rental price in March 2027 be above $2.40?",
-    "ts": "2026-11-29T15:21:03.472929",
+    "id": "6027294",
+    "pregunta": "Will ERC win 10-11 seats in the 2026 Spanish general election?",
+    "ts": "2026-11-29T15:35:36.400580",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
+    "whale_wallet": "0x629bc4a1e53e1d475beb7ea3d388791e96dd995a",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277466",
-    "pregunta": "Will the average Ornn B300 rental price in December 2026 be above $11.00?",
-    "ts": "2026-11-29T15:21:04.521412",
+    "id": "6027359",
+    "pregunta": "Will PSOE receive between 28% and 30% of the vote in the 2026 Spanish general election?",
+    "ts": "2026-11-29T15:35:37.431280",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
+    "whale_wallet": "0x629bc4a1e53e1d475beb7ea3d388791e96dd995a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6029246",
+    "pregunta": "Will PP win the most seats in Badajoz in the 2026 Spanish general election?",
+    "ts": "2026-11-29T15:35:38.464966",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x629bc4a1e53e1d475beb7ea3d388791e96dd995a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6029653",
+    "pregunta": "Will PP win the most seats in C\u00e1ceres in the 2026 Spanish general election?",
+    "ts": "2026-11-29T15:35:41.008724",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x98d04f9eb52d08ef9697f6eb8d7cfe8d46e5f14a",
     "whale_signal": "COMPRAR NO"
   }
 ]
