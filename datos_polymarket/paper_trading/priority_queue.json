@@ -1,10 +1,42 @@
 [
   {
-    "id": "7314352",
-    "pregunta": "Will the price of Bitcoin be above $58,000 on December 1?",
-    "ts": "2026-11-29T12:10:11.798668",
+    "id": "5336561",
+    "pregunta": "Will PP win the most seats in the 2026 Spanish general election?",
+    "ts": "2026-11-29T12:23:14.728018",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xe94bf89e66b852d60866667bddf7bff9dad65abe",
+    "whale_wallet": "0x64a5436b5d70c442c09f26880b7f86fd7ca85e9e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7217538",
+    "pregunta": "Will Elon Musk post 280-299 tweets from November 24 to December 1, 2026?",
+    "ts": "2026-11-29T12:23:16.664534",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0f7f9903f46c24ba66900ceb4a427873129c6450",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7217539",
+    "pregunta": "Will Elon Musk post 300-319 tweets from November 24 to December 1, 2026?",
+    "ts": "2026-11-29T12:23:17.713828",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0f7f9903f46c24ba66900ceb4a427873129c6450",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5336560",
+    "pregunta": "Will PSOE win the most seats in the 2026 Spanish general election?",
+    "ts": "2026-11-29T12:23:18.769830",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0f7f9903f46c24ba66900ceb4a427873129c6450",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3215012",
+    "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+    "ts": "2026-11-29T12:23:20.551449",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
     "whale_signal": "COMPRAR NO"
   }
 ]
