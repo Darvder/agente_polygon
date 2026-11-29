@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7277972",
+    "pregunta": "Will the average Ornn B200 rental price in September 2027 be above $9.00?",
+    "ts": "2026-11-29T04:00:11.984974",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0b818c8b1245753ed16a08a1a878158caf73b9fb",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5622719",
+    "pregunta": "Will voter turnout be 70% or higher in the 2026 Spanish general election?",
+    "ts": "2026-11-29T04:00:14.686319",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa9aca75fb5d8f04c2ec9eeb0eb0c30d2e526c5d1",
+    "whale_signal": "COMPRAR NO"
+  }
+]
