@@ -1,34 +1,50 @@
 [
   {
-    "id": "5336561",
-    "pregunta": "Will PP win the most seats in the 2026 Spanish general election?",
-    "ts": "2026-11-29T14:23:31.267426",
+    "id": "6031068",
+    "pregunta": "Will PSOE win the most seats in Santa Cruz de Tenerife in the 2026 Spanish general election?",
+    "ts": "2026-11-29T14:34:15.987919",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x2327d5eef7dc28be83babd98f191b89dd0c8718c",
+    "whale_wallet": "0xa10c1ba5df9937ba4aea5b7edeadadb5d0b6b2de",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2695686",
+    "pregunta": "Will Alberto N\u00fa\u00f1ez Feij\u00f3o be the next Prime Minister of Spain?",
+    "ts": "2026-11-29T14:34:17.010010",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa10c1ba5df9937ba4aea5b7edeadadb5d0b6b2de",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "6027368",
     "pregunta": "Will Vox receive less than 16% of the vote in the 2026 Spanish general election?",
-    "ts": "2026-11-29T14:23:33.014381",
+    "ts": "2026-11-29T14:34:18.739705",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xc8b9a30184244d427169cf62485dde6041b2b836",
+    "whale_wallet": "0x38d812aff0b79f3bf5da2a477f780bcc163eea7c",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "5684938",
-    "pregunta": "Spain General Election: PP + Vox get 50%+ of Vote?",
-    "ts": "2026-11-29T14:23:34.110478",
+    "id": "6027279",
+    "pregunta": "Will Vox win fewer than 56 seats in the 2026 Spanish general election?",
+    "ts": "2026-11-29T14:34:20.785784",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xc8b9a30184244d427169cf62485dde6041b2b836",
+    "whale_wallet": "0x38d812aff0b79f3bf5da2a477f780bcc163eea7c",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "5420004",
-    "pregunta": "Will Luka Mesec win the 2026 Ljubljana mayoral election?",
-    "ts": "2026-11-29T14:23:35.135498",
+    "id": "6027264",
+    "pregunta": "Will PSOE win 120 or more seats in the 2026 Spanish general election?",
+    "ts": "2026-11-29T14:34:21.809621",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xc8b9a30184244d427169cf62485dde6041b2b836",
+    "whale_wallet": "0x38d812aff0b79f3bf5da2a477f780bcc163eea7c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6027373",
+    "pregunta": "Will Vox receive between 18% and 20% of the vote in the 2026 Spanish general election?",
+    "ts": "2026-11-29T14:34:22.836484",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x38d812aff0b79f3bf5da2a477f780bcc163eea7c",
     "whale_signal": "COMPRAR NO"
   }
 ]
