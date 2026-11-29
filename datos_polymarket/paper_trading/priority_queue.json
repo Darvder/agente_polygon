@@ -1,10 +1,18 @@
 [
   {
-    "id": "7217539",
-    "pregunta": "Will Elon Musk post 300-319 tweets from November 24 to December 1, 2026?",
-    "ts": "2026-11-29T11:04:06.416038",
+    "id": "5336560",
+    "pregunta": "Will PSOE win the most seats in the 2026 Spanish general election?",
+    "ts": "2026-11-29T11:13:46.003026",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x0f7f9903f46c24ba66900ceb4a427873129c6450",
+    "whale_wallet": "0xb994506ea08bc59adbbf1b341fb71014b7e75673",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2243499",
+    "pregunta": "Will Javokhir Sindarov win the 2026 World Chess Championship?",
+    "ts": "2026-11-29T11:13:47.036160",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb994506ea08bc59adbbf1b341fb71014b7e75673",
     "whale_signal": "COMPRAR NO"
   }
 ]
