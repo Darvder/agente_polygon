@@ -1,10 +1,34 @@
 [
   {
-    "id": "6027276",
-    "pregunta": "Will PP win 132-137 seats in the 2026 Spanish general election?",
-    "ts": "2026-11-29T15:53:28.482385",
+    "id": "7277464",
+    "pregunta": "Will the average Ornn B300 rental price in December 2026 be above $12.00?",
+    "ts": "2026-11-29T16:10:39.835964",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9163b65317deaab8b3b681c5a7a5c261d99b82ae",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278024",
+    "pregunta": "Will the average Ornn H100 rental price in March 2027 be above $3.40?",
+    "ts": "2026-11-29T16:10:40.884440",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362307",
+    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
+    "ts": "2026-11-29T16:10:42.036958",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362306",
+    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
+    "ts": "2026-11-29T16:10:43.075738",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
     "whale_signal": "COMPRAR NO"
   }
 ]
