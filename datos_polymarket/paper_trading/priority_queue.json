@@ -1,90 +1,42 @@
 [
   {
-    "id": "7362364",
-    "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $6.50?",
-    "ts": "2026-11-29T01:12:06.446877",
+    "id": "7351886",
+    "pregunta": "Will Bitcoin dip to $58,000 November 23-29?",
+    "ts": "2026-11-29T01:22:01.077278",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277903",
-    "pregunta": "Will the average Ornn B200 rental price in January 2027 be above $9.00?",
-    "ts": "2026-11-29T01:12:09.533390",
+    "id": "7277632",
+    "pregunta": "Will the average Ornn B200 rental price in December 2026 be above $9.60?",
+    "ts": "2026-11-29T01:22:04.969130",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
+    "whale_wallet": "0xb3cf15f10ce065bab2f8857a1c49b85ddc5e4723",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7362370",
-    "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $6.00?",
-    "ts": "2026-11-29T01:12:10.559999",
+    "id": "7277634",
+    "pregunta": "Will the average Ornn B200 rental price in December 2026 be above $9.20?",
+    "ts": "2026-11-29T01:22:05.995891",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
+    "whale_wallet": "0xb3cf15f10ce065bab2f8857a1c49b85ddc5e4723",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7362352",
-    "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $7.00?",
-    "ts": "2026-11-29T01:12:11.594510",
+    "id": "7276617",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $3.00?",
+    "ts": "2026-11-29T01:22:07.030918",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
+    "whale_wallet": "0xb3cf15f10ce065bab2f8857a1c49b85ddc5e4723",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7362366",
-    "pregunta": "Will the average Ornn H200 rental price in February 2027 be above $6.00?",
-    "ts": "2026-11-29T01:12:13.652011",
+    "id": "7276616",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $3.10?",
+    "ts": "2026-11-29T01:22:08.058016",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7362358",
-    "pregunta": "Will the average Ornn H200 rental price in March 2027 be above $5.00?",
-    "ts": "2026-11-29T01:12:14.704476",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7330935",
-    "pregunta": "Will \"Nate Bargatze: Good For Nathan\" be the #2 US Netflix show this week?",
-    "ts": "2026-11-29T01:12:16.535215",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x44b0a564260008b65a111286e45079f2cf360822",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7414489",
-    "pregunta": "Will the highest temperature in New York City be between 62-63\u00b0F on November 30?",
-    "ts": "2026-11-29T01:12:18.606864",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x4462e46cf0d31466693058893f4913e2411fbfdf",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "1323320",
-    "pregunta": "Will the US federal government take a stake in NVIDIA Corporation?",
-    "ts": "2026-11-29T01:12:20.459996",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xe5982977b7979d9196e0f8585399bcf8e8912f57",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7350592",
-    "pregunta": "Next Israeli government formed by December 6, 2026?",
-    "ts": "2026-11-29T01:12:21.489673",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xe5982977b7979d9196e0f8585399bcf8e8912f57",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "6299699",
-    "pregunta": "Next Israeli government formed by December 31, 2026?",
-    "ts": "2026-11-29T01:12:22.517507",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xe5982977b7979d9196e0f8585399bcf8e8912f57",
+    "whale_wallet": "0xb3cf15f10ce065bab2f8857a1c49b85ddc5e4723",
     "whale_signal": "COMPRAR NO"
   }
 ]
