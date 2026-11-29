@@ -1,26 +1,50 @@
 [
   {
-    "id": "7300521",
-    "pregunta": "Will Jensen Huang say \"SI\" or \"Super Intelligence\" during his GTC Washington, D.C. keynote?",
-    "ts": "2026-11-29T04:22:30.199866",
+    "id": "701552",
+    "pregunta": "Will Ethereum dip to $1,500 by December 31, 2026?",
+    "ts": "2026-11-29T04:37:21.493961",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb374ff4a646d3449231a8a57fc7cb6c85ae61308",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7300522",
-    "pregunta": "Will Jensen Huang say \"Blackwell\" during his GTC Washington, D.C. keynote?",
-    "ts": "2026-11-29T04:22:31.328661",
+    "id": "7279439",
+    "pregunta": "Will Ethereum dip to $1,600 November 23-29?",
+    "ts": "2026-11-29T04:37:22.511936",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb374ff4a646d3449231a8a57fc7cb6c85ae61308",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7300516",
-    "pregunta": "Will Jensen Huang say \"AI\" 30+ times during his GTC Washington, D.C. keynote?",
-    "ts": "2026-11-29T04:22:32.480669",
+    "id": "701605",
+    "pregunta": "Will XRP dip to $0.60 by December 31, 2026?",
+    "ts": "2026-11-29T04:37:23.701449",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb374ff4a646d3449231a8a57fc7cb6c85ae61308",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7350617",
+    "pregunta": "Will Bitcoin dip to $57,500 in November?",
+    "ts": "2026-11-29T04:37:24.719286",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7233749",
+    "pregunta": "Will Ethereum dip to $1,600 in November?",
+    "ts": "2026-11-29T04:37:25.738944",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "701501",
+    "pregunta": "Will Bitcoin dip to $55,000 by December 31, 2026?",
+    "ts": "2026-11-29T04:37:26.757006",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
   }
 ]
