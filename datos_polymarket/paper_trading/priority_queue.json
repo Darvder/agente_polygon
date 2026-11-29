@@ -1,10 +1,42 @@
 [
   {
-    "id": "5336561",
-    "pregunta": "Will PP win the most seats in the 2026 Spanish general election?",
-    "ts": "2026-11-29T10:32:11.310655",
+    "id": "7387465",
+    "pregunta": "Will the highest temperature in Amsterdam be 3\u00b0C on November 29?",
+    "ts": "2026-11-29T10:41:29.618740",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb3f34e2288b8cff9048e6b83427d31c74b6a700f",
+    "whale_wallet": "0x881713021866ab84467b2b552b6cd7a51ac9cda8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7396845",
+    "pregunta": "Casper Tengstedt: Anytime Goalscorer",
+    "ts": "2026-11-29T10:41:31.540653",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xce0627a64ea43d4f3bd4128a977bc07151d8404b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7276618",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
+    "ts": "2026-11-29T10:41:33.458169",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278004",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $3.00?",
+    "ts": "2026-11-29T10:41:34.620657",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278006",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.80?",
+    "ts": "2026-11-29T10:41:35.766871",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
     "whale_signal": "COMPRAR NO"
   }
 ]
