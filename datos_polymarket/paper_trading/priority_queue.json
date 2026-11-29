@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7374760",
+    "pregunta": "Will Solana dip to $70 in November?",
+    "ts": "2026-11-28T21:11:25.278030",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3249799",
+    "pregunta": "Will the SEC conference win the 2026-27 College Football Playoff National Championship?",
+    "ts": "2026-11-28T21:11:27.283504",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa8cc798b4478f2df50aecd51fb0f5dc8de63015b",
+    "whale_signal": "COMPRAR NO"
+  }
+]
