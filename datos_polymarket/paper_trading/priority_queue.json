@@ -1,18 +1,34 @@
 [
   {
-    "id": "6027276",
-    "pregunta": "Will PP win 132-137 seats in the 2026 Spanish general election?",
-    "ts": "2026-11-29T17:42:49.427092",
+    "id": "6030699",
+    "pregunta": "Will PSOE win the Melilla seat in the 2026 Spanish general election?",
+    "ts": "2026-11-29T17:53:28.515778",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x88b59d79b6e1659c95a0043028e5bb7a26e6205c",
+    "whale_wallet": "0x49b60d2cda22653ddc8b6ef21bad6d012a7f170c",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "6619276",
-    "pregunta": "Will the right bloc win the Spanish election by 30-39 seats?",
-    "ts": "2026-11-29T17:42:50.477581",
+    "id": "7350592",
+    "pregunta": "Next Israeli government formed by December 6, 2026?",
+    "ts": "2026-11-29T17:53:30.377003",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x88b59d79b6e1659c95a0043028e5bb7a26e6205c",
+    "whale_wallet": "0x6d9fc316c3b8377060a44b852ba664adbfd59790",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6935423",
+    "pregunta": "Next Israeli government formed by December 15, 2026?",
+    "ts": "2026-11-29T17:53:31.408891",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6d9fc316c3b8377060a44b852ba664adbfd59790",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7370428",
+    "pregunta": "Next US-Iran senior diplomatic meeting by January 31, 2027?",
+    "ts": "2026-11-29T17:53:32.543644",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6d9fc316c3b8377060a44b852ba664adbfd59790",
     "whale_signal": "COMPRAR NO"
   }
 ]
