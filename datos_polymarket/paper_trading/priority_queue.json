@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "6067056",
+    "pregunta": "Will PSOE win the second-most seats in the 2026 Spanish general election?",
+    "ts": "2026-11-29T12:44:00.883978",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1a4f01888e076af8dd5e4cb2763e0b29deab22a8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5336560",
+    "pregunta": "Will PSOE win the most seats in the 2026 Spanish general election?",
+    "ts": "2026-11-29T12:44:02.605921",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd0394bd0de8d901c3fde039a86bf08e6aa4a2532",
+    "whale_signal": "COMPRAR NO"
+  }
+]
