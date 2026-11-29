@@ -1,18 +1,90 @@
 [
   {
-    "id": "7362370",
-    "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $6.00?",
-    "ts": "2026-11-29T01:04:56.579841",
+    "id": "7362364",
+    "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $6.50?",
+    "ts": "2026-11-29T01:12:06.446877",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7362362",
-    "pregunta": "Will the average Ornn H200 rental price in February 2027 be above $7.00?",
-    "ts": "2026-11-29T01:04:57.691229",
+    "id": "7277903",
+    "pregunta": "Will the average Ornn B200 rental price in January 2027 be above $9.00?",
+    "ts": "2026-11-29T01:12:09.533390",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362370",
+    "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $6.00?",
+    "ts": "2026-11-29T01:12:10.559999",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362352",
+    "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $7.00?",
+    "ts": "2026-11-29T01:12:11.594510",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362366",
+    "pregunta": "Will the average Ornn H200 rental price in February 2027 be above $6.00?",
+    "ts": "2026-11-29T01:12:13.652011",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362358",
+    "pregunta": "Will the average Ornn H200 rental price in March 2027 be above $5.00?",
+    "ts": "2026-11-29T01:12:14.704476",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7330935",
+    "pregunta": "Will \"Nate Bargatze: Good For Nathan\" be the #2 US Netflix show this week?",
+    "ts": "2026-11-29T01:12:16.535215",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x44b0a564260008b65a111286e45079f2cf360822",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7414489",
+    "pregunta": "Will the highest temperature in New York City be between 62-63\u00b0F on November 30?",
+    "ts": "2026-11-29T01:12:18.606864",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4462e46cf0d31466693058893f4913e2411fbfdf",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1323320",
+    "pregunta": "Will the US federal government take a stake in NVIDIA Corporation?",
+    "ts": "2026-11-29T01:12:20.459996",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe5982977b7979d9196e0f8585399bcf8e8912f57",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7350592",
+    "pregunta": "Next Israeli government formed by December 6, 2026?",
+    "ts": "2026-11-29T01:12:21.489673",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe5982977b7979d9196e0f8585399bcf8e8912f57",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6299699",
+    "pregunta": "Next Israeli government formed by December 31, 2026?",
+    "ts": "2026-11-29T01:12:22.517507",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe5982977b7979d9196e0f8585399bcf8e8912f57",
     "whale_signal": "COMPRAR NO"
   }
 ]
