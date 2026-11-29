@@ -1,18 +1,50 @@
 [
   {
-    "id": "5730895",
-    "pregunta": "Will Snowflake Q3 Product revenue be above $1.62B?",
-    "ts": "2026-11-28T19:40:49.099424",
+    "id": "7350592",
+    "pregunta": "Next Israeli government formed by December 6, 2026?",
+    "ts": "2026-11-28T19:50:20.319996",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb23e88a3e729951c1992b361435a5c410fcf829a",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6935423",
+    "pregunta": "Next Israeli government formed by December 15, 2026?",
+    "ts": "2026-11-28T19:50:21.440283",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6299700",
+    "pregunta": "Next Israeli government formed by February 28, 2027?",
+    "ts": "2026-11-28T19:50:22.569220",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7288834",
+    "pregunta": "Will Bitcoin reach $62,500 in November?",
+    "ts": "2026-11-28T19:50:24.375105",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2c8a235232c27f5eb153847274c2ed412e814c20",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "6831495",
     "pregunta": "US x Iran Effective Ceasefire by November 22?",
-    "ts": "2026-11-28T19:40:50.142789",
+    "ts": "2026-11-28T19:50:26.233918",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb23e88a3e729951c1992b361435a5c410fcf829a",
+    "whale_wallet": "0x4462e46cf0d31466693058893f4913e2411fbfdf",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1571985",
+    "pregunta": "Will Predict.fun launch a token by December 31, 2026?",
+    "ts": "2026-11-28T19:50:28.072664",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x993f451b6d5c21996b1bf688493cea9c4c823ee3",
     "whale_signal": "COMPRAR NO"
   }
 ]
