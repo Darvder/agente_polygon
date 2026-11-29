@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7412313",
+    "pregunta": "Will the highest temperature in Beijing be 16\u00b0C on November 30?",
+    "ts": "2026-11-29T02:52:00.463425",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1b29fd072a61e82c870034e25bd81169ef70f288",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7412410",
+    "pregunta": "Will the highest temperature in Busan be 18\u00b0C on November 30?",
+    "ts": "2026-11-29T02:52:01.488174",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1b29fd072a61e82c870034e25bd81169ef70f288",
+    "whale_signal": "COMPRAR NO"
+  }
+]
