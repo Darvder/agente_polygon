@@ -1,34 +1,42 @@
 [
   {
-    "id": "5420004",
-    "pregunta": "Will Luka Mesec win the 2026 Ljubljana mayoral election?",
-    "ts": "2026-11-29T10:01:17.539950",
+    "id": "7351886",
+    "pregunta": "Will Bitcoin dip to $58,000 November 23-29?",
+    "ts": "2026-11-29T10:15:16.132734",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xe0ad70274728fb9cf3cd847974af69cc5e9fb056",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "5336561",
-    "pregunta": "Will PP win the most seats in the 2026 Spanish general election?",
-    "ts": "2026-11-29T10:01:18.586500",
+    "id": "7350617",
+    "pregunta": "Will Bitcoin dip to $57,500 in November?",
+    "ts": "2026-11-29T10:15:17.322462",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xe0ad70274728fb9cf3cd847974af69cc5e9fb056",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "5420002",
-    "pregunta": "Will Zoran Jankovi\u0107 win the 2026 Ljubljana mayoral election?",
-    "ts": "2026-11-29T10:01:19.634841",
+    "id": "7279439",
+    "pregunta": "Will Ethereum dip to $1,600 November 23-29?",
+    "ts": "2026-11-29T10:15:18.368607",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xe0ad70274728fb9cf3cd847974af69cc5e9fb056",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "5336560",
-    "pregunta": "Will PSOE win the most seats in the 2026 Spanish general election?",
-    "ts": "2026-11-29T10:01:20.675788",
+    "id": "7288843",
+    "pregunta": "Will XRP reach $1.00 in November?",
+    "ts": "2026-11-29T10:15:21.655386",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xe0ad70274728fb9cf3cd847974af69cc5e9fb056",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7233749",
+    "pregunta": "Will Ethereum dip to $1,600 in November?",
+    "ts": "2026-11-29T10:15:23.754853",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
   }
 ]
