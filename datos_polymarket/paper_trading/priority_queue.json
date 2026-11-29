@@ -1,26 +1,18 @@
 [
   {
-    "id": "7389632",
-    "pregunta": "Will Trump's approval rating be at least 38.0 on December 4, 2026?",
-    "ts": "2026-11-28T23:02:21.955912",
+    "id": "5336561",
+    "pregunta": "Will PP win the most seats in the 2026 Spanish general election?",
+    "ts": "2026-11-28T23:10:52.294883",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf797d4d1c038d1eb0593edae0e66bf8e4b2e0bf2",
+    "whale_wallet": "0xb1eb1e3822110540f242e47f5e96f1f98f7c9ce6",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7389618",
-    "pregunta": "Will Trump's approval rating be between 37.0 and 37.4 on December 4, 2026?",
-    "ts": "2026-11-28T23:02:23.078494",
+    "id": "5336560",
+    "pregunta": "Will PSOE win the most seats in the 2026 Spanish general election?",
+    "ts": "2026-11-28T23:10:53.347837",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf797d4d1c038d1eb0593edae0e66bf8e4b2e0bf2",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7276617",
-    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $3.00?",
-    "ts": "2026-11-28T23:02:24.117426",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xf797d4d1c038d1eb0593edae0e66bf8e4b2e0bf2",
+    "whale_wallet": "0xb1eb1e3822110540f242e47f5e96f1f98f7c9ce6",
     "whale_signal": "COMPRAR NO"
   }
 ]
