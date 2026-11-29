@@ -1,18 +1,50 @@
 [
   {
-    "id": "2243499",
-    "pregunta": "Will Javokhir Sindarov win the 2026 World Chess Championship?",
-    "ts": "2026-11-29T02:10:37.526921",
+    "id": "6071858",
+    "pregunta": "Will the 5-year Treasury yield dip below 4.55% before 2027?",
+    "ts": "2026-11-29T02:21:26.395083",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
+    "whale_wallet": "0x74ffbd4f47c11ebcdeba9ff26c68567ca2267926",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "5104763",
-    "pregunta": "Will Putin and Zelenskyy not meet by December 31, 2027?",
-    "ts": "2026-11-29T02:10:41.168869",
+    "id": "6027279",
+    "pregunta": "Will Vox win fewer than 56 seats in the 2026 Spanish general election?",
+    "ts": "2026-11-29T02:21:30.562481",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x597539f5f60a2d81f45be14ecab6c5463b0fedc4",
+    "whale_wallet": "0xa2ac9772ec9477f2afc0ead7454014cc6cfc7f76",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5684938",
+    "pregunta": "Spain General Election: PP + Vox get 50%+ of Vote?",
+    "ts": "2026-11-29T02:21:31.603137",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa2ac9772ec9477f2afc0ead7454014cc6cfc7f76",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6030041",
+    "pregunta": "Will PSOE win the most seats in Las Palmas in the 2026 Spanish general election?",
+    "ts": "2026-11-29T02:21:32.806445",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa2ac9772ec9477f2afc0ead7454014cc6cfc7f76",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6067014",
+    "pregunta": "Will Vox win the Ceuta seat in the 2026 Spanish general election?",
+    "ts": "2026-11-29T02:21:34.018063",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa2ac9772ec9477f2afc0ead7454014cc6cfc7f76",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6067012",
+    "pregunta": "Will PP win the Ceuta seat in the 2026 Spanish general election?",
+    "ts": "2026-11-29T02:21:35.061179",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa2ac9772ec9477f2afc0ead7454014cc6cfc7f76",
     "whale_signal": "COMPRAR NO"
   }
 ]
