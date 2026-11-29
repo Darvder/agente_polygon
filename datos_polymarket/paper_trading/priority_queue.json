@@ -1,50 +1,42 @@
 [
   {
-    "id": "7277922",
-    "pregunta": "Will the average Ornn B200 rental price in February 2027 be above $7.00?",
-    "ts": "2026-11-29T05:03:06.176241",
+    "id": "1571985",
+    "pregunta": "Will Predict.fun launch a token by December 31, 2026?",
+    "ts": "2026-11-29T05:13:39.037661",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9c9fe391bf7ba8701bc97c9e561a46cbce11e2d2",
+    "whale_wallet": "0xdc767c90ec054dd8250cf27cb4b2f675c9807842",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "6027363",
-    "pregunta": "Will PSOE receive 30% or more of the vote in the 2026 Spanish general election?",
-    "ts": "2026-11-29T05:03:09.063930",
+    "id": "5336561",
+    "pregunta": "Will PP win the most seats in the 2026 Spanish general election?",
+    "ts": "2026-11-29T05:13:40.890421",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
+    "whale_wallet": "0x388347b80c42a644fd5266171ee72d0440ef6bb0",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "6031067",
-    "pregunta": "Will PP win the most seats in Santa Cruz de Tenerife in the 2026 Spanish general election?",
-    "ts": "2026-11-29T05:03:10.251863",
+    "id": "7287078",
+    "pregunta": "Jensen Huang announced resignation or removal again by March 31, 2027?",
+    "ts": "2026-11-29T05:13:41.931115",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
+    "whale_wallet": "0x388347b80c42a644fd5266171ee72d0440ef6bb0",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "6031068",
-    "pregunta": "Will PSOE win the most seats in Santa Cruz de Tenerife in the 2026 Spanish general election?",
-    "ts": "2026-11-29T05:03:11.434694",
+    "id": "7412174",
+    "pregunta": "Will the highest temperature in Lucknow be 25\u00b0C on November 30?",
+    "ts": "2026-11-29T05:13:49.974016",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
+    "whale_wallet": "0x9efda3d6354152901fc4706c3b1a9ce50b45ad00",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7362305",
-    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $6.50?",
-    "ts": "2026-11-29T05:03:13.480730",
+    "id": "7412263",
+    "pregunta": "Will the highest temperature in Milan be 9\u00b0C on November 30?",
+    "ts": "2026-11-29T05:13:52.365021",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7277992",
-    "pregunta": "Will the average Ornn B200 rental price in December 2028 be above $9.00?",
-    "ts": "2026-11-29T05:03:15.684792",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
+    "whale_wallet": "0x9efda3d6354152901fc4706c3b1a9ce50b45ad00",
     "whale_signal": "COMPRAR NO"
   }
 ]
