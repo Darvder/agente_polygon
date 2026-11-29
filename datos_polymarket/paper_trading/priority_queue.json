@@ -1,10 +1,82 @@
 [
   {
-    "id": "7288612",
-    "pregunta": "Will the price of Bitcoin be above $58,000 on November 30?",
-    "ts": "2026-11-29T09:01:05.766225",
+    "id": "1393326",
+    "pregunta": "Predict.fun FDV above $2B one day after launch?",
+    "ts": "2026-11-29T09:10:42.178929",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x966c6111c3313981ac88d35bcafad955eb76fd62",
+    "whale_wallet": "0x05ab749a8554fb7c852238c271d384bae6798145",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7446029",
+    "pregunta": "Will the highest temperature in Buenos Aires be 25\u00b0C or below on December 1?",
+    "ts": "2026-11-29T09:10:44.479675",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeb1b3ef2729ab7be83e1337ec81f24467c7f87c0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7415779",
+    "pregunta": "Will the highest temperature in Mexico City be 21\u00b0C on November 30?",
+    "ts": "2026-11-29T09:10:45.591240",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeb1b3ef2729ab7be83e1337ec81f24467c7f87c0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7415719",
+    "pregunta": "Will the highest temperature in Toronto be 7\u00b0C on November 30?",
+    "ts": "2026-11-29T09:10:46.613721",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeb1b3ef2729ab7be83e1337ec81f24467c7f87c0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7441836",
+    "pregunta": "Will the highest temperature in Tokyo be 20\u00b0C on December 1?",
+    "ts": "2026-11-29T09:10:47.642369",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeb1b3ef2729ab7be83e1337ec81f24467c7f87c0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7441979",
+    "pregunta": "Will the highest temperature in Shenzhen be 27\u00b0C on December 1?",
+    "ts": "2026-11-29T09:10:48.762925",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeb1b3ef2729ab7be83e1337ec81f24467c7f87c0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7441758",
+    "pregunta": "Will the highest temperature in Paris be 7\u00b0C on December 1?",
+    "ts": "2026-11-29T09:10:49.786507",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeb1b3ef2729ab7be83e1337ec81f24467c7f87c0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7441747",
+    "pregunta": "Will the highest temperature in London be 15\u00b0C on December 1?",
+    "ts": "2026-11-29T09:10:50.808800",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeb1b3ef2729ab7be83e1337ec81f24467c7f87c0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7441948",
+    "pregunta": "Will the highest temperature in Wuhan be 23\u00b0C on December 1?",
+    "ts": "2026-11-29T09:10:51.943143",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeb1b3ef2729ab7be83e1337ec81f24467c7f87c0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7441935",
+    "pregunta": "Will the highest temperature in Beijing be 10\u00b0C on December 1?",
+    "ts": "2026-11-29T09:10:53.065142",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeb1b3ef2729ab7be83e1337ec81f24467c7f87c0",
     "whale_signal": "COMPRAR NO"
   }
 ]
