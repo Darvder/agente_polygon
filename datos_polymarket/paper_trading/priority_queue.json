@@ -1,42 +1,26 @@
 [
   {
-    "id": "7351886",
-    "pregunta": "Will Bitcoin dip to $58,000 November 23-29?",
-    "ts": "2026-11-29T01:22:01.077278",
+    "id": "7387311",
+    "pregunta": "Will the highest temperature in Shanghai be 16\u00b0C on November 29?",
+    "ts": "2026-11-29T01:35:38.434359",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
+    "whale_wallet": "0x6dfbcad2e9b057a0188a6ffac5465c72ee8e8186",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277632",
-    "pregunta": "Will the average Ornn B200 rental price in December 2026 be above $9.60?",
-    "ts": "2026-11-29T01:22:04.969130",
+    "id": "7387310",
+    "pregunta": "Will the highest temperature in Shanghai be 15\u00b0C on November 29?",
+    "ts": "2026-11-29T01:35:39.453650",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb3cf15f10ce065bab2f8857a1c49b85ddc5e4723",
+    "whale_wallet": "0x6dfbcad2e9b057a0188a6ffac5465c72ee8e8186",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277634",
-    "pregunta": "Will the average Ornn B200 rental price in December 2026 be above $9.20?",
-    "ts": "2026-11-29T01:22:05.995891",
+    "id": "7387385",
+    "pregunta": "Will the highest temperature in Beijing be 9\u00b0C on November 29?",
+    "ts": "2026-11-29T01:35:40.472193",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb3cf15f10ce065bab2f8857a1c49b85ddc5e4723",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7276617",
-    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $3.00?",
-    "ts": "2026-11-29T01:22:07.030918",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xb3cf15f10ce065bab2f8857a1c49b85ddc5e4723",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7276616",
-    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $3.10?",
-    "ts": "2026-11-29T01:22:08.058016",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xb3cf15f10ce065bab2f8857a1c49b85ddc5e4723",
+    "whale_wallet": "0x6dfbcad2e9b057a0188a6ffac5465c72ee8e8186",
     "whale_signal": "COMPRAR NO"
   }
 ]
