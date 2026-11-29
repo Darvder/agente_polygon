@@ -1,18 +1,42 @@
 [
   {
-    "id": "6031067",
-    "pregunta": "Will PP win the most seats in Santa Cruz de Tenerife in the 2026 Spanish general election?",
-    "ts": "2026-11-29T17:13:45.784658",
+    "id": "6029246",
+    "pregunta": "Will PP win the most seats in Badajoz in the 2026 Spanish general election?",
+    "ts": "2026-11-29T17:22:55.043492",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x2b9dbf4b6e0e11309a9d6d2a09b72f65f652adc0",
+    "whale_wallet": "0x52ebca459280966f4a56240a05e38df8527067ac",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7278041",
-    "pregunta": "Will the average Ornn H100 rental price in June 2027 be above $2.20?",
-    "ts": "2026-11-29T17:13:47.744718",
+    "id": "6029653",
+    "pregunta": "Will PP win the most seats in C\u00e1ceres in the 2026 Spanish general election?",
+    "ts": "2026-11-29T17:22:57.436934",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
+    "whale_wallet": "0x3c46ad7364f7f9bdb424516987c1ae0f91dd7893",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6031067",
+    "pregunta": "Will PP win the most seats in Santa Cruz de Tenerife in the 2026 Spanish general election?",
+    "ts": "2026-11-29T17:22:58.459423",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3c46ad7364f7f9bdb424516987c1ae0f91dd7893",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6029656",
+    "pregunta": "Will PSOE win the most seats in C\u00e1ceres in the 2026 Spanish general election?",
+    "ts": "2026-11-29T17:22:59.479214",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3c46ad7364f7f9bdb424516987c1ae0f91dd7893",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6030041",
+    "pregunta": "Will PSOE win the most seats in Las Palmas in the 2026 Spanish general election?",
+    "ts": "2026-11-29T17:23:00.519342",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3c46ad7364f7f9bdb424516987c1ae0f91dd7893",
     "whale_signal": "COMPRAR NO"
   }
 ]
