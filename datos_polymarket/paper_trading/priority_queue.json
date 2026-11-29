@@ -1,10 +1,18 @@
 [
   {
-    "id": "7372500",
-    "pregunta": "Will Elon Musk post 40-64 tweets from November 28 to November 30, 2026?",
-    "ts": "2026-11-28T19:22:51.596000",
+    "id": "4411877",
+    "pregunta": "Will Pep Guardiola's next job be Brazil?",
+    "ts": "2026-11-28T19:29:40.649749",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf28dc9a9a142ffb50522a28d5956bd880b29b24b",
+    "whale_wallet": "0x8713130d4610e7c931ca729f07fc27b41089196b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3847160",
+    "pregunta": "Will Caio Borralho fight Gregory Rodrigues next?",
+    "ts": "2026-11-28T19:29:41.815352",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8713130d4610e7c931ca729f07fc27b41089196b",
     "whale_signal": "COMPRAR NO"
   }
 ]
