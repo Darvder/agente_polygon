@@ -1,18 +1,42 @@
 [
   {
-    "id": "7441289",
-    "pregunta": "Will Bitcoin reach $61,000 on November 29?",
-    "ts": "2026-11-29T00:22:29.692527",
+    "id": "7277903",
+    "pregunta": "Will the average Ornn B200 rental price in January 2027 be above $9.00?",
+    "ts": "2026-11-29T00:33:02.851855",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7441291",
-    "pregunta": "Will Bitcoin dip to $59,000 on November 29?",
-    "ts": "2026-11-29T00:22:30.811721",
+    "id": "7277904",
+    "pregunta": "Will the average Ornn B200 rental price in January 2027 be above $8.50?",
+    "ts": "2026-11-29T00:33:05.081151",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277735",
+    "pregunta": "Will the average Ornn B300 rental price in March 2027 be above $9.00?",
+    "ts": "2026-11-29T00:33:10.406269",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362307",
+    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
+    "ts": "2026-11-29T00:33:11.428471",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7387421",
+    "pregunta": "Will the highest temperature in Shenzhen be 25\u00b0C on November 29?",
+    "ts": "2026-11-29T00:33:15.073350",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9fb0c41fcd13554e2220fd3afa8a6b02b4443aa0",
     "whale_signal": "COMPRAR NO"
   }
 ]
