@@ -1,10 +1,34 @@
 [
   {
-    "id": "7278033",
-    "pregunta": "Will the average Ornn H100 rental price in June 2027 be above $3.80?",
-    "ts": "2026-11-29T07:03:05.118352",
+    "id": "7277959",
+    "pregunta": "Will the average Ornn B200 rental price in June 2027 be above $12.00?",
+    "ts": "2026-11-29T07:12:01.545483",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x264cbb7263b0c336c58fb5a5de1773896e6bbaca",
+    "whale_wallet": "0x6ffdf781b9fabc368137c1d835644f12b9a6a637",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277970",
+    "pregunta": "Will the average Ornn B200 rental price in September 2027 be above $11.00?",
+    "ts": "2026-11-29T07:12:02.720046",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6ffdf781b9fabc368137c1d835644f12b9a6a637",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277982",
+    "pregunta": "Will the average Ornn B200 rental price in December 2027 be above $9.00?",
+    "ts": "2026-11-29T07:12:03.757632",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6ffdf781b9fabc368137c1d835644f12b9a6a637",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4713962",
+    "pregunta": "Russia military action against an EU country by December 31, 2026?",
+    "ts": "2026-11-29T07:12:06.640941",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7091ffb97229ff6b4674ab83b9081bc0519a2e4c",
     "whale_signal": "COMPRAR NO"
   }
 ]
