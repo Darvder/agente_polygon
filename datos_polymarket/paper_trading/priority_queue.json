@@ -1,26 +1,34 @@
 [
   {
-    "id": "6067012",
-    "pregunta": "Will PP win the Ceuta seat in the 2026 Spanish general election?",
-    "ts": "2026-11-29T13:53:36.290757",
+    "id": "7370256",
+    "pregunta": "US-Iran Hormuz Agreement by March 31, 2027?",
+    "ts": "2026-11-29T14:01:15.874834",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x49b60d2cda22653ddc8b6ef21bad6d012a7f170c",
+    "whale_wallet": "0xec1fe51724fefc0b238514e88837dbcaa07bd325",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "5336560",
-    "pregunta": "Will PSOE win the most seats in the 2026 Spanish general election?",
-    "ts": "2026-11-29T13:53:38.263275",
+    "id": "7370257",
+    "pregunta": "US-Iran Hormuz Agreement by January 31, 2027?",
+    "ts": "2026-11-29T14:01:16.934190",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9b559c039873cd794668492af33b748b6b0a1167",
+    "whale_wallet": "0xec1fe51724fefc0b238514e88837dbcaa07bd325",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "6067014",
-    "pregunta": "Will Vox win the Ceuta seat in the 2026 Spanish general election?",
-    "ts": "2026-11-29T13:53:40.623229",
+    "id": "7299446",
+    "pregunta": "Will Matev\u017e Frange\u017e win the 2026 Maribor mayoral election?",
+    "ts": "2026-11-29T14:01:18.753325",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+    "whale_wallet": "0x4676402c899cf5bd1eee5230380a446e7f3de808",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5420004",
+    "pregunta": "Will Luka Mesec win the 2026 Ljubljana mayoral election?",
+    "ts": "2026-11-29T14:01:22.590968",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x521bf1c6a5435219b599127d85b7afe28758db60",
     "whale_signal": "COMPRAR NO"
   }
 ]
