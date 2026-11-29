@@ -1,10 +1,50 @@
 [
   {
-    "id": "2695686",
-    "pregunta": "Will Alberto N\u00fa\u00f1ez Feij\u00f3o be the next Prime Minister of Spain?",
-    "ts": "2026-11-29T14:44:54.826449",
+    "id": "5336560",
+    "pregunta": "Will PSOE win the most seats in the 2026 Spanish general election?",
+    "ts": "2026-11-29T14:51:48.916256",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf3238cc8d3ef945c39b36712040886e3847eb0d7",
+    "whale_wallet": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5336561",
+    "pregunta": "Will PP win the most seats in the 2026 Spanish general election?",
+    "ts": "2026-11-29T14:51:49.956925",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7399429",
+    "pregunta": "Will Troy Jackson be TIME Person of the Year 2026?",
+    "ts": "2026-11-29T14:51:53.285799",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7399426",
+    "pregunta": "Will Mary Peltola be TIME Person of the Year 2026?",
+    "ts": "2026-11-29T14:51:54.304596",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4425386",
+    "pregunta": "Will Bad Bunny rank in Google\u2019s Top 5 Most Searched People of 2026?",
+    "ts": "2026-11-29T14:51:59.248240",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17b8dd10eb8657c495fe04a469c956fcc301d5d1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5684938",
+    "pregunta": "Spain General Election: PP + Vox get 50%+ of Vote?",
+    "ts": "2026-11-29T14:52:00.289299",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17b8dd10eb8657c495fe04a469c956fcc301d5d1",
     "whale_signal": "COMPRAR NO"
   }
 ]
