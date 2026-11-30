@@ -1,10 +1,18 @@
 [
   {
-    "id": "7350103",
-    "pregunta": "Will the price of Bitcoin be above $58,000 on December 2?",
-    "ts": "2026-11-30T04:12:56.134877",
+    "id": "7350617",
+    "pregunta": "Will Bitcoin dip to $57,500 in November?",
+    "ts": "2026-11-30T04:23:16.407921",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7de1485258106dcc8d200394c19994aa9b75e0de",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3377576",
+    "pregunta": "Will Andrew Garfield win Best Supporting Actor at the 99th Academy Awards?",
+    "ts": "2026-11-30T04:23:18.626772",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5c29b2ca441c040f0f637d0a852594bb65b8358e",
     "whale_signal": "COMPRAR NO"
   }
 ]
