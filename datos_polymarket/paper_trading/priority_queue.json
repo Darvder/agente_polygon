@@ -1,18 +1,26 @@
 [
   {
-    "id": "7288590",
-    "pregunta": "Will the price of Bitcoin be between $58,000 and $60,000 on November 30?",
-    "ts": "2026-11-30T07:03:50.324290",
+    "id": "7277921",
+    "pregunta": "Will the average Ornn B200 rental price in February 2027 be above $7.50?",
+    "ts": "2026-11-30T07:15:01.960040",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7399058",
-    "pregunta": "Next Claude Opus (5.6+) released by December 7, 2026?",
-    "ts": "2026-11-30T07:03:51.997517",
+    "id": "7277954",
+    "pregunta": "Will the average Ornn B200 rental price in March 2027 be above $7.00?",
+    "ts": "2026-11-30T07:15:05.024996",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x5a0d0c6eee71b96db16e5e271e0fa724be8dfa97",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7468901",
+    "pregunta": "Will Bitcoin reach $61,000 on November 30?",
+    "ts": "2026-11-30T07:15:07.829639",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
     "whale_signal": "COMPRAR NO"
   }
 ]
