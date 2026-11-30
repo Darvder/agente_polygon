@@ -1,64 +1,8 @@
 [
   {
-    "id": "7442060",
-    "pregunta": "Will the highest temperature in Helsinki be 7\u00b0C on December 1?",
-    "ts": "2026-11-30T01:03:20.074854",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7441869",
-    "pregunta": "Will the highest temperature in Singapore be 32\u00b0C on December 1?",
-    "ts": "2026-11-30T01:03:21.204092",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7442031",
-    "pregunta": "Will the highest temperature in Busan be 21\u00b0C on December 1?",
-    "ts": "2026-11-30T01:03:22.241889",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7441812",
-    "pregunta": "Will the highest temperature in Munich be 0\u00b0C on December 1?",
-    "ts": "2026-11-30T01:03:23.276350",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7444554",
-    "pregunta": "Will the highest temperature in Houston be between 72-73\u00b0F on December 1?",
-    "ts": "2026-11-30T01:03:24.426886",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7468910",
-    "pregunta": "Will Bitcoin dip to $58,000 on November 30?",
-    "ts": "2026-11-30T01:03:26.079876",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7362373",
-    "pregunta": "Will the average Ornn H200 rental price in June 2027 be above $4.00?",
-    "ts": "2026-11-30T01:03:30.990192",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7277944",
-    "pregunta": "Will the average Ornn B200 rental price in March 2027 be above $12.00?",
-    "ts": "2026-11-30T01:03:35.321947",
+    "id": "7278043",
+    "pregunta": "Will the average Ornn H100 rental price in June 2027 be above $1.80?",
+    "ts": "2026-11-30T01:13:52.963197",
     "origen": "whale_copytrader",
     "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
     "whale_signal": "COMPRAR NO"
