@@ -1,10 +1,18 @@
 [
   {
-    "id": "7278043",
-    "pregunta": "Will the average Ornn H100 rental price in June 2027 be above $1.80?",
-    "ts": "2026-11-30T01:13:52.963197",
+    "id": "7412314",
+    "pregunta": "Will the highest temperature in Beijing be 17\u00b0C on November 30?",
+    "ts": "2026-11-30T01:24:42.308450",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_wallet": "0x6dfbcad2e9b057a0188a6ffac5465c72ee8e8186",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7412313",
+    "pregunta": "Will the highest temperature in Beijing be 16\u00b0C on November 30?",
+    "ts": "2026-11-30T01:24:43.490992",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6dfbcad2e9b057a0188a6ffac5465c72ee8e8186",
     "whale_signal": "COMPRAR NO"
   }
 ]
