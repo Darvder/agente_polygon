@@ -1,90 +1,18 @@
 [
   {
-    "id": "7277943",
-    "pregunta": "Will the average Ornn B200 rental price in March 2027 be above $12.50?",
-    "ts": "2026-11-29T21:53:06.648903",
+    "id": "7278006",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.80?",
+    "ts": "2026-11-29T22:03:32.581101",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277721",
-    "pregunta": "Will the average Ornn B300 rental price in March 2027 be above $15.00?",
-    "ts": "2026-11-29T21:53:09.892075",
+    "id": "7278048",
+    "pregunta": "Will the average Ornn H100 rental price in September 2027 be above $3.40?",
+    "ts": "2026-11-29T22:03:35.827009",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7277945",
-    "pregunta": "Will the average Ornn B200 rental price in March 2027 be above $11.50?",
-    "ts": "2026-11-29T21:53:11.074987",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7277921",
-    "pregunta": "Will the average Ornn B200 rental price in February 2027 be above $7.50?",
-    "ts": "2026-11-29T21:53:14.180423",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7278004",
-    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $3.00?",
-    "ts": "2026-11-29T21:53:16.056854",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xb40e89677d59665d5188541ad860450a6e2a7cc9",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7277653",
-    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $11.50?",
-    "ts": "2026-11-29T21:53:17.084283",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xb40e89677d59665d5188541ad860450a6e2a7cc9",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7405322",
-    "pregunta": "Will NVIDIA (NVDA) hit (HIGH) $160 Week of November 30 2026?",
-    "ts": "2026-11-29T21:53:19.431667",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x45bbe85e001a1b1626e94349d45ad6a09f9241a7",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7405319",
-    "pregunta": "Will NVIDIA (NVDA) hit (HIGH) $164 Week of November 30 2026?",
-    "ts": "2026-11-29T21:53:20.615325",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x45bbe85e001a1b1626e94349d45ad6a09f9241a7",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7405326",
-    "pregunta": "Will NVIDIA (NVDA) hit (HIGH) $156 Week of November 30 2026?",
-    "ts": "2026-11-29T21:53:21.810998",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x45bbe85e001a1b1626e94349d45ad6a09f9241a7",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7405330",
-    "pregunta": "Will NVIDIA (NVDA) hit (LOW) $148 Week of November 30 2026?",
-    "ts": "2026-11-29T21:53:23.002735",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x45bbe85e001a1b1626e94349d45ad6a09f9241a7",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7405333",
-    "pregunta": "Will NVIDIA (NVDA) hit (LOW) $140 Week of November 30 2026?",
-    "ts": "2026-11-29T21:53:24.193278",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x45bbe85e001a1b1626e94349d45ad6a09f9241a7",
+    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
     "whale_signal": "COMPRAR NO"
   }
 ]
