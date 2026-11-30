@@ -1,1 +1,82 @@
-[]
+[
+  {
+    "id": "7350617",
+    "pregunta": "Will Bitcoin dip to $57,500 in November?",
+    "ts": "2026-11-29T21:33:35.071786",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7288834",
+    "pregunta": "Will Bitcoin reach $62,500 in November?",
+    "ts": "2026-11-29T21:33:36.199785",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7233749",
+    "pregunta": "Will Ethereum dip to $1,600 in November?",
+    "ts": "2026-11-29T21:33:37.234896",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277465",
+    "pregunta": "Will the average Ornn B300 rental price in December 2026 be above $11.50?",
+    "ts": "2026-11-29T21:33:39.056806",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6ffdf781b9fabc368137c1d835644f12b9a6a637",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277735",
+    "pregunta": "Will the average Ornn B300 rental price in March 2027 be above $9.00?",
+    "ts": "2026-11-29T21:33:40.194561",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6ffdf781b9fabc368137c1d835644f12b9a6a637",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7464137",
+    "pregunta": "Will Joshua Turek be TIME Person of the Year 2026?",
+    "ts": "2026-11-29T21:33:42.129377",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7464129",
+    "pregunta": "Will Annie Andrews be TIME Person of the Year 2026?",
+    "ts": "2026-11-29T21:33:43.165640",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7359100",
+    "pregunta": "Will Oracle (ORCL) get a credit rating downgrade before 2028?",
+    "ts": "2026-11-29T21:33:44.292013",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7359089",
+    "pregunta": "Will Amazon (AMZN) get a credit rating downgrade before 2028?",
+    "ts": "2026-11-29T21:33:45.330522",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7359076",
+    "pregunta": "Will Meta (META) get a credit rating downgrade before 2028?",
+    "ts": "2026-11-29T21:33:46.453737",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_signal": "COMPRAR NO"
+  }
+]
