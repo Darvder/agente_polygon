@@ -1,18 +1,34 @@
 [
   {
-    "id": "7277665",
-    "pregunta": "Will the average Ornn B300 rental price in February 2027 be above $11.00?",
-    "ts": "2026-11-30T01:47:57.956914",
+    "id": "7464137",
+    "pregunta": "Will Joshua Turek be TIME Person of the Year 2026?",
+    "ts": "2026-11-30T01:53:20.939484",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf73f7e9c6bd1f40dc045d2a93bec3dd4248aee53",
+    "whale_wallet": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277662",
-    "pregunta": "Will the average Ornn B300 rental price in February 2027 be above $14.00?",
-    "ts": "2026-11-30T01:47:59.144262",
+    "id": "7277466",
+    "pregunta": "Will the average Ornn B300 rental price in December 2026 be above $11.00?",
+    "ts": "2026-11-30T01:53:22.008098",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf73f7e9c6bd1f40dc045d2a93bec3dd4248aee53",
+    "whale_wallet": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277465",
+    "pregunta": "Will the average Ornn B300 rental price in December 2026 be above $11.50?",
+    "ts": "2026-11-30T01:53:23.074609",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7464129",
+    "pregunta": "Will Annie Andrews be TIME Person of the Year 2026?",
+    "ts": "2026-11-30T01:53:24.143755",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
     "whale_signal": "COMPRAR NO"
   }
 ]
