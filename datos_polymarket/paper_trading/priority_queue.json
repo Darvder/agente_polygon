@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "3399468",
+    "pregunta": "Israel x Iran ceasefire continues through December 31?",
+    "ts": "2026-11-30T15:40:58.330967",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6d9fc316c3b8377060a44b852ba664adbfd59790",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1383905",
+    "pregunta": "Extended FDV above $150M one day after launch?",
+    "ts": "2026-11-30T15:41:01.226862",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x34b017fb6d3bfd4ec337d459666ee612b6a9d620",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278033",
+    "pregunta": "Will the average Ornn H100 rental price in June 2027 be above $3.80?",
+    "ts": "2026-11-30T15:41:05.049856",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
+    "whale_signal": "COMPRAR NO"
+  }
+]
