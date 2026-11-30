@@ -1,10 +1,34 @@
 [
   {
-    "id": "5727013",
-    "pregunta": "No change in Bank of England\u2019s interest rates after December 2026 meeting?",
-    "ts": "2026-11-30T05:35:44.675226",
+    "id": "7179199",
+    "pregunta": "Will \"Avengers: Doomsday\" score at least 65 on the Rotten Tomatoes Tomatometer?",
+    "ts": "2026-11-30T05:40:24.365895",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x993b364feffc42346e28f242d1ad57446c70deda",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278063",
+    "pregunta": "Will the average Ornn H100 rental price in December 2027 be above $2.50?",
+    "ts": "2026-11-30T05:40:25.414224",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278055",
+    "pregunta": "Will the average Ornn H100 rental price in September 2027 be above $2.00?",
+    "ts": "2026-11-30T05:40:26.473432",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278056",
+    "pregunta": "Will the average Ornn H100 rental price in September 2027 be above $1.80?",
+    "ts": "2026-11-30T05:40:27.627511",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
     "whale_signal": "COMPRAR NO"
   }
 ]
