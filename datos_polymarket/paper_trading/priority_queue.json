@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "6991505",
+    "pregunta": "Will South Korea ETF (EWY) hit (HIGH) $148 in November?",
+    "ts": "2026-11-30T09:41:33.525644",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x982a77e75498fa134607f598c861b8de9d0c6851",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7289138",
+    "pregunta": "Will Micron Technology, Inc. (MU) hit (HIGH) $720 in November?",
+    "ts": "2026-11-30T09:41:34.559228",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x982a77e75498fa134607f598c861b8de9d0c6851",
+    "whale_signal": "COMPRAR NO"
+  }
+]
