@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "7402887",
+    "pregunta": "Will \"Rockin' Around The Christmas Tree - Brenda Lee\" be the #1 US song this week?",
+    "ts": "2026-11-30T16:03:55.575666",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe904443b4084bbda216e344353a44cd4324a2d9f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7402960",
+    "pregunta": "Will \"NITROUS\" first week sales be at least 160k?",
+    "ts": "2026-11-30T16:03:56.656794",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe904443b4084bbda216e344353a44cd4324a2d9f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6594188",
+    "pregunta": "Will Microsoft be the third-largest company in the world by market cap on November 30, 2026?",
+    "ts": "2026-11-30T16:03:57.734222",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe904443b4084bbda216e344353a44cd4324a2d9f",
+    "whale_signal": "COMPRAR NO"
+  }
+]
