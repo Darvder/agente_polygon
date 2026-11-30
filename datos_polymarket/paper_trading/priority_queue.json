@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "7362306",
+    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
+    "ts": "2026-11-29T22:43:30.358109",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7359089",
+    "pregunta": "Will Amazon (AMZN) get a credit rating downgrade before 2028?",
+    "ts": "2026-11-29T22:43:32.435280",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7359076",
+    "pregunta": "Will Meta (META) get a credit rating downgrade before 2028?",
+    "ts": "2026-11-29T22:43:33.561441",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7359071",
+    "pregunta": "Will CoreWeave (CRWV) get a credit rating downgrade before 2028?",
+    "ts": "2026-11-29T22:43:34.598868",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7360783",
+    "pregunta": "Will Anthropic (ANT) Q4 revenue be above $20.5B?",
+    "ts": "2026-11-29T22:43:37.402741",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
+    "whale_signal": "COMPRAR NO"
+  }
+]
