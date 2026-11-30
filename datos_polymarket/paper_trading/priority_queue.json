@@ -1,18 +1,10 @@
 [
   {
-    "id": "6422820",
-    "pregunta": "Will the peak wind gust in Wellington be 98 km/h or above in November?",
-    "ts": "2026-11-30T09:52:06.870796",
+    "id": "2054233",
+    "pregunta": "Will Fran\u00e7ois Hollande be on the ballot for the 2027 French presidential election?",
+    "ts": "2026-11-30T10:01:19.427904",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xc4b5a673f69683a5e58730755ed51a49ed59171e",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "6422819",
-    "pregunta": "Will the peak wind gust in Wellington be 84 to 97 km/h in November?",
-    "ts": "2026-11-30T09:52:07.983991",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xc4b5a673f69683a5e58730755ed51a49ed59171e",
+    "whale_wallet": "0x9cb98fc57fe8a3bdf75c3b48bd419e5d262f7b80",
     "whale_signal": "COMPRAR NO"
   }
 ]
