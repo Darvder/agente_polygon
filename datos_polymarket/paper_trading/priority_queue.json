@@ -1,18 +1,74 @@
 [
   {
-    "id": "6723714",
-    "pregunta": "Will Abdul El-Sayed be TIME Person of the Year 2026?",
-    "ts": "2026-11-29T23:35:33.366943",
+    "id": "5176795",
+    "pregunta": "Will Google have the #1 AI model at the end of December 2026?",
+    "ts": "2026-11-29T23:49:07.345937",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1089452f0224a9973505f2d4347c2ea2f08abd3",
+    "whale_wallet": "0xa45fd80cebd05390a9155c7f61b8b7b91890d6cb",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7294260",
-    "pregunta": "Will the match end in a draw?",
-    "ts": "2026-11-29T23:35:35.783792",
+    "id": "7001286",
+    "pregunta": "Will November 2026 CPI MoM be -0.1%?",
+    "ts": "2026-11-29T23:49:08.553214",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x519b0d49a99c794e2c721b6ad8bc010fdc20624e",
+    "whale_wallet": "0xa45fd80cebd05390a9155c7f61b8b7b91890d6cb",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7441765",
+    "pregunta": "Will the highest temperature in Seoul (Incheon) be 12\u00b0C on December 1?",
+    "ts": "2026-11-29T23:49:10.474568",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7441934",
+    "pregunta": "Will the highest temperature in Beijing be 9\u00b0C on December 1?",
+    "ts": "2026-11-29T23:49:11.694143",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7441917",
+    "pregunta": "Will the highest temperature in Chongqing be 18\u00b0C on December 1?",
+    "ts": "2026-11-29T23:49:12.890070",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7441856",
+    "pregunta": "Will the highest temperature in Shanghai be 21\u00b0C on December 1?",
+    "ts": "2026-11-29T23:49:14.094846",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7441812",
+    "pregunta": "Will the highest temperature in Munich be 0\u00b0C on December 1?",
+    "ts": "2026-11-29T23:49:15.134940",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7442031",
+    "pregunta": "Will the highest temperature in Busan be 21\u00b0C on December 1?",
+    "ts": "2026-11-29T23:49:16.172335",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7442060",
+    "pregunta": "Will the highest temperature in Helsinki be 7\u00b0C on December 1?",
+    "ts": "2026-11-29T23:49:17.373452",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
     "whale_signal": "COMPRAR NO"
   }
 ]
