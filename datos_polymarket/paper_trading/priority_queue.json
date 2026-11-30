@@ -1,10 +1,18 @@
 [
   {
-    "id": "7155713",
-    "pregunta": "US announces end of Iranian blockade by January 31, 2027?",
-    "ts": "2026-11-30T01:36:33.708659",
+    "id": "7277665",
+    "pregunta": "Will the average Ornn B300 rental price in February 2027 be above $11.00?",
+    "ts": "2026-11-30T01:47:57.956914",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x894df6e8ad9f01be25ea47e5733dde6dabfc04e2",
+    "whale_wallet": "0xf73f7e9c6bd1f40dc045d2a93bec3dd4248aee53",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277662",
+    "pregunta": "Will the average Ornn B300 rental price in February 2027 be above $14.00?",
+    "ts": "2026-11-30T01:47:59.144262",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf73f7e9c6bd1f40dc045d2a93bec3dd4248aee53",
     "whale_signal": "COMPRAR NO"
   }
 ]
