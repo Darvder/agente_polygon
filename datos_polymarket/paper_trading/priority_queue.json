@@ -1,74 +1,26 @@
 [
   {
+    "id": "7277638",
+    "pregunta": "Will the average Ornn B200 rental price in December 2026 be above $8.40?",
+    "ts": "2026-11-30T17:12:11.654066",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd3ecb2aee0d65622da559ff356b00e8c2e626603",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
     "id": "6594188",
     "pregunta": "Will Microsoft be the third-largest company in the world by market cap on November 30, 2026?",
-    "ts": "2026-11-30T17:02:58.209791",
+    "ts": "2026-11-30T17:12:13.540328",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xe917ff331e805261dbc903d39965a6b64ccd9612",
+    "whale_wallet": "0x41816fc1ebdfeb33f6356f2655ab499253b3de86",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "6594190",
     "pregunta": "Will Alphabet be the third-largest company in the world by market cap on November 30, 2026?",
-    "ts": "2026-11-30T17:02:59.402844",
+    "ts": "2026-11-30T17:12:14.585261",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xe917ff331e805261dbc903d39965a6b64ccd9612",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "701501",
-    "pregunta": "Will Bitcoin dip to $55,000 by December 31, 2026?",
-    "ts": "2026-11-30T17:03:01.373237",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xa82b0e89cf734e2fa70cbd52ca65c77d64595220",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "1339767",
-    "pregunta": "Will Bitcoin dip to $50,000 by December 31, 2026?",
-    "ts": "2026-11-30T17:03:02.420709",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xa82b0e89cf734e2fa70cbd52ca65c77d64595220",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7362304",
-    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $6.75?",
-    "ts": "2026-11-30T17:03:06.656751",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7362305",
-    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $6.50?",
-    "ts": "2026-11-30T17:03:08.909825",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7362353",
-    "pregunta": "Will the average Ornn H200 rental price in December 2027 be above $6.00?",
-    "ts": "2026-11-30T17:03:09.975558",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7362354",
-    "pregunta": "Will the average Ornn H200 rental price in June 2027 be above $8.00?",
-    "ts": "2026-11-30T17:03:11.036895",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7362346",
-    "pregunta": "Will the average Ornn H200 rental price in September 2027 be above $6.00?",
-    "ts": "2026-11-30T17:03:12.077794",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
+    "whale_wallet": "0x41816fc1ebdfeb33f6356f2655ab499253b3de86",
     "whale_signal": "COMPRAR NO"
   }
 ]
