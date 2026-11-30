@@ -1,26 +1,18 @@
 [
   {
-    "id": "6831496",
-    "pregunta": "US x Iran Effective Ceasefire by November 30?",
-    "ts": "2026-11-30T13:01:33.740951",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xe234959595e01dacd391a9502a6ad0edf4e3304a",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "6831497",
-    "pregunta": "US x Iran Effective Ceasefire by December 31?",
-    "ts": "2026-11-30T13:01:34.758087",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xe234959595e01dacd391a9502a6ad0edf4e3304a",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
     "id": "6831495",
     "pregunta": "US x Iran Effective Ceasefire by November 22?",
-    "ts": "2026-11-30T13:01:35.780693",
+    "ts": "2026-11-30T13:14:40.001489",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xe234959595e01dacd391a9502a6ad0edf4e3304a",
+    "whale_wallet": "0xdf17f4a8dd01a4cfa6fc3da323a2baee5f8697d1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6831496",
+    "pregunta": "US x Iran Effective Ceasefire by November 30?",
+    "ts": "2026-11-30T13:14:41.021919",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xdf17f4a8dd01a4cfa6fc3da323a2baee5f8697d1",
     "whale_signal": "COMPRAR NO"
   }
 ]
