@@ -1,10 +1,18 @@
 [
   {
-    "id": "7350592",
-    "pregunta": "Next Israeli government formed by December 6, 2026?",
-    "ts": "2026-11-29T22:54:15.557203",
+    "id": "7185150",
+    "pregunta": "Will Anthropic's valuation hit (HIGH) $1.6T by December 31?",
+    "ts": "2026-11-29T23:02:43.368021",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf20f2fcc0468e070a744b3036016ea0eae1ab75f",
+    "whale_wallet": "0xfcbfbeb30ca4f7e05f5a48560d60b92e3eb75548",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2299955",
+    "pregunta": "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?",
+    "ts": "2026-11-29T23:02:44.399728",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xfcbfbeb30ca4f7e05f5a48560d60b92e3eb75548",
     "whale_signal": "COMPRAR NO"
   }
 ]
