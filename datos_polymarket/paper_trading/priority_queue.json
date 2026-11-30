@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "7288834",
+    "pregunta": "Will Bitcoin reach $62,500 in November?",
+    "ts": "2026-11-29T20:21:25.930039",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7350617",
+    "pregunta": "Will Bitcoin dip to $57,500 in November?",
+    "ts": "2026-11-29T20:21:26.972198",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3249849",
+    "pregunta": "Will Texas Longhorns Win the 2026 SEC Championship?",
+    "ts": "2026-11-29T20:21:28.897653",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x767e96cd30c670d0e93ce898d12ccc0b9c13b210",
+    "whale_signal": "COMPRAR NO"
+  }
+]
