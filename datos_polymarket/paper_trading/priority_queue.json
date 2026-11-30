@@ -1,26 +1,34 @@
 [
   {
-    "id": "7362339",
-    "pregunta": "Will the average Ornn H200 rental price in March 2027 be above $9.00?",
-    "ts": "2026-11-30T03:24:26.472827",
+    "id": "2299955",
+    "pregunta": "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?",
+    "ts": "2026-11-30T03:35:33.011611",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_wallet": "0x6e40c1bc25749f17ada1a0968c7ec0622e24ce56",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7362348",
-    "pregunta": "Will the average Ornn H200 rental price in March 2027 be above $7.00?",
-    "ts": "2026-11-30T03:24:27.663126",
+    "id": "3215013",
+    "pregunta": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+    "ts": "2026-11-30T03:35:34.032387",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_wallet": "0x6e40c1bc25749f17ada1a0968c7ec0622e24ce56",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277785",
-    "pregunta": "Will the average Ornn B300 rental price in June 2027 be above $11.00?",
-    "ts": "2026-11-30T03:24:28.685604",
+    "id": "7370256",
+    "pregunta": "US-Iran Hormuz Agreement by March 31, 2027?",
+    "ts": "2026-11-30T03:35:39.957030",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_wallet": "0xc9328e28eeb44978dbac9debb61ebc92931be6a5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7372128",
+    "pregunta": "Russia x Ukraine energy ceasefire agreement by March 31, 2027?",
+    "ts": "2026-11-30T03:35:40.980371",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc9328e28eeb44978dbac9debb61ebc92931be6a5",
     "whale_signal": "COMPRAR NO"
   }
 ]
