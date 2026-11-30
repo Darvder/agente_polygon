@@ -1,10 +1,18 @@
 [
   {
-    "id": "7359095",
-    "pregunta": "Will Broadcom (AVGO) get a credit rating downgrade before 2028?",
-    "ts": "2026-11-30T06:51:54.877403",
+    "id": "7288590",
+    "pregunta": "Will the price of Bitcoin be between $58,000 and $60,000 on November 30?",
+    "ts": "2026-11-30T07:03:50.324290",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x261fa50d06c17add1f93848dc16d710803991709",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7399058",
+    "pregunta": "Next Claude Opus (5.6+) released by December 7, 2026?",
+    "ts": "2026-11-30T07:03:51.997517",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5a0d0c6eee71b96db16e5e271e0fa724be8dfa97",
     "whale_signal": "COMPRAR NO"
   }
 ]
