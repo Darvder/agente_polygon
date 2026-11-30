@@ -1,1 +1,66 @@
-[]
+[
+  {
+    "id": "7372225",
+    "pregunta": "Will the price of Ethereum be above $1,600 on December 3?",
+    "ts": "2026-11-30T16:24:38.209011",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17dbae6fecba1c02bd673887b3cd94b75529c1e8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7350054",
+    "pregunta": "Will the price of Ethereum be above $1,600 on December 2?",
+    "ts": "2026-11-30T16:24:39.240753",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17dbae6fecba1c02bd673887b3cd94b75529c1e8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7425152",
+    "pregunta": "Will the price of Ethereum be between $1,500 and $1,600 on December 5?",
+    "ts": "2026-11-30T16:24:40.265059",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17dbae6fecba1c02bd673887b3cd94b75529c1e8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7314362",
+    "pregunta": "Will the price of Ethereum be between $1,600 and $1,700 on December 1?",
+    "ts": "2026-11-30T16:24:41.289916",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17dbae6fecba1c02bd673887b3cd94b75529c1e8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7372259",
+    "pregunta": "Will the price of Ethereum be between $1,500 and $1,600 on December 3?",
+    "ts": "2026-11-30T16:24:42.403562",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17dbae6fecba1c02bd673887b3cd94b75529c1e8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7468911",
+    "pregunta": "Will Bitcoin dip to $52,000 November 30-December 6?",
+    "ts": "2026-11-30T16:24:48.561439",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7468939",
+    "pregunta": "Will Ethereum dip to $1,600 on November 30?",
+    "ts": "2026-11-30T16:24:49.584679",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7468892",
+    "pregunta": "Will Bitcoin reach $64,000 November 30-December 6?",
+    "ts": "2026-11-30T16:24:50.605762",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
+    "whale_signal": "COMPRAR NO"
+  }
+]
