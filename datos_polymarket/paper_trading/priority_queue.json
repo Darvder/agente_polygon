@@ -1,18 +1,42 @@
 [
   {
-    "id": "7404105",
-    "pregunta": "Will Trump meet with Mark Rutte by December 31, 2026?",
-    "ts": "2026-11-30T05:01:16.832392",
+    "id": "7277464",
+    "pregunta": "Will the average Ornn B300 rental price in December 2026 be above $12.00?",
+    "ts": "2026-11-30T05:11:03.955888",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x879247bf7570a40d193dd3bb9118820e0b194174",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "6018065",
-    "pregunta": "Houthis capture Taiz city by December 31?",
-    "ts": "2026-11-30T05:01:18.008358",
+    "id": "7277463",
+    "pregunta": "Will the average Ornn B300 rental price in December 2026 be above $12.50?",
+    "ts": "2026-11-30T05:11:04.975073",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x879247bf7570a40d193dd3bb9118820e0b194174",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7350617",
+    "pregunta": "Will Bitcoin dip to $57,500 in November?",
+    "ts": "2026-11-30T05:11:15.057519",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x096f5aa775c6f9904508625a5c3836ffedb9194d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6999516",
+    "pregunta": "Will 4 Jensen Huang affairs be reported by December 31?",
+    "ts": "2026-11-30T05:11:16.858462",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x04bf21c2527ae8d54a2f713a6420c608366c7caf",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1339767",
+    "pregunta": "Will Bitcoin dip to $50,000 by December 31, 2026?",
+    "ts": "2026-11-30T05:11:17.879911",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x04bf21c2527ae8d54a2f713a6420c608366c7caf",
     "whale_signal": "COMPRAR NO"
   }
 ]
