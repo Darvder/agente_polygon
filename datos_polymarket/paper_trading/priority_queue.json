@@ -1,90 +1,10 @@
 [
   {
-    "id": "679018",
-    "pregunta": "Will Marine Le Pen win the 2027 French presidential election?",
-    "ts": "2026-12-01T12:03:47.488420",
+    "id": "7494383",
+    "pregunta": "Will Bitcoin dip to $59,000 on December 1?",
+    "ts": "2026-12-01T12:14:34.978543",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x5685bf6758facce7d1221d3cc3ab0fdb836a62e2",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "4338143",
-    "pregunta": "Russia x Ukraine ceasefire agreement by January 31, 2027?",
-    "ts": "2026-12-01T12:03:48.548926",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x5685bf6758facce7d1221d3cc3ab0fdb836a62e2",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7469507",
-    "pregunta": "Will the lowest temperature in London be 10\u00b0C on December 2?",
-    "ts": "2026-12-01T12:03:50.506728",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7469304",
-    "pregunta": "Will the highest temperature in Tokyo be 17\u00b0C on December 2?",
-    "ts": "2026-12-01T12:03:51.667965",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7446022",
-    "pregunta": "Will the highest temperature in Sao Paulo be 26\u00b0C on December 1?",
-    "ts": "2026-12-01T12:03:52.822303",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7469443",
-    "pregunta": "Will the highest temperature in Shenzhen be 27\u00b0C on December 2?",
-    "ts": "2026-12-01T12:03:53.976550",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7469444",
-    "pregunta": "Will the highest temperature in Shenzhen be 28\u00b0C on December 2?",
-    "ts": "2026-12-01T12:03:55.147302",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7469283",
-    "pregunta": "Will the highest temperature in Munich be 1\u00b0C on December 2?",
-    "ts": "2026-12-01T12:03:56.309227",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7471106",
-    "pregunta": "Will the highest temperature in Atlanta be between 64-65\u00b0F on December 2?",
-    "ts": "2026-12-01T12:03:57.369746",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7469564",
-    "pregunta": "Will the highest temperature in Cape Town be 23\u00b0C on December 2?",
-    "ts": "2026-12-01T12:03:58.525211",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7469258",
-    "pregunta": "Will the highest temperature in Wellington be 20\u00b0C on December 2?",
-    "ts": "2026-12-01T12:03:59.575487",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
     "whale_signal": "COMPRAR NO"
   }
 ]
