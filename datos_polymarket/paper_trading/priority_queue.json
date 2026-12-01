@@ -1,26 +1,34 @@
 [
   {
-    "id": "6976755",
-    "pregunta": "Will a single person become TIME's 2026 Person of the Year?",
-    "ts": "2026-12-01T09:10:30.214747",
+    "id": "7217539",
+    "pregunta": "Will Elon Musk post 300-319 tweets from November 24 to December 1, 2026?",
+    "ts": "2026-12-01T09:23:35.891889",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x08458f7e9d2858027de579e4c3ca305475496b6f",
+    "whale_wallet": "0x5116ee15e86bc8878b90ac8a8514e38511eb58c4",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7104712",
-    "pregunta": "Hike 25 bps or No change favored for January Fed on December 10?",
-    "ts": "2026-12-01T09:10:31.815503",
+    "id": "7217540",
+    "pregunta": "Will Elon Musk post 320-339 tweets from November 24 to December 1, 2026?",
+    "ts": "2026-12-01T09:23:36.923313",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x08458f7e9d2858027de579e4c3ca305475496b6f",
+    "whale_wallet": "0x5116ee15e86bc8878b90ac8a8514e38511eb58c4",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7441758",
-    "pregunta": "Will the highest temperature in Paris be 7\u00b0C on December 1?",
-    "ts": "2026-12-01T09:10:33.887721",
+    "id": "7492178",
+    "pregunta": "Kim Jong Un visits China by December 31, 2026?",
+    "ts": "2026-12-01T09:23:40.407376",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x881713021866ab84467b2b552b6cd7a51ac9cda8",
+    "whale_wallet": "0xdc3810afd0c47b44e1684010d5ef28a8cbbbe82b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7483135",
+    "pregunta": "Will TIME\u2019s 2026 Person of the Year fall under Democrats / Midterms?",
+    "ts": "2026-12-01T09:23:41.440282",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xdc3810afd0c47b44e1684010d5ef28a8cbbbe82b",
     "whale_signal": "COMPRAR NO"
   }
 ]
