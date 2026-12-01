@@ -1,10 +1,26 @@
 [
   {
-    "id": "7287078",
-    "pregunta": "Jensen Huang announced resignation or removal again by March 31, 2027?",
-    "ts": "2026-12-01T06:51:37.383923",
+    "id": "5234654",
+    "pregunta": "Will Russia capture all of Kostyantynivka by March 31, 2027?",
+    "ts": "2026-12-01T07:04:42.152147",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xd58dd46f8961299a746304735269ec9ae5bd233f",
+    "whale_wallet": "0xa2f1fecf1cc7db65a46588f764b6691533052d22",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7411742",
+    "pregunta": "Will Donald Trump post 60-79 Truth Social posts from December 1 to December 8, 2026?",
+    "ts": "2026-12-01T07:04:45.084490",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xde18162d38cd41fd8c27872584d9451120427ca8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7402469",
+    "pregunta": "Will there be more than 13 earthquakes of 5.5 or above magnitude worldwide?",
+    "ts": "2026-12-01T07:04:46.125293",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xde18162d38cd41fd8c27872584d9451120427ca8",
     "whale_signal": "COMPRAR NO"
   }
 ]
