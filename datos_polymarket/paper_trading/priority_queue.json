@@ -1,10 +1,26 @@
 [
   {
-    "id": "7492178",
-    "pregunta": "Kim Jong Un visits China by December 31, 2026?",
-    "ts": "2026-12-01T03:41:18.220555",
+    "id": "7359116",
+    "pregunta": "Will Intel (INTC) get a credit rating downgrade before 2028?",
+    "ts": "2026-12-01T03:52:25.217386",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb002582a2123b4f1ced580717e49bcc90b66a165",
+    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277633",
+    "pregunta": "Will the average Ornn B200 rental price in December 2026 be above $9.40?",
+    "ts": "2026-12-01T03:52:27.437994",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277634",
+    "pregunta": "Will the average Ornn B200 rental price in December 2026 be above $9.20?",
+    "ts": "2026-12-01T03:52:28.463967",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
     "whale_signal": "COMPRAR NO"
   }
 ]
