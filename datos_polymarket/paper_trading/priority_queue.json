@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "2363844",
+    "pregunta": "Will Zohran Mamdani be TIME Person of the Year 2026?",
+    "ts": "2026-12-01T16:43:01.662172",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0dde1b35552efae5aa3759aedb6fa7b2d6f594c3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7399427",
+    "pregunta": "Will Scott Colom be TIME Person of the Year 2026?",
+    "ts": "2026-12-01T16:43:02.824519",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0dde1b35552efae5aa3759aedb6fa7b2d6f594c3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6723714",
+    "pregunta": "Will Abdul El-Sayed be TIME Person of the Year 2026?",
+    "ts": "2026-12-01T16:43:03.876877",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0dde1b35552efae5aa3759aedb6fa7b2d6f594c3",
+    "whale_signal": "COMPRAR NO"
+  }
+]
