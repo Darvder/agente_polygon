@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7397824",
+    "pregunta": "Houthis enter Aden by March 31, 2027?",
+    "ts": "2026-12-01T10:51:14.067703",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x279c5de35108afc30b99f09e595555b428e92b82",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7411742",
+    "pregunta": "Will Donald Trump post 60-79 Truth Social posts from December 1 to December 8, 2026?",
+    "ts": "2026-12-01T10:51:15.230254",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x279c5de35108afc30b99f09e595555b428e92b82",
+    "whale_signal": "COMPRAR NO"
+  }
+]
