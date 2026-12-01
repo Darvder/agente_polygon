@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "7105279",
+    "pregunta": "Will Germany GDP growth in Q4 2026 be at least 1.9%?",
+    "ts": "2026-12-01T05:53:47.649852",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb5e83a636f2d77c0c25e2d2abaca753ea204a5f9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7301690",
+    "pregunta": "Will Nscale IPO by March 31, 2027?",
+    "ts": "2026-12-01T05:53:48.744138",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb5e83a636f2d77c0c25e2d2abaca753ea204a5f9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6404290",
+    "pregunta": "Will the Bank of England make no change to the Bank Rate at the March meeting?",
+    "ts": "2026-12-01T05:53:49.838067",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb5e83a636f2d77c0c25e2d2abaca753ea204a5f9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6404218",
+    "pregunta": "Will the South African Reserve Bank make no change to the repo rate at the January meeting?",
+    "ts": "2026-12-01T05:53:51.034417",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb5e83a636f2d77c0c25e2d2abaca753ea204a5f9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7487114",
+    "pregunta": "Twin Prime Conjecture solved by end of 2027?",
+    "ts": "2026-12-01T05:53:52.128088",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb5e83a636f2d77c0c25e2d2abaca753ea204a5f9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7487115",
+    "pregunta": "Odd Perfect Number Problem solved by end of 2027?",
+    "ts": "2026-12-01T05:53:53.222496",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb5e83a636f2d77c0c25e2d2abaca753ea204a5f9",
+    "whale_signal": "COMPRAR NO"
+  }
+]
