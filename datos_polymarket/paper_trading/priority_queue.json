@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "6322992",
+    "pregunta": "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?",
+    "ts": "2026-12-01T11:43:13.857552",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7ad3d7e5cda50dbe1fc5c29a1ffc2f61a9232e30",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5784291",
+    "pregunta": "Next White House Press Secretary announced by December 31, 2026?",
+    "ts": "2026-12-01T11:43:15.711190",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3cc379741b2ab96d61aab5942a1a711a89f1fb0b",
+    "whale_signal": "COMPRAR NO"
+  }
+]
