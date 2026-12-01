@@ -1,10 +1,26 @@
 [
   {
-    "id": "2757911",
-    "pregunta": "Will Jugoslav Ga\u0161i\u0107 be the next Prime Minister of Serbia?",
-    "ts": "2026-12-01T07:41:43.343015",
+    "id": "7362345",
+    "pregunta": "Will the average Ornn H200 rental price in March 2027 be above $8.00?",
+    "ts": "2026-12-01T07:53:57.230256",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x23483ad0a5dac45f24915f7a4351c8c2650bc794",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278022",
+    "pregunta": "Will the average Ornn H100 rental price in March 2027 be above $3.80?",
+    "ts": "2026-12-01T07:54:00.309993",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277775",
+    "pregunta": "Will the average Ornn B300 rental price in June 2027 be above $15.00?",
+    "ts": "2026-12-01T07:54:01.334761",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
     "whale_signal": "COMPRAR NO"
   }
 ]
