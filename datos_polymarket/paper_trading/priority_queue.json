@@ -1,18 +1,34 @@
 [
   {
-    "id": "7278024",
-    "pregunta": "Will the average Ornn H100 rental price in March 2027 be above $3.40?",
-    "ts": "2026-11-30T23:42:03.600663",
+    "id": "7405318",
+    "pregunta": "Will NVIDIA (NVDA) close above $180 end of December?",
+    "ts": "2026-11-30T23:55:12.286888",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_wallet": "0x49ffd1fa074ab31242f9b8fc0d466cb1fc459817",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277954",
-    "pregunta": "Will the average Ornn B200 rental price in March 2027 be above $7.00?",
-    "ts": "2026-11-30T23:42:04.643163",
+    "id": "7405315",
+    "pregunta": "Will NVIDIA (NVDA) close above $170 end of December?",
+    "ts": "2026-11-30T23:55:13.412534",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_wallet": "0x49ffd1fa074ab31242f9b8fc0d466cb1fc459817",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7150910",
+    "pregunta": "Will Take-Two report between 30 million and 33 million GTA VI units sold before 2027?",
+    "ts": "2026-11-30T23:55:15.821788",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x23679ad688b8a568110d2218350a76980de44be4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5176734",
+    "pregunta": "Will OpenAI have the best Text-to-Image AI at the end of December 2026?",
+    "ts": "2026-11-30T23:55:16.850940",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x23679ad688b8a568110d2218350a76980de44be4",
     "whale_signal": "COMPRAR NO"
   }
 ]
