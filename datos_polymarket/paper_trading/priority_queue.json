@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": "920403",
+    "pregunta": "Variational FDV above $1B one day after launch?",
+    "ts": "2026-12-01T18:32:15.736850",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x004d2f33dc52cac66dba3da268750f75d2a88924",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7514696",
+    "pregunta": "Will \"Zero A.D.: The Birth of Christ\" score at least 55 on the Rotten Tomatoes Tomatometer?",
+    "ts": "2026-12-01T18:32:17.632991",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7359110",
+    "pregunta": "Will Core Scientific (CORZ) get a credit rating downgrade before 2028?",
+    "ts": "2026-12-01T18:32:18.651547",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7359116",
+    "pregunta": "Will Intel (INTC) get a credit rating downgrade before 2028?",
+    "ts": "2026-12-01T18:32:19.669439",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_signal": "COMPRAR NO"
+  }
+]
