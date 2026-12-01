@@ -1,10 +1,50 @@
 [
   {
-    "id": "4418549",
-    "pregunta": "AI lab announces Riemann Hypothesis solution in 2026?",
-    "ts": "2026-12-01T08:12:28.427149",
+    "id": "701501",
+    "pregunta": "Will Bitcoin dip to $55,000 by December 31, 2026?",
+    "ts": "2026-12-01T08:23:48.224386",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x0f2bcf469f85fe746058f3a0767d24124d0d665a",
+    "whale_wallet": "0x127e13d04b6ed6f5cdecd7c279f292b07a9fa6b5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1339767",
+    "pregunta": "Will Bitcoin dip to $50,000 by December 31, 2026?",
+    "ts": "2026-12-01T08:23:49.262984",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x127e13d04b6ed6f5cdecd7c279f292b07a9fa6b5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277775",
+    "pregunta": "Will the average Ornn B300 rental price in June 2027 be above $15.00?",
+    "ts": "2026-12-01T08:23:52.131356",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362345",
+    "pregunta": "Will the average Ornn H200 rental price in March 2027 be above $8.00?",
+    "ts": "2026-12-01T08:23:53.315297",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277782",
+    "pregunta": "Will the average Ornn B300 rental price in June 2027 be above $12.00?",
+    "ts": "2026-12-01T08:23:54.495028",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278022",
+    "pregunta": "Will the average Ornn H100 rental price in March 2027 be above $3.80?",
+    "ts": "2026-12-01T08:23:55.675901",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
     "whale_signal": "COMPRAR NO"
   }
 ]
