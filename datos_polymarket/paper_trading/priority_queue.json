@@ -1,74 +1,34 @@
 [
   {
-    "id": "7483138",
-    "pregunta": "Will TIME\u2019s 2026 Person of the Year fall under Iran / Middle East?",
-    "ts": "2026-12-01T17:12:34.777975",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "6993355",
-    "pregunta": "Another NVIDIA board member announced resignation or removal by December 31, 2026?",
-    "ts": "2026-12-01T17:12:36.847586",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7483135",
-    "pregunta": "Will TIME\u2019s 2026 Person of the Year fall under Democrats / Midterms?",
-    "ts": "2026-12-01T17:12:37.883450",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "6364436",
-    "pregunta": "Government shutdown by December 12?",
-    "ts": "2026-12-01T17:12:38.925658",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "4595916",
-    "pregunta": "Will Trump be impeached by June 30, 2027?",
-    "ts": "2026-12-01T17:12:40.990362",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7278061",
-    "pregunta": "Will the average Ornn H100 rental price in December 2027 be above $3.50?",
-    "ts": "2026-12-01T17:12:44.901211",
+    "id": "7276614",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $3.30?",
+    "ts": "2026-12-01T17:25:15.924807",
     "origen": "whale_copytrader",
     "whale_wallet": "0x7e25fdc916e1efd017064e49664b526912c5c7db",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7278065",
-    "pregunta": "Will the average Ornn H100 rental price in December 2027 be above $1.50?",
-    "ts": "2026-12-01T17:12:46.031288",
+    "id": "7276615",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $3.20?",
+    "ts": "2026-12-01T17:25:16.954905",
     "origen": "whale_copytrader",
     "whale_wallet": "0x7e25fdc916e1efd017064e49664b526912c5c7db",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277949",
-    "pregunta": "Will the average Ornn B200 rental price in March 2027 be above $9.50?",
-    "ts": "2026-12-01T17:12:47.064730",
+    "id": "6326394",
+    "pregunta": "Will the Ornn H200 Index hit $5.00 (LOW) by December 31, 2026?",
+    "ts": "2026-12-01T17:25:21.730266",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7e25fdc916e1efd017064e49664b526912c5c7db",
+    "whale_wallet": "0x039b08dc2cb66400f1d725821b1a38924f799b6c",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277905",
-    "pregunta": "Will the average Ornn B200 rental price in January 2027 be above $8.00?",
-    "ts": "2026-12-01T17:12:48.097338",
+    "id": "6971965",
+    "pregunta": "Will November 2026 Core CPI YoY be 2.8%?",
+    "ts": "2026-12-01T17:25:22.759852",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7e25fdc916e1efd017064e49664b526912c5c7db",
+    "whale_wallet": "0x039b08dc2cb66400f1d725821b1a38924f799b6c",
     "whale_signal": "COMPRAR NO"
   }
 ]
