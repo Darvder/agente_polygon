@@ -1,18 +1,82 @@
 [
   {
-    "id": "6322992",
-    "pregunta": "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?",
-    "ts": "2026-12-01T11:43:13.857552",
+    "id": "4595915",
+    "pregunta": "Will Trump be impeached by December 31, 2027?",
+    "ts": "2026-12-01T11:53:47.893426",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7ad3d7e5cda50dbe1fc5c29a1ffc2f61a9232e30",
+    "whale_wallet": "0xa684e6a0913bd5f9d038d012e27e95f20c35a33f",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "5784291",
-    "pregunta": "Next White House Press Secretary announced by December 31, 2026?",
-    "ts": "2026-12-01T11:43:15.711190",
+    "id": "7397591",
+    "pregunta": "Will the price of Solana be between $70 and $80 on December 4?",
+    "ts": "2026-12-01T11:53:49.816127",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x3cc379741b2ab96d61aab5942a1a711a89f1fb0b",
+    "whale_wallet": "0x17dbae6fecba1c02bd673887b3cd94b75529c1e8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7454275",
+    "pregunta": "Will the price of Solana be above $70 on December 6?",
+    "ts": "2026-12-01T11:53:51.017926",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17dbae6fecba1c02bd673887b3cd94b75529c1e8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7477783",
+    "pregunta": "Will the price of Solana be above $70 on December 7?",
+    "ts": "2026-12-01T11:53:52.223747",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17dbae6fecba1c02bd673887b3cd94b75529c1e8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7425129",
+    "pregunta": "Will the price of Ethereum be above $1,600 on December 5?",
+    "ts": "2026-12-01T11:53:53.425307",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17dbae6fecba1c02bd673887b3cd94b75529c1e8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7477786",
+    "pregunta": "Will the price of Solana be between $60 and $70 on December 7?",
+    "ts": "2026-12-01T11:53:54.645546",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17dbae6fecba1c02bd673887b3cd94b75529c1e8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7454282",
+    "pregunta": "Will the price of Solana be between $60 and $70 on December 6?",
+    "ts": "2026-12-01T11:53:55.852486",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17dbae6fecba1c02bd673887b3cd94b75529c1e8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7397584",
+    "pregunta": "Will the price of Solana be above $70 on December 4?",
+    "ts": "2026-12-01T11:53:57.058782",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17dbae6fecba1c02bd673887b3cd94b75529c1e8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7425178",
+    "pregunta": "Will the price of Solana be between $70 and $80 on December 5?",
+    "ts": "2026-12-01T11:53:58.141447",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17dbae6fecba1c02bd673887b3cd94b75529c1e8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2757911",
+    "pregunta": "Will Jugoslav Ga\u0161i\u0107 be the next Prime Minister of Serbia?",
+    "ts": "2026-12-01T11:54:01.044274",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9cd08930f597774355c2ffb5053c8062ce5c4958",
     "whale_signal": "COMPRAR NO"
   }
 ]
