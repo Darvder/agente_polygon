@@ -1,34 +1,58 @@
 [
   {
-    "id": "1723186",
-    "pregunta": "Will Betmoar launch a token by September 30, 2027?",
-    "ts": "2026-12-01T08:43:59.464495",
+    "id": "7359110",
+    "pregunta": "Will Core Scientific (CORZ) get a credit rating downgrade before 2028?",
+    "ts": "2026-12-01T08:54:31.828324",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x279c5de35108afc30b99f09e595555b428e92b82",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "1723187",
-    "pregunta": "Will Betmoar launch a token by December 31, 2027?",
-    "ts": "2026-12-01T08:44:00.592608",
+    "id": "7359100",
+    "pregunta": "Will Oracle (ORCL) get a credit rating downgrade before 2028?",
+    "ts": "2026-12-01T08:54:32.867939",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x279c5de35108afc30b99f09e595555b428e92b82",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7425352",
-    "pregunta": "Will Elon Musk post 40-64 tweets from November 30 to December 2, 2026?",
-    "ts": "2026-12-01T08:44:01.628254",
+    "id": "7360811",
+    "pregunta": "Will Anthropic (ANT) Q4 revenue be above $23B?",
+    "ts": "2026-12-01T08:54:34.936573",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x279c5de35108afc30b99f09e595555b428e92b82",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7397824",
-    "pregunta": "Houthis enter Aden by March 31, 2027?",
-    "ts": "2026-12-01T08:44:02.766336",
+    "id": "7360803",
+    "pregunta": "Will Anthropic (ANT) Q4 revenue be above $22B?",
+    "ts": "2026-12-01T08:54:35.971524",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x279c5de35108afc30b99f09e595555b428e92b82",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7495242",
+    "pregunta": "Will the highest temperature in Tokyo be 21\u00b0C on December 3?",
+    "ts": "2026-12-01T08:54:37.868756",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4462e46cf0d31466693058893f4913e2411fbfdf",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7495241",
+    "pregunta": "Will the highest temperature in Tokyo be 20\u00b0C on December 3?",
+    "ts": "2026-12-01T08:54:38.909865",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4462e46cf0d31466693058893f4913e2411fbfdf",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7495284",
+    "pregunta": "Will the highest temperature in Milan be 6\u00b0C on December 3?",
+    "ts": "2026-12-01T08:54:40.044208",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4462e46cf0d31466693058893f4913e2411fbfdf",
     "whale_signal": "COMPRAR NO"
   }
 ]
