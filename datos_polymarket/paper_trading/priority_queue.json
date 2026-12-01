@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "3215013",
+    "pregunta": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+    "ts": "2026-12-01T10:33:57.540959",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xdd9c961288a032098076267bd665d407dac231a0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3215012",
+    "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+    "ts": "2026-12-01T10:33:58.624533",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xdd9c961288a032098076267bd665d407dac231a0",
+    "whale_signal": "COMPRAR NO"
+  }
+]
