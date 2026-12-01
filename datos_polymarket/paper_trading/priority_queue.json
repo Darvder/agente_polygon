@@ -1,10 +1,18 @@
 [
   {
-    "id": "7314356",
-    "pregunta": "Will the price of Bitcoin be above $60,000 on December 1?",
-    "ts": "2026-11-30T22:23:39.677802",
+    "id": "7277665",
+    "pregunta": "Will the average Ornn B300 rental price in February 2027 be above $11.00?",
+    "ts": "2026-11-30T22:29:41.320729",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7de1485258106dcc8d200394c19994aa9b75e0de",
+    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278014",
+    "pregunta": "Will the average Ornn H100 rental price in February 2027 be above $3.40?",
+    "ts": "2026-11-30T22:29:42.385843",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
     "whale_signal": "COMPRAR NO"
   }
 ]
