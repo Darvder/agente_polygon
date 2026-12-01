@@ -1,34 +1,18 @@
 [
   {
-    "id": "7405318",
-    "pregunta": "Will NVIDIA (NVDA) close above $180 end of December?",
-    "ts": "2026-11-30T23:55:12.286888",
+    "id": "7401303",
+    "pregunta": "Will ohnePixel finish GTA VI by December 3?",
+    "ts": "2026-12-01T00:03:55.521634",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x49ffd1fa074ab31242f9b8fc0d466cb1fc459817",
+    "whale_wallet": "0xdd574188334300a925465d035c89f76866ede0c4",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7405315",
-    "pregunta": "Will NVIDIA (NVDA) close above $170 end of December?",
-    "ts": "2026-11-30T23:55:13.412534",
+    "id": "7469282",
+    "pregunta": "Will the highest temperature in Munich be 0\u00b0C on December 2?",
+    "ts": "2026-12-01T00:03:57.417746",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x49ffd1fa074ab31242f9b8fc0d466cb1fc459817",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7150910",
-    "pregunta": "Will Take-Two report between 30 million and 33 million GTA VI units sold before 2027?",
-    "ts": "2026-11-30T23:55:15.821788",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x23679ad688b8a568110d2218350a76980de44be4",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "5176734",
-    "pregunta": "Will OpenAI have the best Text-to-Image AI at the end of December 2026?",
-    "ts": "2026-11-30T23:55:16.850940",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x23679ad688b8a568110d2218350a76980de44be4",
+    "whale_wallet": "0x9efda3d6354152901fc4706c3b1a9ce50b45ad00",
     "whale_signal": "COMPRAR NO"
   }
 ]
