@@ -1,26 +1,34 @@
 [
   {
-    "id": "2363844",
-    "pregunta": "Will Zohran Mamdani be TIME Person of the Year 2026?",
-    "ts": "2026-12-01T16:43:01.662172",
+    "id": "690683",
+    "pregunta": "Will Variational launch a token by December 31, 2026?",
+    "ts": "2026-12-01T16:54:38.426231",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x0dde1b35552efae5aa3759aedb6fa7b2d6f594c3",
+    "whale_wallet": "0xae50f83d5112539e9199bb7a87e02b2ec78db6fe",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7399427",
-    "pregunta": "Will Scott Colom be TIME Person of the Year 2026?",
-    "ts": "2026-12-01T16:43:02.824519",
+    "id": "4338136",
+    "pregunta": "Russia x Ukraine ceasefire agreement by May 31, 2027?",
+    "ts": "2026-12-01T16:54:40.177000",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x0dde1b35552efae5aa3759aedb6fa7b2d6f594c3",
+    "whale_wallet": "0xed93303c8b887b9ed4dd99aa8421159b89be8538",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "6723714",
-    "pregunta": "Will Abdul El-Sayed be TIME Person of the Year 2026?",
-    "ts": "2026-12-01T16:43:03.876877",
+    "id": "7350106",
+    "pregunta": "Will the price of Bitcoin be above $60,000 on December 2?",
+    "ts": "2026-12-01T16:54:42.913938",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x0dde1b35552efae5aa3759aedb6fa7b2d6f594c3",
+    "whale_wallet": "0x7de1485258106dcc8d200394c19994aa9b75e0de",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7350057",
+    "pregunta": "Will the price of Ethereum be above $1,700 on December 2?",
+    "ts": "2026-12-01T16:54:43.936524",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7de1485258106dcc8d200394c19994aa9b75e0de",
     "whale_signal": "COMPRAR NO"
   }
 ]
