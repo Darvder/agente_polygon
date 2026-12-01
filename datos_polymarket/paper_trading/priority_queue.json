@@ -1,10 +1,58 @@
 [
   {
-    "id": "7299826",
-    "pregunta": "Will GTA VI be the #1 searched game on Google this year?",
-    "ts": "2026-12-01T00:25:09.908157",
+    "id": "7277962",
+    "pregunta": "Will the average Ornn B200 rental price in June 2027 be above $9.00?",
+    "ts": "2026-12-01T00:31:32.324805",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x45bc74efa620b45c02308acaecdff1f7c06f978b",
+    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362305",
+    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $6.50?",
+    "ts": "2026-12-01T00:31:33.365633",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362353",
+    "pregunta": "Will the average Ornn H200 rental price in December 2027 be above $6.00?",
+    "ts": "2026-12-01T00:31:34.552714",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362367",
+    "pregunta": "Will the average Ornn H200 rental price in June 2027 be above $6.00?",
+    "ts": "2026-12-01T00:31:35.744211",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362352",
+    "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $7.00?",
+    "ts": "2026-12-01T00:31:36.779877",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362362",
+    "pregunta": "Will the average Ornn H200 rental price in February 2027 be above $7.00?",
+    "ts": "2026-12-01T00:31:37.817545",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "678416",
+    "pregunta": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+    "ts": "2026-12-01T00:31:41.029934",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1be743680b3688b1265d9bb81654ad74bf7fa6e3",
     "whale_signal": "COMPRAR NO"
   }
 ]
