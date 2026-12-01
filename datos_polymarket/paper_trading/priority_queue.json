@@ -1,26 +1,18 @@
 [
   {
-    "id": "7277656",
-    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $10.00?",
-    "ts": "2026-12-01T07:15:17.266491",
+    "id": "7277635",
+    "pregunta": "Will the average Ornn B200 rental price in December 2026 be above $9.00?",
+    "ts": "2026-12-01T07:23:02.501652",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7278003",
-    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $3.10?",
-    "ts": "2026-12-01T07:15:20.340990",
+    "id": "561975",
+    "pregunta": "Will Marco Rubio win the 2028 Republican presidential nomination?",
+    "ts": "2026-12-01T07:23:03.561084",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7278004",
-    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $3.00?",
-    "ts": "2026-12-01T07:15:21.361724",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
     "whale_signal": "COMPRAR NO"
   }
 ]
