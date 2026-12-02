@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "3747578",
+    "pregunta": "Will Bitcoin hit $150k by December 31, 2027?",
+    "ts": "2026-12-01T19:05:48.492598",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6aa10219bef43b9f6935af92fe896ffdf26c78c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3748388",
+    "pregunta": "Will Ethereum hit $4k by December 31, 2027?",
+    "ts": "2026-12-01T19:05:49.648656",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6aa10219bef43b9f6935af92fe896ffdf26c78c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7350106",
+    "pregunta": "Will the price of Bitcoin be above $60,000 on December 2?",
+    "ts": "2026-12-01T19:05:51.639317",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x62596bb2b9a0e984cc969c57797f79ab2dd7c692",
+    "whale_signal": "COMPRAR NO"
+  }
+]
