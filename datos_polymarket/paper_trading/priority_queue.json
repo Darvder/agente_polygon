@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "6654951",
+    "pregunta": "Trump impeached and removed before 2028?",
+    "ts": "2026-12-02T01:46:08.978001",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x24207017ddb84ea72779f98f27eca522d0a67ed8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1339767",
+    "pregunta": "Will Bitcoin dip to $50,000 by December 31, 2026?",
+    "ts": "2026-12-02T01:46:11.632241",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa6032c6f28f94094f696eac78ddcf8df764f1103",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2299954",
+    "pregunta": "Will Anthropic's valuation hit (HIGH) $2.0T by December 31?",
+    "ts": "2026-12-02T01:46:13.462100",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3c557c4ac2a739a6b7907422f5d89a35e59be0f8",
+    "whale_signal": "COMPRAR NO"
+  }
+]
