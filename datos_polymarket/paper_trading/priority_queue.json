@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "7287078",
+    "pregunta": "Jensen Huang announced resignation or removal again by March 31, 2027?",
+    "ts": "2026-12-02T01:16:30.259045",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x996ac56c9e72b6ca38a30ae9f6e85152d9afe3cc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6999516",
+    "pregunta": "Will 4 Jensen Huang affairs be reported by December 31?",
+    "ts": "2026-12-02T01:16:36.036467",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6f203eba7cffbe207531757682191df8f650c97b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6439064",
+    "pregunta": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
+    "ts": "2026-12-02T01:16:37.059925",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6f203eba7cffbe207531757682191df8f650c97b",
+    "whale_signal": "COMPRAR NO"
+  }
+]
