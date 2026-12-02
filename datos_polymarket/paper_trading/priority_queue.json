@@ -1,10 +1,18 @@
 [
   {
-    "id": "701501",
-    "pregunta": "Will Bitcoin dip to $55,000 by December 31, 2026?",
-    "ts": "2026-12-02T18:32:10.011817",
+    "id": "7494902",
+    "pregunta": "Will Ethereum reach $1,900 in December?",
+    "ts": "2026-12-02T18:43:44.112855",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa45fd80cebd05390a9155c7f61b8b7b91890d6cb",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "682708",
+    "pregunta": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
+    "ts": "2026-12-02T18:43:46.776499",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7f9e2d1df78614564a70becc7fa14aa9a6623a0e",
     "whale_signal": "COMPRAR NO"
   }
 ]
