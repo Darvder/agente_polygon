@@ -1,58 +1,26 @@
 [
   {
-    "id": "1339767",
-    "pregunta": "Will Bitcoin dip to $50,000 by December 31, 2026?",
-    "ts": "2026-12-01T23:53:34.654476",
+    "id": "7350058",
+    "pregunta": "Will the price of Bitcoin be between $60,000 and $62,000 on December 2?",
+    "ts": "2026-12-02T00:05:59.387970",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xe734e7bf7cfb9e464681f71822f6c2f6be514f0c",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "701501",
-    "pregunta": "Will Bitcoin dip to $55,000 by December 31, 2026?",
-    "ts": "2026-12-01T23:53:35.673803",
+    "id": "7350055",
+    "pregunta": "Will the price of Bitcoin be between $58,000 and $60,000 on December 2?",
+    "ts": "2026-12-02T00:06:00.584508",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xe734e7bf7cfb9e464681f71822f6c2f6be514f0c",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7494902",
-    "pregunta": "Will Ethereum reach $1,900 in December?",
-    "ts": "2026-12-01T23:53:38.158527",
+    "id": "7350106",
+    "pregunta": "Will the price of Bitcoin be above $60,000 on December 2?",
+    "ts": "2026-12-02T00:06:01.782013",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x6cb273aa20efc1bee3e14b8641917181d56d99a3",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7494901",
-    "pregunta": "Will Ethereum reach $2,000 in December?",
-    "ts": "2026-12-01T23:53:39.274157",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x6cb273aa20efc1bee3e14b8641917181d56d99a3",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7494888",
-    "pregunta": "Will Bitcoin dip to $52,500 in December?",
-    "ts": "2026-12-01T23:53:40.295402",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x6cb273aa20efc1bee3e14b8641917181d56d99a3",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7372254",
-    "pregunta": "Will the price of Bitcoin be above $60,000 on December 3?",
-    "ts": "2026-12-01T23:53:43.079198",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x0700457a378f2a0bdbf6bac34b8c4ed487319d5f",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7372224",
-    "pregunta": "Will the price of Bitcoin be between $58,000 and $60,000 on December 3?",
-    "ts": "2026-12-01T23:53:44.192979",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x0700457a378f2a0bdbf6bac34b8c4ed487319d5f",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
     "whale_signal": "COMPRAR NO"
   }
 ]
