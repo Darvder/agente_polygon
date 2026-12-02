@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7519065",
+    "pregunta": "Will Anthropic's next Claude release be a Fable model?",
+    "ts": "2026-12-02T06:54:14.635016",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x102891af38bdfa65ff2b189126549100be78f3fc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "678416",
+    "pregunta": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+    "ts": "2026-12-02T06:54:15.712514",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x102891af38bdfa65ff2b189126549100be78f3fc",
+    "whale_signal": "COMPRAR NO"
+  }
+]
