@@ -1,18 +1,42 @@
 [
   {
-    "id": "7350106",
-    "pregunta": "Will the price of Bitcoin be above $60,000 on December 2?",
-    "ts": "2026-12-02T11:52:10.661300",
+    "id": "7300521",
+    "pregunta": "Will Jensen Huang say \"SI\" or \"Super Intelligence\" during his GTC Washington, D.C. keynote?",
+    "ts": "2026-12-02T12:02:38.393489",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
+    "whale_wallet": "0x853c37a959a5791b849e3f3225c7f5963746bd03",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7350055",
-    "pregunta": "Will the price of Bitcoin be between $58,000 and $60,000 on December 2?",
-    "ts": "2026-12-02T11:52:11.700373",
+    "id": "7300520",
+    "pregunta": "Will Jensen Huang say \"Trump\" during his GTC Washington, D.C. keynote?",
+    "ts": "2026-12-02T12:02:39.453235",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
+    "whale_wallet": "0x853c37a959a5791b849e3f3225c7f5963746bd03",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7300522",
+    "pregunta": "Will Jensen Huang say \"Blackwell\" during his GTC Washington, D.C. keynote?",
+    "ts": "2026-12-02T12:02:40.499484",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x853c37a959a5791b849e3f3225c7f5963746bd03",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7300523",
+    "pregunta": "Will Jensen Huang say \"Vera Rubin\" during his GTC Washington, D.C. keynote?",
+    "ts": "2026-12-02T12:02:41.542558",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x853c37a959a5791b849e3f3225c7f5963746bd03",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7300519",
+    "pregunta": "Will Jensen Huang say \"China\" or \"Chinese\" during his GTC Washington, D.C. keynote?",
+    "ts": "2026-12-02T12:02:42.600415",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x853c37a959a5791b849e3f3225c7f5963746bd03",
     "whale_signal": "COMPRAR NO"
   }
 ]
