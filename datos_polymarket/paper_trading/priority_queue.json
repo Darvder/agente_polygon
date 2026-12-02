@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7302122",
+    "pregunta": "Will Elon Musk post 1400+ tweets in December 2026?",
+    "ts": "2026-12-01T23:40:53.526096",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277666",
+    "pregunta": "Will the average Ornn B300 rental price in February 2027 be above $10.00?",
+    "ts": "2026-12-01T23:40:55.787188",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
+    "whale_signal": "COMPRAR NO"
+  }
+]
