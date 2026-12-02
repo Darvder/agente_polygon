@@ -1,26 +1,50 @@
 [
   {
-    "id": "7277947",
-    "pregunta": "Will the average Ornn B200 rental price in March 2027 be above $10.50?",
-    "ts": "2026-12-02T15:44:05.372604",
+    "id": "7488574",
+    "pregunta": "US x Iran effective ceasefire continues through December 15, 2026?",
+    "ts": "2026-12-02T15:52:35.698591",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_wallet": "0xf7b7009844425e328f135856273c30659be3e490",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7468931",
-    "pregunta": "Will Ethereum reach $1,800 November 30-December 6?",
-    "ts": "2026-12-02T15:44:07.311457",
+    "id": "7503886",
+    "pregunta": "US x Iran effective ceasefire continues through December 22, 2026?",
+    "ts": "2026-12-02T15:52:36.741026",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_wallet": "0xf7b7009844425e328f135856273c30659be3e490",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7288138",
-    "pregunta": "Will Carlos Alcaraz win the 2027 Australian Open?",
-    "ts": "2026-12-02T15:44:10.388530",
+    "id": "7489691",
+    "pregunta": "US x Iran effective ceasefire continues through December 7, 2026?",
+    "ts": "2026-12-02T15:52:37.796899",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x296d785b3da60b0d0f331487ab52d582126270f9",
+    "whale_wallet": "0xf7b7009844425e328f135856273c30659be3e490",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6831496",
+    "pregunta": "US x Iran Effective Ceasefire by November 30?",
+    "ts": "2026-12-02T15:52:38.835530",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf7b7009844425e328f135856273c30659be3e490",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6831495",
+    "pregunta": "US x Iran Effective Ceasefire by November 22?",
+    "ts": "2026-12-02T15:52:39.885662",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf7b7009844425e328f135856273c30659be3e490",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6831497",
+    "pregunta": "US x Iran Effective Ceasefire by December 31?",
+    "ts": "2026-12-02T15:52:40.932429",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf7b7009844425e328f135856273c30659be3e490",
     "whale_signal": "COMPRAR NO"
   }
 ]
