@@ -1,34 +1,26 @@
 [
   {
-    "id": "7454235",
-    "pregunta": "Will the price of Bitcoin be above $58,000 on December 6?",
-    "ts": "2026-12-02T12:43:17.564992",
+    "id": "7290246",
+    "pregunta": "Will the average Ornn H100 rental price in June 2027 be above $4.40?",
+    "ts": "2026-12-02T12:52:24.392861",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x17dbae6fecba1c02bd673887b3cd94b75529c1e8",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7397548",
-    "pregunta": "Will the price of Bitcoin be above $58,000 on December 4?",
-    "ts": "2026-12-02T12:43:18.811607",
+    "id": "7152814",
+    "pregunta": "Will David Lisnard receive less than 7% of the vote in the first round of the 2027 French presidential election?",
+    "ts": "2026-12-02T12:52:26.406334",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x17dbae6fecba1c02bd673887b3cd94b75529c1e8",
+    "whale_wallet": "0xfb5148fc7223630e0967dbfa8cd920d83ab4742d",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7425130",
-    "pregunta": "Will the price of Bitcoin be between $56,000 and $58,000 on December 5?",
-    "ts": "2026-12-02T12:43:20.020747",
+    "id": "7404340",
+    "pregunta": "Will Russia capture all of Dobropillia by June 30, 2027?",
+    "ts": "2026-12-02T12:52:28.338809",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x17dbae6fecba1c02bd673887b3cd94b75529c1e8",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "2467362",
-    "pregunta": "Will Ethereum dip to $1,250 by December 31, 2026?",
-    "ts": "2026-12-02T12:43:22.334126",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x205b50ab12fec5bce1f1de29cf1005c1e5022810",
+    "whale_wallet": "0xe41adddfd269f811c8dc173237ed8c4f213d29bd",
     "whale_signal": "COMPRAR NO"
   }
 ]
