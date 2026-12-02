@@ -1,66 +1,18 @@
 [
   {
-    "id": "7277947",
-    "pregunta": "Will the average Ornn B200 rental price in March 2027 be above $10.50?",
-    "ts": "2026-12-02T00:12:20.787434",
+    "id": "7276619",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
+    "ts": "2026-12-02T00:21:44.710583",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_wallet": "0x80a4552cdcde3b861b8adc146ab1fbd4711022cc",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277726",
-    "pregunta": "Will the average Ornn B300 rental price in March 2027 be above $13.00?",
-    "ts": "2026-12-02T00:12:22.134560",
+    "id": "7276617",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $3.00?",
+    "ts": "2026-12-02T00:21:45.752622",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7290150",
-    "pregunta": "Will the average Ornn B300 rental price in December 2027 be above $20.00?",
-    "ts": "2026-12-02T00:12:25.806766",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7359103",
-    "pregunta": "Will AMD get a credit rating downgrade before 2028?",
-    "ts": "2026-12-02T00:12:27.011522",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7495241",
-    "pregunta": "Will the highest temperature in Tokyo be 20\u00b0C on December 3?",
-    "ts": "2026-12-02T00:12:29.310504",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x4462e46cf0d31466693058893f4913e2411fbfdf",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "6440148",
-    "pregunta": "Will Trump speak to Luiz In\u00e1cio Lula da Silva by November 30?",
-    "ts": "2026-12-02T00:12:31.436198",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x04c72c5bbaa34aee85bebb05870d547531a5739d",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7506656",
-    "pregunta": "Will Sheikh Hasina return to Bangladesh by March 31, 2027?",
-    "ts": "2026-12-02T00:12:32.476890",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x04c72c5bbaa34aee85bebb05870d547531a5739d",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7495197",
-    "pregunta": "Will the highest temperature in Wellington be 21\u00b0C on December 3?",
-    "ts": "2026-12-02T00:12:38.068863",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xed93303c8b887b9ed4dd99aa8421159b89be8538",
+    "whale_wallet": "0x80a4552cdcde3b861b8adc146ab1fbd4711022cc",
     "whale_signal": "COMPRAR NO"
   }
 ]
