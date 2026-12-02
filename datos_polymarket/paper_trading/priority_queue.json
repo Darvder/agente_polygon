@@ -1,42 +1,58 @@
 [
   {
-    "id": "7362302",
-    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $7.25?",
-    "ts": "2026-12-02T08:55:13.495835",
+    "id": "6322991",
+    "pregunta": "Will there be no change in Fed interest rates after the March 2027 meeting?",
+    "ts": "2026-12-02T09:06:37.487664",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x80a4552cdcde3b861b8adc146ab1fbd4711022cc",
+    "whale_wallet": "0x511f9c771449162349795d17becf8b37031acbe1",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7362364",
-    "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $6.50?",
-    "ts": "2026-12-02T08:55:14.521952",
+    "id": "3215013",
+    "pregunta": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+    "ts": "2026-12-02T09:06:41.429779",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x80a4552cdcde3b861b8adc146ab1fbd4711022cc",
+    "whale_wallet": "0x74b4f9447b14b12308963fc048ae363eb0756bea",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7027912",
-    "pregunta": "Will the Fed hike-hike-pause in the next three decisions (Dec-Jan-Mar)?",
-    "ts": "2026-12-02T08:55:15.545766",
+    "id": "6322992",
+    "pregunta": "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?",
+    "ts": "2026-12-02T09:06:42.449593",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x80a4552cdcde3b861b8adc146ab1fbd4711022cc",
+    "whale_wallet": "0x74b4f9447b14b12308963fc048ae363eb0756bea",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7276615",
-    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $3.20?",
-    "ts": "2026-12-02T08:55:16.569507",
+    "id": "7489691",
+    "pregunta": "US x Iran effective ceasefire continues through December 7, 2026?",
+    "ts": "2026-12-02T09:06:44.190578",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x80a4552cdcde3b861b8adc146ab1fbd4711022cc",
+    "whale_wallet": "0x62cf46cd4c3af254dccfc37a7f93de265b4b5826",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7472784",
-    "pregunta": "Will the highest temperature in Sao Paulo be 29\u00b0C on December 2?",
-    "ts": "2026-12-02T08:55:18.287264",
+    "id": "7488574",
+    "pregunta": "US x Iran effective ceasefire continues through December 15, 2026?",
+    "ts": "2026-12-02T09:06:45.211606",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x881713021866ab84467b2b552b6cd7a51ac9cda8",
+    "whale_wallet": "0x62cf46cd4c3af254dccfc37a7f93de265b4b5826",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7503886",
+    "pregunta": "US x Iran effective ceasefire continues through December 22, 2026?",
+    "ts": "2026-12-02T09:06:46.231258",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x62cf46cd4c3af254dccfc37a7f93de265b4b5826",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7488575",
+    "pregunta": "US x Iran effective ceasefire continues through December 31, 2026?",
+    "ts": "2026-12-02T09:06:47.253860",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x62cf46cd4c3af254dccfc37a7f93de265b4b5826",
     "whale_signal": "COMPRAR NO"
   }
 ]
