@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "2363844",
+    "pregunta": "Will Zohran Mamdani be TIME Person of the Year 2026?",
+    "ts": "2026-12-01T21:52:57.197910",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7397653",
+    "pregunta": "Will Trump speak to Mark Rutte by December 31?",
+    "ts": "2026-12-01T21:53:00.093338",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x879247bf7570a40d193dd3bb9118820e0b194174",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6976743",
+    "pregunta": "Will Jensen Huang's resignation or removal be announced and Nvidia's market cap be above $4T at the end of 2026?",
+    "ts": "2026-12-01T21:53:07.562280",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x982a77e75498fa134607f598c861b8de9d0c6851",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7134601",
+    "pregunta": "Will Jensen Huang be named NVIDIA's next CEO and Nvidia's market cap be above $4T at the end of 2026?",
+    "ts": "2026-12-01T21:53:08.798587",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x982a77e75498fa134607f598c861b8de9d0c6851",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2299955",
+    "pregunta": "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?",
+    "ts": "2026-12-01T21:53:09.839564",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x982a77e75498fa134607f598c861b8de9d0c6851",
+    "whale_signal": "COMPRAR NO"
+  }
+]
