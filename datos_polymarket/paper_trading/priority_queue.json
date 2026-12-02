@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "7276619",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
+    "ts": "2026-12-02T17:02:58.548394",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7e25fdc916e1efd017064e49664b526912c5c7db",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278018",
+    "pregunta": "Will the average Ornn H100 rental price in February 2027 be above $2.60?",
+    "ts": "2026-12-02T17:03:00.755025",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7e25fdc916e1efd017064e49664b526912c5c7db",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278008",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.60?",
+    "ts": "2026-12-02T17:03:01.802293",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7e25fdc916e1efd017064e49664b526912c5c7db",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362373",
+    "pregunta": "Will the average Ornn H200 rental price in June 2027 be above $4.00?",
+    "ts": "2026-12-02T17:03:02.970405",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7e25fdc916e1efd017064e49664b526912c5c7db",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278013",
+    "pregunta": "Will the average Ornn H100 rental price in February 2027 be above $3.60?",
+    "ts": "2026-12-02T17:03:04.365358",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7e25fdc916e1efd017064e49664b526912c5c7db",
+    "whale_signal": "COMPRAR NO"
+  }
+]
