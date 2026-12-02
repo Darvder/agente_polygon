@@ -1,18 +1,34 @@
 [
   {
-    "id": "7468931",
-    "pregunta": "Will Ethereum reach $1,800 November 30-December 6?",
-    "ts": "2026-12-02T13:05:26.745706",
+    "id": "2363845",
+    "pregunta": "Will James Talarico be TIME Person of the Year 2026?",
+    "ts": "2026-12-02T13:14:30.865674",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_wallet": "0x3458ae6606828ed4d9666573e1585d9419efb5a7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7494961",
-    "pregunta": "Will XRP reach $1.20 in December?",
-    "ts": "2026-12-02T13:05:27.868009",
+    "id": "7399427",
+    "pregunta": "Will Scott Colom be TIME Person of the Year 2026?",
+    "ts": "2026-12-02T13:14:31.901212",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_wallet": "0x3458ae6606828ed4d9666573e1585d9419efb5a7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6723714",
+    "pregunta": "Will Abdul El-Sayed be TIME Person of the Year 2026?",
+    "ts": "2026-12-02T13:14:32.933004",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3458ae6606828ed4d9666573e1585d9419efb5a7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7464129",
+    "pregunta": "Will Annie Andrews be TIME Person of the Year 2026?",
+    "ts": "2026-12-02T13:14:33.966576",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3458ae6606828ed4d9666573e1585d9419efb5a7",
     "whale_signal": "COMPRAR NO"
   }
 ]
