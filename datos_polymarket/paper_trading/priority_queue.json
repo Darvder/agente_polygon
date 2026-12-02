@@ -1,10 +1,18 @@
 [
   {
+    "id": "682708",
+    "pregunta": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
+    "ts": "2026-12-02T15:12:54.543836",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x511f9c771449162349795d17becf8b37031acbe1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
     "id": "682705",
     "pregunta": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
-    "ts": "2026-12-02T15:05:31.153163",
+    "ts": "2026-12-02T15:12:58.228827",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x112dad32d8e94685d75d1d511242bbf78e0018b9",
+    "whale_wallet": "0x7470e20288184d0027b37545809c415816c89b5d",
     "whale_signal": "COMPRAR NO"
   }
 ]
