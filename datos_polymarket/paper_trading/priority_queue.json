@@ -1,50 +1,50 @@
 [
   {
-    "id": "7362340",
-    "pregunta": "Will the average Ornn H200 rental price in September 2027 be above $8.00?",
-    "ts": "2026-12-02T05:11:59.692990",
+    "id": "7350055",
+    "pregunta": "Will the price of Bitcoin be between $58,000 and $60,000 on December 2?",
+    "ts": "2026-12-02T05:23:36.380801",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277855",
-    "pregunta": "Will the average Ornn B300 rental price in September 2027 be above $12.00?",
-    "ts": "2026-12-02T05:12:00.849683",
+    "id": "7468897",
+    "pregunta": "Will Bitcoin reach $62,000 November 30-December 6?",
+    "ts": "2026-12-02T05:23:37.401549",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277986",
-    "pregunta": "Will the average Ornn B200 rental price in December 2027 be above $5.00?",
-    "ts": "2026-12-02T05:12:02.007560",
+    "id": "7468892",
+    "pregunta": "Will Bitcoin reach $64,000 November 30-December 6?",
+    "ts": "2026-12-02T05:23:38.423904",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7278060",
-    "pregunta": "Will the average Ornn H100 rental price in December 2027 be above $4.00?",
-    "ts": "2026-12-02T05:12:03.176755",
+    "id": "7359116",
+    "pregunta": "Will Intel (INTC) get a credit rating downgrade before 2028?",
+    "ts": "2026-12-02T05:23:42.303304",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7362331",
-    "pregunta": "Will the average Ornn H200 rental price in December 2027 be above $12.00?",
-    "ts": "2026-12-02T05:12:04.331873",
+    "id": "7359100",
+    "pregunta": "Will Oracle (ORCL) get a credit rating downgrade before 2028?",
+    "ts": "2026-12-02T05:23:43.327412",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7362327",
-    "pregunta": "Will the average Ornn H200 rental price in December 2028 be above $15.00?",
-    "ts": "2026-12-02T05:12:05.491360",
+    "id": "7359118",
+    "pregunta": "Will SoftBank Group get a credit rating downgrade before 2028?",
+    "ts": "2026-12-02T05:23:45.470039",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
     "whale_signal": "COMPRAR NO"
   }
 ]
