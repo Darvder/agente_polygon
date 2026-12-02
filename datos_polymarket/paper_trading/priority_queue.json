@@ -1,18 +1,10 @@
 [
   {
-    "id": "7277637",
-    "pregunta": "Will the average Ornn B200 rental price in December 2026 be above $8.60?",
-    "ts": "2026-12-02T01:50:41.140048",
+    "id": "7276618",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
+    "ts": "2026-12-02T02:05:10.496026",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7287078",
-    "pregunta": "Jensen Huang announced resignation or removal again by March 31, 2027?",
-    "ts": "2026-12-02T01:50:43.828053",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x6c0f8e05cfb92779d0db51000c861d6f1bc09503",
+    "whale_wallet": "0x5a0d0c6eee71b96db16e5e271e0fa724be8dfa97",
     "whale_signal": "COMPRAR NO"
   }
 ]
