@@ -1,10 +1,58 @@
 [
   {
+    "id": "7525276",
+    "pregunta": "Will Bitcoin dip to $59,000 on December 2?",
+    "ts": "2026-12-02T10:44:31.790862",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7468931",
+    "pregunta": "Will Ethereum reach $1,800 November 30-December 6?",
+    "ts": "2026-12-02T10:44:32.869787",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
     "id": "7525277",
     "pregunta": "Will Bitcoin dip to $58,000 on December 2?",
-    "ts": "2026-12-02T10:32:23.730818",
+    "ts": "2026-12-02T10:44:33.918199",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x09cc4da8a3e39237aa74b445a300565e33d0421a",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277905",
+    "pregunta": "Will the average Ornn B200 rental price in January 2027 be above $8.00?",
+    "ts": "2026-12-02T10:44:35.945444",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362375",
+    "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $5.50?",
+    "ts": "2026-12-02T10:44:37.132548",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277902",
+    "pregunta": "Will the average Ornn B200 rental price in January 2027 be above $9.50?",
+    "ts": "2026-12-02T10:44:38.179083",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277723",
+    "pregunta": "Will the average Ornn B300 rental price in March 2027 be above $14.00?",
+    "ts": "2026-12-02T10:44:41.316908",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
     "whale_signal": "COMPRAR NO"
   }
 ]
