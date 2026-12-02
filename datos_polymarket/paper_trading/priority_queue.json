@@ -1,18 +1,10 @@
 [
   {
-    "id": "7472785",
-    "pregunta": "Will the highest temperature in Sao Paulo be 30\u00b0C on December 2?",
-    "ts": "2026-12-02T11:09:35.729137",
+    "id": "4383153",
+    "pregunta": "Will an AI lab announce another Millennium Prize solution by December 31, 2026?",
+    "ts": "2026-12-02T11:25:11.583021",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x881713021866ab84467b2b552b6cd7a51ac9cda8",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7472784",
-    "pregunta": "Will the highest temperature in Sao Paulo be 29\u00b0C on December 2?",
-    "ts": "2026-12-02T11:09:36.808435",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x881713021866ab84467b2b552b6cd7a51ac9cda8",
+    "whale_wallet": "0xb4f2592e67c333e73c923547cfe05e768180e5fa",
     "whale_signal": "COMPRAR NO"
   }
 ]
