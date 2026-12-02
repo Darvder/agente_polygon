@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "7494888",
+    "pregunta": "Will Bitcoin dip to $52,500 in December?",
+    "ts": "2026-12-02T14:49:14.523683",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7494882",
+    "pregunta": "Will Bitcoin reach $67,500 in December?",
+    "ts": "2026-12-02T14:49:15.604859",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7494901",
+    "pregunta": "Will Ethereum reach $2,000 in December?",
+    "ts": "2026-12-02T14:49:16.686488",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277946",
+    "pregunta": "Will the average Ornn B200 rental price in March 2027 be above $11.00?",
+    "ts": "2026-12-02T14:49:19.903567",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4462e46cf0d31466693058893f4913e2411fbfdf",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4411916",
+    "pregunta": "Will Cristiano Ronaldo join the Saudi Pro League next?",
+    "ts": "2026-12-02T14:49:21.086433",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4462e46cf0d31466693058893f4913e2411fbfdf",
+    "whale_signal": "COMPRAR NO"
+  }
+]
