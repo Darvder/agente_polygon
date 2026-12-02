@@ -1,34 +1,18 @@
 [
   {
-    "id": "7276618",
-    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
-    "ts": "2026-12-02T14:15:36.148534",
+    "id": "920403",
+    "pregunta": "Variational FDV above $1B one day after launch?",
+    "ts": "2026-12-02T14:23:06.032373",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_wallet": "0x3adf4ef7f8313033812d39b3bdd5c5a38e672380",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7276619",
-    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
-    "ts": "2026-12-02T14:15:37.267443",
+    "id": "7494889",
+    "pregunta": "Will Bitcoin dip to $50,000 in December?",
+    "ts": "2026-12-02T14:23:08.711777",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7276615",
-    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $3.20?",
-    "ts": "2026-12-02T14:15:40.342417",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7276614",
-    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $3.30?",
-    "ts": "2026-12-02T14:15:41.364575",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
     "whale_signal": "COMPRAR NO"
   }
 ]
