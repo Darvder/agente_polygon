@@ -1,58 +1,34 @@
 [
   {
-    "id": "7495439",
-    "pregunta": "Will the highest temperature in Amsterdam be 10\u00b0C on December 3?",
-    "ts": "2026-12-02T14:09:40.748585",
+    "id": "7276618",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
+    "ts": "2026-12-02T14:15:36.148534",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
+    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7525763",
-    "pregunta": "Will the highest temperature in Munich be 0\u00b0C on December 4?",
-    "ts": "2026-12-02T14:09:41.779524",
+    "id": "7276619",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
+    "ts": "2026-12-02T14:15:37.267443",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
+    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7495298",
-    "pregunta": "Will the highest temperature in Madrid be 12\u00b0C on December 3?",
-    "ts": "2026-12-02T14:09:42.797105",
+    "id": "7276615",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $3.20?",
+    "ts": "2026-12-02T14:15:40.342417",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
+    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7498359",
-    "pregunta": "Will the highest temperature in New York City be between 54-55\u00b0F on December 3?",
-    "ts": "2026-12-02T14:09:43.814888",
+    "id": "7276614",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $3.30?",
+    "ts": "2026-12-02T14:15:41.364575",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7499575",
-    "pregunta": "Will the highest temperature in Seattle be between 48-49\u00b0F on December 3?",
-    "ts": "2026-12-02T14:09:44.832689",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7498508",
-    "pregunta": "Will the highest temperature in Chicago be between 58-59\u00b0F on December 3?",
-    "ts": "2026-12-02T14:09:45.858856",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7499586",
-    "pregunta": "Will the highest temperature in Denver be between 42-43\u00b0F on December 3?",
-    "ts": "2026-12-02T14:09:46.902686",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
+    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
     "whale_signal": "COMPRAR NO"
   }
 ]
