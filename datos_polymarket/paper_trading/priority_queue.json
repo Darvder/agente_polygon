@@ -1,58 +1,34 @@
 [
   {
-    "id": "6322991",
-    "pregunta": "Will there be no change in Fed interest rates after the March 2027 meeting?",
-    "ts": "2026-12-02T09:06:37.487664",
+    "id": "7359100",
+    "pregunta": "Will Oracle (ORCL) get a credit rating downgrade before 2028?",
+    "ts": "2026-12-02T09:14:32.489903",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x511f9c771449162349795d17becf8b37031acbe1",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "3215013",
-    "pregunta": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-    "ts": "2026-12-02T09:06:41.429779",
+    "id": "7523809",
+    "pregunta": "Will Nebius default before 2028?",
+    "ts": "2026-12-02T09:14:33.538183",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x74b4f9447b14b12308963fc048ae363eb0756bea",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "6322992",
-    "pregunta": "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?",
-    "ts": "2026-12-02T09:06:42.449593",
+    "id": "7523819",
+    "pregunta": "Will Together AI default before 2028?",
+    "ts": "2026-12-02T09:14:34.607177",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x74b4f9447b14b12308963fc048ae363eb0756bea",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7489691",
-    "pregunta": "US x Iran effective ceasefire continues through December 7, 2026?",
-    "ts": "2026-12-02T09:06:44.190578",
+    "id": "7523817",
+    "pregunta": "Will Reflection default before 2028?",
+    "ts": "2026-12-02T09:14:35.654355",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x62cf46cd4c3af254dccfc37a7f93de265b4b5826",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7488574",
-    "pregunta": "US x Iran effective ceasefire continues through December 15, 2026?",
-    "ts": "2026-12-02T09:06:45.211606",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x62cf46cd4c3af254dccfc37a7f93de265b4b5826",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7503886",
-    "pregunta": "US x Iran effective ceasefire continues through December 22, 2026?",
-    "ts": "2026-12-02T09:06:46.231258",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x62cf46cd4c3af254dccfc37a7f93de265b4b5826",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7488575",
-    "pregunta": "US x Iran effective ceasefire continues through December 31, 2026?",
-    "ts": "2026-12-02T09:06:47.253860",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x62cf46cd4c3af254dccfc37a7f93de265b4b5826",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
     "whale_signal": "COMPRAR NO"
   }
 ]
