@@ -1,18 +1,10 @@
 [
   {
-    "id": "7468892",
-    "pregunta": "Will Bitcoin reach $64,000 November 30-December 6?",
-    "ts": "2026-12-01T19:36:43.379634",
+    "id": "7276616",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $3.10?",
+    "ts": "2026-12-01T19:41:29.156454",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7350106",
-    "pregunta": "Will the price of Bitcoin be above $60,000 on December 2?",
-    "ts": "2026-12-01T19:36:44.415367",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
+    "whale_wallet": "0x9c9fe391bf7ba8701bc97c9e561a46cbce11e2d2",
     "whale_signal": "COMPRAR NO"
   }
 ]
