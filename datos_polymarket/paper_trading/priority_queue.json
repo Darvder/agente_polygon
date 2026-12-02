@@ -1,10 +1,50 @@
 [
   {
-    "id": "4383153",
-    "pregunta": "Will an AI lab announce another Millennium Prize solution by December 31, 2026?",
-    "ts": "2026-12-02T11:25:11.583021",
+    "id": "2299954",
+    "pregunta": "Will Anthropic's valuation hit (HIGH) $2.0T by December 31?",
+    "ts": "2026-12-02T11:32:45.092693",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb4f2592e67c333e73c923547cfe05e768180e5fa",
+    "whale_wallet": "0xa19cbababc312f9df185e49d7004c249ed1ade6b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7185150",
+    "pregunta": "Will Anthropic's valuation hit (HIGH) $1.6T by December 31?",
+    "ts": "2026-12-02T11:32:46.264441",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa19cbababc312f9df185e49d7004c249ed1ade6b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7350055",
+    "pregunta": "Will the price of Bitcoin be between $58,000 and $60,000 on December 2?",
+    "ts": "2026-12-02T11:32:49.009838",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7350058",
+    "pregunta": "Will the price of Bitcoin be between $60,000 and $62,000 on December 2?",
+    "ts": "2026-12-02T11:32:50.183299",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7350106",
+    "pregunta": "Will the price of Bitcoin be above $60,000 on December 2?",
+    "ts": "2026-12-02T11:32:51.229517",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7468897",
+    "pregunta": "Will Bitcoin reach $62,000 November 30-December 6?",
+    "ts": "2026-12-02T11:32:52.396406",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
     "whale_signal": "COMPRAR NO"
   }
 ]
