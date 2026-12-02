@@ -1,18 +1,10 @@
 [
   {
-    "id": "682708",
-    "pregunta": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
-    "ts": "2026-12-02T18:13:54.118987",
+    "id": "7360803",
+    "pregunta": "Will Anthropic (ANT) Q4 revenue be above $22B?",
+    "ts": "2026-12-02T18:24:24.222406",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x84eeecd1b7e901ca0f3c36842f9f7a44301564b4",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7372252",
-    "pregunta": "Will the price of Bitcoin be above $58,000 on December 3?",
-    "ts": "2026-12-02T18:13:55.835178",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x42477970683d4d0a52ec7082fee5d760cc5591c4",
+    "whale_wallet": "0xf797d4d1c038d1eb0593edae0e66bf8e4b2e0bf2",
     "whale_signal": "COMPRAR NO"
   }
 ]
