@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "7297067",
+    "pregunta": "Will the average Ornn H100 rental price in December 2027 be above $10.00?",
+    "ts": "2026-12-02T07:14:14.913128",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7487106",
+    "pregunta": "Yang-Mills mass gap solved by end of 2027?",
+    "ts": "2026-12-02T07:14:15.942183",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7487115",
+    "pregunta": "Odd Perfect Number Problem solved by end of 2027?",
+    "ts": "2026-12-02T07:14:16.972382",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  }
+]
