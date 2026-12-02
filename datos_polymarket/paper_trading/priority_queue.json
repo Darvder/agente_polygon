@@ -1,10 +1,42 @@
 [
   {
-    "id": "7525274",
-    "pregunta": "Will Bitcoin reach $61,000 on December 2?",
-    "ts": "2026-12-02T09:46:46.964590",
+    "id": "5784291",
+    "pregunta": "Next White House Press Secretary announced by December 31, 2026?",
+    "ts": "2026-12-02T09:53:45.777158",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xc6a2910714d2febe8730f8386277641f7c1fc9b7",
+    "whale_wallet": "0xa8c63f775ddbbe66b56614191747def3021444e8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7104937",
+    "pregunta": "JD Vance Republican nomination odds leader on March 31?",
+    "ts": "2026-12-02T09:53:47.776761",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa5d833a23bc19b7d38adcbee7c117a8f421eff3a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1323320",
+    "pregunta": "Will the US federal government take a stake in NVIDIA Corporation?",
+    "ts": "2026-12-02T09:53:48.816247",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa5d833a23bc19b7d38adcbee7c117a8f421eff3a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6752833",
+    "pregunta": "Will Hy4 debut at a score of at least 1460 by June 30, 2027?",
+    "ts": "2026-12-02T09:53:50.854965",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x23679ad688b8a568110d2218350a76980de44be4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7299416",
+    "pregunta": "Will a GPU compute futures contract trade on a US exchange by June 30, 2027?",
+    "ts": "2026-12-02T09:53:51.902736",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x23679ad688b8a568110d2218350a76980de44be4",
     "whale_signal": "COMPRAR NO"
   }
 ]
