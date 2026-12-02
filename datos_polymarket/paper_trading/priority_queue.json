@@ -1,10 +1,26 @@
 [
   {
-    "id": "682708",
-    "pregunta": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
-    "ts": "2026-12-02T17:58:47.973261",
+    "id": "6831496",
+    "pregunta": "US x Iran Effective Ceasefire by November 30?",
+    "ts": "2026-12-02T18:01:32.900419",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x6c3c1c9b4fb802a167a5546ae78989a91e561bc1",
+    "whale_wallet": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6831495",
+    "pregunta": "US x Iran Effective Ceasefire by November 22?",
+    "ts": "2026-12-02T18:01:33.918431",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5674691",
+    "pregunta": "Will \"Anthony Ippolito\" be nominated for Best Actor at the 99th Academy Awards?",
+    "ts": "2026-12-02T18:01:36.896256",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3ab9a861b54ea40c83a88272711dc436978601be",
     "whale_signal": "COMPRAR NO"
   }
 ]
