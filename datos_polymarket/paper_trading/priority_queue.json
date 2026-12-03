@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "id": "7372254",
+    "pregunta": "Will the price of Bitcoin be above $60,000 on December 3?",
+    "ts": "2026-12-02T22:10:53.120004",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
+    "whale_signal": "COMPRAR NO"
+  }
+]
