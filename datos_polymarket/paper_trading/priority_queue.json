@@ -1,34 +1,10 @@
 [
   {
-    "id": "7494886",
-    "pregunta": "Will Bitcoin dip to $57,500 in December?",
-    "ts": "2026-12-02T19:21:35.483297",
+    "id": "6976755",
+    "pregunta": "Will a single person become TIME's 2026 Person of the Year?",
+    "ts": "2026-12-02T19:31:55.602916",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x1b4ae2161bca7094cc008c3dbe5cdeecbf767c0b",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7494887",
-    "pregunta": "Will Bitcoin dip to $55,000 in December?",
-    "ts": "2026-12-02T19:21:36.644191",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x1b4ae2161bca7094cc008c3dbe5cdeecbf767c0b",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7494888",
-    "pregunta": "Will Bitcoin dip to $52,500 in December?",
-    "ts": "2026-12-02T19:21:37.797693",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x1b4ae2161bca7094cc008c3dbe5cdeecbf767c0b",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7494884",
-    "pregunta": "Will Bitcoin reach $62,500 in December?",
-    "ts": "2026-12-02T19:21:38.953082",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x1b4ae2161bca7094cc008c3dbe5cdeecbf767c0b",
+    "whale_wallet": "0x57b00c3ccef1b6bd6962fb9ca463c4e0b38e76f4",
     "whale_signal": "COMPRAR NO"
   }
 ]
