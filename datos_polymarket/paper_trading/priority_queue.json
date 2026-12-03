@@ -1,42 +1,26 @@
 [
   {
-    "id": "7552185",
-    "pregunta": "Will Bitcoin dip to $52,000 on December 3?",
-    "ts": "2026-12-03T06:03:40.323231",
+    "id": "7468915",
+    "pregunta": "Will Bitcoin dip to $48,000 November 30-December 6?",
+    "ts": "2026-12-03T06:21:15.337565",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "6935423",
     "pregunta": "Next Israeli government formed by December 15, 2026?",
-    "ts": "2026-12-03T06:03:44.056606",
+    "ts": "2026-12-03T06:21:19.243212",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x09bb36b444503887dcd4ad3a9722a9432ae1f8b1",
+    "whale_wallet": "0xe5982977b7979d9196e0f8585399bcf8e8912f57",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7472925",
-    "pregunta": "Netanyahu out by December 13, 2026?",
-    "ts": "2026-12-03T06:03:45.106070",
+    "id": "6299699",
+    "pregunta": "Next Israeli government formed by December 31, 2026?",
+    "ts": "2026-12-03T06:21:20.306956",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x09bb36b444503887dcd4ad3a9722a9432ae1f8b1",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "920403",
-    "pregunta": "Variational FDV above $1B one day after launch?",
-    "ts": "2026-12-03T06:03:46.975590",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x6f347d0cac391f59f919d55da55e162a3171deb4",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7494889",
-    "pregunta": "Will Bitcoin dip to $50,000 in December?",
-    "ts": "2026-12-03T06:03:48.027532",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x6f347d0cac391f59f919d55da55e162a3171deb4",
+    "whale_wallet": "0xe5982977b7979d9196e0f8585399bcf8e8912f57",
     "whale_signal": "COMPRAR NO"
   }
 ]
