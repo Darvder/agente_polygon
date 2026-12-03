@@ -1,26 +1,18 @@
 [
   {
-    "id": "7494883",
-    "pregunta": "Will Bitcoin reach $65,000 in December?",
-    "ts": "2026-12-03T10:44:16.726802",
+    "id": "7278061",
+    "pregunta": "Will the average Ornn H100 rental price in December 2027 be above $3.50?",
+    "ts": "2026-12-03T10:54:25.266474",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7468913",
-    "pregunta": "Will Bitcoin dip to $50,000 November 30-December 6?",
-    "ts": "2026-12-03T10:44:17.749259",
+    "id": "1339767",
+    "pregunta": "Will Bitcoin dip to $50,000 by December 31, 2026?",
+    "ts": "2026-12-03T10:54:32.690135",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7301692",
-    "pregunta": "Will Nscale IPO by December 31, 2027?",
-    "ts": "2026-12-03T10:44:19.434361",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x9d84ce0306f8551e02efef1680475fc0f1dc1344",
+    "whale_wallet": "0xb2dcc7021ceaa78c55f42a1ea4cd75cfb16bb433",
     "whale_signal": "COMPRAR NO"
   }
 ]
