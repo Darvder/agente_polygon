@@ -1,10 +1,34 @@
 [
   {
-    "id": "7494890",
-    "pregunta": "Will Bitcoin dip to $47,500 in December?",
-    "ts": "2026-12-03T13:45:17.489447",
+    "id": "679030",
+    "pregunta": "Will Jean-Luc M\u00e9lenchon win the 2027 French presidential election?",
+    "ts": "2026-12-03T13:54:41.193877",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x88ee376120bfcf1daf5642c5d8a6b45d7637c234",
+    "whale_wallet": "0x949ed1461cc5b8b51a6fdcf26bfcfc4e441c2509",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7287079",
+    "pregunta": "Jensen Huang announced resignation or removal again by December 31, 2027?",
+    "ts": "2026-12-03T13:54:42.806551",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2b670a311561dcaf741d8155451774d3fa7fb814",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6993355",
+    "pregunta": "Another NVIDIA board member announced resignation or removal by December 31, 2026?",
+    "ts": "2026-12-03T13:54:43.828101",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2b670a311561dcaf741d8155451774d3fa7fb814",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7301936",
+    "pregunta": "Will Elon Musk post 340-359 tweets from November 27 to December 4, 2026?",
+    "ts": "2026-12-03T13:54:46.205237",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb0ccfba29aaf3c20ce28cf97349c951ba589f09b",
     "whale_signal": "COMPRAR NO"
   }
 ]
