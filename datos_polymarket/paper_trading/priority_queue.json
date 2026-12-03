@@ -1,106 +1,50 @@
 [
   {
-    "id": "7277998",
-    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $3.60?",
-    "ts": "2026-12-03T17:12:32.253019",
+    "id": "7277651",
+    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $12.50?",
+    "ts": "2026-12-03T17:24:51.148209",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7e25fdc916e1efd017064e49664b526912c5c7db",
+    "whale_wallet": "0x0b818c8b1245753ed16a08a1a878158caf73b9fb",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277857",
-    "pregunta": "Will the average Ornn B300 rental price in September 2027 be above $11.00?",
-    "ts": "2026-12-03T17:12:33.406290",
+    "id": "7362305",
+    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $6.50?",
+    "ts": "2026-12-03T17:24:52.178349",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7e25fdc916e1efd017064e49664b526912c5c7db",
+    "whale_wallet": "0x0b818c8b1245753ed16a08a1a878158caf73b9fb",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277638",
-    "pregunta": "Will the average Ornn B200 rental price in December 2026 be above $8.40?",
-    "ts": "2026-12-03T17:12:34.459517",
+    "id": "7278016",
+    "pregunta": "Will the average Ornn H100 rental price in February 2027 be above $3.00?",
+    "ts": "2026-12-03T17:24:53.208681",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7e25fdc916e1efd017064e49664b526912c5c7db",
+    "whale_wallet": "0x0b818c8b1245753ed16a08a1a878158caf73b9fb",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277637",
-    "pregunta": "Will the average Ornn B200 rental price in December 2026 be above $8.60?",
-    "ts": "2026-12-03T17:12:35.511950",
+    "id": "7277972",
+    "pregunta": "Will the average Ornn B200 rental price in September 2027 be above $9.00?",
+    "ts": "2026-12-03T17:24:55.261948",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7e25fdc916e1efd017064e49664b526912c5c7db",
+    "whale_wallet": "0x0b818c8b1245753ed16a08a1a878158caf73b9fb",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7362364",
-    "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $6.50?",
-    "ts": "2026-12-03T17:12:36.589099",
+    "id": "7277984",
+    "pregunta": "Will the average Ornn B200 rental price in December 2027 be above $7.00?",
+    "ts": "2026-12-03T17:24:57.313418",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7e25fdc916e1efd017064e49664b526912c5c7db",
+    "whale_wallet": "0x0b818c8b1245753ed16a08a1a878158caf73b9fb",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7362352",
-    "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $7.00?",
-    "ts": "2026-12-03T17:12:37.648795",
+    "id": "682708",
+    "pregunta": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
+    "ts": "2026-12-03T17:24:59.730628",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7e25fdc916e1efd017064e49664b526912c5c7db",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7362306",
-    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
-    "ts": "2026-12-03T17:12:38.690220",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x7e25fdc916e1efd017064e49664b526912c5c7db",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7362304",
-    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $6.75?",
-    "ts": "2026-12-03T17:12:39.742253",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x7e25fdc916e1efd017064e49664b526912c5c7db",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7287078",
-    "pregunta": "Jensen Huang announced resignation or removal again by March 31, 2027?",
-    "ts": "2026-12-03T17:12:41.563104",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xfd39b573bc2aa618c9bc226624e985133c1d109d",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7390308",
-    "pregunta": "Jensen Huang announced resignation or removal again by June 30, 2027?",
-    "ts": "2026-12-03T17:12:42.609880",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xfd39b573bc2aa618c9bc226624e985133c1d109d",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "1339767",
-    "pregunta": "Will Bitcoin dip to $50,000 by December 31, 2026?",
-    "ts": "2026-12-03T17:12:44.366679",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xa19cbababc312f9df185e49d7004c249ed1ade6b",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7477759",
-    "pregunta": "Will the price of Bitcoin be above $54,000 on December 7?",
-    "ts": "2026-12-03T17:12:45.526568",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xa19cbababc312f9df185e49d7004c249ed1ade6b",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7287079",
-    "pregunta": "Jensen Huang announced resignation or removal again by December 31, 2027?",
-    "ts": "2026-12-03T17:12:47.437619",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xb7ef580a13f0463561170074bece5fb7bbd3812c",
+    "whale_wallet": "0x6c3c1c9b4fb802a167a5546ae78989a91e561bc1",
     "whale_signal": "COMPRAR NO"
   }
 ]
