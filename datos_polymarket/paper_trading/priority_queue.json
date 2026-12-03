@@ -1,10 +1,18 @@
 [
   {
-    "id": "4824672",
-    "pregunta": "Will Ra'am be in the next Israeli government?",
-    "ts": "2026-12-02T18:53:29.469552",
+    "id": "7468897",
+    "pregunta": "Will Bitcoin reach $62,000 November 30-December 6?",
+    "ts": "2026-12-02T19:01:52.310623",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x92cfb132be594d6383d0a9cede923ff6127ffe56",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7525277",
+    "pregunta": "Will Bitcoin dip to $58,000 on December 2?",
+    "ts": "2026-12-02T19:01:53.343044",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
     "whale_signal": "COMPRAR NO"
   }
 ]
