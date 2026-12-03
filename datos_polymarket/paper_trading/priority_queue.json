@@ -1,26 +1,18 @@
 [
   {
-    "id": "7552185",
-    "pregunta": "Will Bitcoin dip to $52,000 on December 3?",
-    "ts": "2026-12-03T05:02:06.919725",
+    "id": "7494889",
+    "pregunta": "Will Bitcoin dip to $50,000 in December?",
+    "ts": "2026-12-03T05:13:18.305081",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
+    "whale_wallet": "0x47fa97505bb03643a6f08d153cb6fcdfc17ba66f",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7552186",
-    "pregunta": "Will Bitcoin dip to $51,000 on December 3?",
-    "ts": "2026-12-03T05:02:07.951395",
+    "id": "3867167",
+    "pregunta": "Will Lighter dip to $2 before 2027?",
+    "ts": "2026-12-03T05:13:19.335505",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "2299955",
-    "pregunta": "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?",
-    "ts": "2026-12-03T05:02:10.696743",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x6288e13f5e8fae226c281e6018c8c40872c6fd46",
+    "whale_wallet": "0x47fa97505bb03643a6f08d153cb6fcdfc17ba66f",
     "whale_signal": "COMPRAR NO"
   }
 ]
