@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7433136",
+    "pregunta": "Will Jensen Huang say \"Blackwell\" during his Senate hearing?",
+    "ts": "2026-12-03T11:24:14.591446",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2b670a311561dcaf741d8155451774d3fa7fb814",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6975336",
+    "pregunta": "Kimberly Powell announced resignation or removal by December 31, 2026?",
+    "ts": "2026-12-03T11:24:15.642641",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2b670a311561dcaf741d8155451774d3fa7fb814",
+    "whale_signal": "COMPRAR NO"
+  }
+]
