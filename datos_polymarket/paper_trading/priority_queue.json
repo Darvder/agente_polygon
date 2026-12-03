@@ -1,16 +1,8 @@
 [
   {
-    "id": "682705",
-    "pregunta": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
-    "ts": "2026-12-03T01:12:57.916095",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x9ba7ae7ae11df2477c567d6a5aeb5b3bc9cf00ef",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7468905",
-    "pregunta": "Will Bitcoin dip to $56,000 November 30-December 6?",
-    "ts": "2026-12-03T01:13:02.312326",
+    "id": "7468911",
+    "pregunta": "Will Bitcoin dip to $52,000 November 30-December 6?",
+    "ts": "2026-12-03T01:23:33.719994",
     "origen": "whale_copytrader",
     "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
@@ -18,65 +10,25 @@
   {
     "id": "701501",
     "pregunta": "Will Bitcoin dip to $55,000 by December 31, 2026?",
-    "ts": "2026-12-03T01:13:03.328362",
+    "ts": "2026-12-03T01:23:34.741194",
     "origen": "whale_copytrader",
     "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "701604",
-    "pregunta": "Will XRP dip to $0.80 by December 31, 2026?",
-    "ts": "2026-12-03T01:13:04.347600",
+    "id": "701552",
+    "pregunta": "Will Ethereum dip to $1,500 by December 31, 2026?",
+    "ts": "2026-12-03T01:23:36.784830",
     "origen": "whale_copytrader",
     "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7468897",
-    "pregunta": "Will Bitcoin reach $62,000 November 30-December 6?",
-    "ts": "2026-12-03T01:13:07.058205",
+    "id": "1571985",
+    "pregunta": "Will Predict.fun launch a token by December 31, 2026?",
+    "ts": "2026-12-03T01:23:38.571260",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa813c68ff7ee4852d46b5f4e7565e741be9404fb",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7468934",
-    "pregunta": "Will Ethereum dip to $1,500 November 30-December 6?",
-    "ts": "2026-12-03T01:13:08.075641",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xa813c68ff7ee4852d46b5f4e7565e741be9404fb",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7468908",
-    "pregunta": "Will Bitcoin dip to $54,000 November 30-December 6?",
-    "ts": "2026-12-03T01:13:09.092879",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xa813c68ff7ee4852d46b5f4e7565e741be9404fb",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7511009",
-    "pregunta": "Will Ethereum reach $1,700 November 30-December 6?",
-    "ts": "2026-12-03T01:13:10.109146",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xa813c68ff7ee4852d46b5f4e7565e741be9404fb",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7539443",
-    "pregunta": "Will Bitcoin reach $60,000 November 30-December 6?",
-    "ts": "2026-12-03T01:13:11.220851",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xa813c68ff7ee4852d46b5f4e7565e741be9404fb",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7468911",
-    "pregunta": "Will Bitcoin dip to $52,000 November 30-December 6?",
-    "ts": "2026-12-03T01:13:12.238864",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xa813c68ff7ee4852d46b5f4e7565e741be9404fb",
+    "whale_wallet": "0x819dfea4ffa9c4d3ef27f00e2dbac7e9e93507f1",
     "whale_signal": "COMPRAR NO"
   }
 ]
