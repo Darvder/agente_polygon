@@ -1,18 +1,26 @@
 [
   {
-    "id": "7494884",
-    "pregunta": "Will Bitcoin reach $62,500 in December?",
-    "ts": "2026-12-03T00:33:42.314581",
+    "id": "682705",
+    "pregunta": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
+    "ts": "2026-12-03T00:42:24.022718",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_wallet": "0x91aab8d0ae5c7dde7d9ea7ca49aeb985e09819b8",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7468905",
-    "pregunta": "Will Bitcoin dip to $56,000 November 30-December 6?",
-    "ts": "2026-12-03T00:33:43.347686",
+    "id": "1733897",
+    "pregunta": "Tori FDV above $500M one day after launch?",
+    "ts": "2026-12-03T00:42:26.566119",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_wallet": "0xa3e9a711841e655def080044768452b60f4263d0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7494902",
+    "pregunta": "Will Ethereum reach $1,900 in December?",
+    "ts": "2026-12-03T00:42:28.577699",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
     "whale_signal": "COMPRAR NO"
   }
 ]
