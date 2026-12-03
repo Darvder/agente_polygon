@@ -1,10 +1,50 @@
 [
   {
-    "id": "7494893",
-    "pregunta": "Will Bitcoin dip to $40,000 in December?",
-    "ts": "2026-12-03T07:44:06.867623",
+    "id": "7468913",
+    "pregunta": "Will Bitcoin dip to $50,000 November 30-December 6?",
+    "ts": "2026-12-03T07:54:31.455711",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xdbea725eff84f2f9fb301f4c04af25edabd6eef9",
+    "whale_wallet": "0x01299eda022e674a25366999bd4444c7715ef939",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7556030",
+    "pregunta": "Will Fran\u00e7ois Hollande announce a presidential run by February 28, 2027?",
+    "ts": "2026-12-03T07:54:34.151734",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7555871",
+    "pregunta": "New Serbian government sworn in by December 31, 2026?",
+    "ts": "2026-12-03T07:54:35.338275",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7555872",
+    "pregunta": "New Serbian government sworn in by January 15, 2027?",
+    "ts": "2026-12-03T07:54:36.536389",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7555873",
+    "pregunta": "New Serbian government sworn in by January 31, 2027?",
+    "ts": "2026-12-03T07:54:37.733545",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7290246",
+    "pregunta": "Will the average Ornn H100 rental price in June 2027 be above $4.40?",
+    "ts": "2026-12-03T07:54:44.344367",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x05ab749a8554fb7c852238c271d384bae6798145",
     "whale_signal": "COMPRAR NO"
   }
 ]
