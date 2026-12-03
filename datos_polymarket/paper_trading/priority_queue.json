@@ -1,34 +1,26 @@
 [
   {
-    "id": "7468934",
-    "pregunta": "Will Ethereum dip to $1,500 November 30-December 6?",
-    "ts": "2026-12-03T02:26:26.758952",
+    "id": "6935423",
+    "pregunta": "Next Israeli government formed by December 15, 2026?",
+    "ts": "2026-12-03T02:37:00.318635",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_wallet": "0x6d9fc316c3b8377060a44b852ba664adbfd59790",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7468908",
-    "pregunta": "Will Bitcoin dip to $54,000 November 30-December 6?",
-    "ts": "2026-12-03T02:26:28.829491",
+    "id": "6299699",
+    "pregunta": "Next Israeli government formed by December 31, 2026?",
+    "ts": "2026-12-03T02:37:01.417269",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_wallet": "0x6d9fc316c3b8377060a44b852ba664adbfd59790",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7494890",
-    "pregunta": "Will Bitcoin dip to $47,500 in December?",
-    "ts": "2026-12-03T02:26:32.989395",
+    "id": "701502",
+    "pregunta": "Will Bitcoin dip to $45,000 by December 31, 2026?",
+    "ts": "2026-12-03T02:37:04.212972",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xdb5ad26b68d77ae966d29e7180147272ab7a3965",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7552195",
-    "pregunta": "Will Ethereum dip to $1,550 on December 3?",
-    "ts": "2026-12-03T02:26:39.295150",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xdb5ad26b68d77ae966d29e7180147272ab7a3965",
+    "whale_wallet": "0x7d8bd8c385a310a284aba9d7ac950cea669b863e",
     "whale_signal": "COMPRAR NO"
   }
 ]
