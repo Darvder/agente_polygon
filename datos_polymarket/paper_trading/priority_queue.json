@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "1339767",
+    "pregunta": "Will Bitcoin dip to $50,000 by December 31, 2026?",
+    "ts": "2026-12-02T23:55:13.797020",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1330f8dc80fb9cf3f87c73d67d9072171232b4b5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "682705",
+    "pregunta": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
+    "ts": "2026-12-02T23:55:15.643406",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x98e46f965edee1ef104e6f95d116e2748d59fdc0",
+    "whale_signal": "COMPRAR NO"
+  }
+]
