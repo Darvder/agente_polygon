@@ -1,18 +1,42 @@
 [
   {
-    "id": "701767",
-    "pregunta": "Will BNB dip to $500 by December 31, 2026?",
-    "ts": "2026-12-03T14:16:09.907733",
+    "id": "7397543",
+    "pregunta": "Will the price of Bitcoin be above $54,000 on December 4?",
+    "ts": "2026-12-03T14:32:05.135444",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x69a0f4a339b680f84058661028607b2b5374e5f6",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7483138",
-    "pregunta": "Will TIME\u2019s 2026 Person of the Year fall under Iran / Middle East?",
-    "ts": "2026-12-03T14:16:11.759644",
+    "id": "7397540",
+    "pregunta": "Will the price of Bitcoin be above $50,000 on December 4?",
+    "ts": "2026-12-03T14:32:08.268232",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf0f86cdb6872730ca12c84ff8b014a539b8c325f",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "701502",
+    "pregunta": "Will Bitcoin dip to $45,000 by December 31, 2026?",
+    "ts": "2026-12-03T14:32:13.247954",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa82b0e89cf734e2fa70cbd52ca65c77d64595220",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1339767",
+    "pregunta": "Will Bitcoin dip to $50,000 by December 31, 2026?",
+    "ts": "2026-12-03T14:32:14.302438",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa82b0e89cf734e2fa70cbd52ca65c77d64595220",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7494890",
+    "pregunta": "Will Bitcoin dip to $47,500 in December?",
+    "ts": "2026-12-03T14:32:15.341177",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa82b0e89cf734e2fa70cbd52ca65c77d64595220",
     "whale_signal": "COMPRAR NO"
   }
 ]
