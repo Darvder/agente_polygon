@@ -1,26 +1,18 @@
 [
   {
-    "id": "701502",
-    "pregunta": "Will Bitcoin dip to $45,000 by December 31, 2026?",
-    "ts": "2026-12-03T08:44:52.581277",
+    "id": "1339768",
+    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "ts": "2026-12-03T08:54:58.593565",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_wallet": "0x80172d70af3dddd9b1a3b41bd496d26823261a74",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "7468936",
     "pregunta": "Will Ethereum dip to $1,400 November 30-December 6?",
-    "ts": "2026-12-03T08:44:59.815163",
+    "ts": "2026-12-03T08:55:00.369945",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7468917",
-    "pregunta": "Will Bitcoin dip to $46,000 November 30-December 6?",
-    "ts": "2026-12-03T08:45:00.844747",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
     "whale_signal": "COMPRAR NO"
   }
 ]
