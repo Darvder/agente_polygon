@@ -1,16 +1,8 @@
 [
   {
-    "id": "7468915",
-    "pregunta": "Will Bitcoin dip to $48,000 November 30-December 6?",
-    "ts": "2026-12-03T06:21:15.337565",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
     "id": "6935423",
     "pregunta": "Next Israeli government formed by December 15, 2026?",
-    "ts": "2026-12-03T06:21:19.243212",
+    "ts": "2026-12-03T06:26:26.671345",
     "origen": "whale_copytrader",
     "whale_wallet": "0xe5982977b7979d9196e0f8585399bcf8e8912f57",
     "whale_signal": "COMPRAR NO"
@@ -18,7 +10,23 @@
   {
     "id": "6299699",
     "pregunta": "Next Israeli government formed by December 31, 2026?",
-    "ts": "2026-12-03T06:21:20.306956",
+    "ts": "2026-12-03T06:26:27.854288",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe5982977b7979d9196e0f8585399bcf8e8912f57",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "682708",
+    "pregunta": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
+    "ts": "2026-12-03T06:26:28.875016",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe5982977b7979d9196e0f8585399bcf8e8912f57",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2750302",
+    "pregunta": "Will Benjamin Netanyahu be the next leader out before 2027?",
+    "ts": "2026-12-03T06:26:29.901269",
     "origen": "whale_copytrader",
     "whale_wallet": "0xe5982977b7979d9196e0f8585399bcf8e8912f57",
     "whale_signal": "COMPRAR NO"
