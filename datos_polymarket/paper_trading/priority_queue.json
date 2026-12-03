@@ -1,10 +1,42 @@
 [
   {
-    "id": "7287079",
-    "pregunta": "Jensen Huang announced resignation or removal again by December 31, 2027?",
-    "ts": "2026-12-03T12:30:47.677000",
+    "id": "7277959",
+    "pregunta": "Will the average Ornn B200 rental price in June 2027 be above $12.00?",
+    "ts": "2026-12-03T12:41:17.234184",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x5188fa0e8a77e87bc6a58e6781fdfc4e165cc804",
+    "whale_wallet": "0xb82f1cf558cea5cd8d39c1de88d8065de22cbc5a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277958",
+    "pregunta": "Will the average Ornn B200 rental price in June 2027 be above $13.00?",
+    "ts": "2026-12-03T12:41:18.270142",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb82f1cf558cea5cd8d39c1de88d8065de22cbc5a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7425126",
+    "pregunta": "Will the price of Bitcoin be between $52,000 and $54,000 on December 5?",
+    "ts": "2026-12-03T12:41:22.120237",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xdb5ad26b68d77ae966d29e7180147272ab7a3965",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1339767",
+    "pregunta": "Will Bitcoin dip to $50,000 by December 31, 2026?",
+    "ts": "2026-12-03T12:41:31.379793",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xdb5ad26b68d77ae966d29e7180147272ab7a3965",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7301931",
+    "pregunta": "Will Elon Musk post 320-339 tweets from November 27 to December 4, 2026?",
+    "ts": "2026-12-03T12:41:36.353671",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8101c9090ae396887d2f69074a44c59f4643f01b",
     "whale_signal": "COMPRAR NO"
   }
 ]
