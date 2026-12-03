@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7489691",
+    "pregunta": "US x Iran effective ceasefire continues through December 7, 2026?",
+    "ts": "2026-12-02T20:02:55.988557",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9fd969c7f0df42fc520f677d028c47fc06e70bf1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7488576",
+    "pregunta": "US x Iran effective ceasefire continues through January 31, 2027?",
+    "ts": "2026-12-02T20:02:57.192181",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9fd969c7f0df42fc520f677d028c47fc06e70bf1",
+    "whale_signal": "COMPRAR NO"
+  }
+]
