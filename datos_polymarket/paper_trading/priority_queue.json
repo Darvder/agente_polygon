@@ -1,66 +1,50 @@
 [
   {
-    "id": "7277973",
-    "pregunta": "Will the average Ornn B200 rental price in September 2027 be above $8.00?",
-    "ts": "2026-12-03T15:23:25.098817",
+    "id": "7029326",
+    "pregunta": "Strait of Hormuz traffic returns to normal by June 30, 2027?",
+    "ts": "2026-12-03T15:33:54.299703",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x4388640a35b4ecebc33f8c73b58a2b988c615050",
+    "whale_wallet": "0x894ecf1d999b9da872bb8d925806630c12d1bcd8",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277972",
-    "pregunta": "Will the average Ornn B200 rental price in September 2027 be above $9.00?",
-    "ts": "2026-12-03T15:23:26.145926",
+    "id": "7029327",
+    "pregunta": "Strait of Hormuz traffic returns to normal by December 31, 2027?",
+    "ts": "2026-12-03T15:33:55.416346",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x4388640a35b4ecebc33f8c73b58a2b988c615050",
+    "whale_wallet": "0x894ecf1d999b9da872bb8d925806630c12d1bcd8",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277636",
-    "pregunta": "Will the average Ornn B200 rental price in December 2026 be above $8.80?",
-    "ts": "2026-12-03T15:23:27.200936",
+    "id": "1339768",
+    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "ts": "2026-12-03T15:33:58.755928",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x4388640a35b4ecebc33f8c73b58a2b988c615050",
+    "whale_wallet": "0xdb5ad26b68d77ae966d29e7180147272ab7a3965",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "1339767",
-    "pregunta": "Will Bitcoin dip to $50,000 by December 31, 2026?",
-    "ts": "2026-12-03T15:23:29.044015",
+    "id": "7468915",
+    "pregunta": "Will Bitcoin dip to $48,000 November 30-December 6?",
+    "ts": "2026-12-03T15:34:00.805505",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa82b0e89cf734e2fa70cbd52ca65c77d64595220",
+    "whale_wallet": "0xdb5ad26b68d77ae966d29e7180147272ab7a3965",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7494890",
-    "pregunta": "Will Bitcoin dip to $47,500 in December?",
-    "ts": "2026-12-03T15:23:30.081713",
+    "id": "7468917",
+    "pregunta": "Will Bitcoin dip to $46,000 November 30-December 6?",
+    "ts": "2026-12-03T15:34:08.993740",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa82b0e89cf734e2fa70cbd52ca65c77d64595220",
+    "whale_wallet": "0xdb5ad26b68d77ae966d29e7180147272ab7a3965",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "701502",
-    "pregunta": "Will Bitcoin dip to $45,000 by December 31, 2026?",
-    "ts": "2026-12-03T15:23:31.122959",
+    "id": "7397517",
+    "pregunta": "Will the price of Bitcoin be between $50,000 and $52,000 on December 4?",
+    "ts": "2026-12-03T15:34:10.111600",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa82b0e89cf734e2fa70cbd52ca65c77d64595220",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7287079",
-    "pregunta": "Jensen Huang announced resignation or removal again by December 31, 2027?",
-    "ts": "2026-12-03T15:23:35.164511",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x4462e46cf0d31466693058893f4913e2411fbfdf",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "1098292",
-    "pregunta": "Will Nicol\u00e1s Maduro be sentenced to at least 60 years in prison?",
-    "ts": "2026-12-03T15:23:36.205439",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x4462e46cf0d31466693058893f4913e2411fbfdf",
+    "whale_wallet": "0xdb5ad26b68d77ae966d29e7180147272ab7a3965",
     "whale_signal": "COMPRAR NO"
   }
 ]
