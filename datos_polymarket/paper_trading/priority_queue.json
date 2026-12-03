@@ -1,18 +1,26 @@
 [
   {
-    "id": "7372243",
-    "pregunta": "Will the price of Bitcoin be above $50,000 on December 3?",
-    "ts": "2026-12-03T08:25:49.826323",
+    "id": "678414",
+    "pregunta": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+    "ts": "2026-12-03T08:37:16.730181",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb7cd8599d690b62e5a50e9cabacbbf900d086827",
+    "whale_wallet": "0x8cf4d3bd0f849bdd39ce68889259d9a584e65608",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "2757901",
-    "pregunta": "Will Dejan \u0160o\u0161ki\u0107 be the next Prime Minister of Serbia?",
-    "ts": "2026-12-03T08:25:52.470528",
+    "id": "701502",
+    "pregunta": "Will Bitcoin dip to $45,000 by December 31, 2026?",
+    "ts": "2026-12-03T08:37:26.665829",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8b1b4d111c17a2cc0d79f54e23bd660bc6e6e535",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7468917",
+    "pregunta": "Will Bitcoin dip to $46,000 November 30-December 6?",
+    "ts": "2026-12-03T08:37:28.871138",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
   }
 ]
