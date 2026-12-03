@@ -1,50 +1,26 @@
 [
   {
-    "id": "3701688",
-    "pregunta": "Russia x Ukraine ceasefire agreement by June 30, 2027?",
-    "ts": "2026-12-03T13:23:50.104890",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x97d37d16d1774785197bfa23ffed625a8e493f3c",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
     "id": "7397543",
     "pregunta": "Will the price of Bitcoin be above $54,000 on December 4?",
-    "ts": "2026-12-03T13:23:51.859592",
+    "ts": "2026-12-03T13:34:58.407940",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xdb5ad26b68d77ae966d29e7180147272ab7a3965",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7425147",
-    "pregunta": "Will the price of Bitcoin be above $54,000 on December 5?",
-    "ts": "2026-12-03T13:23:52.893188",
+    "id": "701604",
+    "pregunta": "Will XRP dip to $0.80 by December 31, 2026?",
+    "ts": "2026-12-03T13:35:03.732749",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xdb5ad26b68d77ae966d29e7180147272ab7a3965",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7397523",
-    "pregunta": "Will the price of Bitcoin be between $54,000 and $56,000 on December 4?",
-    "ts": "2026-12-03T13:23:55.993547",
+    "id": "7494893",
+    "pregunta": "Will Bitcoin dip to $40,000 in December?",
+    "ts": "2026-12-03T13:35:04.774948",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xdb5ad26b68d77ae966d29e7180147272ab7a3965",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7468915",
-    "pregunta": "Will Bitcoin dip to $48,000 November 30-December 6?",
-    "ts": "2026-12-03T13:24:02.195517",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xdb5ad26b68d77ae966d29e7180147272ab7a3965",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7494889",
-    "pregunta": "Will Bitcoin dip to $50,000 in December?",
-    "ts": "2026-12-03T13:24:03.228442",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xdb5ad26b68d77ae966d29e7180147272ab7a3965",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
   }
 ]
