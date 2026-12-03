@@ -1,34 +1,50 @@
 [
   {
-    "id": "7278048",
-    "pregunta": "Will the average Ornn H100 rental price in September 2027 be above $3.40?",
-    "ts": "2026-12-03T03:02:55.603299",
+    "id": "701502",
+    "pregunta": "Will Bitcoin dip to $45,000 by December 31, 2026?",
+    "ts": "2026-12-03T03:12:36.370406",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf3fa24ccca4b2eb320eed99828cdec812eb87be3",
+    "whale_wallet": "0x0b1b2afc5e7bfc57f6b28f4c54e63ad5020ebe0d",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277637",
-    "pregunta": "Will the average Ornn B200 rental price in December 2026 be above $8.60?",
-    "ts": "2026-12-03T03:02:56.626104",
+    "id": "701501",
+    "pregunta": "Will Bitcoin dip to $55,000 by December 31, 2026?",
+    "ts": "2026-12-03T03:12:37.555227",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf3fa24ccca4b2eb320eed99828cdec812eb87be3",
+    "whale_wallet": "0x0b1b2afc5e7bfc57f6b28f4c54e63ad5020ebe0d",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277947",
-    "pregunta": "Will the average Ornn B200 rental price in March 2027 be above $10.50?",
-    "ts": "2026-12-03T03:02:57.745543",
+    "id": "7494887",
+    "pregunta": "Will Bitcoin dip to $55,000 in December?",
+    "ts": "2026-12-03T03:12:38.594257",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf3fa24ccca4b2eb320eed99828cdec812eb87be3",
+    "whale_wallet": "0x0b1b2afc5e7bfc57f6b28f4c54e63ad5020ebe0d",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277989",
-    "pregunta": "Will the average Ornn B200 rental price in December 2028 be above $12.00?",
-    "ts": "2026-12-03T03:02:58.868103",
+    "id": "7494883",
+    "pregunta": "Will Bitcoin reach $65,000 in December?",
+    "ts": "2026-12-03T03:12:39.634053",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf3fa24ccca4b2eb320eed99828cdec812eb87be3",
+    "whale_wallet": "0x0b1b2afc5e7bfc57f6b28f4c54e63ad5020ebe0d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7494906",
+    "pregunta": "Will Ethereum dip to $1,500 in December?",
+    "ts": "2026-12-03T03:12:40.665868",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0b1b2afc5e7bfc57f6b28f4c54e63ad5020ebe0d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "701552",
+    "pregunta": "Will Ethereum dip to $1,500 by December 31, 2026?",
+    "ts": "2026-12-03T03:12:41.855501",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0b1b2afc5e7bfc57f6b28f4c54e63ad5020ebe0d",
     "whale_signal": "COMPRAR NO"
   }
 ]
