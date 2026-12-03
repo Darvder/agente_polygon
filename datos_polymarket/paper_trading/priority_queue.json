@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": "7472925",
+    "pregunta": "Netanyahu out by December 13, 2026?",
+    "ts": "2026-12-03T07:34:37.091717",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x09bb36b444503887dcd4ad3a9722a9432ae1f8b1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6935423",
+    "pregunta": "Next Israeli government formed by December 15, 2026?",
+    "ts": "2026-12-03T07:34:38.111457",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x09bb36b444503887dcd4ad3a9722a9432ae1f8b1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7372246",
+    "pregunta": "Will the price of Bitcoin be above $54,000 on December 3?",
+    "ts": "2026-12-03T07:34:40.581590",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd7ddce2e8a6cafa2606d960e1b12ec07bd226a2c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7287079",
+    "pregunta": "Jensen Huang announced resignation or removal again by December 31, 2027?",
+    "ts": "2026-12-03T07:34:42.438813",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x43440ab002eaac9fede6f9d21bea96d84228f90d",
+    "whale_signal": "COMPRAR NO"
+  }
+]
