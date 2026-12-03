@@ -1,18 +1,122 @@
 [
   {
-    "id": "1339768",
-    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-    "ts": "2026-12-03T09:24:04.277786",
+    "id": "7555567",
+    "pregunta": "Will the highest temperature in Buenos Aires be 31\u00b0C on December 5?",
+    "ts": "2026-12-03T09:34:14.216259",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x42d150e0171590b28332a61b3f4cfca0a34cdab6",
+    "whale_wallet": "0x604640601895b678fe76d0e2a06d5cd1985f3f9d",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "701502",
-    "pregunta": "Will Bitcoin dip to $45,000 by December 31, 2026?",
-    "ts": "2026-12-03T09:24:05.312656",
+    "id": "7552517",
+    "pregunta": "Will the highest temperature in Seoul (Incheon) be 11\u00b0C on December 5?",
+    "ts": "2026-12-03T09:34:15.242078",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x42d150e0171590b28332a61b3f4cfca0a34cdab6",
+    "whale_wallet": "0x604640601895b678fe76d0e2a06d5cd1985f3f9d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7552515",
+    "pregunta": "Will the highest temperature in Seoul (Incheon) be 9\u00b0C on December 5?",
+    "ts": "2026-12-03T09:34:16.267822",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x604640601895b678fe76d0e2a06d5cd1985f3f9d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7552559",
+    "pregunta": "Will the highest temperature in Munich be 0\u00b0C on December 5?",
+    "ts": "2026-12-03T09:34:17.293206",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x604640601895b678fe76d0e2a06d5cd1985f3f9d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7552557",
+    "pregunta": "Will the highest temperature in Munich be -2\u00b0C on December 5?",
+    "ts": "2026-12-03T09:34:18.422793",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x604640601895b678fe76d0e2a06d5cd1985f3f9d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7552688",
+    "pregunta": "Will the highest temperature in Beijing be 7\u00b0C on December 5?",
+    "ts": "2026-12-03T09:34:19.542044",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x604640601895b678fe76d0e2a06d5cd1985f3f9d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7552791",
+    "pregunta": "Will the highest temperature in Helsinki be 4\u00b0C on December 5?",
+    "ts": "2026-12-03T09:34:20.659491",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x604640601895b678fe76d0e2a06d5cd1985f3f9d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7554581",
+    "pregunta": "Will the highest temperature in New York City be between 66-67\u00b0F on December 5?",
+    "ts": "2026-12-03T09:34:21.780678",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x604640601895b678fe76d0e2a06d5cd1985f3f9d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7554486",
+    "pregunta": "Will the highest temperature in Houston be between 82-83\u00b0F on December 5?",
+    "ts": "2026-12-03T09:34:22.895681",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x604640601895b678fe76d0e2a06d5cd1985f3f9d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7525789",
+    "pregunta": "Will the highest temperature in Tokyo be 17\u00b0C on December 4?",
+    "ts": "2026-12-03T09:34:23.925518",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x604640601895b678fe76d0e2a06d5cd1985f3f9d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7525787",
+    "pregunta": "Will the highest temperature in Tokyo be 15\u00b0C on December 4?",
+    "ts": "2026-12-03T09:34:24.950062",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x604640601895b678fe76d0e2a06d5cd1985f3f9d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7525837",
+    "pregunta": "Will the highest temperature in Milan be 11\u00b0C or higher on December 4?",
+    "ts": "2026-12-03T09:34:25.972289",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x604640601895b678fe76d0e2a06d5cd1985f3f9d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7526150",
+    "pregunta": "Will the highest temperature in Qingdao be 14\u00b0C on December 4?",
+    "ts": "2026-12-03T09:34:27.088249",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x604640601895b678fe76d0e2a06d5cd1985f3f9d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7529162",
+    "pregunta": "Will the highest temperature in Seattle be between 46-47\u00b0F on December 4?",
+    "ts": "2026-12-03T09:34:28.115406",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x604640601895b678fe76d0e2a06d5cd1985f3f9d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7527929",
+    "pregunta": "Will the highest temperature in Austin be between 84-85\u00b0F on December 4?",
+    "ts": "2026-12-03T09:34:29.139743",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x604640601895b678fe76d0e2a06d5cd1985f3f9d",
     "whale_signal": "COMPRAR NO"
   }
 ]
