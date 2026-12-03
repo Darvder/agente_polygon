@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "1339767",
+    "pregunta": "Will Bitcoin dip to $50,000 by December 31, 2026?",
+    "ts": "2026-12-03T16:44:53.678731",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x52268b0618c21a3c1ccbec2b110b1ba6c8338554",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7468915",
+    "pregunta": "Will Bitcoin dip to $48,000 November 30-December 6?",
+    "ts": "2026-12-03T16:44:55.321889",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7468913",
+    "pregunta": "Will Bitcoin dip to $50,000 November 30-December 6?",
+    "ts": "2026-12-03T16:44:56.349307",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
+    "whale_signal": "COMPRAR NO"
+  }
+]
