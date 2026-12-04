@@ -1,26 +1,34 @@
 [
   {
-    "id": "7287079",
-    "pregunta": "Jensen Huang announced resignation or removal again by December 31, 2027?",
-    "ts": "2026-12-04T17:04:55.094875",
+    "id": "7562210",
+    "pregunta": "Will Bitcoin dip to $44,000 November 30-December 6?",
+    "ts": "2026-12-04T17:13:05.324433",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x78048aa26ac1967566b8ed11910b529e5f2d7025",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7287078",
-    "pregunta": "Jensen Huang announced resignation or removal again by March 31, 2027?",
-    "ts": "2026-12-04T17:04:56.115680",
+    "id": "7425124",
+    "pregunta": "Will the price of Bitcoin be between $50,000 and $52,000 on December 5?",
+    "ts": "2026-12-04T17:13:06.367715",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x78048aa26ac1967566b8ed11910b529e5f2d7025",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "2849009",
-    "pregunta": "Will Bayern Munich be the 2026-27 Bundesliga champion?",
-    "ts": "2026-12-04T17:04:58.917990",
+    "id": "1339768",
+    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "ts": "2026-12-04T17:13:08.248353",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
+    "whale_wallet": "0xcc500cbcc8b7cf5bd21975ebbea34f21b5644c82",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7561663",
+    "pregunta": "Will Bitcoin reach $55,000 in December?",
+    "ts": "2026-12-04T17:13:09.292917",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xcc500cbcc8b7cf5bd21975ebbea34f21b5644c82",
     "whale_signal": "COMPRAR NO"
   }
 ]
