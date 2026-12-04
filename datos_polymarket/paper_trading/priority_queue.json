@@ -1,18 +1,50 @@
 [
   {
-    "id": "7505509",
-    "pregunta": "Will the price of Bitcoin be above $50,000 on December 8?",
-    "ts": "2026-12-04T02:46:58.855821",
+    "id": "7570213",
+    "pregunta": "Will Bitcoin reach $55,000 on December 4?",
+    "ts": "2026-12-04T02:54:52.197198",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x388537259dc9e693c1c9b96fdf07a63f6b7aca77",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7505524",
-    "pregunta": "Will the price of Bitcoin be above $58,000 on December 8?",
-    "ts": "2026-12-04T02:46:59.877446",
+    "id": "7570230",
+    "pregunta": "Will Ethereum reach $1,650 on December 4?",
+    "ts": "2026-12-04T02:54:54.641309",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x388537259dc9e693c1c9b96fdf07a63f6b7aca77",
+    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7494890",
+    "pregunta": "Will Bitcoin dip to $47,500 in December?",
+    "ts": "2026-12-04T02:54:55.662627",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7562208",
+    "pregunta": "Will Bitcoin reach $56,000 November 30-December 6?",
+    "ts": "2026-12-04T02:54:56.778791",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7570243",
+    "pregunta": "Will Solana reach $70 on December 4?",
+    "ts": "2026-12-04T02:54:57.801798",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7570231",
+    "pregunta": "Will Ethereum reach $1,600 on December 4?",
+    "ts": "2026-12-04T02:54:58.916149",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
     "whale_signal": "COMPRAR NO"
   }
 ]
