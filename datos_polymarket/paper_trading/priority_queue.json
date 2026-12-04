@@ -1,42 +1,74 @@
 [
   {
-    "id": "7523817",
-    "pregunta": "Will Reflection default before 2028?",
-    "ts": "2026-12-03T19:13:40.145327",
+    "id": "7554475",
+    "pregunta": "Will the highest temperature in Austin be between 84-85\u00b0F on December 5?",
+    "ts": "2026-12-03T19:22:20.981625",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
+    "whale_wallet": "0x16f01030a76c2b671047485e5b52f61a46372bad",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7523813",
-    "pregunta": "Will IREN default before 2028?",
-    "ts": "2026-12-03T19:13:41.180708",
+    "id": "7554464",
+    "pregunta": "Will the highest temperature in Chicago be between 56-57\u00b0F on December 5?",
+    "ts": "2026-12-03T19:22:22.168160",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
+    "whale_wallet": "0x16f01030a76c2b671047485e5b52f61a46372bad",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7523815",
-    "pregunta": "Will Core Scientific default before 2028?",
-    "ts": "2026-12-03T19:13:42.216848",
+    "id": "7526171",
+    "pregunta": "Will the highest temperature in Karachi be 28\u00b0C on December 4?",
+    "ts": "2026-12-03T19:22:23.360395",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
+    "whale_wallet": "0x16f01030a76c2b671047485e5b52f61a46372bad",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7560579",
-    "pregunta": "Will Bitcoin replace SHA-256 by December 31, 2030?",
-    "ts": "2026-12-03T19:13:43.337907",
+    "id": "7555559",
+    "pregunta": "Will the highest temperature in Sao Paulo be 22\u00b0C or higher on December 5?",
+    "ts": "2026-12-03T19:22:25.578387",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
+    "whale_wallet": "0x16f01030a76c2b671047485e5b52f61a46372bad",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7560491",
-    "pregunta": "Bitcoin BIP-360 activated by December 31, 2028?",
-    "ts": "2026-12-03T19:13:45.610882",
+    "id": "7527652",
+    "pregunta": "Will the highest temperature in New York City be between 56-57\u00b0F on December 4?",
+    "ts": "2026-12-03T19:22:26.767714",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
+    "whale_wallet": "0x16f01030a76c2b671047485e5b52f61a46372bad",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7529142",
+    "pregunta": "Will the highest temperature in Buenos Aires be 31\u00b0C on December 4?",
+    "ts": "2026-12-03T19:22:27.948520",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x16f01030a76c2b671047485e5b52f61a46372bad",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7529141",
+    "pregunta": "Will the highest temperature in Buenos Aires be 30\u00b0C on December 4?",
+    "ts": "2026-12-03T19:22:29.001112",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x16f01030a76c2b671047485e5b52f61a46372bad",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7527929",
+    "pregunta": "Will the highest temperature in Austin be between 84-85\u00b0F on December 4?",
+    "ts": "2026-12-03T19:22:30.191624",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x16f01030a76c2b671047485e5b52f61a46372bad",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7527928",
+    "pregunta": "Will the highest temperature in Austin be between 82-83\u00b0F on December 4?",
+    "ts": "2026-12-03T19:22:31.378386",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x16f01030a76c2b671047485e5b52f61a46372bad",
     "whale_signal": "COMPRAR NO"
   }
 ]
