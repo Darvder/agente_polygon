@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "7475983",
+    "pregunta": "Will the RSA-2048 challenge number be factored by December 31, 2028?",
+    "ts": "2026-12-04T07:31:18.344313",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xcdb1f1ef8213c06911e4ba6a884176c5571e276c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7570219",
+    "pregunta": "Will Bitcoin dip to $49,000 on December 4?",
+    "ts": "2026-12-04T07:31:20.318700",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7468917",
+    "pregunta": "Will Bitcoin dip to $46,000 November 30-December 6?",
+    "ts": "2026-12-04T07:31:21.409817",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
+    "whale_signal": "COMPRAR NO"
+  }
+]
