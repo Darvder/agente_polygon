@@ -1,10 +1,18 @@
 [
   {
-    "id": "7559111",
-    "pregunta": "Will Satoshi move any Bitcoin by June 30, 2027?",
-    "ts": "2026-12-04T17:24:51.146237",
+    "id": "6831495",
+    "pregunta": "US x Iran Effective Ceasefire by November 22?",
+    "ts": "2026-12-04T17:33:58.755089",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x54d40b539db3511764bb3f3df08cc00a35c62559",
+    "whale_wallet": "0xd51c83e681e57b21009f39605b7d9b4c07a9c532",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7570222",
+    "pregunta": "Will Bitcoin dip to $46,000 on December 4?",
+    "ts": "2026-12-04T17:34:02.569733",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
     "whale_signal": "COMPRAR NO"
   }
 ]
