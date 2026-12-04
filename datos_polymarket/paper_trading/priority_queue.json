@@ -1,10 +1,82 @@
 [
   {
-    "id": "7552503",
-    "pregunta": "Will the highest temperature in Paris be 6\u00b0C on December 5?",
-    "ts": "2026-12-04T14:53:07.921345",
+    "id": "7570643",
+    "pregunta": "Will the highest temperature in Shanghai be 27\u00b0C on December 6?",
+    "ts": "2026-12-04T15:03:44.729254",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xed93303c8b887b9ed4dd99aa8421159b89be8538",
+    "whale_wallet": "0xeb1b3ef2729ab7be83e1337ec81f24467c7f87c0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7570799",
+    "pregunta": "Will the highest temperature in Busan be 18\u00b0C on December 6?",
+    "ts": "2026-12-04T15:03:45.912629",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeb1b3ef2729ab7be83e1337ec81f24467c7f87c0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7572989",
+    "pregunta": "Will the highest temperature in Los Angeles be between 68-69\u00b0F on December 6?",
+    "ts": "2026-12-04T15:03:46.945192",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeb1b3ef2729ab7be83e1337ec81f24467c7f87c0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7570653",
+    "pregunta": "Will the highest temperature in Singapore be 33\u00b0C on December 6?",
+    "ts": "2026-12-04T15:03:48.131439",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeb1b3ef2729ab7be83e1337ec81f24467c7f87c0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7555568",
+    "pregunta": "Will the highest temperature in Buenos Aires be 32\u00b0C on December 5?",
+    "ts": "2026-12-04T15:03:49.315474",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeb1b3ef2729ab7be83e1337ec81f24467c7f87c0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7570576",
+    "pregunta": "Will the highest temperature in Wellington be 22\u00b0C on December 6?",
+    "ts": "2026-12-04T15:03:50.498962",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeb1b3ef2729ab7be83e1337ec81f24467c7f87c0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7555633",
+    "pregunta": "Will the highest temperature in Mexico City be 24\u00b0C on December 5?",
+    "ts": "2026-12-04T15:03:51.686226",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeb1b3ef2729ab7be83e1337ec81f24467c7f87c0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7572003",
+    "pregunta": "Will the highest temperature in New York City be between 56-57\u00b0F on December 6?",
+    "ts": "2026-12-04T15:03:52.724875",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeb1b3ef2729ab7be83e1337ec81f24467c7f87c0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7570761",
+    "pregunta": "Will the highest temperature in Shenzhen be 28\u00b0C on December 6?",
+    "ts": "2026-12-04T15:03:53.768317",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeb1b3ef2729ab7be83e1337ec81f24467c7f87c0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7570835",
+    "pregunta": "Will the highest temperature in Kuala Lumpur be 34\u00b0C on December 6?",
+    "ts": "2026-12-04T15:03:54.807184",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeb1b3ef2729ab7be83e1337ec81f24467c7f87c0",
     "whale_signal": "COMPRAR NO"
   }
 ]
