@@ -1,42 +1,58 @@
 [
   {
-    "id": "4713962",
-    "pregunta": "Russia military action against an EU country by December 31, 2026?",
-    "ts": "2026-12-04T01:32:45.513846",
+    "id": "7277654",
+    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $11.00?",
+    "ts": "2026-12-04T01:46:36.899316",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x5da1c3de95a253c0c8b09be54636150007a654a3",
+    "whale_wallet": "0x05ab749a8554fb7c852238c271d384bae6798145",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7560556",
-    "pregunta": "Bitcoin quantum-resistant upgrade activated by December 31, 2028?",
-    "ts": "2026-12-04T01:32:47.396220",
+    "id": "7277653",
+    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $11.50?",
+    "ts": "2026-12-04T01:46:37.925574",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
+    "whale_wallet": "0x05ab749a8554fb7c852238c271d384bae6798145",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7560557",
-    "pregunta": "Bitcoin quantum-resistant upgrade activated by December 31, 2027?",
-    "ts": "2026-12-04T01:32:48.456631",
+    "id": "7397540",
+    "pregunta": "Will the price of Bitcoin be above $50,000 on December 4?",
+    "ts": "2026-12-04T01:46:42.052410",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277918",
-    "pregunta": "Will the average Ornn B200 rental price in February 2027 be above $9.00?",
-    "ts": "2026-12-04T01:32:52.083859",
+    "id": "7397542",
+    "pregunta": "Will the price of Bitcoin be above $52,000 on December 4?",
+    "ts": "2026-12-04T01:46:43.094982",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277950",
-    "pregunta": "Will the average Ornn B200 rental price in March 2027 be above $9.00?",
-    "ts": "2026-12-04T01:32:53.232899",
+    "id": "7397517",
+    "pregunta": "Will the price of Bitcoin be between $50,000 and $52,000 on December 4?",
+    "ts": "2026-12-04T01:46:44.137801",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7397543",
+    "pregunta": "Will the price of Bitcoin be above $54,000 on December 4?",
+    "ts": "2026-12-04T01:46:45.180685",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7397520",
+    "pregunta": "Will the price of Bitcoin be between $52,000 and $54,000 on December 4?",
+    "ts": "2026-12-04T01:46:46.225597",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
     "whale_signal": "COMPRAR NO"
   }
 ]
