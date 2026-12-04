@@ -1,10 +1,18 @@
 [
   {
-    "id": "7404199",
-    "pregunta": "Will Xi Jinping be the next General Secretary of the Chinese Communist Party?",
-    "ts": "2026-12-04T00:33:10.223693",
+    "id": "7570218",
+    "pregunta": "Will Bitcoin dip to $50,000 on December 4?",
+    "ts": "2026-12-04T00:43:28.505250",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x57b00c3ccef1b6bd6962fb9ca463c4e0b38e76f4",
+    "whale_wallet": "0x55e2436d747835c7e40b0c6cf92f632bf1215fc9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3215012",
+    "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+    "ts": "2026-12-04T00:43:33.604290",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9ba7ae7ae11df2477c567d6a5aeb5b3bc9cf00ef",
     "whale_signal": "COMPRAR NO"
   }
 ]
