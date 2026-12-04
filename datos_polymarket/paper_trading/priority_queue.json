@@ -1,10 +1,26 @@
 [
   {
-    "id": "5730983",
-    "pregunta": "Pedro S\u00e1nchez out as PM of Spain by January 15, 2027?",
-    "ts": "2026-12-04T13:29:43.404066",
+    "id": "7494892",
+    "pregunta": "Will Bitcoin dip to $42,500 in December?",
+    "ts": "2026-12-04T13:43:54.792161",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
+    "whale_wallet": "0xeee864f3b001f901f84c85c7e9667dacc5b37e06",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7561665",
+    "pregunta": "Will Bitcoin reach $57,500 in December?",
+    "ts": "2026-12-04T13:43:55.816626",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeee864f3b001f901f84c85c7e9667dacc5b37e06",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7570219",
+    "pregunta": "Will Bitcoin dip to $49,000 on December 4?",
+    "ts": "2026-12-04T13:43:57.651816",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeee92f1cc6d6e0ad0b4ffda20b01cf3678e27ecb",
     "whale_signal": "COMPRAR NO"
   }
 ]
