@@ -1,26 +1,58 @@
 [
   {
-    "id": "7494893",
-    "pregunta": "Will Bitcoin dip to $40,000 in December?",
-    "ts": "2026-12-04T04:02:50.798177",
+    "id": "7362305",
+    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $6.50?",
+    "ts": "2026-12-04T04:15:02.847773",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_wallet": "0x5a0d0c6eee71b96db16e5e271e0fa724be8dfa97",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7397540",
-    "pregunta": "Will the price of Bitcoin be above $50,000 on December 4?",
-    "ts": "2026-12-04T04:02:51.834737",
+    "id": "7362304",
+    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $6.75?",
+    "ts": "2026-12-04T04:15:03.866881",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_wallet": "0x5a0d0c6eee71b96db16e5e271e0fa724be8dfa97",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7468913",
-    "pregunta": "Will Bitcoin dip to $50,000 November 30-December 6?",
-    "ts": "2026-12-04T04:02:52.881797",
+    "id": "7362303",
+    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $7.00?",
+    "ts": "2026-12-04T04:15:04.886301",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_wallet": "0x5a0d0c6eee71b96db16e5e271e0fa724be8dfa97",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277652",
+    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $12.00?",
+    "ts": "2026-12-04T04:15:09.535041",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf3fa24ccca4b2eb320eed99828cdec812eb87be3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362352",
+    "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $7.00?",
+    "ts": "2026-12-04T04:15:10.555968",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf3fa24ccca4b2eb320eed99828cdec812eb87be3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362370",
+    "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $6.00?",
+    "ts": "2026-12-04T04:15:11.576094",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf3fa24ccca4b2eb320eed99828cdec812eb87be3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "678414",
+    "pregunta": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+    "ts": "2026-12-04T04:15:13.297096",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb34a0d9010b8eb681cb295bf20e0cab8cf4c8588",
     "whale_signal": "COMPRAR NO"
   }
 ]
