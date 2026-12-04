@@ -1,42 +1,26 @@
 [
   {
-    "id": "7562210",
-    "pregunta": "Will Bitcoin dip to $44,000 November 30-December 6?",
-    "ts": "2026-12-04T16:54:13.787907",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xd561abcd133d8277493fd8bd92637124ac9c9b7b",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
     "id": "7287079",
     "pregunta": "Jensen Huang announced resignation or removal again by December 31, 2027?",
-    "ts": "2026-12-04T16:54:16.424933",
+    "ts": "2026-12-04T17:04:55.094875",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb3d4485e04f4b721e04513800d312a31579a1b26",
+    "whale_wallet": "0x78048aa26ac1967566b8ed11910b529e5f2d7025",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7560569",
-    "pregunta": "Government shutdown by December 31, 2027?",
-    "ts": "2026-12-04T16:54:17.617642",
+    "id": "7287078",
+    "pregunta": "Jensen Huang announced resignation or removal again by March 31, 2027?",
+    "ts": "2026-12-04T17:04:56.115680",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb3d4485e04f4b721e04513800d312a31579a1b26",
+    "whale_wallet": "0x78048aa26ac1967566b8ed11910b529e5f2d7025",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "6329945",
-    "pregunta": "Will Astera Labs (ALAB) be added to the S&P 500 by December 31, 2026?",
-    "ts": "2026-12-04T16:54:18.813023",
+    "id": "2849009",
+    "pregunta": "Will Bayern Munich be the 2026-27 Bundesliga champion?",
+    "ts": "2026-12-04T17:04:58.917990",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb3d4485e04f4b721e04513800d312a31579a1b26",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7575413",
-    "pregunta": "Will \"Mr. Irrelevant\" Opening Weekend Box Office be between 4m and 6m?",
-    "ts": "2026-12-04T16:54:20.154032",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xb3d4485e04f4b721e04513800d312a31579a1b26",
+    "whale_wallet": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
     "whale_signal": "COMPRAR NO"
   }
 ]
