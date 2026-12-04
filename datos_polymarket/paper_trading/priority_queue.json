@@ -1,18 +1,26 @@
 [
   {
-    "id": "7397540",
-    "pregunta": "Will the price of Bitcoin be above $50,000 on December 4?",
-    "ts": "2026-12-04T09:15:50.115413",
+    "id": "6299699",
+    "pregunta": "Next Israeli government formed by December 31, 2026?",
+    "ts": "2026-12-04T09:32:22.994513",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x58b3380f71bd6c706dd398a5e60bde55fa3a653c",
+    "whale_wallet": "0x0dccfae62418c61d2f9a642e88df39702d8bd87c",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7301936",
-    "pregunta": "Will Elon Musk post 340-359 tweets from November 27 to December 4, 2026?",
-    "ts": "2026-12-04T09:15:52.006067",
+    "id": "2757917",
+    "pregunta": "Will Milica Vasiljevi\u0107 Blagojevi\u0107 be the next Prime Minister of Serbia?",
+    "ts": "2026-12-04T09:32:25.563328",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x913f5f691ce0a947cf60cd573cbdc7c66d8ec676",
+    "whale_wallet": "0x138fce66178b996650d8da53fc8302d611cdae9b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2757907",
+    "pregunta": "Will Vesna Spasojevi\u0107 Brki\u0107 be the next Prime Minister of Serbia?",
+    "ts": "2026-12-04T09:32:26.584485",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x138fce66178b996650d8da53fc8302d611cdae9b",
     "whale_signal": "COMPRAR NO"
   }
 ]
