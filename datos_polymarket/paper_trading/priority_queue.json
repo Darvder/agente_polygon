@@ -1,42 +1,122 @@
 [
   {
-    "id": "2467467",
-    "pregunta": "Will Solana dip to $50 by December 31, 2026?",
-    "ts": "2026-12-04T15:46:49.682485",
+    "id": "7557748",
+    "pregunta": "Will Tesla (TSLA) close above $410 on December 4?",
+    "ts": "2026-12-04T15:59:34.424311",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x058f48b0fe2901214215aa53edf2ead7505c4883",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7405137",
+    "pregunta": "Will Google (GOOGL) close at $280-$285 on the final day of trading of the week of Nov 30 \u2013 Dec 4?",
+    "ts": "2026-12-04T15:59:35.613918",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7405264",
+    "pregunta": "Will Tesla (TSLA) finish week of November 30 above $410?",
+    "ts": "2026-12-04T15:59:36.633446",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7405084",
+    "pregunta": "Will Amazon (AMZN) close at $250-$255 on the final day of trading of the week of Nov 30 \u2013 Dec 4?",
+    "ts": "2026-12-04T15:59:37.816610",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7557726",
+    "pregunta": "Will Amazon (AMZN) close above $255 on December 4?",
+    "ts": "2026-12-04T15:59:38.837686",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7405088",
+    "pregunta": "Will Amazon (AMZN) close at $255-$260 on the final day of trading of the week of Nov 30 \u2013 Dec 4?",
+    "ts": "2026-12-04T15:59:39.854770",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7405098",
+    "pregunta": "Will Amazon (AMZN) finish week of November 30 above $255?",
+    "ts": "2026-12-04T15:59:41.038205",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7557717",
+    "pregunta": "Will Microsoft (MSFT) close above $450 on December 4?",
+    "ts": "2026-12-04T15:59:42.060429",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7405021",
+    "pregunta": "Will Microsoft (MSFT) close at <$450 on the final day of trading of the week of Nov 30 \u2013 Dec 4?",
+    "ts": "2026-12-04T15:59:44.266480",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7405024",
+    "pregunta": "Will Microsoft (MSFT) close at $450-$460 on the final day of trading of the week of Nov 30 \u2013 Dec 4?",
+    "ts": "2026-12-04T15:59:45.285166",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7405026",
+    "pregunta": "Will Microsoft (MSFT) finish week of November 30 above $450?",
+    "ts": "2026-12-04T15:59:46.301735",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7405290",
+    "pregunta": "Will NVIDIA (NVDA) close at $140-$145 on the final day of trading of the week of Nov 30 \u2013 Dec 4?",
+    "ts": "2026-12-04T15:59:47.321132",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "701502",
     "pregunta": "Will Bitcoin dip to $45,000 by December 31, 2026?",
-    "ts": "2026-12-04T15:46:50.711573",
+    "ts": "2026-12-04T15:59:50.164533",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x058f48b0fe2901214215aa53edf2ead7505c4883",
+    "whale_wallet": "0xaea6d3202d8bfa20a54e5d546bc3d2e6bc965ae7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "701503",
-    "pregunta": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-    "ts": "2026-12-04T15:46:51.747955",
+    "id": "7494891",
+    "pregunta": "Will Bitcoin dip to $45,000 in December?",
+    "ts": "2026-12-04T15:59:51.186022",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x058f48b0fe2901214215aa53edf2ead7505c4883",
+    "whale_wallet": "0xaea6d3202d8bfa20a54e5d546bc3d2e6bc965ae7",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "1339768",
     "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-    "ts": "2026-12-04T15:46:52.777998",
+    "ts": "2026-12-04T15:59:52.203766",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x058f48b0fe2901214215aa53edf2ead7505c4883",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "2467362",
-    "pregunta": "Will Ethereum dip to $1,250 by December 31, 2026?",
-    "ts": "2026-12-04T15:46:53.960428",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x058f48b0fe2901214215aa53edf2ead7505c4883",
+    "whale_wallet": "0xaea6d3202d8bfa20a54e5d546bc3d2e6bc965ae7",
     "whale_signal": "COMPRAR NO"
   }
 ]
