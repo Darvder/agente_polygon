@@ -1,10 +1,50 @@
 [
   {
-    "id": "4418549",
-    "pregunta": "AI lab announces Riemann Hypothesis solution in 2026?",
-    "ts": "2026-12-04T12:46:37.188944",
+    "id": "701502",
+    "pregunta": "Will Bitcoin dip to $45,000 by December 31, 2026?",
+    "ts": "2026-12-04T12:53:51.611133",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x2cea147625e653974b96182a5cbcc1c4911b4ecc",
+    "whale_wallet": "0x127e13d04b6ed6f5cdecd7c279f292b07a9fa6b5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7425143",
+    "pregunta": "Will the price of Bitcoin be above $50,000 on December 5?",
+    "ts": "2026-12-04T12:53:52.648677",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x127e13d04b6ed6f5cdecd7c279f292b07a9fa6b5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7425129",
+    "pregunta": "Will the price of Ethereum be above $1,600 on December 5?",
+    "ts": "2026-12-04T12:53:54.527523",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x81a6b35b86b36090d38779d717f2fe60f442b93b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6999517",
+    "pregunta": "Will 5 Jensen Huang affairs be reported by December 31?",
+    "ts": "2026-12-04T12:53:56.701132",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xdf17f4a8dd01a4cfa6fc3da323a2baee5f8697d1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4425380",
+    "pregunta": "Will Lindsay Clancy rank in Google\u2019s Top 5 Most Searched People of 2026?",
+    "ts": "2026-12-04T12:53:59.894599",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbad26fe5458e6219cec3e40272760e275e835296",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4425397",
+    "pregunta": "Will Lionel Messi rank in Google\u2019s Top 5 Most Searched People of 2026?",
+    "ts": "2026-12-04T12:54:01.076621",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbad26fe5458e6219cec3e40272760e275e835296",
     "whale_signal": "COMPRAR NO"
   }
 ]
