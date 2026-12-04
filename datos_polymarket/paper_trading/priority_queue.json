@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "7554582",
+    "pregunta": "Will the highest temperature in New York City be between 68-69\u00b0F on December 5?",
+    "ts": "2026-12-03T19:02:26.558846",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x77f069c3233901628c89d0e8ea5bb510a2822b1f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7527941",
+    "pregunta": "Will the highest temperature in Houston be between 84-85\u00b0F on December 4?",
+    "ts": "2026-12-03T19:02:27.725459",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x77f069c3233901628c89d0e8ea5bb510a2822b1f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7555557",
+    "pregunta": "Will the highest temperature in Sao Paulo be 20\u00b0C on December 5?",
+    "ts": "2026-12-03T19:02:29.152317",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x77f069c3233901628c89d0e8ea5bb510a2822b1f",
+    "whale_signal": "COMPRAR NO"
+  }
+]
