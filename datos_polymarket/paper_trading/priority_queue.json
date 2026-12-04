@@ -1,26 +1,58 @@
 [
   {
-    "id": "3215012",
-    "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-    "ts": "2026-12-04T09:45:20.159658",
+    "id": "7494889",
+    "pregunta": "Will Bitcoin dip to $50,000 in December?",
+    "ts": "2026-12-04T09:55:36.931915",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xd87b30b540b54871da82bace197801006be2db63",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "3215013",
-    "pregunta": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-    "ts": "2026-12-04T09:45:21.971984",
+    "id": "701578",
+    "pregunta": "Will Solana dip to $60 by December 31, 2026?",
+    "ts": "2026-12-04T09:55:38.996959",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x511f9c771449162349795d17becf8b37031acbe1",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7278004",
-    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $3.00?",
-    "ts": "2026-12-04T09:45:23.653488",
+    "id": "1339767",
+    "pregunta": "Will Bitcoin dip to $50,000 by December 31, 2026?",
+    "ts": "2026-12-04T09:55:40.027960",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb3cf15f10ce065bab2f8857a1c49b85ddc5e4723",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7397542",
+    "pregunta": "Will the price of Bitcoin be above $52,000 on December 4?",
+    "ts": "2026-12-04T09:55:41.062371",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7402970",
+    "pregunta": "Will there be at least 8500 measles cases in the U.S. in 2026?",
+    "ts": "2026-12-04T09:55:43.847203",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7bd9019211677f5db6e221d6a6da030ebcd0bd75",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7552748",
+    "pregunta": "Will the highest temperature in Moscow be -6\u00b0C on December 5?",
+    "ts": "2026-12-04T09:55:45.786723",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb16e2d3d3170eca773e31cceb6b56dde944b8780",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7552658",
+    "pregunta": "Will the highest temperature in Taipei be 32\u00b0C on December 5?",
+    "ts": "2026-12-04T09:55:46.821803",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb16e2d3d3170eca773e31cceb6b56dde944b8780",
     "whale_signal": "COMPRAR NO"
   }
 ]
