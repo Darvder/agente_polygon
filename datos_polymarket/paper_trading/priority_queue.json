@@ -2,41 +2,17 @@
   {
     "id": "7397540",
     "pregunta": "Will the price of Bitcoin be above $50,000 on December 4?",
-    "ts": "2026-12-04T09:01:45.047429",
+    "ts": "2026-12-04T09:15:50.115413",
     "origen": "whale_copytrader",
     "whale_wallet": "0x58b3380f71bd6c706dd398a5e60bde55fa3a653c",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "3392722",
-    "pregunta": "Will Alphabet be the second-largest company in the world by market cap on December 31?",
-    "ts": "2026-12-04T09:01:46.935560",
+    "id": "7301936",
+    "pregunta": "Will Elon Musk post 340-359 tweets from November 27 to December 4, 2026?",
+    "ts": "2026-12-04T09:15:52.006067",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf0ca28d5b0141f0a8e7b251dea80fd881cb166ed",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "6071559",
-    "pregunta": "Will the 5-year Treasury yield hit 5.15% before 2027?",
-    "ts": "2026-12-04T09:01:47.982487",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xf0ca28d5b0141f0a8e7b251dea80fd881cb166ed",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "4838928",
-    "pregunta": "AI bubble burst by June 30, 2027?",
-    "ts": "2026-12-04T09:01:49.021854",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xf0ca28d5b0141f0a8e7b251dea80fd881cb166ed",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "3358974",
-    "pregunta": "Will Nvidia\u2019s market capitalization be less than $4.00T at the end of 2026?",
-    "ts": "2026-12-04T09:01:50.067610",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xf0ca28d5b0141f0a8e7b251dea80fd881cb166ed",
+    "whale_wallet": "0x913f5f691ce0a947cf60cd573cbdc7c66d8ec676",
     "whale_signal": "COMPRAR NO"
   }
 ]
