@@ -2,41 +2,41 @@
   {
     "id": "3215012",
     "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-    "ts": "2026-12-04T08:33:18.889040",
+    "ts": "2026-12-04T08:44:29.592496",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xbe89905ca9a689f5129621b62fcf715b5a45b88c",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7126287",
-    "pregunta": "Will the US Section 232 tariff rate on Canadian primary aluminum be >20-40% on December 31, 2027?",
-    "ts": "2026-12-04T08:33:20.750157",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x389fffb8d93abf7aeebed476f4a6a707ee53480a",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7402660",
-    "pregunta": "Will TikTok Pro - Events be #1 Free App in the US Apple App Store on December 4?",
-    "ts": "2026-12-04T08:33:21.936429",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x389fffb8d93abf7aeebed476f4a6a707ee53480a",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7573567",
-    "pregunta": "Will 32+ ships transit the Bab el-Mandeb Strait on any day week of December 7?",
-    "ts": "2026-12-04T08:33:22.966995",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x389fffb8d93abf7aeebed476f4a6a707ee53480a",
+    "whale_wallet": "0x7ad3d7e5cda50dbe1fc5c29a1ffc2f61a9232e30",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "3215013",
     "pregunta": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-    "ts": "2026-12-04T08:33:24.005675",
+    "ts": "2026-12-04T08:44:30.613039",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x389fffb8d93abf7aeebed476f4a6a707ee53480a",
+    "whale_wallet": "0x7ad3d7e5cda50dbe1fc5c29a1ffc2f61a9232e30",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6322992",
+    "pregunta": "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?",
+    "ts": "2026-12-04T08:44:31.634338",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7ad3d7e5cda50dbe1fc5c29a1ffc2f61a9232e30",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4713962",
+    "pregunta": "Russia military action against an EU country by December 31, 2026?",
+    "ts": "2026-12-04T08:44:35.029365",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5ff7455790cd4a08ce14eb5887e6b12279e0f7f0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5203096",
+    "pregunta": "Russia military action against an EU country by December 31, 2027?",
+    "ts": "2026-12-04T08:44:36.051324",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5ff7455790cd4a08ce14eb5887e6b12279e0f7f0",
     "whale_signal": "COMPRAR NO"
   }
 ]
