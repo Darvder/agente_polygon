@@ -1,26 +1,42 @@
 [
   {
-    "id": "7554582",
-    "pregunta": "Will the highest temperature in New York City be between 68-69\u00b0F on December 5?",
-    "ts": "2026-12-03T19:02:26.558846",
+    "id": "7523817",
+    "pregunta": "Will Reflection default before 2028?",
+    "ts": "2026-12-03T19:13:40.145327",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x77f069c3233901628c89d0e8ea5bb510a2822b1f",
+    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7527941",
-    "pregunta": "Will the highest temperature in Houston be between 84-85\u00b0F on December 4?",
-    "ts": "2026-12-03T19:02:27.725459",
+    "id": "7523813",
+    "pregunta": "Will IREN default before 2028?",
+    "ts": "2026-12-03T19:13:41.180708",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x77f069c3233901628c89d0e8ea5bb510a2822b1f",
+    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7555557",
-    "pregunta": "Will the highest temperature in Sao Paulo be 20\u00b0C on December 5?",
-    "ts": "2026-12-03T19:02:29.152317",
+    "id": "7523815",
+    "pregunta": "Will Core Scientific default before 2028?",
+    "ts": "2026-12-03T19:13:42.216848",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x77f069c3233901628c89d0e8ea5bb510a2822b1f",
+    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7560579",
+    "pregunta": "Will Bitcoin replace SHA-256 by December 31, 2030?",
+    "ts": "2026-12-03T19:13:43.337907",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7560491",
+    "pregunta": "Bitcoin BIP-360 activated by December 31, 2028?",
+    "ts": "2026-12-03T19:13:45.610882",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
     "whale_signal": "COMPRAR NO"
   }
 ]
