@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "679018",
+    "pregunta": "Will Marine Le Pen win the 2027 French presidential election?",
+    "ts": "2026-12-03T22:51:22.630837",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2967b4ea540e50e83b12edeb4a709ba072aae7e0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "679022",
+    "pregunta": "Will David Lisnard win the 2027 French presidential election?",
+    "ts": "2026-12-03T22:51:23.661230",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2967b4ea540e50e83b12edeb4a709ba072aae7e0",
+    "whale_signal": "COMPRAR NO"
+  }
+]
