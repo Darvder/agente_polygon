@@ -1,18 +1,58 @@
 [
   {
-    "id": "6654951",
-    "pregunta": "Trump impeached and removed before 2028?",
-    "ts": "2026-12-03T21:13:16.729058",
+    "id": "7362306",
+    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
+    "ts": "2026-12-03T21:20:23.474905",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8478f04a8478055a4c2e0670b9202b8869ab4314",
+    "whale_wallet": "0xf73f7e9c6bd1f40dc045d2a93bec3dd4248aee53",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7362304",
-    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $6.75?",
-    "ts": "2026-12-03T21:13:19.730994",
+    "id": "7561354",
+    "pregunta": "Will the price of Ethereum be above $1,600 on December 10?",
+    "ts": "2026-12-03T21:20:25.401425",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf73f7e9c6bd1f40dc045d2a93bec3dd4248aee53",
+    "whale_wallet": "0x55be7aa03ecfbe37aa5460db791205f7ac9ddca3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7505464",
+    "pregunta": "Will the price of Ethereum be above $1,600 on December 8?",
+    "ts": "2026-12-03T21:20:26.562823",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x55be7aa03ecfbe37aa5460db791205f7ac9ddca3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2467467",
+    "pregunta": "Will Solana dip to $50 by December 31, 2026?",
+    "ts": "2026-12-03T21:20:27.612754",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x55be7aa03ecfbe37aa5460db791205f7ac9ddca3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277984",
+    "pregunta": "Will the average Ornn B200 rental price in December 2027 be above $7.00?",
+    "ts": "2026-12-03T21:20:31.346739",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362305",
+    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $6.50?",
+    "ts": "2026-12-03T21:20:32.409448",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362307",
+    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
+    "ts": "2026-12-03T21:20:33.459704",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
     "whale_signal": "COMPRAR NO"
   }
 ]
