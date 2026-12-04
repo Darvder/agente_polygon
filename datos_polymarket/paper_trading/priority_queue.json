@@ -1,18 +1,18 @@
 [
   {
-    "id": "7570218",
-    "pregunta": "Will Bitcoin dip to $50,000 on December 4?",
-    "ts": "2026-12-04T00:43:28.505250",
+    "id": "701502",
+    "pregunta": "Will Bitcoin dip to $45,000 by December 31, 2026?",
+    "ts": "2026-12-04T00:51:33.791483",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x55e2436d747835c7e40b0c6cf92f632bf1215fc9",
+    "whale_wallet": "0x56ad6bd05999e0f33ea9c05a48ccb1364a46f13e",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "3215012",
-    "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-    "ts": "2026-12-04T00:43:33.604290",
+    "id": "1339768",
+    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "ts": "2026-12-04T00:51:34.851889",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9ba7ae7ae11df2477c567d6a5aeb5b3bc9cf00ef",
+    "whale_wallet": "0x56ad6bd05999e0f33ea9c05a48ccb1364a46f13e",
     "whale_signal": "COMPRAR NO"
   }
 ]
