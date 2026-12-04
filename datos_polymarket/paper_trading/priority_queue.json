@@ -1,42 +1,34 @@
 [
   {
-    "id": "7494909",
-    "pregunta": "Will Ethereum dip to $1,200 in December?",
-    "ts": "2026-12-04T16:33:20.240163",
+    "id": "7559110",
+    "pregunta": "Will Satoshi move any Bitcoin by December 31, 2027?",
+    "ts": "2026-12-04T16:44:05.114149",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xc6e1926fdb49f824e62e24f5434da966ba3e3b95",
+    "whale_wallet": "0xc6a2910714d2febe8730f8386277641f7c1fc9b7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7494908",
-    "pregunta": "Will Ethereum dip to $1,300 in December?",
-    "ts": "2026-12-04T16:33:21.408587",
+    "id": "7560557",
+    "pregunta": "Bitcoin quantum-resistant upgrade activated by December 31, 2027?",
+    "ts": "2026-12-04T16:44:06.488319",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xc6e1926fdb49f824e62e24f5434da966ba3e3b95",
+    "whale_wallet": "0xc6a2910714d2febe8730f8386277641f7c1fc9b7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7494907",
-    "pregunta": "Will Ethereum dip to $1,400 in December?",
-    "ts": "2026-12-04T16:33:22.463316",
+    "id": "7560555",
+    "pregunta": "Bitcoin quantum-resistant upgrade activated by March 31, 2027?",
+    "ts": "2026-12-04T16:44:07.633519",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xc6e1926fdb49f824e62e24f5434da966ba3e3b95",
+    "whale_wallet": "0xc6a2910714d2febe8730f8386277641f7c1fc9b7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "1339768",
-    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-    "ts": "2026-12-04T16:33:23.519046",
+    "id": "7559111",
+    "pregunta": "Will Satoshi move any Bitcoin by June 30, 2027?",
+    "ts": "2026-12-04T16:44:08.670757",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xc6e1926fdb49f824e62e24f5434da966ba3e3b95",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "701503",
-    "pregunta": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-    "ts": "2026-12-04T16:33:24.568197",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xc6e1926fdb49f824e62e24f5434da966ba3e3b95",
+    "whale_wallet": "0xc6a2910714d2febe8730f8386277641f7c1fc9b7",
     "whale_signal": "COMPRAR NO"
   }
 ]
