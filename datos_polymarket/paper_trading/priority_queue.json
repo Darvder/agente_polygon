@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "5426105",
+    "pregunta": "Syrian troops enter Yemen by December 31, 2026?",
+    "ts": "2026-12-04T02:06:36.730649",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8478f04a8478055a4c2e0670b9202b8869ab4314",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2737233",
+    "pregunta": "Iran leadership change by June 30, 2027?",
+    "ts": "2026-12-04T02:06:37.750320",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8478f04a8478055a4c2e0670b9202b8869ab4314",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7276618",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
+    "ts": "2026-12-04T02:06:42.574080",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278016",
+    "pregunta": "Will the average Ornn H100 rental price in February 2027 be above $3.00?",
+    "ts": "2026-12-04T02:06:43.752629",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278026",
+    "pregunta": "Will the average Ornn H100 rental price in March 2027 be above $3.00?",
+    "ts": "2026-12-04T02:06:44.951944",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278025",
+    "pregunta": "Will the average Ornn H100 rental price in March 2027 be above $3.20?",
+    "ts": "2026-12-04T02:06:45.971078",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_signal": "COMPRAR NO"
+  }
+]
