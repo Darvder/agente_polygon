@@ -2,41 +2,9 @@
   {
     "id": "701502",
     "pregunta": "Will Bitcoin dip to $45,000 by December 31, 2026?",
-    "ts": "2026-12-04T16:06:19.012087",
+    "ts": "2026-12-04T16:14:02.672835",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xe67417505f655ea052194aed96b41faaa65bd632",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7552806",
-    "pregunta": "Will the highest temperature in Kuala Lumpur be 33\u00b0C on December 5?",
-    "ts": "2026-12-04T16:06:20.864513",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x16f01030a76c2b671047485e5b52f61a46372bad",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7570730",
-    "pregunta": "Will the highest temperature in Wuhan be 14\u00b0C on December 6?",
-    "ts": "2026-12-04T16:06:21.994653",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x16f01030a76c2b671047485e5b52f61a46372bad",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7555567",
-    "pregunta": "Will the highest temperature in Buenos Aires be 31\u00b0C on December 5?",
-    "ts": "2026-12-04T16:06:23.027770",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x16f01030a76c2b671047485e5b52f61a46372bad",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7552791",
-    "pregunta": "Will the highest temperature in Helsinki be 4\u00b0C on December 5?",
-    "ts": "2026-12-04T16:06:24.157052",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x16f01030a76c2b671047485e5b52f61a46372bad",
+    "whale_wallet": "0x19e60d23a8fba10bba4459eac669e129c64b3d37",
     "whale_signal": "COMPRAR NO"
   }
 ]
