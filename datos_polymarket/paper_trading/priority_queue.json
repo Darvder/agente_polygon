@@ -1,34 +1,50 @@
 [
   {
-    "id": "5197570",
-    "pregunta": "Will the Reserve Bank of India increase the policy repo rate by 25 bps at the December meeting?",
-    "ts": "2026-12-03T23:12:58.022448",
+    "id": "4713962",
+    "pregunta": "Russia military action against an EU country by December 31, 2026?",
+    "ts": "2026-12-03T23:24:09.535169",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa52b785a5510117ac3ae03d75d029f89a36c9480",
+    "whale_wallet": "0x9ba7ae7ae11df2477c567d6a5aeb5b3bc9cf00ef",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7477736",
-    "pregunta": "Will the price of Bitcoin be between $52,000 and $54,000 on December 7?",
-    "ts": "2026-12-03T23:13:00.692978",
+    "id": "3215012",
+    "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+    "ts": "2026-12-03T23:24:10.576855",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
+    "whale_wallet": "0x9ba7ae7ae11df2477c567d6a5aeb5b3bc9cf00ef",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7454245",
-    "pregunta": "Will the price of Ethereum be between $1,600 and $1,700 on December 6?",
-    "ts": "2026-12-03T23:13:01.744145",
+    "id": "7276615",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $3.20?",
+    "ts": "2026-12-03T23:24:11.613589",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
+    "whale_wallet": "0x9ba7ae7ae11df2477c567d6a5aeb5b3bc9cf00ef",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7569791",
-    "pregunta": "Bitcoin above 51,400 on December 4, 12AM ET?",
-    "ts": "2026-12-03T23:13:02.894585",
+    "id": "7277632",
+    "pregunta": "Will the average Ornn B200 rental price in December 2026 be above $9.60?",
+    "ts": "2026-12-03T23:24:12.659378",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
+    "whale_wallet": "0x9ba7ae7ae11df2477c567d6a5aeb5b3bc9cf00ef",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277633",
+    "pregunta": "Will the average Ornn B200 rental price in December 2026 be above $9.40?",
+    "ts": "2026-12-03T23:24:13.695577",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9ba7ae7ae11df2477c567d6a5aeb5b3bc9cf00ef",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7398935",
+    "pregunta": "Will the next Claude Opus model (5.6+) debut with an HLE-Diamond score of 70% or higher?",
+    "ts": "2026-12-03T23:24:15.575747",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
     "whale_signal": "COMPRAR NO"
   }
 ]
