@@ -1,34 +1,42 @@
 [
   {
-    "id": "7559110",
-    "pregunta": "Will Satoshi move any Bitcoin by December 31, 2027?",
-    "ts": "2026-12-04T16:44:05.114149",
+    "id": "7562210",
+    "pregunta": "Will Bitcoin dip to $44,000 November 30-December 6?",
+    "ts": "2026-12-04T16:54:13.787907",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xc6a2910714d2febe8730f8386277641f7c1fc9b7",
+    "whale_wallet": "0xd561abcd133d8277493fd8bd92637124ac9c9b7b",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7560557",
-    "pregunta": "Bitcoin quantum-resistant upgrade activated by December 31, 2027?",
-    "ts": "2026-12-04T16:44:06.488319",
+    "id": "7287079",
+    "pregunta": "Jensen Huang announced resignation or removal again by December 31, 2027?",
+    "ts": "2026-12-04T16:54:16.424933",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xc6a2910714d2febe8730f8386277641f7c1fc9b7",
+    "whale_wallet": "0xb3d4485e04f4b721e04513800d312a31579a1b26",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7560555",
-    "pregunta": "Bitcoin quantum-resistant upgrade activated by March 31, 2027?",
-    "ts": "2026-12-04T16:44:07.633519",
+    "id": "7560569",
+    "pregunta": "Government shutdown by December 31, 2027?",
+    "ts": "2026-12-04T16:54:17.617642",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xc6a2910714d2febe8730f8386277641f7c1fc9b7",
+    "whale_wallet": "0xb3d4485e04f4b721e04513800d312a31579a1b26",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7559111",
-    "pregunta": "Will Satoshi move any Bitcoin by June 30, 2027?",
-    "ts": "2026-12-04T16:44:08.670757",
+    "id": "6329945",
+    "pregunta": "Will Astera Labs (ALAB) be added to the S&P 500 by December 31, 2026?",
+    "ts": "2026-12-04T16:54:18.813023",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xc6a2910714d2febe8730f8386277641f7c1fc9b7",
+    "whale_wallet": "0xb3d4485e04f4b721e04513800d312a31579a1b26",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7575413",
+    "pregunta": "Will \"Mr. Irrelevant\" Opening Weekend Box Office be between 4m and 6m?",
+    "ts": "2026-12-04T16:54:20.154032",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb3d4485e04f4b721e04513800d312a31579a1b26",
     "whale_signal": "COMPRAR NO"
   }
 ]
