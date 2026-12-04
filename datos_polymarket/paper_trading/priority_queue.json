@@ -1,74 +1,10 @@
 [
   {
-    "id": "5426105",
-    "pregunta": "Syrian troops enter Yemen by December 31, 2026?",
-    "ts": "2026-12-04T02:09:49.731214",
+    "id": "3215012",
+    "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+    "ts": "2026-12-04T02:26:28.227591",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8478f04a8478055a4c2e0670b9202b8869ab4314",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "2737233",
-    "pregunta": "Iran leadership change by June 30, 2027?",
-    "ts": "2026-12-04T02:09:50.751422",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x8478f04a8478055a4c2e0670b9202b8869ab4314",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7562208",
-    "pregunta": "Will Bitcoin reach $56,000 November 30-December 6?",
-    "ts": "2026-12-04T02:09:52.707871",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x7875b62d93522284742de2bd49c2729ac477e0ef",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7570214",
-    "pregunta": "Will Bitcoin reach $54,000 on December 4?",
-    "ts": "2026-12-04T02:09:55.824455",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xdb5ad26b68d77ae966d29e7180147272ab7a3965",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "1339767",
-    "pregunta": "Will Bitcoin dip to $50,000 by December 31, 2026?",
-    "ts": "2026-12-04T02:09:56.868318",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xdb5ad26b68d77ae966d29e7180147272ab7a3965",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7561663",
-    "pregunta": "Will Bitcoin reach $55,000 in December?",
-    "ts": "2026-12-04T02:09:58.071514",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xdb5ad26b68d77ae966d29e7180147272ab7a3965",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7425124",
-    "pregunta": "Will the price of Bitcoin be between $50,000 and $52,000 on December 5?",
-    "ts": "2026-12-04T02:10:02.366111",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xdb5ad26b68d77ae966d29e7180147272ab7a3965",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7425147",
-    "pregunta": "Will the price of Bitcoin be above $54,000 on December 5?",
-    "ts": "2026-12-04T02:10:03.403901",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xdb5ad26b68d77ae966d29e7180147272ab7a3965",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7425145",
-    "pregunta": "Will the price of Bitcoin be above $52,000 on December 5?",
-    "ts": "2026-12-04T02:10:04.441586",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xdb5ad26b68d77ae966d29e7180147272ab7a3965",
+    "whale_wallet": "0x17b5034cc8c8271d300279242b4bce71d941308e",
     "whale_signal": "COMPRAR NO"
   }
 ]
