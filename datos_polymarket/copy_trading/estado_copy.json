@@ -1,16 +1,16 @@
 {
   "capital_inicial": 1000.0,
-  "capital_actual": 1897.15,
-  "capital_en_riesgo": 617.52,
-  "n_ciclos": 48047,
-  "ultima_corrida": "2026-12-04 18:04",
-  "n_tp": 1320,
+  "capital_actual": 1953.05,
+  "capital_en_riesgo": 582.37,
+  "n_ciclos": 48048,
+  "ultima_corrida": "2026-12-04 18:11",
+  "n_tp": 1321,
   "n_sl": 881,
   "n_time": 0,
   "simulacion_micro": {
     "capital_inicial": 70.0,
-    "capital_actual": 43.46,
-    "capital_en_riesgo": 111.21,
+    "capital_actual": 50.07,
+    "capital_en_riesgo": 104.58,
     "max_positions": 18,
     "max_positions_per_wallet": 3,
     "min_capital_per_trade": 6.63,
@@ -19,7 +19,7 @@
     "take_profit_pct": 0.6,
     "stop_loss_pct": -0.5,
     "n_tp": 765,
-    "n_sl": 514,
+    "n_sl": 515,
     "posiciones_abiertas": [
       {
         "fecha_entrada": "2026-11-24",
@@ -71,7 +71,7 @@
         "pregunta": "Will AI solve the twin prime conjecture in 2026?",
         "outcome": "No",
         "precio_token_entrada": 0.82,
-        "precio_actual": 0.957,
+        "precio_actual": 0.955,
         "precio_cierre": "",
         "pct_cambio": 0.0,
         "monto_usdc": 5.25,
@@ -171,7 +171,7 @@
         "pregunta": "Will a single person become TIME's 2026 Person of the Year?",
         "outcome": "No",
         "precio_token_entrada": 0.565,
-        "precio_actual": 0.55,
+        "precio_actual": 0.555,
         "precio_cierre": "",
         "pct_cambio": 0.0,
         "monto_usdc": 5.67,
@@ -311,7 +311,7 @@
         "pregunta": "Will Ethereum reach $1,700 November 30-December 6?",
         "outcome": "No",
         "precio_token_entrada": 0.8,
-        "precio_actual": 0.9195,
+        "precio_actual": 0.9285,
         "precio_cierre": "",
         "pct_cambio": 0.0,
         "monto_usdc": 6.74,
@@ -360,26 +360,6 @@
         "pnl_realizado": 0.0,
         "razon_cierre": "",
         "tx_hash": "0xccb5051bbf39412fca2418a58ffbbeb874fd9df8ad553e4ff80061d60276772c"
-      },
-      {
-        "fecha_entrada": "2026-12-04",
-        "fecha_entrada_dt": "2026-12-04 18:04",
-        "target_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
-        "market_id": "678416",
-        "condition_id": "0xe4f4b614a6c2b4ecd8eb700d19c0e6533d3fbd1bc28193b2255394ef74006e6f",
-        "token_id": "95857328899006698426560952919509163544152315663112942013127648104914930931076",
-        "pregunta": "Will Avengers: Doomsday be the top grossing movie of 2026?",
-        "outcome": "No",
-        "precio_token_entrada": 0.7645,
-        "precio_actual": 0.7645,
-        "precio_cierre": "",
-        "pct_cambio": 0.0,
-        "monto_usdc": 6.63,
-        "estado": "ABIERTA",
-        "fecha_cierre_real": "",
-        "pnl_realizado": 0.0,
-        "razon_cierre": "",
-        "tx_hash": "0x6a28df330bb286cafeca73466dd53b1ce5aab85b17110c28e4b36630019801dc"
       }
     ],
     "historial_cerradas": [
@@ -25962,6 +25942,26 @@
         "pnl_realizado": -3.85,
         "razon_cierre": "STOP_LOSS",
         "tx_hash": "0x888e87c8add97fdeacc6cb796ebdeb0f49d92e2cf35806193d6fb2a9b5ab7564"
+      },
+      {
+        "fecha_entrada": "2026-12-04",
+        "fecha_entrada_dt": "2026-12-04 18:04",
+        "target_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
+        "market_id": "678416",
+        "condition_id": "0xe4f4b614a6c2b4ecd8eb700d19c0e6533d3fbd1bc28193b2255394ef74006e6f",
+        "token_id": "95857328899006698426560952919509163544152315663112942013127648104914930931076",
+        "pregunta": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+        "outcome": "No",
+        "precio_token_entrada": 0.7645,
+        "precio_actual": 0.762,
+        "precio_cierre": 0.762,
+        "pct_cambio": -0.0033,
+        "monto_usdc": 6.63,
+        "estado": "CERRADA",
+        "fecha_cierre_real": "2026-12-04 18:11",
+        "pnl_realizado": -0.02,
+        "razon_cierre": "FAILSAFE_SYNC_EXIT",
+        "tx_hash": "0x6a28df330bb286cafeca73466dd53b1ce5aab85b17110c28e4b36630019801dc"
       }
     ]
   }

@@ -1,18 +1,66 @@
 [
   {
-    "id": "678416",
-    "pregunta": "Will Avengers: Doomsday be the top grossing movie of 2026?",
-    "ts": "2026-12-04T18:04:06.465305",
+    "id": "7561366",
+    "pregunta": "Will the price of Bitcoin be above $44,000 on December 10?",
+    "ts": "2026-12-04T18:10:53.777481",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
+    "whale_wallet": "0x71a70f24538d885d1b45f9cea158a2cdf2e56fcf",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7411775",
-    "pregunta": "Will Elon Musk post 260-279 tweets from December 1 to December 8, 2026?",
-    "ts": "2026-12-04T18:04:07.506526",
+    "id": "7561352",
+    "pregunta": "Will the price of Ethereum be above $1,500 on December 10?",
+    "ts": "2026-12-04T18:10:54.847857",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
+    "whale_wallet": "0x71a70f24538d885d1b45f9cea158a2cdf2e56fcf",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7580426",
+    "pregunta": "Will the price of Bitcoin be above $44,000 on December 11?",
+    "ts": "2026-12-04T18:10:56.003075",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x71a70f24538d885d1b45f9cea158a2cdf2e56fcf",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7477739",
+    "pregunta": "Will the price of Ethereum be above $1,500 on December 7?",
+    "ts": "2026-12-04T18:10:57.067087",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x71a70f24538d885d1b45f9cea158a2cdf2e56fcf",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7454196",
+    "pregunta": "Will the price of Ethereum be above $1,500 on December 6?",
+    "ts": "2026-12-04T18:10:58.221779",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x71a70f24538d885d1b45f9cea158a2cdf2e56fcf",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7477756",
+    "pregunta": "Will the price of Ethereum be between $1,200 and $1,300 on December 7?",
+    "ts": "2026-12-04T18:11:00.964327",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7477735",
+    "pregunta": "Will the price of Ethereum be above $1,300 on December 7?",
+    "ts": "2026-12-04T18:11:02.013564",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7425125",
+    "pregunta": "Will the price of Ethereum be above $1,400 on December 5?",
+    "ts": "2026-12-04T18:11:03.078442",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
     "whale_signal": "COMPRAR NO"
   }
 ]
