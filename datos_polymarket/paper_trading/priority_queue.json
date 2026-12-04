@@ -1,10 +1,18 @@
 [
   {
-    "id": "2299955",
-    "pregunta": "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?",
-    "ts": "2026-12-04T10:46:29.829062",
+    "id": "7553017",
+    "pregunta": "Will the lowest temperature in Beijing be -3\u00b0C on December 5?",
+    "ts": "2026-12-04T10:51:45.128970",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x982a77e75498fa134607f598c861b8de9d0c6851",
+    "whale_wallet": "0x2ef2f13f30e523197e9e66afa2f2620f02fbfaa5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7552688",
+    "pregunta": "Will the highest temperature in Beijing be 7\u00b0C on December 5?",
+    "ts": "2026-12-04T10:51:46.225434",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2ef2f13f30e523197e9e66afa2f2620f02fbfaa5",
     "whale_signal": "COMPRAR NO"
   }
 ]
