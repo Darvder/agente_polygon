@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "6654951",
+    "pregunta": "Trump impeached and removed before 2028?",
+    "ts": "2026-12-03T21:13:16.729058",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8478f04a8478055a4c2e0670b9202b8869ab4314",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362304",
+    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $6.75?",
+    "ts": "2026-12-03T21:13:19.730994",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf73f7e9c6bd1f40dc045d2a93bec3dd4248aee53",
+    "whale_signal": "COMPRAR NO"
+  }
+]
