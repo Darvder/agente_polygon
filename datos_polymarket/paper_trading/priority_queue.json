@@ -1,10 +1,58 @@
 [
   {
-    "id": "7494889",
-    "pregunta": "Will Bitcoin dip to $50,000 in December?",
-    "ts": "2026-12-04T01:02:01.256049",
+    "id": "7277632",
+    "pregunta": "Will the average Ornn B200 rental price in December 2026 be above $9.60?",
+    "ts": "2026-12-04T01:15:10.685459",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x88ee376120bfcf1daf5642c5d8a6b45d7637c234",
+    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277633",
+    "pregunta": "Will the average Ornn B200 rental price in December 2026 be above $9.40?",
+    "ts": "2026-12-04T01:15:11.873947",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277638",
+    "pregunta": "Will the average Ornn B200 rental price in December 2026 be above $8.40?",
+    "ts": "2026-12-04T01:15:14.081535",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277467",
+    "pregunta": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
+    "ts": "2026-12-04T01:15:16.288318",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277468",
+    "pregunta": "Will the average Ornn B300 rental price in December 2026 be above $10.00?",
+    "ts": "2026-12-04T01:15:17.481196",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277636",
+    "pregunta": "Will the average Ornn B200 rental price in December 2026 be above $8.80?",
+    "ts": "2026-12-04T01:15:18.664960",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277654",
+    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $11.00?",
+    "ts": "2026-12-04T01:15:23.094949",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
     "whale_signal": "COMPRAR NO"
   }
 ]
