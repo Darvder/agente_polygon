@@ -1,18 +1,50 @@
 [
   {
-    "id": "7553017",
-    "pregunta": "Will the lowest temperature in Beijing be -3\u00b0C on December 5?",
-    "ts": "2026-12-04T10:51:45.128970",
+    "id": "7277466",
+    "pregunta": "Will the average Ornn B300 rental price in December 2026 be above $11.00?",
+    "ts": "2026-12-04T11:00:46.015150",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x2ef2f13f30e523197e9e66afa2f2620f02fbfaa5",
+    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7552688",
-    "pregunta": "Will the highest temperature in Beijing be 7\u00b0C on December 5?",
-    "ts": "2026-12-04T10:51:46.225434",
+    "id": "7277665",
+    "pregunta": "Will the average Ornn B300 rental price in February 2027 be above $11.00?",
+    "ts": "2026-12-04T11:00:47.089115",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x2ef2f13f30e523197e9e66afa2f2620f02fbfaa5",
+    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7276615",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $3.20?",
+    "ts": "2026-12-04T11:00:49.344376",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278004",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $3.00?",
+    "ts": "2026-12-04T11:00:51.599303",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7397517",
+    "pregunta": "Will the price of Bitcoin be between $50,000 and $52,000 on December 4?",
+    "ts": "2026-12-04T11:00:53.498479",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7570218",
+    "pregunta": "Will Bitcoin dip to $50,000 on December 4?",
+    "ts": "2026-12-04T11:00:54.584188",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
     "whale_signal": "COMPRAR NO"
   }
 ]
