@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7371819",
+    "pregunta": "Will the total domestic gross for \"The Hunger Games: Sunrise on the Reaping\" be between $300M and $320M by December 31?",
+    "ts": "2026-12-04T11:54:49.661370",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x56e777a0ac58b25be414f8f29866e99ad5737c0b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7425143",
+    "pregunta": "Will the price of Bitcoin be above $50,000 on December 5?",
+    "ts": "2026-12-04T11:54:51.473948",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6a29c708356cec61c1412364695be9676fea90ef",
+    "whale_signal": "COMPRAR NO"
+  }
+]
