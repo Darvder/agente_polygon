@@ -1,50 +1,74 @@
 [
   {
-    "id": "7570213",
-    "pregunta": "Will Bitcoin reach $55,000 on December 4?",
-    "ts": "2026-12-04T02:54:52.197198",
+    "id": "7277665",
+    "pregunta": "Will the average Ornn B300 rental price in February 2027 be above $11.00?",
+    "ts": "2026-12-04T03:01:53.833620",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
+    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7570230",
-    "pregunta": "Will Ethereum reach $1,650 on December 4?",
-    "ts": "2026-12-04T02:54:54.641309",
+    "id": "7277635",
+    "pregunta": "Will the average Ornn B200 rental price in December 2026 be above $9.00?",
+    "ts": "2026-12-04T03:01:54.878900",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7494890",
-    "pregunta": "Will Bitcoin dip to $47,500 in December?",
-    "ts": "2026-12-04T02:54:55.662627",
+    "id": "7277993",
+    "pregunta": "Will the average Ornn B200 rental price in December 2028 be above $8.00?",
+    "ts": "2026-12-04T03:01:56.050877",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7562208",
-    "pregunta": "Will Bitcoin reach $56,000 November 30-December 6?",
-    "ts": "2026-12-04T02:54:56.778791",
+    "id": "7277992",
+    "pregunta": "Will the average Ornn B200 rental price in December 2028 be above $9.00?",
+    "ts": "2026-12-04T03:01:57.213909",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7570243",
-    "pregunta": "Will Solana reach $70 on December 4?",
-    "ts": "2026-12-04T02:54:57.801798",
+    "id": "7277991",
+    "pregunta": "Will the average Ornn B200 rental price in December 2028 be above $10.00?",
+    "ts": "2026-12-04T03:01:58.367612",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7570231",
-    "pregunta": "Will Ethereum reach $1,600 on December 4?",
-    "ts": "2026-12-04T02:54:58.916149",
+    "id": "7526146",
+    "pregunta": "Will the highest temperature in Qingdao be 10\u00b0C on December 4?",
+    "ts": "2026-12-04T03:02:01.139880",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_wallet": "0xa1cce6ea8c929c91ee4b9c78a57b11115d7f6171",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7525967",
+    "pregunta": "Will the highest temperature in Chengdu be 18\u00b0C on December 4?",
+    "ts": "2026-12-04T03:02:02.187936",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1cce6ea8c929c91ee4b9c78a57b11115d7f6171",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7525968",
+    "pregunta": "Will the highest temperature in Chengdu be 19\u00b0C on December 4?",
+    "ts": "2026-12-04T03:02:03.240742",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1cce6ea8c929c91ee4b9c78a57b11115d7f6171",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7526147",
+    "pregunta": "Will the highest temperature in Qingdao be 11\u00b0C on December 4?",
+    "ts": "2026-12-04T03:02:04.394756",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1cce6ea8c929c91ee4b9c78a57b11115d7f6171",
     "whale_signal": "COMPRAR NO"
   }
 ]
