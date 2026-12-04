@@ -1,18 +1,58 @@
 [
   {
-    "id": "679018",
-    "pregunta": "Will Marine Le Pen win the 2027 French presidential election?",
-    "ts": "2026-12-03T22:51:22.630837",
+    "id": "5426105",
+    "pregunta": "Syrian troops enter Yemen by December 31, 2026?",
+    "ts": "2026-12-03T23:04:31.834534",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x2967b4ea540e50e83b12edeb4a709ba072aae7e0",
+    "whale_wallet": "0x879247bf7570a40d193dd3bb9118820e0b194174",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "679022",
-    "pregunta": "Will David Lisnard win the 2027 French presidential election?",
-    "ts": "2026-12-03T22:51:23.661230",
+    "id": "679018",
+    "pregunta": "Will Marine Le Pen win the 2027 French presidential election?",
+    "ts": "2026-12-03T23:04:35.007662",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x2967b4ea540e50e83b12edeb4a709ba072aae7e0",
+    "whale_wallet": "0x1fb5d3ba3e6a72f098fb9cf5fe5e08ff1f4ccabd",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7529141",
+    "pregunta": "Will the highest temperature in Buenos Aires be 30\u00b0C on December 4?",
+    "ts": "2026-12-03T23:04:37.977899",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x16f01030a76c2b671047485e5b52f61a46372bad",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7527886",
+    "pregunta": "Will the highest temperature in Dallas be between 76-77\u00b0F on December 4?",
+    "ts": "2026-12-03T23:04:39.066094",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x16f01030a76c2b671047485e5b52f61a46372bad",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7529209",
+    "pregunta": "Will the highest temperature in Mexico City be 24\u00b0C on December 4?",
+    "ts": "2026-12-03T23:04:40.320662",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x16f01030a76c2b671047485e5b52f61a46372bad",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7554464",
+    "pregunta": "Will the highest temperature in Chicago be between 56-57\u00b0F on December 5?",
+    "ts": "2026-12-03T23:04:41.408018",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x16f01030a76c2b671047485e5b52f61a46372bad",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7554463",
+    "pregunta": "Will the highest temperature in Chicago be between 54-55\u00b0F on December 5?",
+    "ts": "2026-12-03T23:04:42.494383",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x16f01030a76c2b671047485e5b52f61a46372bad",
     "whale_signal": "COMPRAR NO"
   }
 ]
