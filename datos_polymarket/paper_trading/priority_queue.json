@@ -1,18 +1,34 @@
 [
   {
-    "id": "1571986",
-    "pregunta": "Will Predict.fun launch a token by March 31, 2027?",
-    "ts": "2026-12-04T19:13:21.250680",
+    "id": "1393326",
+    "pregunta": "Predict.fun FDV above $2B one day after launch?",
+    "ts": "2026-12-04T19:22:56.192402",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x5188fa0e8a77e87bc6a58e6781fdfc4e165cc804",
+    "whale_wallet": "0x05ab749a8554fb7c852238c271d384bae6798145",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "1393324",
     "pregunta": "Predict.fun FDV above $1B one day after launch?",
-    "ts": "2026-12-04T19:13:23.356553",
+    "ts": "2026-12-04T19:22:57.372572",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x5188fa0e8a77e87bc6a58e6781fdfc4e165cc804",
+    "whale_wallet": "0x05ab749a8554fb7c852238c271d384bae6798145",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7150916",
+    "pregunta": "Will Take-Two report 48 million or more GTA VI units sold before 2027?",
+    "ts": "2026-12-04T19:22:59.208838",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7fcd060a9eb117eb3d5bac15ace2fa02dc12c60d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7150902",
+    "pregunta": "Will Take-Two report less than 9 million GTA VI units sold before 2027?",
+    "ts": "2026-12-04T19:23:00.235377",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7fcd060a9eb117eb3d5bac15ace2fa02dc12c60d",
     "whale_signal": "COMPRAR NO"
   }
 ]
