@@ -2,57 +2,9 @@
   {
     "id": "1144471",
     "pregunta": "Will Satoshi move any Bitcoin in 2026?",
-    "ts": "2026-12-05T08:12:41.770869",
+    "ts": "2026-12-05T08:21:54.155482",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xe1fb28ea7d462181b99b84f226f26d569993dfc7",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7559111",
-    "pregunta": "Will Satoshi move any Bitcoin by June 30, 2027?",
-    "ts": "2026-12-05T08:12:42.818935",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xe1fb28ea7d462181b99b84f226f26d569993dfc7",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7277665",
-    "pregunta": "Will the average Ornn B300 rental price in February 2027 be above $11.00?",
-    "ts": "2026-12-05T08:12:48.995603",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7277467",
-    "pregunta": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
-    "ts": "2026-12-05T08:12:50.151763",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7278005",
-    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.90?",
-    "ts": "2026-12-05T08:12:51.199408",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7277465",
-    "pregunta": "Will the average Ornn B300 rental price in December 2026 be above $11.50?",
-    "ts": "2026-12-05T08:12:55.383278",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "701504",
-    "pregunta": "Will Bitcoin dip to $25,000 by December 31, 2026?",
-    "ts": "2026-12-05T08:12:57.167995",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_wallet": "0x0a63e6930b12a8b1ba9c4fca4d3182d985894268",
     "whale_signal": "COMPRAR NO"
   }
 ]
