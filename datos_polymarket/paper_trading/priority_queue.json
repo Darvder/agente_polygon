@@ -1,18 +1,26 @@
 [
   {
-    "id": "7612073",
-    "pregunta": "Will Bitcoin dip to $35,000 in December?",
-    "ts": "2026-12-05T13:13:23.461780",
+    "id": "1144471",
+    "pregunta": "Will Satoshi move any Bitcoin in 2026?",
+    "ts": "2026-12-05T13:21:35.636120",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x55690f3e5b022a6b139feff7df7187b1085434c7",
+    "whale_wallet": "0x92e53057ef2872722a53fe807245bd387e1defee",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7612074",
-    "pregunta": "Will Bitcoin dip to $32,500 in December?",
-    "ts": "2026-12-05T13:13:24.588419",
+    "id": "7454190",
+    "pregunta": "Will the price of Ethereum be above $1,300 on December 6?",
+    "ts": "2026-12-05T13:21:37.460786",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x55690f3e5b022a6b139feff7df7187b1085434c7",
+    "whale_wallet": "0x17dbae6fecba1c02bd673887b3cd94b75529c1e8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7454193",
+    "pregunta": "Will the price of Ethereum be above $1,400 on December 6?",
+    "ts": "2026-12-05T13:21:38.501075",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17dbae6fecba1c02bd673887b3cd94b75529c1e8",
     "whale_signal": "COMPRAR NO"
   }
 ]
