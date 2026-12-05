@@ -1,10 +1,18 @@
 [
   {
+    "id": "7492402",
+    "pregunta": "Will a polynomial-time classical factoring algorithm be found by March 31, 2027?",
+    "ts": "2026-12-05T04:43:40.705530",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc808e7855e3ff6baebcfe9aec6965d86eafefffe",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
     "id": "7287077",
     "pregunta": "Jensen Huang announced resignation or removal again by December 31, 2026?",
-    "ts": "2026-12-05T04:31:34.715468",
+    "ts": "2026-12-05T04:43:42.437010",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x0a10c857321ae05971d7f19d14cddda7bbaa30dc",
+    "whale_wallet": "0x7ab34ead62c51889ed6439eeef7f7e9cb343c4a1",
     "whale_signal": "COMPRAR NO"
   }
 ]
