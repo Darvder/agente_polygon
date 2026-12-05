@@ -1,90 +1,26 @@
 [
   {
-    "id": "7596097",
-    "pregunta": "Will Bitcoin reach $46,000 on December 5?",
-    "ts": "2026-12-05T02:42:33.105887",
+    "id": "4895505",
+    "pregunta": "Next Claude Opus (5.6+) released by December 31, 2026?",
+    "ts": "2026-12-05T02:57:00.328219",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_wallet": "0xf90375e642f2a3f8b84753c9a411b04806db0d2a",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7581272",
-    "pregunta": "Will Bitcoin dip to $40,000 November 30-December 6?",
-    "ts": "2026-12-05T02:42:34.348496",
+    "id": "7181819",
+    "pregunta": "Next Claude Opus (5.6+) released by December 15, 2026?",
+    "ts": "2026-12-05T02:57:01.397111",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_wallet": "0xf90375e642f2a3f8b84753c9a411b04806db0d2a",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "1393325",
-    "pregunta": "Predict.fun FDV above $1.5B one day after launch?",
-    "ts": "2026-12-05T02:42:37.407856",
+    "id": "701503",
+    "pregunta": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+    "ts": "2026-12-05T02:57:06.625758",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x05ab749a8554fb7c852238c271d384bae6798145",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "1393323",
-    "pregunta": "Predict.fun FDV above $800M one day after launch?",
-    "ts": "2026-12-05T02:42:38.449142",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x05ab749a8554fb7c852238c271d384bae6798145",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "1393322",
-    "pregunta": "Predict.fun FDV above $600M one day after launch?",
-    "ts": "2026-12-05T02:42:39.491633",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x05ab749a8554fb7c852238c271d384bae6798145",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7278029",
-    "pregunta": "Will the average Ornn H100 rental price in March 2027 be above $2.40?",
-    "ts": "2026-12-05T02:42:42.956572",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x05ab749a8554fb7c852238c271d384bae6798145",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7362355",
-    "pregunta": "Will the average Ornn H200 rental price in March 2027 be above $6.00?",
-    "ts": "2026-12-05T02:42:46.193686",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x05ab749a8554fb7c852238c271d384bae6798145",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7362358",
-    "pregunta": "Will the average Ornn H200 rental price in March 2027 be above $5.00?",
-    "ts": "2026-12-05T02:42:47.239880",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x05ab749a8554fb7c852238c271d384bae6798145",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7362348",
-    "pregunta": "Will the average Ornn H200 rental price in March 2027 be above $7.00?",
-    "ts": "2026-12-05T02:42:48.443005",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x05ab749a8554fb7c852238c271d384bae6798145",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7362364",
-    "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $6.50?",
-    "ts": "2026-12-05T02:42:49.460907",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x05ab749a8554fb7c852238c271d384bae6798145",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7362370",
-    "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $6.00?",
-    "ts": "2026-12-05T02:42:50.502600",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x05ab749a8554fb7c852238c271d384bae6798145",
+    "whale_wallet": "0x1b465337d65eea5544681753fe454142968c78bd",
     "whale_signal": "COMPRAR NO"
   }
 ]
