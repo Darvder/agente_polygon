@@ -2,9 +2,17 @@
   {
     "id": "1144471",
     "pregunta": "Will Satoshi move any Bitcoin in 2026?",
-    "ts": "2026-12-05T07:23:08.760009",
+    "ts": "2026-12-05T07:34:09.394111",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf1d5baedaf20abc202474fb3fe958858012c54d5",
+    "whale_wallet": "0x89447198db78f53440369770cb1776c7292249d9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7559110",
+    "pregunta": "Will Satoshi move any Bitcoin by December 31, 2027?",
+    "ts": "2026-12-05T07:34:11.263160",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xde4b10a86242738c058536146150c3a44a86eb27",
     "whale_signal": "COMPRAR NO"
   }
 ]
