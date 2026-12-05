@@ -1,26 +1,18 @@
 [
   {
-    "id": "701579",
-    "pregunta": "Will Solana dip to $40 by December 31, 2026?",
-    "ts": "2026-12-05T13:05:29.035722",
+    "id": "7612073",
+    "pregunta": "Will Bitcoin dip to $35,000 in December?",
+    "ts": "2026-12-05T13:13:23.461780",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x17b8dd10eb8657c495fe04a469c956fcc301d5d1",
+    "whale_wallet": "0x55690f3e5b022a6b139feff7df7187b1085434c7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "5151726",
-    "pregunta": "Will Oded Forer be the next Israeli Minister of Justice?",
-    "ts": "2026-12-05T13:05:36.588470",
+    "id": "7612074",
+    "pregunta": "Will Bitcoin dip to $32,500 in December?",
+    "ts": "2026-12-05T13:13:24.588419",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x4e9ed2cd47d3bd4140dcf35b9037cbb9b2746f3e",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "1144471",
-    "pregunta": "Will Satoshi move any Bitcoin in 2026?",
-    "ts": "2026-12-05T13:05:40.859364",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x4e9ed2cd47d3bd4140dcf35b9037cbb9b2746f3e",
+    "whale_wallet": "0x55690f3e5b022a6b139feff7df7187b1085434c7",
     "whale_signal": "COMPRAR NO"
   }
 ]
