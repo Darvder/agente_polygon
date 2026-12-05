@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7362380",
+    "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $4.50?",
+    "ts": "2026-12-05T11:13:31.427936",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1144471",
+    "pregunta": "Will Satoshi move any Bitcoin in 2026?",
+    "ts": "2026-12-05T11:13:35.936090",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x47ae6d13566c3418c4795c98ced1f197575eee94",
+    "whale_signal": "COMPRAR NO"
+  }
+]
