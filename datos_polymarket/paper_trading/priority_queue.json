@@ -1,42 +1,26 @@
 [
   {
-    "id": "5144353",
-    "pregunta": "Rockstar releases PC version of GTA VI by June 30, 2027?",
-    "ts": "2026-12-04T19:43:09.750558",
+    "id": "7581291",
+    "pregunta": "Will Ethereum reach $1,600 November 30-December 6?",
+    "ts": "2026-12-04T19:56:07.372904",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x66e7ce01c6831b8a2503d09edd6167152ee68bcd",
+    "whale_wallet": "0x2858dff9853b7d063d3754909dcd35a92958119d",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7468963",
-    "pregunta": "Will Solana dip to $50 November 30-December 6?",
-    "ts": "2026-12-04T19:43:11.706461",
+    "id": "7581272",
+    "pregunta": "Will Bitcoin dip to $40,000 November 30-December 6?",
+    "ts": "2026-12-04T19:56:10.033096",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x55be7aa03ecfbe37aa5460db791205f7ac9ddca3",
+    "whale_wallet": "0x06dc51826bc524d9a83770e7de9dd7e005b04524",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7477733",
-    "pregunta": "Will the price of Ethereum be above $1,200 on December 7?",
-    "ts": "2026-12-04T19:43:12.874051",
+    "id": "1339768",
+    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "ts": "2026-12-04T19:56:11.889229",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x55be7aa03ecfbe37aa5460db791205f7ac9ddca3",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7561354",
-    "pregunta": "Will the price of Ethereum be above $1,600 on December 10?",
-    "ts": "2026-12-04T19:43:14.049478",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x55be7aa03ecfbe37aa5460db791205f7ac9ddca3",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7580428",
-    "pregunta": "Will the price of Bitcoin be above $46,000 on December 11?",
-    "ts": "2026-12-04T19:43:15.204842",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x55be7aa03ecfbe37aa5460db791205f7ac9ddca3",
+    "whale_wallet": "0xa560684719b1fa7f1cefefcb9e6c4ecac7b7366e",
     "whale_signal": "COMPRAR NO"
   }
 ]
