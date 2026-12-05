@@ -2,33 +2,17 @@
   {
     "id": "1144471",
     "pregunta": "Will Satoshi move any Bitcoin in 2026?",
-    "ts": "2026-12-05T09:03:44.371927",
+    "ts": "2026-12-05T09:14:15.718030",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x4ed037b995a49921d9381d2a1bad27f68eb44448",
+    "whale_wallet": "0x6f47c7ecb22a451ed0c61d065abfe24e2c3d6ab0",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7411777",
-    "pregunta": "Will Elon Musk post 300-319 tweets from December 1 to December 8, 2026?",
-    "ts": "2026-12-05T09:03:47.232007",
+    "id": "7287078",
+    "pregunta": "Jensen Huang announced resignation or removal again by March 31, 2027?",
+    "ts": "2026-12-05T09:14:17.440698",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xd4fafcacfdc438258cdf5b28ad0abd30cbca3c79",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7411778",
-    "pregunta": "Will Elon Musk post 320-339 tweets from December 1 to December 8, 2026?",
-    "ts": "2026-12-05T09:03:48.263214",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xd4fafcacfdc438258cdf5b28ad0abd30cbca3c79",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7411776",
-    "pregunta": "Will Elon Musk post 280-299 tweets from December 1 to December 8, 2026?",
-    "ts": "2026-12-05T09:03:49.453247",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xd4fafcacfdc438258cdf5b28ad0abd30cbca3c79",
+    "whale_wallet": "0x24c58fe04a5e039d2d4175fe59d41631a709923d",
     "whale_signal": "COMPRAR NO"
   }
 ]
