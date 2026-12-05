@@ -1,10 +1,18 @@
 [
   {
-    "id": "7276615",
-    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $3.20?",
-    "ts": "2026-12-05T00:21:48.937225",
+    "id": "7596088",
+    "pregunta": "Will Bitcoin reach $49,000 on December 5?",
+    "ts": "2026-12-05T00:37:39.140663",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_wallet": "0x58b3380f71bd6c706dd398a5e60bde55fa3a653c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7596110",
+    "pregunta": "Will Bitcoin dip to $41,000 on December 5?",
+    "ts": "2026-12-05T00:37:40.228656",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x58b3380f71bd6c706dd398a5e60bde55fa3a653c",
     "whale_signal": "COMPRAR NO"
   }
 ]
