@@ -1,10 +1,42 @@
 [
   {
-    "id": "7277666",
-    "pregunta": "Will the average Ornn B300 rental price in February 2027 be above $10.00?",
-    "ts": "2026-12-05T09:51:07.652033",
+    "id": "7468940",
+    "pregunta": "Will Ethereum dip to $1,200 November 30-December 6?",
+    "ts": "2026-12-05T10:05:46.190992",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xdf0e455ca4896232ba935a8176e5e8cfbb38c02b",
+    "whale_wallet": "0x01299eda022e674a25366999bd4444c7715ef939",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7468942",
+    "pregunta": "Will Ethereum dip to $1,100 November 30-December 6?",
+    "ts": "2026-12-05T10:05:47.239798",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x01299eda022e674a25366999bd4444c7715ef939",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1339768",
+    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "ts": "2026-12-05T10:05:48.280237",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x01299eda022e674a25366999bd4444c7715ef939",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7581272",
+    "pregunta": "Will Bitcoin dip to $40,000 November 30-December 6?",
+    "ts": "2026-12-05T10:05:49.327680",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x01299eda022e674a25366999bd4444c7715ef939",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7335802",
+    "pregunta": "Will Microsoft Corporation (MSFT) hit (HIGH) $495 in December?",
+    "ts": "2026-12-05T10:05:51.233716",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x11516392e1f4655d7222cd986bfa3e1e57754d25",
     "whale_signal": "COMPRAR NO"
   }
 ]
