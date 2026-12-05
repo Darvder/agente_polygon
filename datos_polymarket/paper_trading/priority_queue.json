@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "7581272",
+    "pregunta": "Will Bitcoin dip to $40,000 November 30-December 6?",
+    "ts": "2026-12-05T04:22:18.928224",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xdb5ad26b68d77ae966d29e7180147272ab7a3965",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7425125",
+    "pregunta": "Will the price of Ethereum be above $1,400 on December 5?",
+    "ts": "2026-12-05T04:22:19.970585",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xdb5ad26b68d77ae966d29e7180147272ab7a3965",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7580708",
+    "pregunta": "Will Bitcoin reach $52,500 in December?",
+    "ts": "2026-12-05T04:22:20.991828",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xdb5ad26b68d77ae966d29e7180147272ab7a3965",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7425148",
+    "pregunta": "Will the price of Ethereum be between $1,300 and $1,400 on December 5?",
+    "ts": "2026-12-05T04:22:25.093228",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xdb5ad26b68d77ae966d29e7180147272ab7a3965",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6935423",
+    "pregunta": "Next Israeli government formed by December 15, 2026?",
+    "ts": "2026-12-05T04:22:28.014720",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe840cc6602e01ff74a413036f0afd8e3c91e53d4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2839991",
+    "pregunta": "Will any state enact a data center moratorium by December 31?",
+    "ts": "2026-12-05T04:22:31.990393",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb5e83a636f2d77c0c25e2d2abaca753ea204a5f9",
+    "whale_signal": "COMPRAR NO"
+  }
+]
