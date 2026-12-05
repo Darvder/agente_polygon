@@ -1,26 +1,10 @@
 [
   {
-    "id": "1144471",
-    "pregunta": "Will Satoshi move any Bitcoin in 2026?",
-    "ts": "2026-12-05T07:02:01.442142",
+    "id": "7287077",
+    "pregunta": "Jensen Huang announced resignation or removal again by December 31, 2026?",
+    "ts": "2026-12-05T07:17:00.160834",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x5ac814856b23eeb91c6ea1accf4ab50c031e6525",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7596097",
-    "pregunta": "Will Bitcoin reach $46,000 on December 5?",
-    "ts": "2026-12-05T07:02:04.021912",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7596107",
-    "pregunta": "Will Bitcoin dip to $42,000 on December 5?",
-    "ts": "2026-12-05T07:02:05.061110",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_wallet": "0xd0bce9eb7709e2ab7b234cf7778074c23a6c37fc",
     "whale_signal": "COMPRAR NO"
   }
 ]
