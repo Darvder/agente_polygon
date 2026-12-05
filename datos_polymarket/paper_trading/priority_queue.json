@@ -1,26 +1,18 @@
 [
   {
-    "id": "7612074",
-    "pregunta": "Will Bitcoin dip to $32,500 in December?",
-    "ts": "2026-12-05T14:14:00.365516",
+    "id": "1144471",
+    "pregunta": "Will Satoshi move any Bitcoin in 2026?",
+    "ts": "2026-12-05T14:25:48.711271",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_wallet": "0xfbfd14dd4bb607373119de95f1d4b21c3b6c0029",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7612073",
-    "pregunta": "Will Bitcoin dip to $35,000 in December?",
-    "ts": "2026-12-05T14:14:01.419735",
+    "id": "6723102",
+    "pregunta": "Marco Rubio out as Secretary of State by March 31, 2027?",
+    "ts": "2026-12-05T14:25:50.571547",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "701503",
-    "pregunta": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-    "ts": "2026-12-05T14:14:03.544620",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+    "whale_wallet": "0xc9328e28eeb44978dbac9debb61ebc92931be6a5",
     "whale_signal": "COMPRAR NO"
   }
 ]
