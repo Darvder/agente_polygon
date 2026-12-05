@@ -1,26 +1,18 @@
 [
   {
-    "id": "1144471",
-    "pregunta": "Will Satoshi move any Bitcoin in 2026?",
-    "ts": "2026-12-05T13:56:10.934794",
+    "id": "1339768",
+    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "ts": "2026-12-05T14:05:47.935164",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x08458f7e9d2858027de579e4c3ca305475496b6f",
+    "whale_wallet": "0x52268b0618c21a3c1ccbec2b110b1ba6c8338554",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7581272",
-    "pregunta": "Will Bitcoin dip to $40,000 November 30-December 6?",
-    "ts": "2026-12-05T13:56:12.907991",
+    "id": "1339769",
+    "pregunta": "Will Bitcoin dip to $30,000 by December 31, 2026?",
+    "ts": "2026-12-05T14:05:48.969068",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7596097",
-    "pregunta": "Will Bitcoin reach $46,000 on December 5?",
-    "ts": "2026-12-05T13:56:13.929374",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0x52268b0618c21a3c1ccbec2b110b1ba6c8338554",
     "whale_signal": "COMPRAR NO"
   }
 ]
