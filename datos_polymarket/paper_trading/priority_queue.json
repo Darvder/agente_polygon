@@ -1,10 +1,26 @@
 [
   {
-    "id": "701503",
-    "pregunta": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-    "ts": "2026-12-05T03:14:01.128214",
+    "id": "7402969",
+    "pregunta": "Will there be at least 9000 measles cases in the U.S. in 2026?",
+    "ts": "2026-12-05T03:21:51.394063",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7851fa7f3874c54c40097106f1772e07f3d2ba4e",
+    "whale_wallet": "0x8c0b637b43ccbd2069b0f789b8439777fdb4f0fb",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7560557",
+    "pregunta": "Bitcoin quantum-resistant upgrade activated by December 31, 2027?",
+    "ts": "2026-12-05T03:21:55.319106",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7596107",
+    "pregunta": "Will Bitcoin dip to $42,000 on December 5?",
+    "ts": "2026-12-05T03:21:58.090337",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   }
 ]
