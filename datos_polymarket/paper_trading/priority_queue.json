@@ -1,18 +1,10 @@
 [
   {
-    "id": "2054233",
-    "pregunta": "Will Fran\u00e7ois Hollande be on the ballot for the 2027 French presidential election?",
-    "ts": "2026-12-05T06:22:21.153626",
+    "id": "701605",
+    "pregunta": "Will XRP dip to $0.60 by December 31, 2026?",
+    "ts": "2026-12-05T06:36:07.085050",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x5a0d0c6eee71b96db16e5e271e0fa724be8dfa97",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "1144471",
-    "pregunta": "Will Satoshi move any Bitcoin in 2026?",
-    "ts": "2026-12-05T06:22:24.193027",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x8ac5587343a63a2b0df2ba8e70489bbaeb85c897",
+    "whale_wallet": "0x2bcf66ffc607d7176571db2ba76f87f7b29c89e7",
     "whale_signal": "COMPRAR NO"
   }
 ]
