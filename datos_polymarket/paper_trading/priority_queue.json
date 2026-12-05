@@ -1,10 +1,18 @@
 [
   {
-    "id": "701503",
-    "pregunta": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-    "ts": "2026-12-04T23:31:17.120858",
+    "id": "7464169",
+    "pregunta": "Will Gina Hinojosa be TIME Person of the Year 2026?",
+    "ts": "2026-12-04T23:43:16.643013",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xc576af380217a4d2b2d190e06c938e5505be747a",
+    "whale_wallet": "0x04dcbd9b805b220a9b2d27e4d9e649ed07902387",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4713962",
+    "pregunta": "Russia military action against an EU country by December 31, 2026?",
+    "ts": "2026-12-04T23:43:21.168016",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
     "whale_signal": "COMPRAR NO"
   }
 ]
