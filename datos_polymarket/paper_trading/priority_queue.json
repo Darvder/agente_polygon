@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "1339768",
+    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "ts": "2026-12-05T11:43:04.959995",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1c144e30f405a25f991cbd8baa15d40599090869",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1144471",
+    "pregunta": "Will Satoshi move any Bitcoin in 2026?",
+    "ts": "2026-12-05T11:43:06.001583",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1c144e30f405a25f991cbd8baa15d40599090869",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4713962",
+    "pregunta": "Russia military action against an EU country by December 31, 2026?",
+    "ts": "2026-12-05T11:43:07.907412",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x49acce6897ee0171027f8001a4c4c7f1b5d8512d",
+    "whale_signal": "COMPRAR NO"
+  }
+]
