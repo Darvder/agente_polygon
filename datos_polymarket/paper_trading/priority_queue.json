@@ -1,10 +1,66 @@
 [
   {
-    "id": "2299954",
-    "pregunta": "Will Anthropic's valuation hit (HIGH) $2.0T by December 31?",
-    "ts": "2026-12-04T23:59:16.825720",
+    "id": "7580389",
+    "pregunta": "Will the price of Bitcoin be less than $42,000 on December 11?",
+    "ts": "2026-12-05T00:02:24.771025",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x708dba576d798c24215e267413503269fe39ea78",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7561366",
+    "pregunta": "Will the price of Bitcoin be above $44,000 on December 10?",
+    "ts": "2026-12-05T00:02:25.935618",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7580424",
+    "pregunta": "Will the price of Bitcoin be above $42,000 on December 11?",
+    "ts": "2026-12-05T00:02:27.100746",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7596105",
+    "pregunta": "Will Bitcoin dip to $43,000 on December 5?",
+    "ts": "2026-12-05T00:02:28.255098",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7596112",
+    "pregunta": "Will Bitcoin dip to $40,000 on December 5?",
+    "ts": "2026-12-05T00:02:29.418704",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7596101",
+    "pregunta": "Will Bitcoin dip to $44,000 on December 5?",
+    "ts": "2026-12-05T00:02:30.581146",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7505509",
+    "pregunta": "Will the price of Bitcoin be above $50,000 on December 8?",
+    "ts": "2026-12-05T00:02:31.627806",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7596091",
+    "pregunta": "Will Bitcoin reach $48,000 on December 5?",
+    "ts": "2026-12-05T00:02:32.794384",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   }
 ]
