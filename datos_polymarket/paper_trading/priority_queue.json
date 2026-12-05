@@ -1,10 +1,34 @@
 [
   {
-    "id": "5784291",
-    "pregunta": "Next White House Press Secretary announced by December 31, 2026?",
-    "ts": "2026-12-04T22:41:45.374354",
+    "id": "7277650",
+    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $13.00?",
+    "ts": "2026-12-04T22:54:23.275387",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xe4b9359975e07a89fa8ada61d2848624c0da4d3a",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7570811",
+    "pregunta": "Will the highest temperature in Amsterdam be 7\u00b0C on December 6?",
+    "ts": "2026-12-04T22:54:27.134733",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9efda3d6354152901fc4706c3b1a9ce50b45ad00",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7287078",
+    "pregunta": "Jensen Huang announced resignation or removal again by March 31, 2027?",
+    "ts": "2026-12-04T22:54:28.861699",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9d12d54266643f08e660281a08e044627569bdf6",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7287077",
+    "pregunta": "Jensen Huang announced resignation or removal again by December 31, 2026?",
+    "ts": "2026-12-04T22:54:29.900843",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9d12d54266643f08e660281a08e044627569bdf6",
     "whale_signal": "COMPRAR NO"
   }
 ]
