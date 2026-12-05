@@ -1,34 +1,10 @@
 [
   {
-    "id": "701503",
-    "pregunta": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-    "ts": "2026-12-05T18:11:53.013113",
+    "id": "1144471",
+    "pregunta": "Will Satoshi move any Bitcoin in 2026?",
+    "ts": "2026-12-05T18:25:50.653042",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7494928",
-    "pregunta": "Will Solana dip to $50 in December?",
-    "ts": "2026-12-05T18:11:54.204363",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "1339769",
-    "pregunta": "Will Bitcoin dip to $30,000 by December 31, 2026?",
-    "ts": "2026-12-05T18:11:55.234119",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "666665",
-    "pregunta": "Will Howard Lutnick leave the Trump administration before 2027?",
-    "ts": "2026-12-05T18:11:58.242982",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x3f3bfc6d754e416699793901ffb12ddeee9f1d77",
+    "whale_wallet": "0x9a05adbecf41908cecd66103e565cffe74e394e2",
     "whale_signal": "COMPRAR NO"
   }
 ]
