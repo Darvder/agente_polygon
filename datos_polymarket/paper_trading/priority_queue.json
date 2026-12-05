@@ -2,9 +2,25 @@
   {
     "id": "1144471",
     "pregunta": "Will Satoshi move any Bitcoin in 2026?",
-    "ts": "2026-12-05T11:56:30.916744",
+    "ts": "2026-12-05T12:04:57.409986",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9a3fa403a6666eef75f92f181fcf13f9c051914a",
+    "whale_wallet": "0x225b7c9aaf6108ded29b9fda9939aa671ef6422a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7276616",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $3.10?",
+    "ts": "2026-12-05T12:04:59.154056",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd6ddc6559313bcc819f1df1b3647f3930da998ee",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362370",
+    "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $6.00?",
+    "ts": "2026-12-05T12:05:00.190374",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd6ddc6559313bcc819f1df1b3647f3930da998ee",
     "whale_signal": "COMPRAR NO"
   }
 ]
