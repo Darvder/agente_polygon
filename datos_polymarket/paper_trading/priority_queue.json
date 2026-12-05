@@ -1,42 +1,50 @@
 [
   {
-    "id": "1339768",
-    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-    "ts": "2026-12-04T21:05:13.754278",
+    "id": "7580708",
+    "pregunta": "Will Bitcoin reach $52,500 in December?",
+    "ts": "2026-12-04T21:14:25.202266",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xd5a643204bbf5bc36438565ea52fde8d9b4c6991",
+    "whale_wallet": "0xcc500cbcc8b7cf5bd21975ebbea34f21b5644c82",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7581272",
-    "pregunta": "Will Bitcoin dip to $40,000 November 30-December 6?",
-    "ts": "2026-12-04T21:05:15.468269",
+    "id": "7590848",
+    "pregunta": "Will Microsoft Corporation (MSFT) hit (LOW) $420 Week of December 7 2026?",
+    "ts": "2026-12-04T21:14:27.933543",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x1330f8dc80fb9cf3f87c73d67d9072171232b4b5",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7552516",
-    "pregunta": "Will the highest temperature in Seoul (Incheon) be 10\u00b0C on December 5?",
-    "ts": "2026-12-04T21:05:17.276198",
+    "id": "7574752",
+    "pregunta": "Will Microsoft (MSFT) close above $440 on December 7?",
+    "ts": "2026-12-04T21:14:29.099272",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x16c7337106a0b3a06ff863a1c06d8e2cbf7322cd",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7552731",
-    "pregunta": "Will the highest temperature in Shenzhen be 28\u00b0C on December 5?",
-    "ts": "2026-12-04T21:05:18.396012",
+    "id": "7335905",
+    "pregunta": "Will NVIDIA (NVDA) hit (LOW) $120 in December?",
+    "ts": "2026-12-04T21:14:30.265829",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x16c7337106a0b3a06ff863a1c06d8e2cbf7322cd",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7570991",
-    "pregunta": "Will the lowest temperature in Hong Kong be 25\u00b0C on December 6?",
-    "ts": "2026-12-04T21:05:19.516542",
+    "id": "7335802",
+    "pregunta": "Will Microsoft Corporation (MSFT) hit (HIGH) $495 in December?",
+    "ts": "2026-12-04T21:14:32.601671",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x16c7337106a0b3a06ff863a1c06d8e2cbf7322cd",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7336125",
+    "pregunta": "Will Gold (XAUUSD) hit (LOW) $3,300 in December?",
+    "ts": "2026-12-04T21:14:33.756390",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
     "whale_signal": "COMPRAR NO"
   }
 ]
