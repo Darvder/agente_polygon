@@ -1,34 +1,18 @@
 [
   {
-    "id": "1339768",
-    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-    "ts": "2026-12-04T19:04:38.973170",
+    "id": "1571986",
+    "pregunta": "Will Predict.fun launch a token by March 31, 2027?",
+    "ts": "2026-12-04T19:13:21.250680",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x97bcb1873605e3b07e74898e2050974c8bf930cd",
+    "whale_wallet": "0x5188fa0e8a77e87bc6a58e6781fdfc4e165cc804",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7581272",
-    "pregunta": "Will Bitcoin dip to $40,000 November 30-December 6?",
-    "ts": "2026-12-04T19:04:40.108590",
+    "id": "1393324",
+    "pregunta": "Predict.fun FDV above $1B one day after launch?",
+    "ts": "2026-12-04T19:13:23.356553",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x97bcb1873605e3b07e74898e2050974c8bf930cd",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7494884",
-    "pregunta": "Will Bitcoin reach $62,500 in December?",
-    "ts": "2026-12-04T19:04:42.465280",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "701503",
-    "pregunta": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-    "ts": "2026-12-04T19:04:43.503110",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_wallet": "0x5188fa0e8a77e87bc6a58e6781fdfc4e165cc804",
     "whale_signal": "COMPRAR NO"
   }
 ]
