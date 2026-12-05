@@ -1,34 +1,26 @@
 [
   {
-    "id": "1393326",
-    "pregunta": "Predict.fun FDV above $2B one day after launch?",
-    "ts": "2026-12-04T19:22:56.192402",
+    "id": "701503",
+    "pregunta": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+    "ts": "2026-12-04T19:35:18.610895",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x05ab749a8554fb7c852238c271d384bae6798145",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "1393324",
-    "pregunta": "Predict.fun FDV above $1B one day after launch?",
-    "ts": "2026-12-04T19:22:57.372572",
+    "id": "701504",
+    "pregunta": "Will Bitcoin dip to $25,000 by December 31, 2026?",
+    "ts": "2026-12-04T19:35:19.631219",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x05ab749a8554fb7c852238c271d384bae6798145",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7150916",
-    "pregunta": "Will Take-Two report 48 million or more GTA VI units sold before 2027?",
-    "ts": "2026-12-04T19:22:59.208838",
+    "id": "1339769",
+    "pregunta": "Will Bitcoin dip to $30,000 by December 31, 2026?",
+    "ts": "2026-12-04T19:35:23.462121",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7fcd060a9eb117eb3d5bac15ace2fa02dc12c60d",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7150902",
-    "pregunta": "Will Take-Two report less than 9 million GTA VI units sold before 2027?",
-    "ts": "2026-12-04T19:23:00.235377",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x7fcd060a9eb117eb3d5bac15ace2fa02dc12c60d",
+    "whale_wallet": "0x530e6c4f8250a4247173efb981d46d3081d1cc11",
     "whale_signal": "COMPRAR NO"
   }
 ]
