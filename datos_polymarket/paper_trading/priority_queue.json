@@ -1,58 +1,90 @@
 [
   {
-    "id": "7494963",
-    "pregunta": "Will XRP reach $1.00 in December?",
-    "ts": "2026-12-05T02:26:13.614189",
+    "id": "701503",
+    "pregunta": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+    "ts": "2026-12-05T02:37:05.583286",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7581272",
-    "pregunta": "Will Bitcoin dip to $40,000 November 30-December 6?",
-    "ts": "2026-12-05T02:26:14.745364",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "1339768",
-    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-    "ts": "2026-12-05T02:26:15.784014",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_wallet": "0x56ad6bd05999e0f33ea9c05a48ccb1364a46f13e",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "1339769",
     "pregunta": "Will Bitcoin dip to $30,000 by December 31, 2026?",
-    "ts": "2026-12-05T02:26:16.815605",
+    "ts": "2026-12-05T02:37:06.625356",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_wallet": "0x56ad6bd05999e0f33ea9c05a48ccb1364a46f13e",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7278003",
-    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $3.10?",
-    "ts": "2026-12-05T02:26:18.817587",
+    "id": "1339768",
+    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "ts": "2026-12-05T02:37:07.648473",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_wallet": "0x56ad6bd05999e0f33ea9c05a48ccb1364a46f13e",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277880",
-    "pregunta": "Will the average Ornn B300 rental price in December 2027 be above $9.00?",
-    "ts": "2026-12-05T02:26:23.166647",
+    "id": "7596107",
+    "pregunta": "Will Bitcoin dip to $42,000 on December 5?",
+    "ts": "2026-12-05T02:37:09.620914",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277879",
-    "pregunta": "Will the average Ornn B300 rental price in December 2027 be above $10.00?",
-    "ts": "2026-12-05T02:26:24.215776",
+    "id": "7596097",
+    "pregunta": "Will Bitcoin reach $46,000 on December 5?",
+    "ts": "2026-12-05T02:37:10.661508",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7596105",
+    "pregunta": "Will Bitcoin dip to $43,000 on December 5?",
+    "ts": "2026-12-05T02:37:11.680630",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7581272",
+    "pregunta": "Will Bitcoin dip to $40,000 November 30-December 6?",
+    "ts": "2026-12-05T02:37:12.700676",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7596094",
+    "pregunta": "Will Bitcoin reach $47,000 on December 5?",
+    "ts": "2026-12-05T02:37:13.718339",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7596091",
+    "pregunta": "Will Bitcoin reach $48,000 on December 5?",
+    "ts": "2026-12-05T02:37:14.737982",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7561366",
+    "pregunta": "Will the price of Bitcoin be above $44,000 on December 10?",
+    "ts": "2026-12-05T02:37:15.757126",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2839991",
+    "pregunta": "Will any state enact a data center moratorium by December 31?",
+    "ts": "2026-12-05T02:37:18.881724",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
     "whale_signal": "COMPRAR NO"
   }
 ]
