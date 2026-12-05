@@ -1,26 +1,10 @@
 [
   {
-    "id": "7287077",
-    "pregunta": "Jensen Huang announced resignation or removal again by December 31, 2026?",
-    "ts": "2026-12-05T07:45:06.076343",
+    "id": "7559111",
+    "pregunta": "Will Satoshi move any Bitcoin by June 30, 2027?",
+    "ts": "2026-12-05T07:50:48.516712",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf1c9a36fd5e982f27337a8692c78b2b1b2e3363f",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7508651",
-    "pregunta": "Will Ethereum reach $1,700 in December?",
-    "ts": "2026-12-05T07:45:08.893275",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x9e9df844669c32abd8b4c89e91c3f666532b88b4",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7580709",
-    "pregunta": "Will Ethereum reach $1,600 in December?",
-    "ts": "2026-12-05T07:45:10.090796",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x9e9df844669c32abd8b4c89e91c3f666532b88b4",
+    "whale_wallet": "0xa8c63f775ddbbe66b56614191747def3021444e8",
     "whale_signal": "COMPRAR NO"
   }
 ]
