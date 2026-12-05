@@ -1,26 +1,26 @@
 [
   {
-    "id": "2839991",
-    "pregunta": "Will any state enact a data center moratorium by December 31?",
-    "ts": "2026-12-05T13:41:06.505810",
+    "id": "1144471",
+    "pregunta": "Will Satoshi move any Bitcoin in 2026?",
+    "ts": "2026-12-05T13:56:10.934794",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x01309d49fd508ba7b2379967bdc7197e5b47274c",
+    "whale_wallet": "0x08458f7e9d2858027de579e4c3ca305475496b6f",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7612074",
-    "pregunta": "Will Bitcoin dip to $32,500 in December?",
-    "ts": "2026-12-05T13:41:08.377541",
+    "id": "7581272",
+    "pregunta": "Will Bitcoin dip to $40,000 November 30-December 6?",
+    "ts": "2026-12-05T13:56:12.907991",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x38e598961dd0456a7fb2e758bd433d3e59fb8a4a",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7494893",
-    "pregunta": "Will Bitcoin dip to $40,000 in December?",
-    "ts": "2026-12-05T13:41:14.696950",
+    "id": "7596097",
+    "pregunta": "Will Bitcoin reach $46,000 on December 5?",
+    "ts": "2026-12-05T13:56:13.929374",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x38e598961dd0456a7fb2e758bd433d3e59fb8a4a",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   }
 ]
