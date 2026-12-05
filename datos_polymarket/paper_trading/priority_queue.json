@@ -2,17 +2,33 @@
   {
     "id": "7580708",
     "pregunta": "Will Bitcoin reach $52,500 in December?",
-    "ts": "2026-12-05T10:35:03.929993",
+    "ts": "2026-12-05T10:42:44.416507",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x0f6c96540af913e94e17d5b7a66b5c091c59717a",
+    "whale_wallet": "0xcc500cbcc8b7cf5bd21975ebbea34f21b5644c82",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277656",
+    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $10.00?",
+    "ts": "2026-12-05T10:42:46.143630",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x05ab749a8554fb7c852238c271d384bae6798145",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277655",
+    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $10.50?",
+    "ts": "2026-12-05T10:42:47.189543",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x05ab749a8554fb7c852238c271d384bae6798145",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "1144471",
     "pregunta": "Will Satoshi move any Bitcoin in 2026?",
-    "ts": "2026-12-05T10:35:05.663681",
+    "ts": "2026-12-05T10:42:49.938623",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
+    "whale_wallet": "0x1f1e6edaa7c50a8155dba3bba477f271b2b6982b",
     "whale_signal": "COMPRAR NO"
   }
 ]
