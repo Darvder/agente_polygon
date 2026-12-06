@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "7561663",
+    "pregunta": "Will Bitcoin reach $55,000 in December?",
+    "ts": "2026-12-05T23:03:54.105286",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1018fa33923d8b0f4b0f8a0822ee045d46027264",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7494893",
+    "pregunta": "Will Bitcoin dip to $40,000 in December?",
+    "ts": "2026-12-05T23:03:55.145877",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1018fa33923d8b0f4b0f8a0822ee045d46027264",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7580708",
+    "pregunta": "Will Bitcoin reach $52,500 in December?",
+    "ts": "2026-12-05T23:03:56.169430",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1018fa33923d8b0f4b0f8a0822ee045d46027264",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7612072",
+    "pregunta": "Will Bitcoin reach $50,000 in December?",
+    "ts": "2026-12-05T23:03:57.374327",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1018fa33923d8b0f4b0f8a0822ee045d46027264",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7121266",
+    "pregunta": "Will Lula da Silva rank in Google\u2019s Top 5 Most Searched People of 2026?",
+    "ts": "2026-12-05T23:04:04.622397",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17b8dd10eb8657c495fe04a469c956fcc301d5d1",
+    "whale_signal": "COMPRAR NO"
+  }
+]
