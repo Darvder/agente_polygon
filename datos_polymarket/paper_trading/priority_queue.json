@@ -1,10 +1,26 @@
 [
   {
-    "id": "678416",
-    "pregunta": "Will Avengers: Doomsday be the top grossing movie of 2026?",
-    "ts": "2026-12-06T08:12:20.923033",
+    "id": "7612069",
+    "pregunta": "Will Bitcoin dip to $42,500 in December?",
+    "ts": "2026-12-06T08:22:46.407512",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x3a2a7a8873189d6cbd06fb8796059cf12a5306c7",
+    "whale_wallet": "0x127e13d04b6ed6f5cdecd7c279f292b07a9fa6b5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7612073",
+    "pregunta": "Will Bitcoin dip to $35,000 in December?",
+    "ts": "2026-12-06T08:22:47.448870",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x127e13d04b6ed6f5cdecd7c279f292b07a9fa6b5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "678414",
+    "pregunta": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+    "ts": "2026-12-06T08:22:49.788542",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x63159c95640a916c976a999ada40c7ab82a0c59b",
     "whale_signal": "COMPRAR NO"
   }
 ]
