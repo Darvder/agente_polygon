@@ -1,10 +1,18 @@
 [
   {
-    "id": "7278015",
-    "pregunta": "Will the average Ornn H100 rental price in February 2027 be above $3.20?",
-    "ts": "2026-12-06T01:43:46.230649",
+    "id": "4412321",
+    "pregunta": "AI labs announce 0 Millennium solutions in 2026?",
+    "ts": "2026-12-06T01:54:53.844451",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_wallet": "0x0fded0ed829a00c35dcd2d550983e92108ed8ab1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "690683",
+    "pregunta": "Will Variational launch a token by December 31, 2026?",
+    "ts": "2026-12-06T01:54:56.310339",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x37d9c86af7797b0c0f46c87a56dce73d3c52c848",
     "whale_signal": "COMPRAR NO"
   }
 ]
