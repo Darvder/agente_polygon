@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": "7277664",
+    "pregunta": "Will the average Ornn B300 rental price in February 2027 be above $12.00?",
+    "ts": "2026-12-05T23:27:15.286596",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277726",
+    "pregunta": "Will the average Ornn B300 rental price in March 2027 be above $13.00?",
+    "ts": "2026-12-05T23:27:16.307554",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277663",
+    "pregunta": "Will the average Ornn B300 rental price in February 2027 be above $13.00?",
+    "ts": "2026-12-05T23:27:17.488162",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4713962",
+    "pregunta": "Russia military action against an EU country by December 31, 2026?",
+    "ts": "2026-12-05T23:27:19.310291",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2326812917a7bfecb485bb768007c910ea31ab0e",
+    "whale_signal": "COMPRAR NO"
+  }
+]
