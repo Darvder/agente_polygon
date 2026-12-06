@@ -1,10 +1,18 @@
 [
   {
+    "id": "6919935",
+    "pregunta": "GTA VI Online released by June 30, 2027?",
+    "ts": "2026-12-06T16:32:56.789114",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17b8dd10eb8657c495fe04a469c956fcc301d5d1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
     "id": "4713962",
     "pregunta": "Russia military action against an EU country by December 31, 2026?",
-    "ts": "2026-12-06T16:23:11.315145",
+    "ts": "2026-12-06T16:33:02.732485",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9140cb3294681cc3d7b944124b87babd2c6c2449",
+    "whale_wallet": "0xd426adbc3c4461c86099c26221c877f20e42334a",
     "whale_signal": "COMPRAR NO"
   }
 ]
