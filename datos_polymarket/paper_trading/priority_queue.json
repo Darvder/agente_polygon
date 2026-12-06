@@ -1,10 +1,18 @@
 [
   {
-    "id": "7277663",
-    "pregunta": "Will the average Ornn B300 rental price in February 2027 be above $13.00?",
-    "ts": "2026-12-05T19:45:17.406998",
+    "id": "7489691",
+    "pregunta": "US x Iran effective ceasefire continues through December 7, 2026?",
+    "ts": "2026-12-05T19:49:58.463317",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_wallet": "0xd426adbc3c4461c86099c26221c877f20e42334a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1144471",
+    "pregunta": "Will Satoshi move any Bitcoin in 2026?",
+    "ts": "2026-12-05T19:49:59.494406",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd426adbc3c4461c86099c26221c877f20e42334a",
     "whale_signal": "COMPRAR NO"
   }
 ]
