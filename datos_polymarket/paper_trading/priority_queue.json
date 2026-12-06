@@ -1,18 +1,26 @@
 [
   {
-    "id": "7570729",
-    "pregunta": "Will the highest temperature in Wuhan be 13\u00b0C on December 6?",
-    "ts": "2026-12-05T20:45:29.358328",
+    "id": "7181819",
+    "pregunta": "Next Claude Opus (5.6+) released by December 15, 2026?",
+    "ts": "2026-12-05T20:56:17.551046",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9efda3d6354152901fc4706c3b1a9ce50b45ad00",
+    "whale_wallet": "0xedfbf97dee28c8600797959a1289648483b23c1c",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "4657164",
-    "pregunta": "OpenAI announces a full training pause in 2026?",
-    "ts": "2026-12-05T20:45:32.116773",
+    "id": "5076064",
+    "pregunta": "Will the next Claude Opus model (5.6+) debut at a score of at least 1540 by June 30, 2027?",
+    "ts": "2026-12-05T20:56:19.953706",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
+    "whale_wallet": "0xedfbf97dee28c8600797959a1289648483b23c1c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7319585",
+    "pregunta": "Next Grok Model (4.8+) released by December 9, 2026?",
+    "ts": "2026-12-05T20:56:21.152807",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xedfbf97dee28c8600797959a1289648483b23c1c",
     "whale_signal": "COMPRAR NO"
   }
 ]
