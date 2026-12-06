@@ -1,26 +1,42 @@
 [
   {
-    "id": "6618881",
-    "pregunta": "Will Pierre C\u00e9r\u00e9 win the 2026 Rosemont\u2014La Petite-Patrie by-election?",
-    "ts": "2026-12-06T14:42:53.907769",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x4bf459194025b2ca11a2db2deb9ef2a08c467021",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "6618899",
-    "pregunta": "Will Caroline \u00c9mond win the 2026 Saint-Hyacinthe\u2014Bagot\u2014Acton by-election?",
-    "ts": "2026-12-06T14:42:55.041927",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x4bf459194025b2ca11a2db2deb9ef2a08c467021",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
     "id": "4713962",
     "pregunta": "Russia military action against an EU country by December 31, 2026?",
-    "ts": "2026-12-06T14:42:56.180498",
+    "ts": "2026-12-06T14:55:32.485569",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x4bf459194025b2ca11a2db2deb9ef2a08c467021",
+    "whale_wallet": "0x8c7be4ffe76db0852a15b7aa1b011646857776ef",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7538657",
+    "pregunta": "Will Bitcoin reach $60,000 in December?",
+    "ts": "2026-12-06T14:55:34.098144",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7612073",
+    "pregunta": "Will Bitcoin dip to $35,000 in December?",
+    "ts": "2026-12-06T14:55:35.120007",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7494894",
+    "pregunta": "Will Bitcoin dip to $37,500 in December?",
+    "ts": "2026-12-06T14:55:36.142426",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7580422",
+    "pregunta": "Will the price of Bitcoin be above $40,000 on December 11?",
+    "ts": "2026-12-06T14:55:37.164601",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   }
 ]
