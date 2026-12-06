@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "7556015",
+    "pregunta": "Will TIME release its 2026 Person of the Year shortlist on December 7, 2026?",
+    "ts": "2026-12-06T11:04:59.294080",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7479388",
+    "pregunta": "Pedro S\u00e1nchez out as PM of Spain by January 22, 2027?",
+    "ts": "2026-12-06T11:05:00.414095",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5730983",
+    "pregunta": "Pedro S\u00e1nchez out as PM of Spain by January 15, 2027?",
+    "ts": "2026-12-06T11:05:01.442631",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_signal": "COMPRAR NO"
+  }
+]
