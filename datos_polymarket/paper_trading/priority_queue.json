@@ -1,18 +1,34 @@
 [
   {
+    "id": "4713962",
+    "pregunta": "Russia military action against an EU country by December 31, 2026?",
+    "ts": "2026-12-05T20:33:40.000517",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9140cb3294681cc3d7b944124b87babd2c6c2449",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1144471",
+    "pregunta": "Will Satoshi move any Bitcoin in 2026?",
+    "ts": "2026-12-05T20:33:44.165013",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9140cb3294681cc3d7b944124b87babd2c6c2449",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
     "id": "7559110",
     "pregunta": "Will Satoshi move any Bitcoin by December 31, 2027?",
-    "ts": "2026-12-05T20:23:19.056046",
+    "ts": "2026-12-05T20:33:46.191234",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf6c7520e3a3964d678f8fd506aaa40de6832cd95",
+    "whale_wallet": "0xf82b005b4d8213541eeded588d1dea5c6caa3afe",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "7559111",
     "pregunta": "Will Satoshi move any Bitcoin by June 30, 2027?",
-    "ts": "2026-12-05T20:23:23.071997",
+    "ts": "2026-12-05T20:33:49.025599",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+    "whale_wallet": "0x49b60d2cda22653ddc8b6ef21bad6d012a7f170c",
     "whale_signal": "COMPRAR NO"
   }
 ]
