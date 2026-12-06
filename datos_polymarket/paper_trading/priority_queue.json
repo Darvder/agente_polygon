@@ -1,42 +1,10 @@
 [
   {
-    "id": "679022",
-    "pregunta": "Will David Lisnard win the 2027 French presidential election?",
-    "ts": "2026-12-06T08:54:36.050630",
+    "id": "6782271",
+    "pregunta": "Will Lando Norris win the 2026 F1 Abu Dhabi Grand Prix?",
+    "ts": "2026-12-06T09:01:06.464234",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x83291324e5c3e70c563a7d6ee1b0add4424b266a",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "6782273",
-    "pregunta": "Will Kimi Antonelli win the 2026 F1 Abu Dhabi Grand Prix?",
-    "ts": "2026-12-06T08:54:38.337252",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x7e5972bfc25819775ee5a9d4f191919375487b8b",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7612911",
-    "pregunta": "Will Bitcoin reach $50,000 November 30-December 6?",
-    "ts": "2026-12-06T08:54:40.054319",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x1a4b78a33f4ce0c60892e8fed590d24207d12eff",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "6364436",
-    "pregunta": "Government shutdown by December 12?",
-    "ts": "2026-12-06T08:54:41.078005",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x1a4b78a33f4ce0c60892e8fed590d24207d12eff",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "2965149",
-    "pregunta": "Will Erling Haaland be the #1 searched person on Google this year?",
-    "ts": "2026-12-06T08:54:43.126907",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x1a4b78a33f4ce0c60892e8fed590d24207d12eff",
+    "whale_wallet": "0xd4391249205153d6e5c5cc671dfcc7499b4ec4e7",
     "whale_signal": "COMPRAR NO"
   }
 ]
