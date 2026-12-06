@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7278050",
+    "pregunta": "Will the average Ornn H100 rental price in September 2027 be above $3.00?",
+    "ts": "2026-12-06T01:33:19.520958",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278051",
+    "pregunta": "Will the average Ornn H100 rental price in September 2027 be above $2.80?",
+    "ts": "2026-12-06T01:33:20.656895",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_signal": "COMPRAR NO"
+  }
+]
