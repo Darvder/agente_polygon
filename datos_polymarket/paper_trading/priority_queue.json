@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "6831497",
+    "pregunta": "US x Iran Effective Ceasefire by December 31?",
+    "ts": "2026-12-06T10:04:15.209178",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xfffadf38a520cd5a0035ff52d7fceb436a08864b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6831496",
+    "pregunta": "US x Iran Effective Ceasefire by November 30?",
+    "ts": "2026-12-06T10:04:16.258824",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xfffadf38a520cd5a0035ff52d7fceb436a08864b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278022",
+    "pregunta": "Will the average Ornn H100 rental price in March 2027 be above $3.80?",
+    "ts": "2026-12-06T10:04:19.056413",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  }
+]
