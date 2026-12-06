@@ -1,10 +1,34 @@
 [
   {
-    "id": "7287079",
-    "pregunta": "Jensen Huang announced resignation or removal again by December 31, 2027?",
-    "ts": "2026-12-06T02:24:49.833750",
+    "id": "7625575",
+    "pregunta": "Will Bitcoin dip to $41,000 on December 6?",
+    "ts": "2026-12-06T02:34:14.573642",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x2d43135cb78a1817a77c08bec706b756d45aadea",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7625576",
+    "pregunta": "Will Bitcoin dip to $40,000 on December 6?",
+    "ts": "2026-12-06T02:34:15.736222",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7625573",
+    "pregunta": "Will Bitcoin dip to $43,000 on December 6?",
+    "ts": "2026-12-06T02:34:16.904667",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7625570",
+    "pregunta": "Will Bitcoin reach $46,000 on December 6?",
+    "ts": "2026-12-06T02:34:18.072979",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   }
 ]
