@@ -1,10 +1,34 @@
 [
   {
-    "id": "691340",
-    "pregunta": "AI bubble burst in 2026?",
-    "ts": "2026-12-06T13:30:03.020215",
+    "id": "4713962",
+    "pregunta": "Russia military action against an EU country by December 31, 2026?",
+    "ts": "2026-12-06T13:44:05.738794",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x462897ff2929cf801998a12b786255e60f8e14b9",
+    "whale_wallet": "0xf197569652e80cb38bdf3922068ed4bdaaa2df38",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4418549",
+    "pregunta": "AI lab announces Riemann Hypothesis solution in 2026?",
+    "ts": "2026-12-06T13:44:08.330532",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9c9fe391bf7ba8701bc97c9e561a46cbce11e2d2",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277667",
+    "pregunta": "Will the average Ornn B300 rental price in February 2027 be above $9.00?",
+    "ts": "2026-12-06T13:44:10.394278",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9c9fe391bf7ba8701bc97c9e561a46cbce11e2d2",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7625573",
+    "pregunta": "Will Bitcoin dip to $43,000 on December 6?",
+    "ts": "2026-12-06T13:44:12.398360",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
     "whale_signal": "COMPRAR NO"
   }
 ]
