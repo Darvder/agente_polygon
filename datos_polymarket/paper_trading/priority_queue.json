@@ -1,10 +1,18 @@
 [
   {
-    "id": "5608145",
-    "pregunta": "Pete Hegseth impeached by June 30, 2027?",
-    "ts": "2026-12-06T18:26:29.796167",
+    "id": "678414",
+    "pregunta": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+    "ts": "2026-12-06T18:33:55.938682",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x834d5dadcc070ef885b1a6b111cda5027ac01005",
+    "whale_wallet": "0x511f9c771449162349795d17becf8b37031acbe1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "678416",
+    "pregunta": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+    "ts": "2026-12-06T18:33:56.960419",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x511f9c771449162349795d17becf8b37031acbe1",
     "whale_signal": "COMPRAR NO"
   }
 ]
