@@ -1,42 +1,58 @@
 [
   {
-    "id": "7362355",
-    "pregunta": "Will the average Ornn H200 rental price in March 2027 be above $6.00?",
-    "ts": "2026-12-06T02:54:56.937025",
+    "id": "7578117",
+    "pregunta": "Will there be \u22646 earthquakes of 5.5 or above magnitude worldwide?",
+    "ts": "2026-12-06T03:08:22.967508",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_wallet": "0xb8fe807aa951e35af53fd0fee36abc303864ce76",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7362370",
-    "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $6.00?",
-    "ts": "2026-12-06T02:54:57.960502",
+    "id": "7596694",
+    "pregunta": "Will the highest temperature in Wuhan be 9\u00b0C on December 7?",
+    "ts": "2026-12-06T03:08:24.938726",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_wallet": "0x1b29fd072a61e82c870034e25bd81169ef70f288",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7362362",
-    "pregunta": "Will the average Ornn H200 rental price in February 2027 be above $7.00?",
-    "ts": "2026-12-06T02:54:59.003478",
+    "id": "7596614",
+    "pregunta": "Will the highest temperature in Shanghai be 27\u00b0C or higher on December 7?",
+    "ts": "2026-12-06T03:08:25.959579",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_wallet": "0x1b29fd072a61e82c870034e25bd81169ef70f288",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7625569",
-    "pregunta": "Will Bitcoin reach $47,000 on December 6?",
-    "ts": "2026-12-06T02:55:08.221464",
+    "id": "7596516",
+    "pregunta": "Will the highest temperature in Ankara be 1\u00b0C on December 7?",
+    "ts": "2026-12-06T03:08:26.977559",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_wallet": "0x1b29fd072a61e82c870034e25bd81169ef70f288",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7625576",
-    "pregunta": "Will Bitcoin dip to $40,000 on December 6?",
-    "ts": "2026-12-06T02:55:09.440236",
+    "id": "7596497",
+    "pregunta": "Will the highest temperature in Seoul (Incheon) be 13\u00b0C on December 7?",
+    "ts": "2026-12-06T03:08:27.996601",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_wallet": "0x1b29fd072a61e82c870034e25bd81169ef70f288",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7596620",
+    "pregunta": "Will the highest temperature in Singapore be 32\u00b0C on December 7?",
+    "ts": "2026-12-06T03:08:29.021300",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1b29fd072a61e82c870034e25bd81169ef70f288",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7596774",
+    "pregunta": "Will the highest temperature in Busan be 16\u00b0C on December 7?",
+    "ts": "2026-12-06T03:08:30.208599",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1b29fd072a61e82c870034e25bd81169ef70f288",
     "whale_signal": "COMPRAR NO"
   }
 ]
