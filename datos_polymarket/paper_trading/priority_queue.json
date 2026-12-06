@@ -1,10 +1,50 @@
 [
   {
-    "id": "4713962",
-    "pregunta": "Russia military action against an EU country by December 31, 2026?",
-    "ts": "2026-12-06T00:02:48.666412",
+    "id": "7625571",
+    "pregunta": "Will Bitcoin reach $45,000 on December 6?",
+    "ts": "2026-12-06T00:17:53.165589",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x2fadb352cf75ce18d8c7818d30f59821dda89d04",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7625573",
+    "pregunta": "Will Bitcoin dip to $43,000 on December 6?",
+    "ts": "2026-12-06T00:17:54.298516",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7625574",
+    "pregunta": "Will Bitcoin dip to $42,000 on December 6?",
+    "ts": "2026-12-06T00:17:55.437590",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7625575",
+    "pregunta": "Will Bitcoin dip to $41,000 on December 6?",
+    "ts": "2026-12-06T00:17:56.572151",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2916269",
+    "pregunta": "Will Cruz Azul win the 2026 Liga MX Apertura?",
+    "ts": "2026-12-06T00:18:00.192086",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7e5972bfc25819775ee5a9d4f191919375487b8b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1818695",
+    "pregunta": "Teyonah Parris as Monica Rambeau?",
+    "ts": "2026-12-06T00:18:01.220487",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7e5972bfc25819775ee5a9d4f191919375487b8b",
     "whale_signal": "COMPRAR NO"
   }
 ]
