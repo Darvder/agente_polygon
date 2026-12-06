@@ -1,10 +1,26 @@
 [
   {
-    "id": "7287079",
-    "pregunta": "Jensen Huang announced resignation or removal again by December 31, 2027?",
-    "ts": "2026-12-06T14:33:33.270251",
+    "id": "6618881",
+    "pregunta": "Will Pierre C\u00e9r\u00e9 win the 2026 Rosemont\u2014La Petite-Patrie by-election?",
+    "ts": "2026-12-06T14:42:53.907769",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x573613980765b251f41d9c8a2a02276302a34f43",
+    "whale_wallet": "0x4bf459194025b2ca11a2db2deb9ef2a08c467021",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6618899",
+    "pregunta": "Will Caroline \u00c9mond win the 2026 Saint-Hyacinthe\u2014Bagot\u2014Acton by-election?",
+    "ts": "2026-12-06T14:42:55.041927",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4bf459194025b2ca11a2db2deb9ef2a08c467021",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4713962",
+    "pregunta": "Russia military action against an EU country by December 31, 2026?",
+    "ts": "2026-12-06T14:42:56.180498",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4bf459194025b2ca11a2db2deb9ef2a08c467021",
     "whale_signal": "COMPRAR NO"
   }
 ]
