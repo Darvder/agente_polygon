@@ -1,10 +1,26 @@
 [
   {
-    "id": "7505437",
-    "pregunta": "Will Jalen Brunson be TIME's Athlete of the Year for 2026?",
-    "ts": "2026-12-06T12:53:29.883799",
+    "id": "7287078",
+    "pregunta": "Jensen Huang announced resignation or removal again by March 31, 2027?",
+    "ts": "2026-12-06T13:02:49.156766",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x6fa69c6041a670b8bb97a77c62f4f65bd8b1a570",
+    "whale_wallet": "0xade87ebfd1e783f8619f6223d8315a287aaa51ea",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4895505",
+    "pregunta": "Next Claude Opus (5.6+) released by December 31, 2026?",
+    "ts": "2026-12-06T13:02:51.001248",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa9af7b97dec0b7bb77d561e53f989c9a7fadc492",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5126095",
+    "pregunta": "Next Claude Sonnet (5.6+) released by December 31, 2026?",
+    "ts": "2026-12-06T13:02:52.079786",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa9af7b97dec0b7bb77d561e53f989c9a7fadc492",
     "whale_signal": "COMPRAR NO"
   }
 ]
