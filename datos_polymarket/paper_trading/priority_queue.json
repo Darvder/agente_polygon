@@ -2,9 +2,33 @@
   {
     "id": "4713962",
     "pregunta": "Russia military action against an EU country by December 31, 2026?",
-    "ts": "2026-12-06T15:05:00.244265",
+    "ts": "2026-12-06T15:13:46.484557",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf7b9174e9eb91c697939bdcf45aa7d268498ad8f",
+    "whale_wallet": "0x1ff92b8265ef274e076571139bd6768d7056f0b4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7639424",
+    "pregunta": "Will Bitcoin dip to $44,000 November 30-December 6?",
+    "ts": "2026-12-06T15:13:48.588078",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1330f8dc80fb9cf3f87c73d67d9072171232b4b5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1339768",
+    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "ts": "2026-12-06T15:13:49.607072",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1330f8dc80fb9cf3f87c73d67d9072171232b4b5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7612910",
+    "pregunta": "Will Bitcoin reach $48,000 November 30-December 6?",
+    "ts": "2026-12-06T15:13:50.626876",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1330f8dc80fb9cf3f87c73d67d9072171232b4b5",
     "whale_signal": "COMPRAR NO"
   }
 ]
