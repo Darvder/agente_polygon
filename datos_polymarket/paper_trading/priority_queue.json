@@ -1,10 +1,34 @@
 [
   {
-    "id": "682708",
-    "pregunta": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
-    "ts": "2026-12-06T12:32:55.789995",
+    "id": "678416",
+    "pregunta": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+    "ts": "2026-12-06T12:44:15.346693",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xe5982977b7979d9196e0f8585399bcf8e8912f57",
+    "whale_wallet": "0xb34a0d9010b8eb681cb295bf20e0cab8cf4c8588",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "678414",
+    "pregunta": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+    "ts": "2026-12-06T12:44:17.563130",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb34a0d9010b8eb681cb295bf20e0cab8cf4c8588",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "559653",
+    "pregunta": "Will Alexandria Ocasio-Cortez win the 2028 Democratic presidential nomination?",
+    "ts": "2026-12-06T12:44:21.237808",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1339768",
+    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "ts": "2026-12-06T12:44:23.103615",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9dfab8c87d58c9c9bab39750a017f99341ec39df",
     "whale_signal": "COMPRAR NO"
   }
 ]
