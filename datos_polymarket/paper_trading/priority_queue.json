@@ -1,34 +1,18 @@
 [
   {
-    "id": "7625575",
-    "pregunta": "Will Bitcoin dip to $41,000 on December 6?",
-    "ts": "2026-12-06T02:34:14.573642",
+    "id": "3840852",
+    "pregunta": "US-Canada diplomatic agreement to lower tariffs by December 31?",
+    "ts": "2026-12-06T02:44:09.014893",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0x778b3524d05d89789de8035fa7233f33c43b4e2d",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7625576",
-    "pregunta": "Will Bitcoin dip to $40,000 on December 6?",
-    "ts": "2026-12-06T02:34:15.736222",
+    "id": "7612071",
+    "pregunta": "Will Bitcoin reach $47,500 in December?",
+    "ts": "2026-12-06T02:44:11.759720",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7625573",
-    "pregunta": "Will Bitcoin dip to $43,000 on December 6?",
-    "ts": "2026-12-06T02:34:16.904667",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7625570",
-    "pregunta": "Will Bitcoin reach $46,000 on December 6?",
-    "ts": "2026-12-06T02:34:18.072979",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0x22064385542b92e33602297646053240f50a0415",
     "whale_signal": "COMPRAR NO"
   }
 ]
