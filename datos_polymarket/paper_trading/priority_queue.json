@@ -1,10 +1,26 @@
 [
   {
-    "id": "4418549",
-    "pregunta": "AI lab announces Riemann Hypothesis solution in 2026?",
-    "ts": "2026-12-06T21:33:58.443833",
+    "id": "3740664",
+    "pregunta": "Will Labor win the third-most seats in the next Victorian state election?",
+    "ts": "2026-12-06T21:44:34.102869",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb002582a2123b4f1ced580717e49bcc90b66a165",
+    "whale_wallet": "0x4bf459194025b2ca11a2db2deb9ef2a08c467021",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3740667",
+    "pregunta": "Will One Nation win the third-most seats in the next Victorian state election?",
+    "ts": "2026-12-06T21:44:35.129782",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4bf459194025b2ca11a2db2deb9ef2a08c467021",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "665359",
+    "pregunta": "Poilievre out as leader of Conservatives by December 31, 2026?",
+    "ts": "2026-12-06T21:44:36.341939",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4bf459194025b2ca11a2db2deb9ef2a08c467021",
     "whale_signal": "COMPRAR NO"
   }
 ]
