@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "2363845",
+    "pregunta": "Will James Talarico be TIME Person of the Year 2026?",
+    "ts": "2026-12-06T23:16:04.959024",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x66e7ce01c6831b8a2503d09edd6167152ee68bcd",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3215012",
+    "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+    "ts": "2026-12-06T23:16:08.027773",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2249e63177b9ed08ca970f129353fde344818847",
+    "whale_signal": "COMPRAR NO"
+  }
+]
