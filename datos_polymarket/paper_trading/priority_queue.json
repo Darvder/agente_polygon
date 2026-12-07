@@ -1,18 +1,26 @@
 [
   {
-    "id": "7650779",
-    "pregunta": "Will Bitcoin dip to $46,000 on December 7?",
-    "ts": "2026-12-07T12:55:14.818820",
+    "id": "7302122",
+    "pregunta": "Will Elon Musk post 1400+ tweets in December 2026?",
+    "ts": "2026-12-07T13:03:48.375749",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_wallet": "0x09b4c4173607390b4a499d91b43b713987d3e56d",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7650856",
-    "pregunta": "Will XRP dip to $0.75 on December 7?",
-    "ts": "2026-12-07T12:55:15.940175",
+    "id": "7411781",
+    "pregunta": "Will Elon Musk post 380-399 tweets from December 1 to December 8, 2026?",
+    "ts": "2026-12-07T13:03:49.455648",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_wallet": "0x09b4c4173607390b4a499d91b43b713987d3e56d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7287078",
+    "pregunta": "Jensen Huang announced resignation or removal again by March 31, 2027?",
+    "ts": "2026-12-07T13:03:53.526882",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x616d9ddd0d11b3e3fbd4a617d1320814ac19bf7d",
     "whale_signal": "COMPRAR NO"
   }
 ]
