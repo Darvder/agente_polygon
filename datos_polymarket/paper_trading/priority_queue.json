@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7643930",
+    "pregunta": "Next Israeli government formed by December 11, 2026?",
+    "ts": "2026-12-07T09:33:52.152603",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe5982977b7979d9196e0f8585399bcf8e8912f57",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7126288",
+    "pregunta": "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?",
+    "ts": "2026-12-07T09:33:58.128652",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4462e46cf0d31466693058893f4913e2411fbfdf",
+    "whale_signal": "COMPRAR NO"
+  }
+]
