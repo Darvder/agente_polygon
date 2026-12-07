@@ -1,10 +1,26 @@
 [
   {
-    "id": "7650783",
-    "pregunta": "Will Bitcoin dip to $45,000 on December 7?",
-    "ts": "2026-12-07T00:33:54.649231",
+    "id": "701503",
+    "pregunta": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+    "ts": "2026-12-07T00:44:12.155275",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0x21c52a310ce110d58270e2d5a9676c217a5e3533",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362366",
+    "pregunta": "Will the average Ornn H200 rental price in February 2027 be above $6.00?",
+    "ts": "2026-12-07T00:44:15.948367",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362355",
+    "pregunta": "Will the average Ornn H200 rental price in March 2027 be above $6.00?",
+    "ts": "2026-12-07T00:44:18.014068",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
     "whale_signal": "COMPRAR NO"
   }
 ]
