@@ -1,26 +1,74 @@
 [
   {
-    "id": "7302122",
-    "pregunta": "Will Elon Musk post 1400+ tweets in December 2026?",
-    "ts": "2026-12-07T13:03:48.375749",
+    "id": "7107375",
+    "pregunta": "David Lisnard French presidential odds leader on December 31?",
+    "ts": "2026-12-07T13:14:24.824328",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x09b4c4173607390b4a499d91b43b713987d3e56d",
+    "whale_wallet": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7411781",
-    "pregunta": "Will Elon Musk post 380-399 tweets from December 1 to December 8, 2026?",
-    "ts": "2026-12-07T13:03:49.455648",
+    "id": "7107374",
+    "pregunta": "Marine Le Pen French presidential odds leader on December 31?",
+    "ts": "2026-12-07T13:14:25.870120",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x09b4c4173607390b4a499d91b43b713987d3e56d",
+    "whale_wallet": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7287078",
-    "pregunta": "Jensen Huang announced resignation or removal again by March 31, 2027?",
-    "ts": "2026-12-07T13:03:53.526882",
+    "id": "7651581",
+    "pregunta": "Will the lowest temperature in London be 10\u00b0C on December 9?",
+    "ts": "2026-12-07T13:14:27.754888",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x616d9ddd0d11b3e3fbd4a617d1320814ac19bf7d",
+    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7629577",
+    "pregunta": "Will the highest temperature in Buenos Aires be 29\u00b0C on December 8?",
+    "ts": "2026-12-07T13:14:28.956564",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7629643",
+    "pregunta": "Will the highest temperature in San Francisco be between 62-63\u00b0F on December 8?",
+    "ts": "2026-12-07T13:14:30.147789",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7628083",
+    "pregunta": "Will the highest temperature in Chicago be between 46-47\u00b0F on December 8?",
+    "ts": "2026-12-07T13:14:31.341484",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7628084",
+    "pregunta": "Will the highest temperature in Chicago be between 48-49\u00b0F on December 8?",
+    "ts": "2026-12-07T13:14:32.392876",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7652696",
+    "pregunta": "Will the highest temperature in Houston be between 56-57\u00b0F on December 9?",
+    "ts": "2026-12-07T13:14:33.590359",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7628062",
+    "pregunta": "Will the highest temperature in Atlanta be between 62-63\u00b0F on December 8?",
+    "ts": "2026-12-07T13:14:34.777820",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
     "whale_signal": "COMPRAR NO"
   }
 ]
