@@ -1,42 +1,26 @@
 [
   {
-    "id": "7362306",
-    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
-    "ts": "2026-12-07T02:03:47.491870",
+    "id": "701503",
+    "pregunta": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+    "ts": "2026-12-07T02:17:54.232756",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
+    "whale_wallet": "0x56ad6bd05999e0f33ea9c05a48ccb1364a46f13e",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "6935423",
-    "pregunta": "Next Israeli government formed by December 15, 2026?",
-    "ts": "2026-12-07T02:03:50.441537",
+    "id": "7477753",
+    "pregunta": "Will the price of Bitcoin be above $48,000 on December 7?",
+    "ts": "2026-12-07T02:17:56.209858",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7126288",
-    "pregunta": "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?",
-    "ts": "2026-12-07T02:03:53.519913",
+    "id": "7650769",
+    "pregunta": "Will Bitcoin reach $49,000 on December 7?",
+    "ts": "2026-12-07T02:17:57.480425",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "6404223",
-    "pregunta": "Will the Bank of England make no change to the Bank Rate at the February meeting?",
-    "ts": "2026-12-07T02:03:55.803838",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "6404319",
-    "pregunta": "Will the Swiss National Bank increase the SNB policy rate by 25 bps at the March meeting?",
-    "ts": "2026-12-07T02:03:57.865309",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   }
 ]
