@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "1339768",
+    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "ts": "2026-12-07T17:26:53.572631",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17b8dd10eb8657c495fe04a469c956fcc301d5d1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6364436",
+    "pregunta": "Government shutdown by December 12?",
+    "ts": "2026-12-07T17:26:57.558118",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe5416e0f10088e4c59f2a8e686cdb8aba7dbd45d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6684985",
+    "pregunta": "Will Vitality Win the PGL Major Singapore 2026?",
+    "ts": "2026-12-07T17:26:59.485838",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf45f63a9477f406e97d92ab8261bf7ef9474b773",
+    "whale_signal": "COMPRAR NO"
+  }
+]
