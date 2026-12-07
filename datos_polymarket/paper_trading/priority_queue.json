@@ -1,10 +1,18 @@
 [
   {
-    "id": "7483135",
-    "pregunta": "Will TIME\u2019s 2026 Person of the Year fall under Democrats / Midterms?",
-    "ts": "2026-12-06T22:47:49.499505",
+    "id": "6831496",
+    "pregunta": "US x Iran Effective Ceasefire by November 30?",
+    "ts": "2026-12-06T22:54:20.714386",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x84eeecd1b7e901ca0f3c36842f9f7a44301564b4",
+    "whale_wallet": "0x9453a389c73df7991249d9f2c6e2c854157b1a48",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7625568",
+    "pregunta": "Will Bitcoin reach $48,000 on December 6?",
+    "ts": "2026-12-06T22:54:22.336729",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x58b3380f71bd6c706dd398a5e60bde55fa3a653c",
     "whale_signal": "COMPRAR NO"
   }
 ]
