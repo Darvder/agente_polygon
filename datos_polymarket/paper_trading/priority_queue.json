@@ -1,34 +1,50 @@
 [
   {
-    "id": "7580430",
-    "pregunta": "Will the price of Bitcoin be above $48,000 on December 11?",
-    "ts": "2026-12-07T17:33:46.131201",
+    "id": "7651357",
+    "pregunta": "Will the highest temperature in Taipei be 24\u00b0C on December 9?",
+    "ts": "2026-12-07T17:43:43.876615",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xd2b9ae6ae4206b11e8eee90fadbfa7542738b7dd",
+    "whale_wallet": "0xc878c6a7ba8ad896a897fe82e48b93fb66dfa6f3",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7580432",
-    "pregunta": "Will the price of Bitcoin be above $50,000 on December 11?",
-    "ts": "2026-12-07T17:33:47.280025",
+    "id": "1339768",
+    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "ts": "2026-12-07T17:43:45.996057",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xd2b9ae6ae4206b11e8eee90fadbfa7542738b7dd",
+    "whale_wallet": "0x17b8dd10eb8657c495fe04a469c956fcc301d5d1",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7580428",
-    "pregunta": "Will the price of Bitcoin be above $46,000 on December 11?",
-    "ts": "2026-12-07T17:33:48.338716",
+    "id": "3585431",
+    "pregunta": "Tesla and SpaceX merger officially announced by February 28, 2027?",
+    "ts": "2026-12-07T17:43:47.209849",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xd2b9ae6ae4206b11e8eee90fadbfa7542738b7dd",
+    "whale_wallet": "0x17b8dd10eb8657c495fe04a469c956fcc301d5d1",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "6971953",
-    "pregunta": "Will November 2026 Core CPI MoM be 0.1% or lower?",
-    "ts": "2026-12-07T17:33:50.165048",
+    "id": "2977681",
+    "pregunta": "Will Inde Navarrette be the #1 searched actor on Google this year?",
+    "ts": "2026-12-07T17:43:48.416842",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x0ffcad4963e25dc150774363f4061ebe840c8236",
+    "whale_wallet": "0x17b8dd10eb8657c495fe04a469c956fcc301d5d1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3585430",
+    "pregunta": "Tesla and SpaceX merger officially announced by December 31, 2027?",
+    "ts": "2026-12-07T17:43:49.457624",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17b8dd10eb8657c495fe04a469c956fcc301d5d1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2363844",
+    "pregunta": "Will Zohran Mamdani be TIME Person of the Year 2026?",
+    "ts": "2026-12-07T17:43:54.667502",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17b8dd10eb8657c495fe04a469c956fcc301d5d1",
     "whale_signal": "COMPRAR NO"
   }
 ]
