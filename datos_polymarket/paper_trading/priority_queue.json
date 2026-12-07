@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7411780",
+    "pregunta": "Will Elon Musk post 360-379 tweets from December 1 to December 8, 2026?",
+    "ts": "2026-12-07T02:57:02.537099",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0f7f9903f46c24ba66900ceb4a427873129c6450",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7287078",
+    "pregunta": "Jensen Huang announced resignation or removal again by March 31, 2027?",
+    "ts": "2026-12-07T02:57:04.328000",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xff01e0fbd622805b90e0e5b1a49f912c6835101e",
+    "whale_signal": "COMPRAR NO"
+  }
+]
