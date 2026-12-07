@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7287078",
+    "pregunta": "Jensen Huang announced resignation or removal again by March 31, 2027?",
+    "ts": "2026-12-06T19:46:30.095522",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6d38b748fa7e7b0ef783a177a13a6ca181de382c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "701503",
+    "pregunta": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+    "ts": "2026-12-06T19:46:32.103616",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x796983dce16888c61165ca94be326b58d0eded43",
+    "whale_signal": "COMPRAR NO"
+  }
+]
