@@ -1,18 +1,26 @@
 [
   {
-    "id": "7650766",
-    "pregunta": "Will Bitcoin reach $50,000 on December 7?",
-    "ts": "2026-12-07T08:15:19.998907",
+    "id": "7278018",
+    "pregunta": "Will the average Ornn H100 rental price in February 2027 be above $2.60?",
+    "ts": "2026-12-07T08:24:30.370478",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7477753",
-    "pregunta": "Will the price of Bitcoin be above $48,000 on December 7?",
-    "ts": "2026-12-07T08:15:25.978217",
+    "id": "7278008",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.60?",
+    "ts": "2026-12-07T08:24:31.396887",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7e5246abed17a5cff43a17b55b30f982f45200f5",
+    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3585432",
+    "pregunta": "Tesla and SpaceX merger officially announced by June 30, 2027?",
+    "ts": "2026-12-07T08:24:34.658812",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9d736920e486176e7df7a76fa218f1ebd853216b",
     "whale_signal": "COMPRAR NO"
   }
 ]
