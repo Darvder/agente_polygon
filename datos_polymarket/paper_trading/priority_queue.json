@@ -1,74 +1,42 @@
 [
   {
-    "id": "7107375",
-    "pregunta": "David Lisnard French presidential odds leader on December 31?",
-    "ts": "2026-12-07T13:14:24.824328",
+    "id": "7650765",
+    "pregunta": "Will Bitcoin reach $52,000 December 7-13?",
+    "ts": "2026-12-07T13:24:52.107226",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
+    "whale_wallet": "0xdd276c629e635f3c15ac93c31dbb54647dea66aa",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7107374",
-    "pregunta": "Marine Le Pen French presidential odds leader on December 31?",
-    "ts": "2026-12-07T13:14:25.870120",
+    "id": "7650761",
+    "pregunta": "Will Bitcoin reach $54,000 December 7-13?",
+    "ts": "2026-12-07T13:24:53.240032",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
+    "whale_wallet": "0xdd276c629e635f3c15ac93c31dbb54647dea66aa",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7651581",
-    "pregunta": "Will the lowest temperature in London be 10\u00b0C on December 9?",
-    "ts": "2026-12-07T13:14:27.754888",
+    "id": "7650782",
+    "pregunta": "Will Bitcoin dip to $40,000 December 7-13?",
+    "ts": "2026-12-07T13:24:55.198280",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7629577",
-    "pregunta": "Will the highest temperature in Buenos Aires be 29\u00b0C on December 8?",
-    "ts": "2026-12-07T13:14:28.956564",
+    "id": "7494911",
+    "pregunta": "Will Ethereum dip to $1,000 in December?",
+    "ts": "2026-12-07T13:24:56.328626",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7629643",
-    "pregunta": "Will the highest temperature in San Francisco be between 62-63\u00b0F on December 8?",
-    "ts": "2026-12-07T13:14:30.147789",
+    "id": "7650780",
+    "pregunta": "Will Bitcoin dip to $42,000 December 7-13?",
+    "ts": "2026-12-07T13:24:57.461717",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7628083",
-    "pregunta": "Will the highest temperature in Chicago be between 46-47\u00b0F on December 8?",
-    "ts": "2026-12-07T13:14:31.341484",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7628084",
-    "pregunta": "Will the highest temperature in Chicago be between 48-49\u00b0F on December 8?",
-    "ts": "2026-12-07T13:14:32.392876",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7652696",
-    "pregunta": "Will the highest temperature in Houston be between 56-57\u00b0F on December 9?",
-    "ts": "2026-12-07T13:14:33.590359",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7628062",
-    "pregunta": "Will the highest temperature in Atlanta be between 62-63\u00b0F on December 8?",
-    "ts": "2026-12-07T13:14:34.777820",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   }
 ]
