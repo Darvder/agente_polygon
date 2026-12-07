@@ -1,18 +1,26 @@
 [
   {
-    "id": "679022",
-    "pregunta": "Will David Lisnard win the 2027 French presidential election?",
-    "ts": "2026-12-07T05:43:49.944161",
+    "id": "7515141",
+    "pregunta": "Will the Liberals win 4 of the 6 Canadian federal by-elections on December 7?",
+    "ts": "2026-12-07T05:52:40.285656",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x83291324e5c3e70c563a7d6ee1b0add4424b266a",
+    "whale_wallet": "0xa2ac9772ec9477f2afc0ead7454014cc6cfc7f76",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7276617",
-    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $3.00?",
-    "ts": "2026-12-07T05:43:51.584095",
+    "id": "6618881",
+    "pregunta": "Will Pierre C\u00e9r\u00e9 win the 2026 Rosemont\u2014La Petite-Patrie by-election?",
+    "ts": "2026-12-07T05:52:41.304563",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
+    "whale_wallet": "0xa2ac9772ec9477f2afc0ead7454014cc6cfc7f76",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6618885",
+    "pregunta": "Will Jean-S\u00e9bastien Vall\u00e9e win the 2026 Rosemont\u2014La Petite-Patrie by-election?",
+    "ts": "2026-12-07T05:52:42.323721",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa2ac9772ec9477f2afc0ead7454014cc6cfc7f76",
     "whale_signal": "COMPRAR NO"
   }
 ]
