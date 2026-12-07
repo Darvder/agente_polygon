@@ -1,18 +1,10 @@
 [
   {
-    "id": "7561369",
-    "pregunta": "Will the price of Bitcoin be above $46,000 on December 10?",
-    "ts": "2026-12-06T22:35:04.818808",
+    "id": "7483135",
+    "pregunta": "Will TIME\u2019s 2026 Person of the Year fall under Democrats / Midterms?",
+    "ts": "2026-12-06T22:47:49.499505",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xe419ed7a60b7cd0faac6bd55c59084f3b81e8aed",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7611453",
-    "pregunta": "Will the price of Bitcoin be above $46,000 on December 12?",
-    "ts": "2026-12-06T22:35:07.921869",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xe419ed7a60b7cd0faac6bd55c59084f3b81e8aed",
+    "whale_wallet": "0x84eeecd1b7e901ca0f3c36842f9f7a44301564b4",
     "whale_signal": "COMPRAR NO"
   }
 ]
