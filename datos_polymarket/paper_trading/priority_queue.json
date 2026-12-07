@@ -1,10 +1,18 @@
 [
   {
-    "id": "5203112",
-    "pregunta": "Will Russia invade another country by December 31, 2027?",
-    "ts": "2026-12-07T05:32:23.000595",
+    "id": "679022",
+    "pregunta": "Will David Lisnard win the 2027 French presidential election?",
+    "ts": "2026-12-07T05:43:49.944161",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x5b73eeb6a93c4d78fda563b19ba67947ac73afd4",
+    "whale_wallet": "0x83291324e5c3e70c563a7d6ee1b0add4424b266a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7276617",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $3.00?",
+    "ts": "2026-12-07T05:43:51.584095",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
     "whale_signal": "COMPRAR NO"
   }
 ]
