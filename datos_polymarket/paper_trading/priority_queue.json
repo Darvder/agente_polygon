@@ -1,10 +1,18 @@
 [
   {
-    "id": "7390308",
-    "pregunta": "Jensen Huang announced resignation or removal again by June 30, 2027?",
-    "ts": "2026-12-06T20:13:43.365719",
+    "id": "6404290",
+    "pregunta": "Will the Bank of England make no change to the Bank Rate at the March meeting?",
+    "ts": "2026-12-06T20:26:07.533256",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x43b4e4bfbab5ba1b70d2cc223ff6f412572aec9c",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6404291",
+    "pregunta": "Will the Bank of England increase the Bank Rate by 25 bps at the March meeting?",
+    "ts": "2026-12-06T20:26:08.556840",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
     "whale_signal": "COMPRAR NO"
   }
 ]
