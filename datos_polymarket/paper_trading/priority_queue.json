@@ -1,50 +1,18 @@
 [
   {
-    "id": "7371819",
-    "pregunta": "Will the total domestic gross for \"The Hunger Games: Sunrise on the Reaping\" be between $300M and $320M by December 31?",
-    "ts": "2026-12-07T12:48:48.143674",
+    "id": "7650779",
+    "pregunta": "Will Bitcoin dip to $46,000 on December 7?",
+    "ts": "2026-12-07T12:55:14.818820",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x0ee5e64c48f387446e600be5c756eed0d00a6c2e",
+    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7371818",
-    "pregunta": "Will the total domestic gross for \"The Hunger Games: Sunrise on the Reaping\" be less than $300M by December 31?",
-    "ts": "2026-12-07T12:48:49.186368",
+    "id": "7650856",
+    "pregunta": "Will XRP dip to $0.75 on December 7?",
+    "ts": "2026-12-07T12:55:15.940175",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x0ee5e64c48f387446e600be5c756eed0d00a6c2e",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7371820",
-    "pregunta": "Will the total domestic gross for \"The Hunger Games: Sunrise on the Reaping\" be between $320M and $340M by December 31?",
-    "ts": "2026-12-07T12:48:50.230942",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x0ee5e64c48f387446e600be5c756eed0d00a6c2e",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7371934",
-    "pregunta": "Will Liu Guozhong be the next member of China\u2019s Politburo Standing Committee?",
-    "ts": "2026-12-07T12:48:51.442568",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x0ee5e64c48f387446e600be5c756eed0d00a6c2e",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7371933",
-    "pregunta": "Will Zhang Guoqing be the next member of China\u2019s Politburo Standing Committee?",
-    "ts": "2026-12-07T12:48:52.654029",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x0ee5e64c48f387446e600be5c756eed0d00a6c2e",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7371932",
-    "pregunta": "Will Li Shulei be the next member of China\u2019s Politburo Standing Committee?",
-    "ts": "2026-12-07T12:48:53.859385",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x0ee5e64c48f387446e600be5c756eed0d00a6c2e",
+    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
     "whale_signal": "COMPRAR NO"
   }
 ]
