@@ -1,26 +1,34 @@
 [
   {
-    "id": "1339768",
-    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-    "ts": "2026-12-07T17:26:53.572631",
+    "id": "7580430",
+    "pregunta": "Will the price of Bitcoin be above $48,000 on December 11?",
+    "ts": "2026-12-07T17:33:46.131201",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x17b8dd10eb8657c495fe04a469c956fcc301d5d1",
+    "whale_wallet": "0xd2b9ae6ae4206b11e8eee90fadbfa7542738b7dd",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "6364436",
-    "pregunta": "Government shutdown by December 12?",
-    "ts": "2026-12-07T17:26:57.558118",
+    "id": "7580432",
+    "pregunta": "Will the price of Bitcoin be above $50,000 on December 11?",
+    "ts": "2026-12-07T17:33:47.280025",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xe5416e0f10088e4c59f2a8e686cdb8aba7dbd45d",
+    "whale_wallet": "0xd2b9ae6ae4206b11e8eee90fadbfa7542738b7dd",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "6684985",
-    "pregunta": "Will Vitality Win the PGL Major Singapore 2026?",
-    "ts": "2026-12-07T17:26:59.485838",
+    "id": "7580428",
+    "pregunta": "Will the price of Bitcoin be above $46,000 on December 11?",
+    "ts": "2026-12-07T17:33:48.338716",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf45f63a9477f406e97d92ab8261bf7ef9474b773",
+    "whale_wallet": "0xd2b9ae6ae4206b11e8eee90fadbfa7542738b7dd",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6971953",
+    "pregunta": "Will November 2026 Core CPI MoM be 0.1% or lower?",
+    "ts": "2026-12-07T17:33:50.165048",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0ffcad4963e25dc150774363f4061ebe840c8236",
     "whale_signal": "COMPRAR NO"
   }
 ]
