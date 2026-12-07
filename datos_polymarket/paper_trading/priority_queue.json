@@ -1,10 +1,50 @@
 [
   {
-    "id": "7277857",
-    "pregunta": "Will the average Ornn B300 rental price in September 2027 be above $11.00?",
-    "ts": "2026-12-07T11:45:04.499204",
+    "id": "7494910",
+    "pregunta": "Will Ethereum dip to $1,100 in December?",
+    "ts": "2026-12-07T11:55:01.856506",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_wallet": "0xdda247bd26d5ee9499f5197096deaff6b0074814",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1796706",
+    "pregunta": "Howard Lutnick out as Secretary of Commerce by December 31?",
+    "ts": "2026-12-07T11:55:03.677635",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb357437166e9dc62a8c5aef1f5a8fb78bbeca4ae",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6619162",
+    "pregunta": "Will Marco Chiesa win the Swiss Federal Council by-election?",
+    "ts": "2026-12-07T11:55:04.724763",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb357437166e9dc62a8c5aef1f5a8fb78bbeca4ae",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2698455",
+    "pregunta": "Will Waymo launch in Denver, CO by December 31 2026?",
+    "ts": "2026-12-07T11:55:05.875963",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb357437166e9dc62a8c5aef1f5a8fb78bbeca4ae",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3145037",
+    "pregunta": "Will You Can See Everything win Best Picture at the 99th Academy Awards?",
+    "ts": "2026-12-07T11:55:07.030676",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb357437166e9dc62a8c5aef1f5a8fb78bbeca4ae",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4418549",
+    "pregunta": "AI lab announces Riemann Hypothesis solution in 2026?",
+    "ts": "2026-12-07T11:55:08.071616",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb357437166e9dc62a8c5aef1f5a8fb78bbeca4ae",
     "whale_signal": "COMPRAR NO"
   }
 ]
