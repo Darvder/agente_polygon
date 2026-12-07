@@ -1,18 +1,26 @@
 [
   {
-    "id": "7287078",
-    "pregunta": "Jensen Huang announced resignation or removal again by March 31, 2027?",
-    "ts": "2026-12-06T19:46:30.095522",
+    "id": "7508651",
+    "pregunta": "Will Ethereum reach $1,700 in December?",
+    "ts": "2026-12-06T19:56:51.800700",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x6d38b748fa7e7b0ef783a177a13a6ca181de382c",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "701503",
-    "pregunta": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-    "ts": "2026-12-06T19:46:32.103616",
+    "id": "4418549",
+    "pregunta": "AI lab announces Riemann Hypothesis solution in 2026?",
+    "ts": "2026-12-06T19:56:53.633354",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x796983dce16888c61165ca94be326b58d0eded43",
+    "whale_wallet": "0x4abb4a31323896c23ad5669dafc5cb9f7d6ee97b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277902",
+    "pregunta": "Will the average Ornn B200 rental price in January 2027 be above $9.50?",
+    "ts": "2026-12-06T19:56:54.822307",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4abb4a31323896c23ad5669dafc5cb9f7d6ee97b",
     "whale_signal": "COMPRAR NO"
   }
 ]
