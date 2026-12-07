@@ -1,10 +1,34 @@
 [
   {
-    "id": "7586216",
-    "pregunta": "Will Apple be the largest company by market cap end of January 2027?",
-    "ts": "2026-12-06T19:11:47.709059",
+    "id": "7354036",
+    "pregunta": "Will Campbell's (CPB) beat quarterly earnings?",
+    "ts": "2026-12-06T19:22:54.797051",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xe25b9180f5687aa85bd94ee309bb72a464320f1b",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7354034",
+    "pregunta": "Will Broadcom (AVGO) beat quarterly earnings?",
+    "ts": "2026-12-06T19:22:55.862993",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7643367",
+    "pregunta": "Lebanon declares state of emergency by December 31, 2026?",
+    "ts": "2026-12-06T19:22:57.022959",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7643368",
+    "pregunta": "Lebanon declares state of emergency by January 31, 2027?",
+    "ts": "2026-12-06T19:22:58.185862",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
     "whale_signal": "COMPRAR NO"
   }
 ]
