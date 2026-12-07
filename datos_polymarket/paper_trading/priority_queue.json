@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7277904",
+    "pregunta": "Will the average Ornn B200 rental price in January 2027 be above $8.50?",
+    "ts": "2026-12-06T21:11:57.102628",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7550464",
+    "pregunta": "Exact Score: CA Rosario Central 1 - 0 CA Boca Juniors?",
+    "ts": "2026-12-06T21:12:01.523869",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbf9bcced9c5d4d1009b22c1bfad4d8f18987ddbb",
+    "whale_signal": "COMPRAR NO"
+  }
+]
