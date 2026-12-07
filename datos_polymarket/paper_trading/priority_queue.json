@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "7626268",
+    "pregunta": "Will the highest temperature in Busan be 15\u00b0C on December 8?",
+    "ts": "2026-12-07T04:33:00.937244",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1b29fd072a61e82c870034e25bd81169ef70f288",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7626091",
+    "pregunta": "Will the highest temperature in Hong Kong be 27\u00b0C on December 8?",
+    "ts": "2026-12-07T04:33:02.132291",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1b29fd072a61e82c870034e25bd81169ef70f288",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7626189",
+    "pregunta": "Will the highest temperature in Wuhan be 5\u00b0C on December 8?",
+    "ts": "2026-12-07T04:33:03.225442",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1b29fd072a61e82c870034e25bd81169ef70f288",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7626090",
+    "pregunta": "Will the highest temperature in Hong Kong be 26\u00b0C on December 8?",
+    "ts": "2026-12-07T04:33:04.420589",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1b29fd072a61e82c870034e25bd81169ef70f288",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7626103",
+    "pregunta": "Will the highest temperature in Shanghai be 14\u00b0C on December 8?",
+    "ts": "2026-12-07T04:33:05.519720",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1b29fd072a61e82c870034e25bd81169ef70f288",
+    "whale_signal": "COMPRAR NO"
+  }
+]
