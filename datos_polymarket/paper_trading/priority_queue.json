@@ -1,18 +1,10 @@
 [
   {
-    "id": "1339768",
-    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-    "ts": "2026-12-07T07:35:16.967294",
+    "id": "7477739",
+    "pregunta": "Will the price of Ethereum be above $1,500 on December 7?",
+    "ts": "2026-12-07T07:43:20.503997",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xc88eb9ab98663254bff489c515f39f23b76bf3e1",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7277885",
-    "pregunta": "Will the average Ornn B300 rental price in December 2028 be above $17.00?",
-    "ts": "2026-12-07T07:35:18.990324",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x67d657e52db60591b27b411f0ed1dbde811c245e",
+    "whale_wallet": "0xa64d76d112e7b47e5ca3f8fbc5485ae41a91cad1",
     "whale_signal": "COMPRAR NO"
   }
 ]
