@@ -1,1 +1,66 @@
-[]
+[
+  {
+    "id": "7362372",
+    "pregunta": "Will the average Ornn H200 rental price in February 2027 be above $4.00?",
+    "ts": "2026-12-07T12:33:58.459183",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7276616",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $3.10?",
+    "ts": "2026-12-07T12:33:59.534949",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362369",
+    "pregunta": "Will the average Ornn H200 rental price in February 2027 be above $5.00?",
+    "ts": "2026-12-07T12:34:03.591485",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277895",
+    "pregunta": "Will the average Ornn B300 rental price in December 2028 be above $7.00?",
+    "ts": "2026-12-07T12:34:04.759790",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278017",
+    "pregunta": "Will the average Ornn H100 rental price in February 2027 be above $2.80?",
+    "ts": "2026-12-07T12:34:06.873337",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362375",
+    "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $5.50?",
+    "ts": "2026-12-07T12:34:13.438119",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7276617",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $3.00?",
+    "ts": "2026-12-07T12:34:14.480520",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1393320",
+    "pregunta": "Predict.fun FDV above $400M one day after launch?",
+    "ts": "2026-12-07T12:34:16.409456",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x663b5de4c77ce13d0837a7b280d642b4786f67be",
+    "whale_signal": "COMPRAR NO"
+  }
+]
