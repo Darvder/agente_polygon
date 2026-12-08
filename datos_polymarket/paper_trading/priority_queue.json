@@ -1,10 +1,34 @@
 [
   {
+    "id": "701503",
+    "pregunta": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+    "ts": "2026-12-07T19:05:56.082648",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278005",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.90?",
+    "ts": "2026-12-07T19:05:58.932770",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5a0d0c6eee71b96db16e5e271e0fa724be8dfa97",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
     "id": "7560590",
     "pregunta": "Cloudflare warning revealed as an elliptic-curve weakness by March 31?",
-    "ts": "2026-12-07T18:46:28.444944",
+    "ts": "2026-12-07T19:06:01.075475",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x736539924a5602b37a03a54fc12c1cc8f98964da",
+    "whale_wallet": "0x5a0d0c6eee71b96db16e5e271e0fa724be8dfa97",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277949",
+    "pregunta": "Will the average Ornn B200 rental price in March 2027 be above $9.50?",
+    "ts": "2026-12-07T19:06:02.102532",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5a0d0c6eee71b96db16e5e271e0fa724be8dfa97",
     "whale_signal": "COMPRAR NO"
   }
 ]
