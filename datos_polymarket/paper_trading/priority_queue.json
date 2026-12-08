@@ -1,18 +1,10 @@
 [
   {
-    "id": "7651303",
-    "pregunta": "Will the highest temperature in Hong Kong be 25\u00b0C on December 9?",
-    "ts": "2026-12-07T22:55:41.987320",
+    "id": "7276617",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $3.00?",
+    "ts": "2026-12-07T23:07:40.141230",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x6abc0fefcff7f448420586f29674484b7288bd1b",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7626090",
-    "pregunta": "Will the highest temperature in Hong Kong be 26\u00b0C on December 8?",
-    "ts": "2026-12-07T22:55:43.009748",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x6abc0fefcff7f448420586f29674484b7288bd1b",
+    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
     "whale_signal": "COMPRAR NO"
   }
 ]
