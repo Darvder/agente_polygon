@@ -1,26 +1,34 @@
 [
   {
-    "id": "7278063",
-    "pregunta": "Will the average Ornn H100 rental price in December 2027 be above $2.50?",
-    "ts": "2026-12-08T15:00:52.254676",
+    "id": "7179306",
+    "pregunta": "Howard Lutnick out as Secretary of Commerce by March 31, 2027?",
+    "ts": "2026-12-08T15:13:32.676750",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_wallet": "0x008630f4a670de83a9107e3e2cda4512797e3c67",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7276617",
-    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $3.00?",
-    "ts": "2026-12-08T15:00:54.358933",
+    "id": "3215012",
+    "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+    "ts": "2026-12-08T15:13:35.686800",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_wallet": "0xd71a00e4cd4c7caeedaad16b1b16eae72cbd78c9",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277903",
-    "pregunta": "Will the average Ornn B200 rental price in January 2027 be above $9.00?",
-    "ts": "2026-12-08T15:00:55.430576",
+    "id": "6973638",
+    "pregunta": "Will the Republicans win Mississippi in the 2028 Presidential Election?",
+    "ts": "2026-12-08T15:13:43.249048",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_wallet": "0xa169f83d28ad1ce5a14cc1c49796b547ece21b73",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "666665",
+    "pregunta": "Will Howard Lutnick leave the Trump administration before 2027?",
+    "ts": "2026-12-08T15:13:46.410592",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa169f83d28ad1ce5a14cc1c49796b547ece21b73",
     "whale_signal": "COMPRAR NO"
   }
 ]
