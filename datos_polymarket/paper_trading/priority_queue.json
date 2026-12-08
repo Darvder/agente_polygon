@@ -1,10 +1,26 @@
 [
   {
-    "id": "1796706",
-    "pregunta": "Howard Lutnick out as Secretary of Commerce by December 31?",
-    "ts": "2026-12-08T14:51:14.646289",
+    "id": "7278063",
+    "pregunta": "Will the average Ornn H100 rental price in December 2027 be above $2.50?",
+    "ts": "2026-12-08T15:00:52.254676",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x008630f4a670de83a9107e3e2cda4512797e3c67",
+    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7276617",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $3.00?",
+    "ts": "2026-12-08T15:00:54.358933",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277903",
+    "pregunta": "Will the average Ornn B200 rental price in January 2027 be above $9.00?",
+    "ts": "2026-12-08T15:00:55.430576",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
     "whale_signal": "COMPRAR NO"
   }
 ]
