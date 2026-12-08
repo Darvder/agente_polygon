@@ -1,26 +1,26 @@
 [
   {
-    "id": "7505515",
-    "pregunta": "Will the price of Ethereum be between $1,400 and $1,500 on December 8?",
-    "ts": "2026-12-08T10:55:44.378453",
+    "id": "1393324",
+    "pregunta": "Predict.fun FDV above $1B one day after launch?",
+    "ts": "2026-12-08T11:03:51.396677",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
+    "whale_wallet": "0x993f451b6d5c21996b1bf688493cea9c4c823ee3",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "3377498",
-    "pregunta": "Will Anne Hathaway win Best Supporting Actress at the 99th Academy Awards?",
-    "ts": "2026-12-08T10:55:46.304431",
+    "id": "7673287",
+    "pregunta": "Will Bitcoin dip to $46,000 on December 8?",
+    "ts": "2026-12-08T11:03:53.044969",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xcdaf8397c8261e23f5ff18cde78441e39258eff6",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "5686359",
-    "pregunta": "Will \"Disclosure Day\" be nominated for Best Original Score at the 99th Academy Awards?",
-    "ts": "2026-12-08T10:55:47.461254",
+    "id": "7505459",
+    "pregunta": "Will the price of Ethereum be above $1,400 on December 8?",
+    "ts": "2026-12-08T11:03:54.081992",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xcdaf8397c8261e23f5ff18cde78441e39258eff6",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   }
 ]
