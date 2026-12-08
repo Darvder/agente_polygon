@@ -1,34 +1,26 @@
 [
   {
-    "id": "1389020",
-    "pregunta": "Will the 2028 Democratic Presidential nominee be a woman?",
-    "ts": "2026-12-08T10:44:04.364310",
+    "id": "7505515",
+    "pregunta": "Will the price of Ethereum be between $1,400 and $1,500 on December 8?",
+    "ts": "2026-12-08T10:55:44.378453",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa2ac9772ec9477f2afc0ead7454014cc6cfc7f76",
+    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7643930",
-    "pregunta": "Next Israeli government formed by December 11, 2026?",
-    "ts": "2026-12-08T10:44:05.396807",
+    "id": "3377498",
+    "pregunta": "Will Anne Hathaway win Best Supporting Actress at the 99th Academy Awards?",
+    "ts": "2026-12-08T10:55:46.304431",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa2ac9772ec9477f2afc0ead7454014cc6cfc7f76",
+    "whale_wallet": "0xcdaf8397c8261e23f5ff18cde78441e39258eff6",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7660427",
-    "pregunta": "Next Israeli government formed by December 12, 2026?",
-    "ts": "2026-12-08T10:44:06.428943",
+    "id": "5686359",
+    "pregunta": "Will \"Disclosure Day\" be nominated for Best Original Score at the 99th Academy Awards?",
+    "ts": "2026-12-08T10:55:47.461254",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa2ac9772ec9477f2afc0ead7454014cc6cfc7f76",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "5151806",
-    "pregunta": "Will Ya'akov Asher be the next Israeli Minister of Interior?",
-    "ts": "2026-12-08T10:44:07.557495",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xa2ac9772ec9477f2afc0ead7454014cc6cfc7f76",
+    "whale_wallet": "0xcdaf8397c8261e23f5ff18cde78441e39258eff6",
     "whale_signal": "COMPRAR NO"
   }
 ]
