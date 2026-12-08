@@ -1,10 +1,18 @@
 [
   {
-    "id": "7411780",
-    "pregunta": "Will Elon Musk post 360-379 tweets from December 1 to December 8, 2026?",
-    "ts": "2026-12-07T20:23:28.566896",
+    "id": "920403",
+    "pregunta": "Variational FDV above $1B one day after launch?",
+    "ts": "2026-12-07T20:32:54.485080",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xc4d5a24a240ec9f52669e3251e0473fd0c5687cf",
+    "whale_wallet": "0xcef62ade3852cc3b68a69ead082a11f96a3a353f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "920402",
+    "pregunta": "Variational FDV above $800M one day after launch?",
+    "ts": "2026-12-07T20:32:55.645175",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xcef62ade3852cc3b68a69ead082a11f96a3a353f",
     "whale_signal": "COMPRAR NO"
   }
 ]
