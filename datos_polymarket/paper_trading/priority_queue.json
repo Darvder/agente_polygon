@@ -1,10 +1,42 @@
 [
   {
-    "id": "7362305",
-    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $6.50?",
-    "ts": "2026-12-08T05:17:17.390914",
+    "id": "7277667",
+    "pregunta": "Will the average Ornn B300 rental price in February 2027 be above $9.00?",
+    "ts": "2026-12-08T05:26:03.534208",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x40471b34671887546013ceb58740625c2efe7293",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277728",
+    "pregunta": "Will the average Ornn B300 rental price in March 2027 be above $12.00?",
+    "ts": "2026-12-08T05:26:04.558362",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278024",
+    "pregunta": "Will the average Ornn H100 rental price in March 2027 be above $3.40?",
+    "ts": "2026-12-08T05:26:05.583272",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7404199",
+    "pregunta": "Will Xi Jinping be the next General Secretary of the Chinese Communist Party?",
+    "ts": "2026-12-08T05:26:08.039710",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x40047c2a7f97b6849ec2a665425c171dc4b6c40b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7404166",
+    "pregunta": "Will Cai Qi be a member of China\u2019s 21st Politburo Standing Committee?",
+    "ts": "2026-12-08T05:26:09.153078",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x40047c2a7f97b6849ec2a665425c171dc4b6c40b",
     "whale_signal": "COMPRAR NO"
   }
 ]
