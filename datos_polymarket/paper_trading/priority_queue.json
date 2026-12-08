@@ -1,10 +1,42 @@
 [
   {
-    "id": "7276617",
-    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $3.00?",
-    "ts": "2026-12-07T23:07:40.141230",
+    "id": "7589452",
+    "pregunta": "Will any AI model reach 1550 Overall Arena Score by March 31, 2027?",
+    "ts": "2026-12-07T23:15:29.328353",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
+    "whale_wallet": "0xb3d4485e04f4b721e04513800d312a31579a1b26",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7611718",
+    "pregunta": "Will Elon Musk post 65-89 tweets from December 7 to December 9, 2026?",
+    "ts": "2026-12-07T23:15:30.354499",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb3d4485e04f4b721e04513800d312a31579a1b26",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7589647",
+    "pregunta": "Will an Anthropic AI model reach 1575 Overall Arena Score by December 31, 2027?",
+    "ts": "2026-12-07T23:15:32.161195",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3504755541dfe2a3ffd844ecb6ba2ca25bf5a832",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7660427",
+    "pregunta": "Next Israeli government formed by December 12, 2026?",
+    "ts": "2026-12-07T23:15:33.186847",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3504755541dfe2a3ffd844ecb6ba2ca25bf5a832",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6404296",
+    "pregunta": "Will the Bank of Japan increase the uncollateralized overnight call rate by 25 bps at the March meeting?",
+    "ts": "2026-12-07T23:15:34.306818",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3504755541dfe2a3ffd844ecb6ba2ca25bf5a832",
     "whale_signal": "COMPRAR NO"
   }
 ]
