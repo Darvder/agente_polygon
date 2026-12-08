@@ -1,34 +1,18 @@
 [
   {
-    "id": "7650780",
-    "pregunta": "Will Bitcoin dip to $42,000 December 7-13?",
-    "ts": "2026-12-08T14:25:28.785739",
+    "id": "7287079",
+    "pregunta": "Jensen Huang announced resignation or removal again by December 31, 2027?",
+    "ts": "2026-12-08T14:35:15.352230",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_wallet": "0x78048aa26ac1967566b8ed11910b529e5f2d7025",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7650811",
-    "pregunta": "Will Ethereum dip to $1,300 December 7-13?",
-    "ts": "2026-12-08T14:25:30.012556",
+    "id": "7287078",
+    "pregunta": "Jensen Huang announced resignation or removal again by March 31, 2027?",
+    "ts": "2026-12-08T14:35:16.385410",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "3347436",
-    "pregunta": "Will the Republicans win the Kentucky governor race in 2027?",
-    "ts": "2026-12-08T14:25:32.824406",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x55291dc2069439a6de5c93a9bec8da2215a9e5b9",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "5790715",
-    "pregunta": "Will James Comer be the Republican nominee for Kentucky Governor?",
-    "ts": "2026-12-08T14:25:33.865277",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x55291dc2069439a6de5c93a9bec8da2215a9e5b9",
+    "whale_wallet": "0x78048aa26ac1967566b8ed11910b529e5f2d7025",
     "whale_signal": "COMPRAR NO"
   }
 ]
