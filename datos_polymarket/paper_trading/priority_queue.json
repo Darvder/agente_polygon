@@ -1,10 +1,42 @@
 [
   {
-    "id": "559661",
-    "pregunta": "Will Jon Ossoff win the 2028 Democratic presidential nomination?",
-    "ts": "2026-12-08T08:13:35.085154",
+    "id": "3251188",
+    "pregunta": "Will Stranger Things be the #1 searched TV show on Google this year?",
+    "ts": "2026-12-08T08:21:33.691882",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x173314380de52766200850634f85a1b7a88b9411",
+    "whale_wallet": "0xf4f88a1e25ff5dfae68326eb62049d6a1b7c5bf1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3347340",
+    "pregunta": "Will Alexandria Ocasio-Cortez announce a Presidential run before 2028?",
+    "ts": "2026-12-08T08:21:34.741459",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf4f88a1e25ff5dfae68326eb62049d6a1b7c5bf1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7411751",
+    "pregunta": "Will Donald Trump post 120-139 Truth Social posts from December 1 to December 8, 2026?",
+    "ts": "2026-12-08T08:21:36.627557",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x09b4c4173607390b4a499d91b43b713987d3e56d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7494376",
+    "pregunta": "Will Donald Trump post 140-159 Truth Social posts from December 4 to December 11, 2026?",
+    "ts": "2026-12-08T08:21:37.800314",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x09b4c4173607390b4a499d91b43b713987d3e56d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7411748",
+    "pregunta": "Will Donald Trump post 100-119 Truth Social posts from December 1 to December 8, 2026?",
+    "ts": "2026-12-08T08:21:40.020645",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x09b4c4173607390b4a499d91b43b713987d3e56d",
     "whale_signal": "COMPRAR NO"
   }
 ]
