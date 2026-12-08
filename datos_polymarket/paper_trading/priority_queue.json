@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7335905",
+    "pregunta": "Will NVIDIA (NVDA) hit (LOW) $120 in December?",
+    "ts": "2026-12-08T13:34:22.661639",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x261fa50d06c17add1f93848dc16d710803991709",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "691340",
+    "pregunta": "AI bubble burst in 2026?",
+    "ts": "2026-12-08T13:34:23.860178",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x261fa50d06c17add1f93848dc16d710803991709",
+    "whale_signal": "COMPRAR NO"
+  }
+]
