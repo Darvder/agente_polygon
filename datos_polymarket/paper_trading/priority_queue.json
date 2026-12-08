@@ -1,10 +1,34 @@
 [
   {
-    "id": "7660370",
-    "pregunta": "Will Elon Musk post 90-114 tweets from December 10 to December 12, 2026?",
-    "ts": "2026-12-08T14:12:05.656911",
+    "id": "7650780",
+    "pregunta": "Will Bitcoin dip to $42,000 December 7-13?",
+    "ts": "2026-12-08T14:25:28.785739",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xbd6e45c934c31514811bc1e3cb153c4aa05cb651",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7650811",
+    "pregunta": "Will Ethereum dip to $1,300 December 7-13?",
+    "ts": "2026-12-08T14:25:30.012556",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3347436",
+    "pregunta": "Will the Republicans win the Kentucky governor race in 2027?",
+    "ts": "2026-12-08T14:25:32.824406",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x55291dc2069439a6de5c93a9bec8da2215a9e5b9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5790715",
+    "pregunta": "Will James Comer be the Republican nominee for Kentucky Governor?",
+    "ts": "2026-12-08T14:25:33.865277",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x55291dc2069439a6de5c93a9bec8da2215a9e5b9",
     "whale_signal": "COMPRAR NO"
   }
 ]
