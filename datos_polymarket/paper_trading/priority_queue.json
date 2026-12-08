@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "701503",
+    "pregunta": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+    "ts": "2026-12-08T04:53:50.270787",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x56ad6bd05999e0f33ea9c05a48ccb1364a46f13e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278059",
+    "pregunta": "Will the average Ornn H100 rental price in December 2027 be above $4.50?",
+    "ts": "2026-12-08T04:53:54.187342",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  }
+]
