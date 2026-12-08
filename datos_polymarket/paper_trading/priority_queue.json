@@ -1,26 +1,98 @@
 [
   {
-    "id": "1393324",
-    "pregunta": "Predict.fun FDV above $1B one day after launch?",
-    "ts": "2026-12-08T11:03:51.396677",
+    "id": "7287078",
+    "pregunta": "Jensen Huang announced resignation or removal again by March 31, 2027?",
+    "ts": "2026-12-08T11:23:33.105595",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x993f451b6d5c21996b1bf688493cea9c4c823ee3",
+    "whale_wallet": "0xcf6e295f9cc9767eb5579c83177fc87676d4b45b",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7673287",
-    "pregunta": "Will Bitcoin dip to $46,000 on December 8?",
-    "ts": "2026-12-08T11:03:53.044969",
+    "id": "7411781",
+    "pregunta": "Will Elon Musk post 380-399 tweets from December 1 to December 8, 2026?",
+    "ts": "2026-12-08T11:23:34.952066",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0x047cd5ac17f54f0bf903078a3a7eb2dc35cffe7e",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7505459",
-    "pregunta": "Will the price of Ethereum be above $1,400 on December 8?",
-    "ts": "2026-12-08T11:03:54.081992",
+    "id": "7411782",
+    "pregunta": "Will Elon Musk post 400-419 tweets from December 1 to December 8, 2026?",
+    "ts": "2026-12-08T11:23:36.992684",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0x047cd5ac17f54f0bf903078a3a7eb2dc35cffe7e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7297089",
+    "pregunta": "Will the average Ornn B200 rental price in December 2028 be above $26.00?",
+    "ts": "2026-12-08T11:23:39.973461",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277843",
+    "pregunta": "Will the average Ornn B300 rental price in September 2027 be above $16.00?",
+    "ts": "2026-12-08T11:23:41.164898",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7290232",
+    "pregunta": "Will the average Ornn B300 rental price in December 2028 be above $20.00?",
+    "ts": "2026-12-08T11:23:42.350156",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278023",
+    "pregunta": "Will the average Ornn H100 rental price in March 2027 be above $3.60?",
+    "ts": "2026-12-08T11:23:43.536734",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278032",
+    "pregunta": "Will the average Ornn H100 rental price in June 2027 be above $4.00?",
+    "ts": "2026-12-08T11:23:44.730799",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278055",
+    "pregunta": "Will the average Ornn H100 rental price in September 2027 be above $2.00?",
+    "ts": "2026-12-08T11:23:45.924202",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278063",
+    "pregunta": "Will the average Ornn H100 rental price in December 2027 be above $2.50?",
+    "ts": "2026-12-08T11:23:47.111954",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278075",
+    "pregunta": "Will the average Ornn H100 rental price in December 2028 be above $1.00?",
+    "ts": "2026-12-08T11:23:48.130765",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277987",
+    "pregunta": "Will the average Ornn B200 rental price in December 2028 be above $14.00?",
+    "ts": "2026-12-08T11:23:49.150779",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
     "whale_signal": "COMPRAR NO"
   }
 ]
