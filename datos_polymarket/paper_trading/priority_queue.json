@@ -1,26 +1,18 @@
 [
   {
-    "id": "7611719",
-    "pregunta": "Will Elon Musk post 90-114 tweets from December 7 to December 9, 2026?",
-    "ts": "2026-12-08T02:02:14.802573",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x556bb60768b7f4bea93632abf2b333357d7b4e33",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7411782",
-    "pregunta": "Will Elon Musk post 400-419 tweets from December 1 to December 8, 2026?",
-    "ts": "2026-12-08T02:02:15.882346",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x556bb60768b7f4bea93632abf2b333357d7b4e33",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
     "id": "7278016",
     "pregunta": "Will the average Ornn H100 rental price in February 2027 be above $3.00?",
-    "ts": "2026-12-08T02:02:27.436078",
+    "ts": "2026-12-08T02:16:19.409274",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
+    "whale_wallet": "0x5a0d0c6eee71b96db16e5e271e0fa724be8dfa97",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362366",
+    "pregunta": "Will the average Ornn H200 rental price in February 2027 be above $6.00?",
+    "ts": "2026-12-08T02:16:23.199013",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x047cd5ac17f54f0bf903078a3a7eb2dc35cffe7e",
     "whale_signal": "COMPRAR NO"
   }
 ]
