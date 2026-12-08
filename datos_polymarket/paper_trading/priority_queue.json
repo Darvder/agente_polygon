@@ -1,26 +1,130 @@
 [
   {
-    "id": "7638677",
-    "pregunta": "Will Bitcoin dip to $45,000 in December?",
-    "ts": "2026-12-07T20:04:04.913342",
+    "id": "6661900",
+    "pregunta": "Will Congress override 0 Trump vetoes by December 31, 2027?",
+    "ts": "2026-12-07T20:17:17.819971",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x60f100f5112b42e2ef89036d8b9c6877757dcb3e",
+    "whale_wallet": "0x3504755541dfe2a3ffd844ecb6ba2ca25bf5a832",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7612073",
-    "pregunta": "Will Bitcoin dip to $35,000 in December?",
-    "ts": "2026-12-07T20:04:05.933331",
+    "id": "6920591",
+    "pregunta": "Will the Gatorade shower at Super Bowl LXI be orange?",
+    "ts": "2026-12-07T20:17:18.948101",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x60f100f5112b42e2ef89036d8b9c6877757dcb3e",
+    "whale_wallet": "0x3504755541dfe2a3ffd844ecb6ba2ca25bf5a832",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "2299954",
-    "pregunta": "Will Anthropic's valuation hit (HIGH) $2.0T by December 31?",
-    "ts": "2026-12-07T20:04:07.689003",
+    "id": "6399798",
+    "pregunta": "Supreme Court sides with Suncor and Exxon in Boulder climate case?",
+    "ts": "2026-12-07T20:17:19.984527",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9d736920e486176e7df7a76fa218f1ebd853216b",
+    "whale_wallet": "0x3504755541dfe2a3ffd844ecb6ba2ca25bf5a832",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7626013",
+    "pregunta": "Will the highest temperature in Seoul (Incheon) be 7\u00b0C on December 8?",
+    "ts": "2026-12-07T20:17:21.022781",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3504755541dfe2a3ffd844ecb6ba2ca25bf5a832",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7535222",
+    "pregunta": "Will Partido Popular (PP) win the Melilla assembly election?",
+    "ts": "2026-12-07T20:17:22.151942",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3504755541dfe2a3ffd844ecb6ba2ca25bf5a832",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7663408",
+    "pregunta": "Will Radomir Sai\u010di\u0107 receive between 75% and 80% of the vote in the first round of the 2026 Serbian presidential election?",
+    "ts": "2026-12-07T20:17:23.277431",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3504755541dfe2a3ffd844ecb6ba2ca25bf5a832",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7651368",
+    "pregunta": "Will the highest temperature in Chongqing be 10\u00b0C on December 9?",
+    "ts": "2026-12-07T20:17:24.318078",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3504755541dfe2a3ffd844ecb6ba2ca25bf5a832",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6326392",
+    "pregunta": "Will the Ornn H200 Index hit $8.00 (HIGH) by December 31, 2026?",
+    "ts": "2026-12-07T20:17:25.452136",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3504755541dfe2a3ffd844ecb6ba2ca25bf5a832",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7660428",
+    "pregunta": "Next Israeli government formed by December 10, 2026?",
+    "ts": "2026-12-07T20:17:26.587141",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3504755541dfe2a3ffd844ecb6ba2ca25bf5a832",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5730949",
+    "pregunta": "Will Micron Q1 NAND revenue be above $18.0B?",
+    "ts": "2026-12-07T20:17:28.454815",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2db27f4b7f6ce9b085e34013e91cb67702e4de50",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7000401",
+    "pregunta": "Will UK GDP growth in Q4 2026 be between 0.2% and 0.3%?",
+    "ts": "2026-12-07T20:17:29.493357",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2db27f4b7f6ce9b085e34013e91cb67702e4de50",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7663406",
+    "pregunta": "Will Radomir Sai\u010di\u0107 receive less than 70% of the vote in the first round of the 2026 Serbian presidential election?",
+    "ts": "2026-12-07T20:17:30.635077",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2db27f4b7f6ce9b085e34013e91cb67702e4de50",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7537942",
+    "pregunta": "Will the price of Solana be between $60 and $70 on December 9?",
+    "ts": "2026-12-07T20:17:31.676050",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2db27f4b7f6ce9b085e34013e91cb67702e4de50",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7537939",
+    "pregunta": "Will the price of Solana be between $50 and $60 on December 9?",
+    "ts": "2026-12-07T20:17:32.717343",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2db27f4b7f6ce9b085e34013e91cb67702e4de50",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2965192",
+    "pregunta": "Will Fl\u00e1vio Bolsonaro be the #1 searched person on Google this year?",
+    "ts": "2026-12-07T20:17:33.754944",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2db27f4b7f6ce9b085e34013e91cb67702e4de50",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7668263",
+    "pregunta": "Will CoreWeave (CRWV) Q4 RPO be above $137.5B?",
+    "ts": "2026-12-07T20:17:34.791022",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2db27f4b7f6ce9b085e34013e91cb67702e4de50",
     "whale_signal": "COMPRAR NO"
   }
 ]
