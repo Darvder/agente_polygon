@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "666665",
+    "pregunta": "Will Howard Lutnick leave the Trump administration before 2027?",
+    "ts": "2026-12-08T16:13:56.919207",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x67d657e52db60591b27b411f0ed1dbde811c245e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7643930",
+    "pregunta": "Next Israeli government formed by December 11, 2026?",
+    "ts": "2026-12-08T16:13:57.969487",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x67d657e52db60591b27b411f0ed1dbde811c245e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6264960",
+    "pregunta": "Will Rockstar release GTA VI on PC after March 2027?",
+    "ts": "2026-12-08T16:13:59.139269",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x67d657e52db60591b27b411f0ed1dbde811c245e",
+    "whale_signal": "COMPRAR NO"
+  }
+]
