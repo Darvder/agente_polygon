@@ -1,10 +1,34 @@
 [
   {
-    "id": "7651495",
-    "pregunta": "Will the highest temperature in Amsterdam be 11\u00b0C on December 9?",
-    "ts": "2026-12-07T23:43:05.888577",
+    "id": "7362354",
+    "pregunta": "Will the average Ornn H200 rental price in June 2027 be above $8.00?",
+    "ts": "2026-12-07T23:50:22.391074",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x2b3cbd4d2665523a5ac4b46c315c59b352e02ac6",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362338",
+    "pregunta": "Will the average Ornn H200 rental price in September 2027 be above $10.00?",
+    "ts": "2026-12-07T23:50:23.419843",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362333",
+    "pregunta": "Will the average Ornn H200 rental price in December 2028 be above $13.00?",
+    "ts": "2026-12-07T23:50:24.451346",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7650777",
+    "pregunta": "Will Bitcoin dip to $44,000 December 7-13?",
+    "ts": "2026-12-07T23:50:26.876836",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x97bcb1873605e3b07e74898e2050974c8bf930cd",
     "whale_signal": "COMPRAR NO"
   }
 ]
