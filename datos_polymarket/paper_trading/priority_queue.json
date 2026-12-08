@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "678414",
+    "pregunta": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+    "ts": "2026-12-08T07:50:55.372137",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4755188644460fc8140a18ccefc1e80b6a5e4158",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "678416",
+    "pregunta": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+    "ts": "2026-12-08T07:50:56.389477",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4755188644460fc8140a18ccefc1e80b6a5e4158",
+    "whale_signal": "COMPRAR NO"
+  }
+]
