@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "6946450",
+    "pregunta": "Trump meets with Kim Jong Un by December 31, 2027?",
+    "ts": "2026-12-08T04:34:14.790382",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd056d2e765630ee61850a7c743a30e20d2e2f1be",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4906129",
+    "pregunta": "US announces end of Iranian blockade by March 31, 2027?",
+    "ts": "2026-12-08T04:34:15.909916",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd056d2e765630ee61850a7c743a30e20d2e2f1be",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7669615",
+    "pregunta": "US sanctions Nabih Berri by June 30, 2027?",
+    "ts": "2026-12-08T04:34:16.933819",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd056d2e765630ee61850a7c743a30e20d2e2f1be",
+    "whale_signal": "COMPRAR NO"
+  }
+]
