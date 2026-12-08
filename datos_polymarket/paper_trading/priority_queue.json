@@ -1,18 +1,42 @@
 [
   {
-    "id": "7151882",
-    "pregunta": "Will Alexandria Ocasio-Cortez not announce a run for the Democratic nomination before 2028?",
-    "ts": "2026-12-08T08:53:58.646563",
+    "id": "1818699",
+    "pregunta": "Brie Larson as Captain Marvel?",
+    "ts": "2026-12-08T09:06:55.057909",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x68c24bf4a8ad4d79a6fe4b8eec6f93a02dfd1711",
+    "whale_wallet": "0x7e5972bfc25819775ee5a9d4f191919375487b8b",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7126288",
-    "pregunta": "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?",
-    "ts": "2026-12-08T08:54:03.689372",
+    "id": "7660560",
+    "pregunta": "Will Warsh say \"Geopolitical\" during December Press Conference?",
+    "ts": "2026-12-08T09:06:57.125377",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_wallet": "0xde18162d38cd41fd8c27872584d9451120427ca8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7660559",
+    "pregunta": "Will Warsh say \"AI\" or \"Artificial Intelligence\" during December Press Conference?",
+    "ts": "2026-12-08T09:06:58.324824",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xde18162d38cd41fd8c27872584d9451120427ca8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7494405",
+    "pregunta": "Will Elon Musk post 400-419 tweets from December 4 to December 11, 2026?",
+    "ts": "2026-12-08T09:06:59.529261",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xde18162d38cd41fd8c27872584d9451120427ca8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3708350",
+    "pregunta": "Will Alexandria Ocasio-Cortez run for President in 2028?",
+    "ts": "2026-12-08T09:07:01.440451",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe5aaaf0ef2e615a30db8e8b49805df28cf4444db",
     "whale_signal": "COMPRAR NO"
   }
 ]
