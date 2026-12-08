@@ -1,18 +1,50 @@
 [
   {
-    "id": "7278016",
-    "pregunta": "Will the average Ornn H100 rental price in February 2027 be above $3.00?",
-    "ts": "2026-12-08T02:16:19.409274",
+    "id": "7277973",
+    "pregunta": "Will the average Ornn B200 rental price in September 2027 be above $8.00?",
+    "ts": "2026-12-08T02:21:02.396273",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x5a0d0c6eee71b96db16e5e271e0fa724be8dfa97",
+    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7362366",
-    "pregunta": "Will the average Ornn H200 rental price in February 2027 be above $6.00?",
-    "ts": "2026-12-08T02:16:23.199013",
+    "id": "7276617",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $3.00?",
+    "ts": "2026-12-08T02:21:04.607875",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x047cd5ac17f54f0bf903078a3a7eb2dc35cffe7e",
+    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362354",
+    "pregunta": "Will the average Ornn H200 rental price in June 2027 be above $8.00?",
+    "ts": "2026-12-08T02:21:05.800466",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362341",
+    "pregunta": "Will the average Ornn H200 rental price in June 2027 be above $10.00?",
+    "ts": "2026-12-08T02:21:06.986759",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278016",
+    "pregunta": "Will the average Ornn H100 rental price in February 2027 be above $3.00?",
+    "ts": "2026-12-08T02:21:08.009016",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7276619",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
+    "ts": "2026-12-08T02:21:09.220502",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
     "whale_signal": "COMPRAR NO"
   }
 ]
