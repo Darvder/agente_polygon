@@ -1,10 +1,34 @@
 [
   {
-    "id": "701503",
-    "pregunta": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-    "ts": "2026-12-07T22:07:34.977664",
+    "id": "6364436",
+    "pregunta": "Government shutdown by December 12?",
+    "ts": "2026-12-07T22:13:23.615687",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_wallet": "0x6d9fc316c3b8377060a44b852ba664adbfd59790",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6831496",
+    "pregunta": "US x Iran Effective Ceasefire by November 30?",
+    "ts": "2026-12-07T22:13:24.631492",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6d9fc316c3b8377060a44b852ba664adbfd59790",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3740667",
+    "pregunta": "Will One Nation win the third-most seats in the next Victorian state election?",
+    "ts": "2026-12-07T22:13:26.333822",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4bf459194025b2ca11a2db2deb9ef2a08c467021",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6618899",
+    "pregunta": "Will Caroline \u00c9mond win the 2026 Saint-Hyacinthe\u2014Bagot\u2014Acton by-election?",
+    "ts": "2026-12-07T22:13:27.353635",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4bf459194025b2ca11a2db2deb9ef2a08c467021",
     "whale_signal": "COMPRAR NO"
   }
 ]
