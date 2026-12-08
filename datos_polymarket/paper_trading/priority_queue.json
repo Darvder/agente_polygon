@@ -1,42 +1,26 @@
 [
   {
-    "id": "7278006",
-    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.80?",
-    "ts": "2026-12-08T06:52:47.454411",
+    "id": "7278001",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $3.30?",
+    "ts": "2026-12-08T07:06:08.603277",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x80a4552cdcde3b861b8adc146ab1fbd4711022cc",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7362352",
-    "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $7.00?",
-    "ts": "2026-12-08T06:52:51.410004",
+    "id": "7278030",
+    "pregunta": "Will the average Ornn H100 rental price in March 2027 be above $2.20?",
+    "ts": "2026-12-08T07:06:09.638048",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb7606d0d3719c88f9b868a13015881af5222ccd7",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "1048199",
-    "pregunta": "Taylor Swift pregnant before 2027?",
-    "ts": "2026-12-08T06:53:08.287148",
+    "id": "7277664",
+    "pregunta": "Will the average Ornn B300 rental price in February 2027 be above $12.00?",
+    "ts": "2026-12-08T07:06:10.679370",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf797d4d1c038d1eb0593edae0e66bf8e4b2e0bf2",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7587385",
-    "pregunta": "Taylor Swift pregnant by June 30, 2027?",
-    "ts": "2026-12-08T06:53:09.317152",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xf797d4d1c038d1eb0593edae0e66bf8e4b2e0bf2",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7514699",
-    "pregunta": "Taylor Swift pregnant before 2028?",
-    "ts": "2026-12-08T06:53:10.347069",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xf797d4d1c038d1eb0593edae0e66bf8e4b2e0bf2",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
     "whale_signal": "COMPRAR NO"
   }
 ]
