@@ -1,42 +1,34 @@
 [
   {
-    "id": "7505515",
-    "pregunta": "Will the price of Ethereum be between $1,400 and $1,500 on December 8?",
-    "ts": "2026-12-08T07:16:17.139190",
+    "id": "679018",
+    "pregunta": "Will Marine Le Pen win the 2027 French presidential election?",
+    "ts": "2026-12-08T07:25:44.552071",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0x0dde1b35552efae5aa3759aedb6fa7b2d6f594c3",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7673284",
-    "pregunta": "Will Bitcoin dip to $47,000 on December 8?",
-    "ts": "2026-12-08T07:16:18.170656",
+    "id": "678414",
+    "pregunta": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+    "ts": "2026-12-08T07:25:49.417476",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0xb7de57721ee931290e90bc0c8a9f38855130b802",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7650780",
-    "pregunta": "Will Bitcoin dip to $42,000 December 7-13?",
-    "ts": "2026-12-08T07:16:19.220154",
+    "id": "678416",
+    "pregunta": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+    "ts": "2026-12-08T07:25:50.456463",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0xb7de57721ee931290e90bc0c8a9f38855130b802",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7362308",
-    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $5.75?",
-    "ts": "2026-12-08T07:16:25.011429",
+    "id": "7650811",
+    "pregunta": "Will Ethereum dip to $1,300 December 7-13?",
+    "ts": "2026-12-08T07:25:52.280864",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7673275",
-    "pregunta": "Will Bitcoin reach $50,000 on December 8?",
-    "ts": "2026-12-08T07:16:26.901114",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x7e5246abed17a5cff43a17b55b30f982f45200f5",
+    "whale_wallet": "0x3526087ea139532d71198813c2dd55defaefaaba",
     "whale_signal": "COMPRAR NO"
   }
 ]
