@@ -1,10 +1,26 @@
 [
   {
-    "id": "2757911",
-    "pregunta": "Will Jugoslav Ga\u0161i\u0107 be the next Prime Minister of Serbia?",
-    "ts": "2026-12-08T18:32:27.461038",
+    "id": "1339768",
+    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "ts": "2026-12-08T18:45:10.413599",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xbc3c2a3d080988c00041d68a70eaa098c48e33e6",
+    "whale_wallet": "0xe60f07a844bd18448eb3b23818f94bec1589f4b4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7624978",
+    "pregunta": "Will Australia win?",
+    "ts": "2026-12-08T18:45:14.605384",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe60f07a844bd18448eb3b23818f94bec1589f4b4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5176734",
+    "pregunta": "Will OpenAI have the best Text-to-Image AI at the end of December 2026?",
+    "ts": "2026-12-08T18:45:16.425169",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x736539924a5602b37a03a54fc12c1cc8f98964da",
     "whale_signal": "COMPRAR NO"
   }
 ]
