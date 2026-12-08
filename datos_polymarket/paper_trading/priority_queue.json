@@ -1,26 +1,34 @@
 [
   {
-    "id": "1339768",
-    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-    "ts": "2026-12-08T18:45:10.413599",
+    "id": "701503",
+    "pregunta": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+    "ts": "2026-12-08T18:56:37.238056",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xe60f07a844bd18448eb3b23818f94bec1589f4b4",
+    "whale_wallet": "0x56ad6bd05999e0f33ea9c05a48ccb1364a46f13e",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7624978",
-    "pregunta": "Will Australia win?",
-    "ts": "2026-12-08T18:45:14.605384",
+    "id": "7362360",
+    "pregunta": "Will the average Ornn H200 rental price in December 2028 be above $7.00?",
+    "ts": "2026-12-08T18:56:43.507317",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xe60f07a844bd18448eb3b23818f94bec1589f4b4",
+    "whale_wallet": "0xed93303c8b887b9ed4dd99aa8421159b89be8538",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "5176734",
-    "pregunta": "Will OpenAI have the best Text-to-Image AI at the end of December 2026?",
-    "ts": "2026-12-08T18:45:16.425169",
+    "id": "7150916",
+    "pregunta": "Will Take-Two report 48 million or more GTA VI units sold before 2027?",
+    "ts": "2026-12-08T18:56:44.551537",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x736539924a5602b37a03a54fc12c1cc8f98964da",
+    "whale_wallet": "0xed93303c8b887b9ed4dd99aa8421159b89be8538",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5673503",
+    "pregunta": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?",
+    "ts": "2026-12-08T18:56:45.727090",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xed93303c8b887b9ed4dd99aa8421159b89be8538",
     "whale_signal": "COMPRAR NO"
   }
 ]
