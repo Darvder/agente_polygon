@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": "3215012",
+    "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+    "ts": "2026-12-09T11:33:15.388252",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd87b30b540b54871da82bace197801006be2db63",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "678416",
+    "pregunta": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+    "ts": "2026-12-09T11:33:17.757222",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe1f9663776c28a526e4a0f1596cb026581cff95d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7276617",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $3.00?",
+    "ts": "2026-12-09T11:33:18.776156",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe1f9663776c28a526e4a0f1596cb026581cff95d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7276618",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
+    "ts": "2026-12-09T11:33:19.794201",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe1f9663776c28a526e4a0f1596cb026581cff95d",
+    "whale_signal": "COMPRAR NO"
+  }
+]
