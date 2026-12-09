@@ -1,18 +1,50 @@
 [
   {
-    "id": "7277653",
-    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $11.50?",
-    "ts": "2026-12-08T23:25:16.551732",
+    "id": "7560557",
+    "pregunta": "Bitcoin quantum-resistant upgrade activated by December 31, 2027?",
+    "ts": "2026-12-08T23:34:07.489800",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7651605",
-    "pregunta": "Will the highest temperature in Karachi be 28\u00b0C on December 9?",
-    "ts": "2026-12-08T23:25:23.515805",
+    "id": "6762488",
+    "pregunta": "Will Tom Nolan fight Mateusz Gamrot next?",
+    "ts": "2026-12-08T23:34:10.551144",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9efda3d6354152901fc4706c3b1a9ce50b45ad00",
+    "whale_wallet": "0xed93303c8b887b9ed4dd99aa8421159b89be8538",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7681491",
+    "pregunta": "Next Claude Opus (5.6+) released by December 22, 2026?",
+    "ts": "2026-12-08T23:34:11.712179",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xed93303c8b887b9ed4dd99aa8421159b89be8538",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3251368",
+    "pregunta": "Will Lindsay Clancy be the #1 searched person on Google in the US this year?",
+    "ts": "2026-12-08T23:34:13.628372",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7560590",
+    "pregunta": "Cloudflare warning revealed as an elliptic-curve weakness by March 31?",
+    "ts": "2026-12-08T23:34:14.694002",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277634",
+    "pregunta": "Will the average Ornn B200 rental price in December 2026 be above $9.20?",
+    "ts": "2026-12-08T23:34:16.508738",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x388347b80c42a644fd5266171ee72d0440ef6bb0",
     "whale_signal": "COMPRAR NO"
   }
 ]
