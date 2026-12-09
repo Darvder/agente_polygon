@@ -1,18 +1,42 @@
 [
   {
-    "id": "1393322",
-    "pregunta": "Predict.fun FDV above $600M one day after launch?",
-    "ts": "2026-12-09T17:36:10.519417",
+    "id": "7155713",
+    "pregunta": "US announces end of Iranian blockade by January 31, 2027?",
+    "ts": "2026-12-09T17:43:50.288096",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xe60f07a844bd18448eb3b23818f94bec1589f4b4",
+    "whale_wallet": "0x5cd5c8d7a17c78d7389d8b87b611aed83322ac33",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "1393323",
-    "pregunta": "Predict.fun FDV above $800M one day after launch?",
-    "ts": "2026-12-09T17:36:11.642679",
+    "id": "7287077",
+    "pregunta": "Jensen Huang announced resignation or removal again by December 31, 2026?",
+    "ts": "2026-12-09T17:43:52.933779",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xe60f07a844bd18448eb3b23818f94bec1589f4b4",
+    "whale_wallet": "0x964231203d56d95d6ff908907ef43d967199f372",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2363845",
+    "pregunta": "Will James Talarico be TIME Person of the Year 2026?",
+    "ts": "2026-12-09T17:43:53.992346",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x964231203d56d95d6ff908907ef43d967199f372",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1818704",
+    "pregunta": "Gwyneth Paltrow as Pepper Potts?",
+    "ts": "2026-12-09T17:43:55.988455",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x732a23bd8bc46873613e2a1b26b4552aec0d7841",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1818707",
+    "pregunta": "Halle Berry as Storm?",
+    "ts": "2026-12-09T17:43:57.037966",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x732a23bd8bc46873613e2a1b26b4552aec0d7841",
     "whale_signal": "COMPRAR NO"
   }
 ]
