@@ -1,26 +1,58 @@
 [
   {
-    "id": "2363845",
-    "pregunta": "Will James Talarico be TIME Person of the Year 2026?",
-    "ts": "2026-12-09T18:05:54.446224",
+    "id": "6976755",
+    "pregunta": "Will a single person become TIME's 2026 Person of the Year?",
+    "ts": "2026-12-09T18:14:22.727804",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xe234959595e01dacd391a9502a6ad0edf4e3304a",
+    "whale_wallet": "0xd426adbc3c4461c86099c26221c877f20e42334a",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "5262639",
     "pregunta": "Will Alexandria Ocasio-Cortez be TIME Person of the Year 2026?",
-    "ts": "2026-12-09T18:05:55.489323",
+    "ts": "2026-12-09T18:14:23.761699",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xe234959595e01dacd391a9502a6ad0edf4e3304a",
+    "whale_wallet": "0xd426adbc3c4461c86099c26221c877f20e42334a",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7506832",
-    "pregunta": "Will TIME's Person of the Year for 2026 be a woman?",
-    "ts": "2026-12-09T18:06:06.572117",
+    "id": "7151108",
+    "pregunta": "Will Jon Ossoff be TIME Person of the Year 2026?",
+    "ts": "2026-12-09T18:14:24.798883",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf64745161e46cbd2143f021edd92cf6bed850ccb",
+    "whale_wallet": "0xd426adbc3c4461c86099c26221c877f20e42334a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2363845",
+    "pregunta": "Will James Talarico be TIME Person of the Year 2026?",
+    "ts": "2026-12-09T18:14:25.833568",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd426adbc3c4461c86099c26221c877f20e42334a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7399427",
+    "pregunta": "Will Scott Colom be TIME Person of the Year 2026?",
+    "ts": "2026-12-09T18:14:26.865133",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd426adbc3c4461c86099c26221c877f20e42334a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7464129",
+    "pregunta": "Will Annie Andrews be TIME Person of the Year 2026?",
+    "ts": "2026-12-09T18:14:27.899090",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd426adbc3c4461c86099c26221c877f20e42334a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7706414",
+    "pregunta": "Will Microsoft acquire or acquihire an AI lab before 2028?",
+    "ts": "2026-12-09T18:14:29.759349",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5b42009a3309ff47127b626fb606e4f2c1ac8aae",
     "whale_signal": "COMPRAR NO"
   }
 ]
