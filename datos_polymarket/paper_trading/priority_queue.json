@@ -1,18 +1,1 @@
-[
-  {
-    "id": "7677253",
-    "pregunta": "S&P 500 (SPY) closes above $715 on December 9?",
-    "ts": "2026-12-09T15:25:21.150163",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7677252",
-    "pregunta": "S&P 500 (SPY) closes above $720 on December 9?",
-    "ts": "2026-12-09T15:25:25.782389",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
-    "whale_signal": "COMPRAR NO"
-  }
-]
+[]
