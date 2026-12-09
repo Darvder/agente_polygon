@@ -1,18 +1,50 @@
 [
   {
-    "id": "6364436",
-    "pregunta": "Government shutdown by December 12?",
-    "ts": "2026-12-09T02:44:55.981920",
+    "id": "4412298",
+    "pregunta": "Will Anthropic announce a Millennium Prize solution by December 31, 2026?",
+    "ts": "2026-12-09T02:55:54.377210",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x92b43fdf0096140e2e2178d082fe79b5c96dac71",
+    "whale_wallet": "0xa45fd80cebd05390a9155c7f61b8b7b91890d6cb",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "2363844",
-    "pregunta": "Will Zohran Mamdani be TIME Person of the Year 2026?",
-    "ts": "2026-12-09T02:44:57.675568",
+    "id": "4178748",
+    "pregunta": "Will the 5-year Treasury yield hit 5.10% before 2027?",
+    "ts": "2026-12-09T02:55:55.422632",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x5188fa0e8a77e87bc6a58e6781fdfc4e165cc804",
+    "whale_wallet": "0xa45fd80cebd05390a9155c7f61b8b7b91890d6cb",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277466",
+    "pregunta": "Will the average Ornn B300 rental price in December 2026 be above $11.00?",
+    "ts": "2026-12-09T02:55:56.461420",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa45fd80cebd05390a9155c7f61b8b7b91890d6cb",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277903",
+    "pregunta": "Will the average Ornn B200 rental price in January 2027 be above $9.00?",
+    "ts": "2026-12-09T02:55:57.513652",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa45fd80cebd05390a9155c7f61b8b7b91890d6cb",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3251368",
+    "pregunta": "Will Lindsay Clancy be the #1 searched person on Google in the US this year?",
+    "ts": "2026-12-09T02:56:04.184358",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe39783f92ee0985f1ab5fe514030f946825abfcb",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6404249",
+    "pregunta": "Will the Bank of Russia make no change to the key rate at the February meeting?",
+    "ts": "2026-12-09T02:56:05.222640",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe39783f92ee0985f1ab5fe514030f946825abfcb",
     "whale_signal": "COMPRAR NO"
   }
 ]
