@@ -1,10 +1,18 @@
 [
   {
-    "id": "7494403",
-    "pregunta": "Will Elon Musk post 360-379 tweets from December 4 to December 11, 2026?",
-    "ts": "2026-12-09T05:21:30.659431",
+    "id": "1339768",
+    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "ts": "2026-12-09T05:32:45.195894",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xde18162d38cd41fd8c27872584d9451120427ca8",
+    "whale_wallet": "0x008630f4a670de83a9107e3e2cda4512797e3c67",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362348",
+    "pregunta": "Will the average Ornn H200 rental price in March 2027 be above $7.00?",
+    "ts": "2026-12-09T05:32:48.148414",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
     "whale_signal": "COMPRAR NO"
   }
 ]
