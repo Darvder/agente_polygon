@@ -1,10 +1,42 @@
 [
   {
-    "id": "7580708",
-    "pregunta": "Will Bitcoin reach $52,500 in December?",
-    "ts": "2026-12-09T07:52:58.216126",
+    "id": "7277637",
+    "pregunta": "Will the average Ornn B200 rental price in December 2026 be above $8.60?",
+    "ts": "2026-12-09T08:03:20.469266",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0x047cd5ac17f54f0bf903078a3a7eb2dc35cffe7e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "691340",
+    "pregunta": "AI bubble burst in 2026?",
+    "ts": "2026-12-09T08:03:22.535196",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x047cd5ac17f54f0bf903078a3a7eb2dc35cffe7e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6364436",
+    "pregunta": "Government shutdown by December 12?",
+    "ts": "2026-12-09T08:03:23.567226",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x047cd5ac17f54f0bf903078a3a7eb2dc35cffe7e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "678414",
+    "pregunta": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+    "ts": "2026-12-09T08:03:25.631272",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x047cd5ac17f54f0bf903078a3a7eb2dc35cffe7e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1818704",
+    "pregunta": "Gwyneth Paltrow as Pepper Potts?",
+    "ts": "2026-12-09T08:03:28.661886",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x28ca4e9a04531f2eac0c2770f95db4e1c6a65d19",
     "whale_signal": "COMPRAR NO"
   }
 ]
