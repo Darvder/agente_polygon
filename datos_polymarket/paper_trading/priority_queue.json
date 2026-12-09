@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": "5419411",
+    "pregunta": "Zelenskyy out as Ukraine president by June 30, 2027?",
+    "ts": "2026-12-09T10:34:20.449157",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5c29b2ca441c040f0f637d0a852594bb65b8358e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1393323",
+    "pregunta": "Predict.fun FDV above $800M one day after launch?",
+    "ts": "2026-12-09T10:34:22.480086",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8a9777a7d3079e208afc08de2ccdf744de78593d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1393322",
+    "pregunta": "Predict.fun FDV above $600M one day after launch?",
+    "ts": "2026-12-09T10:34:23.675096",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8a9777a7d3079e208afc08de2ccdf744de78593d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1393321",
+    "pregunta": "Predict.fun FDV above $500M one day after launch?",
+    "ts": "2026-12-09T10:34:25.963526",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8a9777a7d3079e208afc08de2ccdf744de78593d",
+    "whale_signal": "COMPRAR NO"
+  }
+]
