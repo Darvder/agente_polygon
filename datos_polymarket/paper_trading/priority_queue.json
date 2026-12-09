@@ -1,18 +1,42 @@
 [
   {
-    "id": "7278008",
-    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.60?",
-    "ts": "2026-12-09T07:22:18.065009",
+    "id": "1339768",
+    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "ts": "2026-12-09T07:36:08.035474",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
+    "whale_wallet": "0xe734e7bf7cfb9e464681f71822f6c2f6be514f0c",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7276618",
-    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
-    "ts": "2026-12-09T07:22:19.119556",
+    "id": "7580708",
+    "pregunta": "Will Bitcoin reach $52,500 in December?",
+    "ts": "2026-12-09T07:36:17.182011",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
+    "whale_wallet": "0x9908053b605b55c48c3b45cb269033091056062c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7561663",
+    "pregunta": "Will Bitcoin reach $55,000 in December?",
+    "ts": "2026-12-09T07:36:18.387568",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9908053b605b55c48c3b45cb269033091056062c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7674737",
+    "pregunta": "Will the highest temperature in Chicago be between 42-43\u00b0F on December 10?",
+    "ts": "2026-12-09T07:36:20.435026",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x77f069c3233901628c89d0e8ea5bb510a2822b1f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7697322",
+    "pregunta": "Will the highest temperature in Wellington be 20\u00b0C on December 11?",
+    "ts": "2026-12-09T07:36:21.527195",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x77f069c3233901628c89d0e8ea5bb510a2822b1f",
     "whale_signal": "COMPRAR NO"
   }
 ]
