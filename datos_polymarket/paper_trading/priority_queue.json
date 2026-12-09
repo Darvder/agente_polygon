@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "2363845",
+    "pregunta": "Will James Talarico be TIME Person of the Year 2026?",
+    "ts": "2026-12-09T12:48:30.774125",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc2e5359b204c4296b7e1a07603fe0b657486b3a5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6723714",
+    "pregunta": "Will Abdul El-Sayed be TIME Person of the Year 2026?",
+    "ts": "2026-12-09T12:48:31.801093",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc2e5359b204c4296b7e1a07603fe0b657486b3a5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6424795",
+    "pregunta": "Israel military action against Syria by December 31, 2026?",
+    "ts": "2026-12-09T12:48:33.637431",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x362ed4d515999e997f9ab9f0758dde288672cbfb",
+    "whale_signal": "COMPRAR NO"
+  }
+]
