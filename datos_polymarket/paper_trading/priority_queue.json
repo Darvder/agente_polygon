@@ -1,26 +1,34 @@
 [
   {
-    "id": "7706387",
-    "pregunta": "Will Amazon acquire or acquihire an AI lab before 2028?",
-    "ts": "2026-12-09T16:07:44.690697",
+    "id": "6652891",
+    "pregunta": "Will between 51 and 53 Knesset members vote \u201cFor\u201d the new Israeli government?",
+    "ts": "2026-12-09T16:15:50.320720",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x831449c4b94607dd3367023c61525aea99a90b88",
+    "whale_wallet": "0xa4b366ad22fc0d06f1e934ff468e8922431a87b8",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7330165",
-    "pregunta": "Will NVIDIA resume China AI chip shipments by December 31, 2027?",
-    "ts": "2026-12-09T16:07:45.754517",
+    "id": "6652894",
+    "pregunta": "Will between 60 and 62 Knesset members vote \u201cFor\u201d the new Israeli government?",
+    "ts": "2026-12-09T16:15:51.503716",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x831449c4b94607dd3367023c61525aea99a90b88",
+    "whale_wallet": "0xa4b366ad22fc0d06f1e934ff468e8922431a87b8",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7330164",
-    "pregunta": "Will NVIDIA resume China AI chip shipments by June 30, 2027?",
-    "ts": "2026-12-09T16:07:46.812183",
+    "id": "7104712",
+    "pregunta": "Hike 25 bps or No change favored for January Fed on December 10?",
+    "ts": "2026-12-09T16:15:52.689118",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x831449c4b94607dd3367023c61525aea99a90b88",
+    "whale_wallet": "0xa4b366ad22fc0d06f1e934ff468e8922431a87b8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5154351",
+    "pregunta": "Will the Fed Pause-Hike-Hike in the next three decisions (Oct-Dec-Jan)?",
+    "ts": "2026-12-09T16:15:53.728441",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa4b366ad22fc0d06f1e934ff468e8922431a87b8",
     "whale_signal": "COMPRAR NO"
   }
 ]
