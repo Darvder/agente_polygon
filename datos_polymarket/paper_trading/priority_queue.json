@@ -1,18 +1,66 @@
 [
   {
-    "id": "7494911",
-    "pregunta": "Will Ethereum dip to $1,000 in December?",
-    "ts": "2026-12-08T22:11:34.478641",
+    "id": "7277904",
+    "pregunta": "Will the average Ornn B200 rental price in January 2027 be above $8.50?",
+    "ts": "2026-12-08T22:25:04.482879",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xdfa633fc711f49b6ede7d86a23a5322d1822779a",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "701553",
-    "pregunta": "Will Ethereum dip to $1,000 by December 31, 2026?",
-    "ts": "2026-12-08T22:11:35.525343",
+    "id": "7278027",
+    "pregunta": "Will the average Ornn H100 rental price in March 2027 be above $2.80?",
+    "ts": "2026-12-08T22:25:05.583747",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xdfa633fc711f49b6ede7d86a23a5322d1822779a",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277728",
+    "pregunta": "Will the average Ornn B300 rental price in March 2027 be above $12.00?",
+    "ts": "2026-12-08T22:25:06.725814",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4425383",
+    "pregunta": "Will Erling Haaland rank in Google\u2019s Top 5 Most Searched People of 2026?",
+    "ts": "2026-12-08T22:25:08.691637",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0562e01b3c3e65bb93bf0de32f02cec238a79d66",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5144353",
+    "pregunta": "Rockstar releases PC version of GTA VI by June 30, 2027?",
+    "ts": "2026-12-08T22:25:09.783526",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0562e01b3c3e65bb93bf0de32f02cec238a79d66",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4570132",
+    "pregunta": "Will Bad Bunny be the #2 searched person on Google this year?",
+    "ts": "2026-12-08T22:25:10.937075",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0562e01b3c3e65bb93bf0de32f02cec238a79d66",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2965192",
+    "pregunta": "Will Fl\u00e1vio Bolsonaro be the #1 searched person on Google this year?",
+    "ts": "2026-12-08T22:25:12.036700",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0562e01b3c3e65bb93bf0de32f02cec238a79d66",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7121266",
+    "pregunta": "Will Lula da Silva rank in Google\u2019s Top 5 Most Searched People of 2026?",
+    "ts": "2026-12-08T22:25:13.132441",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0562e01b3c3e65bb93bf0de32f02cec238a79d66",
     "whale_signal": "COMPRAR NO"
   }
 ]
