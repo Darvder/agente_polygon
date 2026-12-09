@@ -1,10 +1,18 @@
 [
   {
-    "id": "7335905",
-    "pregunta": "Will NVIDIA (NVDA) hit (LOW) $120 in December?",
-    "ts": "2026-12-08T22:03:46.182808",
+    "id": "7494911",
+    "pregunta": "Will Ethereum dip to $1,000 in December?",
+    "ts": "2026-12-08T22:11:34.478641",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xfb70865f7958d7375fce888970423174bb185187",
+    "whale_wallet": "0xdfa633fc711f49b6ede7d86a23a5322d1822779a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "701553",
+    "pregunta": "Will Ethereum dip to $1,000 by December 31, 2026?",
+    "ts": "2026-12-08T22:11:35.525343",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xdfa633fc711f49b6ede7d86a23a5322d1822779a",
     "whale_signal": "COMPRAR NO"
   }
 ]
