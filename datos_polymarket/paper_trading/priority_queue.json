@@ -1,42 +1,26 @@
 [
   {
-    "id": "5262639",
-    "pregunta": "Will Alexandria Ocasio-Cortez be TIME Person of the Year 2026?",
-    "ts": "2026-12-09T17:51:27.449313",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x1bc32be106439240f59aa25668e613831a5cdc6e",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7464169",
-    "pregunta": "Will Gina Hinojosa be TIME Person of the Year 2026?",
-    "ts": "2026-12-09T17:51:28.485577",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x1bc32be106439240f59aa25668e613831a5cdc6e",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7464129",
-    "pregunta": "Will Annie Andrews be TIME Person of the Year 2026?",
-    "ts": "2026-12-09T17:51:29.531019",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x1bc32be106439240f59aa25668e613831a5cdc6e",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "6723714",
-    "pregunta": "Will Abdul El-Sayed be TIME Person of the Year 2026?",
-    "ts": "2026-12-09T17:51:30.567089",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x1bc32be106439240f59aa25668e613831a5cdc6e",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
     "id": "2363845",
     "pregunta": "Will James Talarico be TIME Person of the Year 2026?",
-    "ts": "2026-12-09T17:51:31.604790",
+    "ts": "2026-12-09T18:05:54.446224",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x1bc32be106439240f59aa25668e613831a5cdc6e",
+    "whale_wallet": "0xe234959595e01dacd391a9502a6ad0edf4e3304a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5262639",
+    "pregunta": "Will Alexandria Ocasio-Cortez be TIME Person of the Year 2026?",
+    "ts": "2026-12-09T18:05:55.489323",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe234959595e01dacd391a9502a6ad0edf4e3304a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7506832",
+    "pregunta": "Will TIME's Person of the Year for 2026 be a woman?",
+    "ts": "2026-12-09T18:06:06.572117",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf64745161e46cbd2143f021edd92cf6bed850ccb",
     "whale_signal": "COMPRAR NO"
   }
 ]
