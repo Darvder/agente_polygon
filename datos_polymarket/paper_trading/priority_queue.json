@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7547386",
+    "pregunta": "Howard Lutnick publicly testifies before Congress by December 17?",
+    "ts": "2026-12-08T22:53:39.596200",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x97d1a1072955f50df44fb3b7621f1cc4921818ef",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7668606",
+    "pregunta": "Will the US nuclear warhead stockpile estimate be at least 3,800 in 2027?",
+    "ts": "2026-12-08T22:53:41.214150",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9578af80708f271f705e27867dcf6ec653acf066",
+    "whale_signal": "COMPRAR NO"
+  }
+]
