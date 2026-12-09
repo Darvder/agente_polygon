@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "2363844",
+    "pregunta": "Will Zohran Mamdani be TIME Person of the Year 2026?",
+    "ts": "2026-12-09T11:07:05.713836",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x22dbd51e1a4e10fff072fa24300238c64033190f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2363845",
+    "pregunta": "Will James Talarico be TIME Person of the Year 2026?",
+    "ts": "2026-12-09T11:07:06.736993",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x22dbd51e1a4e10fff072fa24300238c64033190f",
+    "whale_signal": "COMPRAR NO"
+  }
+]
