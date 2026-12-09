@@ -1,10 +1,26 @@
 [
   {
-    "id": "7673989",
-    "pregunta": "Will the highest temperature in Helsinki be 0\u00b0C on December 10?",
-    "ts": "2026-12-09T18:47:32.572913",
+    "id": "7464169",
+    "pregunta": "Will Gina Hinojosa be TIME Person of the Year 2026?",
+    "ts": "2026-12-09T18:54:45.654365",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9efda3d6354152901fc4706c3b1a9ce50b45ad00",
+    "whale_wallet": "0x17b8dd10eb8657c495fe04a469c956fcc301d5d1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2363844",
+    "pregunta": "Will Zohran Mamdani be TIME Person of the Year 2026?",
+    "ts": "2026-12-09T18:54:47.864081",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17b8dd10eb8657c495fe04a469c956fcc301d5d1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2363845",
+    "pregunta": "Will James Talarico be TIME Person of the Year 2026?",
+    "ts": "2026-12-09T18:54:48.903525",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17b8dd10eb8657c495fe04a469c956fcc301d5d1",
     "whale_signal": "COMPRAR NO"
   }
 ]
