@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "2363844",
+    "pregunta": "Will Zohran Mamdani be TIME Person of the Year 2026?",
+    "ts": "2026-12-09T14:04:57.777225",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7483135",
+    "pregunta": "Will TIME\u2019s 2026 Person of the Year fall under Democrats / Midterms?",
+    "ts": "2026-12-09T14:04:59.638339",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x99518fa0d201e7542ea2b852809da5a5c8d811bd",
+    "whale_signal": "COMPRAR NO"
+  }
+]
