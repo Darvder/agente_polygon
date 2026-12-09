@@ -1,10 +1,50 @@
 [
   {
-    "id": "7651341",
-    "pregunta": "Will the highest temperature in Milan be 11\u00b0C or higher on December 9?",
-    "ts": "2026-12-09T09:35:56.255201",
+    "id": "7464129",
+    "pregunta": "Will Annie Andrews be TIME Person of the Year 2026?",
+    "ts": "2026-12-09T09:43:25.166134",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x377326c9360302d15d5ce7f7ad5718e27837f0dd",
+    "whale_wallet": "0x56479a3a7733bdf54cf6d40735479dc470cd3dd9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2363845",
+    "pregunta": "Will James Talarico be TIME Person of the Year 2026?",
+    "ts": "2026-12-09T09:43:26.206428",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x56479a3a7733bdf54cf6d40735479dc470cd3dd9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6723714",
+    "pregunta": "Will Abdul El-Sayed be TIME Person of the Year 2026?",
+    "ts": "2026-12-09T09:43:27.416731",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x56479a3a7733bdf54cf6d40735479dc470cd3dd9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7399427",
+    "pregunta": "Will Scott Colom be TIME Person of the Year 2026?",
+    "ts": "2026-12-09T09:43:28.627971",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x56479a3a7733bdf54cf6d40735479dc470cd3dd9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2363844",
+    "pregunta": "Will Zohran Mamdani be TIME Person of the Year 2026?",
+    "ts": "2026-12-09T09:43:29.669817",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x56479a3a7733bdf54cf6d40735479dc470cd3dd9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7464137",
+    "pregunta": "Will Joshua Turek be TIME Person of the Year 2026?",
+    "ts": "2026-12-09T09:43:30.752194",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x56479a3a7733bdf54cf6d40735479dc470cd3dd9",
     "whale_signal": "COMPRAR NO"
   }
 ]
