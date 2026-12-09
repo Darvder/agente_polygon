@@ -1,26 +1,26 @@
 [
   {
-    "id": "7483135",
-    "pregunta": "Will TIME\u2019s 2026 Person of the Year fall under Democrats / Midterms?",
-    "ts": "2026-12-09T15:42:48.545404",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x047cd5ac17f54f0bf903078a3a7eb2dc35cffe7e",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
     "id": "2363844",
     "pregunta": "Will Zohran Mamdani be TIME Person of the Year 2026?",
-    "ts": "2026-12-09T15:42:49.594259",
+    "ts": "2026-12-09T15:56:57.582769",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x047cd5ac17f54f0bf903078a3a7eb2dc35cffe7e",
+    "whale_wallet": "0xc2e5359b204c4296b7e1a07603fe0b657486b3a5",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "6723714",
-    "pregunta": "Will Abdul El-Sayed be TIME Person of the Year 2026?",
-    "ts": "2026-12-09T15:42:50.637850",
+    "id": "2363845",
+    "pregunta": "Will James Talarico be TIME Person of the Year 2026?",
+    "ts": "2026-12-09T15:56:58.622948",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x047cd5ac17f54f0bf903078a3a7eb2dc35cffe7e",
+    "whale_wallet": "0xc2e5359b204c4296b7e1a07603fe0b657486b3a5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7508357",
+    "pregunta": "Will Zohran Mamdani be named StopAntisemitism's 2026 Antisemite of the Year?",
+    "ts": "2026-12-09T15:57:05.594397",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd52b8dcb4b812c4056faf41164a6f6c73f4c5c72",
     "whale_signal": "COMPRAR NO"
   }
 ]
