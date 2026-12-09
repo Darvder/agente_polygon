@@ -1,66 +1,34 @@
 [
   {
-    "id": "6322991",
-    "pregunta": "Will there be no change in Fed interest rates after the March 2027 meeting?",
-    "ts": "2026-12-09T14:17:07.588002",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x30e443872ddf63b2908a49f92cd690c304a55102",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "678414",
-    "pregunta": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
-    "ts": "2026-12-09T14:17:09.217721",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x9ba7ae7ae11df2477c567d6a5aeb5b3bc9cf00ef",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
     "id": "3215012",
     "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-    "ts": "2026-12-09T14:17:10.251442",
+    "ts": "2026-12-09T14:28:53.180961",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9ba7ae7ae11df2477c567d6a5aeb5b3bc9cf00ef",
+    "whale_wallet": "0xd218e474776403a330142299f7796e8ba32eb5c9",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "3215013",
     "pregunta": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-    "ts": "2026-12-09T14:17:11.286618",
+    "ts": "2026-12-09T14:28:55.114372",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9ba7ae7ae11df2477c567d6a5aeb5b3bc9cf00ef",
+    "whale_wallet": "0x7b002cb54b94d4bfb2fab0b2c97c049055abe86e",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "6404255",
-    "pregunta": "Will the Bank of Israel increase the Bank of Israel Interest Rate by 25 bps at the February meeting?",
-    "ts": "2026-12-09T14:17:13.164001",
+    "id": "6322992",
+    "pregunta": "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?",
+    "ts": "2026-12-09T14:28:56.195309",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xd7e52fcc07840400652ff9bbb404f996d7584c4a",
+    "whale_wallet": "0x7b002cb54b94d4bfb2fab0b2c97c049055abe86e",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7687754",
-    "pregunta": "Will GPT Astra 6.3+ debut at a score of at least 1430 by June 30, 2027?",
-    "ts": "2026-12-09T14:17:14.199226",
+    "id": "6322991",
+    "pregunta": "Will there be no change in Fed interest rates after the March 2027 meeting?",
+    "ts": "2026-12-09T14:28:58.553448",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xd7e52fcc07840400652ff9bbb404f996d7584c4a",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7029399",
-    "pregunta": "Will the 7-day average ship traffic through the Strait of Hormuz be 3+ on December 31?",
-    "ts": "2026-12-09T14:17:15.232083",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xd7e52fcc07840400652ff9bbb404f996d7584c4a",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7027913",
-    "pregunta": "Will the Fed hike-pause-hike in the next three decisions (Dec-Jan-Mar)?",
-    "ts": "2026-12-09T14:17:16.374171",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xd7e52fcc07840400652ff9bbb404f996d7584c4a",
+    "whale_wallet": "0x5a218c7ad04135830a45c41aaed7294df7809318",
     "whale_signal": "COMPRAR NO"
   }
 ]
