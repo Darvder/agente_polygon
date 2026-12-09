@@ -1,10 +1,42 @@
 [
   {
-    "id": "6403136",
-    "pregunta": "Will the next Israeli government hold fewer than 58 seats?",
-    "ts": "2026-12-09T03:34:54.948107",
+    "id": "7560183",
+    "pregunta": "Pete Hegseth out as Secretary of Defense by June 30, 2027?",
+    "ts": "2026-12-09T03:41:53.610339",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf5f9413eee82586e7ffce1992deacb02866f9ad6",
+    "whale_wallet": "0xa1089452f0224a9973505f2d4347c2ea2f08abd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278003",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $3.10?",
+    "ts": "2026-12-09T03:41:55.657983",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb3cf15f10ce065bab2f8857a1c49b85ddc5e4723",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278004",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $3.00?",
+    "ts": "2026-12-09T03:41:56.873057",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb3cf15f10ce065bab2f8857a1c49b85ddc5e4723",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7276617",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $3.00?",
+    "ts": "2026-12-09T03:41:57.914440",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb3cf15f10ce065bab2f8857a1c49b85ddc5e4723",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7276618",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
+    "ts": "2026-12-09T03:41:59.121490",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb3cf15f10ce065bab2f8857a1c49b85ddc5e4723",
     "whale_signal": "COMPRAR NO"
   }
 ]
