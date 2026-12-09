@@ -1,18 +1,26 @@
 [
   {
-    "id": "4425383",
-    "pregunta": "Will Erling Haaland rank in Google\u2019s Top 5 Most Searched People of 2026?",
-    "ts": "2026-12-09T00:31:58.963261",
+    "id": "701553",
+    "pregunta": "Will Ethereum dip to $1,000 by December 31, 2026?",
+    "ts": "2026-12-09T00:43:10.337444",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x22dbd51e1a4e10fff072fa24300238c64033190f",
+    "whale_wallet": "0x972ca06ca3be26c448fbe952a7c5cd187ebb9492",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "3251265",
-    "pregunta": "Will Erling Braut Haaland be the #1 searched athlete on Google this year?",
-    "ts": "2026-12-09T00:32:00.073827",
+    "id": "1339768",
+    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "ts": "2026-12-09T00:43:11.521426",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x22dbd51e1a4e10fff072fa24300238c64033190f",
+    "whale_wallet": "0x972ca06ca3be26c448fbe952a7c5cd187ebb9492",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "701503",
+    "pregunta": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+    "ts": "2026-12-09T00:43:12.553033",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x972ca06ca3be26c448fbe952a7c5cd187ebb9492",
     "whale_signal": "COMPRAR NO"
   }
 ]
