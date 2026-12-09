@@ -1,10 +1,66 @@
 [
   {
-    "id": "1393324",
-    "pregunta": "Predict.fun FDV above $1B one day after launch?",
-    "ts": "2026-12-09T05:44:52.258809",
+    "id": "7277466",
+    "pregunta": "Will the average Ornn B300 rental price in December 2026 be above $11.00?",
+    "ts": "2026-12-09T05:55:50.693613",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x6c6578f2fa62b307d71e9c6fcc543dbce5bb3e45",
+    "whale_wallet": "0x80a4552cdcde3b861b8adc146ab1fbd4711022cc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5154351",
+    "pregunta": "Will the Fed Pause-Hike-Hike in the next three decisions (Oct-Dec-Jan)?",
+    "ts": "2026-12-09T05:55:51.719742",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x80a4552cdcde3b861b8adc146ab1fbd4711022cc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7027911",
+    "pregunta": "Will the Fed hike-hike-hike in the next three decisions (Dec-Jan-Mar)?",
+    "ts": "2026-12-09T05:55:52.744514",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x80a4552cdcde3b861b8adc146ab1fbd4711022cc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7027913",
+    "pregunta": "Will the Fed hike-pause-hike in the next three decisions (Dec-Jan-Mar)?",
+    "ts": "2026-12-09T05:55:53.765040",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x80a4552cdcde3b861b8adc146ab1fbd4711022cc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278002",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $3.20?",
+    "ts": "2026-12-09T05:55:54.794366",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x80a4552cdcde3b861b8adc146ab1fbd4711022cc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278015",
+    "pregunta": "Will the average Ornn H100 rental price in February 2027 be above $3.20?",
+    "ts": "2026-12-09T05:55:56.840208",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x80a4552cdcde3b861b8adc146ab1fbd4711022cc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278014",
+    "pregunta": "Will the average Ornn H100 rental price in February 2027 be above $3.40?",
+    "ts": "2026-12-09T05:55:57.863124",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x80a4552cdcde3b861b8adc146ab1fbd4711022cc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277887",
+    "pregunta": "Will the average Ornn B300 rental price in December 2028 be above $15.00?",
+    "ts": "2026-12-09T05:56:00.768756",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
     "whale_signal": "COMPRAR NO"
   }
 ]
