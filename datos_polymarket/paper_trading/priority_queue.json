@@ -1,10 +1,18 @@
 [
   {
-    "id": "691340",
-    "pregunta": "AI bubble burst in 2026?",
-    "ts": "2026-12-08T19:35:21.391958",
+    "id": "7278017",
+    "pregunta": "Will the average Ornn H100 rental price in February 2027 be above $2.80?",
+    "ts": "2026-12-08T19:43:54.242911",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xae834d50aebb7dedba18903d134804d6c1262baf",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277847",
+    "pregunta": "Will the average Ornn B300 rental price in September 2027 be above $15.00?",
+    "ts": "2026-12-08T19:43:59.619217",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xed93303c8b887b9ed4dd99aa8421159b89be8538",
     "whale_signal": "COMPRAR NO"
   }
 ]
