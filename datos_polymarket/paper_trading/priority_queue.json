@@ -1,1 +1,74 @@
-[]
+[
+  {
+    "id": "7277635",
+    "pregunta": "Will the average Ornn B200 rental price in December 2026 be above $9.00?",
+    "ts": "2026-12-08T21:24:35.256605",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb82f1cf558cea5cd8d39c1de88d8065de22cbc5a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7653684",
+    "pregunta": "Will the highest temperature in Mexico City be 24\u00b0C on December 9?",
+    "ts": "2026-12-08T21:24:39.966680",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2b3cbd4d2665523a5ac4b46c315c59b352e02ac6",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7673429",
+    "pregunta": "Will the highest temperature in Warsaw be 4\u00b0C on December 10?",
+    "ts": "2026-12-08T21:24:41.013221",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2b3cbd4d2665523a5ac4b46c315c59b352e02ac6",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7673836",
+    "pregunta": "Will the highest temperature in Madrid be 13\u00b0C on December 10?",
+    "ts": "2026-12-08T21:24:42.205347",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2b3cbd4d2665523a5ac4b46c315c59b352e02ac6",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7653662",
+    "pregunta": "Will the highest temperature in Los Angeles be between 76-77\u00b0F on December 9?",
+    "ts": "2026-12-08T21:24:43.393158",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2b3cbd4d2665523a5ac4b46c315c59b352e02ac6",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7651270",
+    "pregunta": "Will the highest temperature in Munich be 3\u00b0C on December 9?",
+    "ts": "2026-12-08T21:24:44.592270",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2b3cbd4d2665523a5ac4b46c315c59b352e02ac6",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7651398",
+    "pregunta": "Will the highest temperature in Wuhan be 4\u00b0C on December 9?",
+    "ts": "2026-12-08T21:24:45.640720",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2b3cbd4d2665523a5ac4b46c315c59b352e02ac6",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7673931",
+    "pregunta": "Will the highest temperature in Moscow be -5\u00b0C on December 10?",
+    "ts": "2026-12-08T21:24:46.844047",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2b3cbd4d2665523a5ac4b46c315c59b352e02ac6",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7673769",
+    "pregunta": "Will the highest temperature in Tel Aviv be 17\u00b0C on December 10?",
+    "ts": "2026-12-08T21:24:48.051624",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2b3cbd4d2665523a5ac4b46c315c59b352e02ac6",
+    "whale_signal": "COMPRAR NO"
+  }
+]
