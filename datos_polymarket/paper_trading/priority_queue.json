@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "id": "7278032",
+    "pregunta": "Will the average Ornn H100 rental price in June 2027 be above $4.00?",
+    "ts": "2026-12-09T04:51:43.665205",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7290253",
+    "pregunta": "Will the average Ornn H100 rental price in September 2027 be above $4.60?",
+    "ts": "2026-12-09T04:51:44.858335",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278067",
+    "pregunta": "Will the average Ornn H100 rental price in December 2028 be above $5.00?",
+    "ts": "2026-12-09T04:51:47.236511",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277958",
+    "pregunta": "Will the average Ornn B200 rental price in June 2027 be above $13.00?",
+    "ts": "2026-12-09T04:51:48.283088",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277968",
+    "pregunta": "Will the average Ornn B200 rental price in September 2027 be above $13.00?",
+    "ts": "2026-12-09T04:51:49.468560",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7289968",
+    "pregunta": "Will the average Ornn B200 rental price in December 2027 be above $16.00?",
+    "ts": "2026-12-09T04:51:50.658812",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7289973",
+    "pregunta": "Will the average Ornn B200 rental price in December 2028 be above $18.00?",
+    "ts": "2026-12-09T04:51:51.859922",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  }
+]
