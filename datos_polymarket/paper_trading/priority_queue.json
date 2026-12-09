@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "7483135",
+    "pregunta": "Will TIME\u2019s 2026 Person of the Year fall under Democrats / Midterms?",
+    "ts": "2026-12-09T06:12:51.118788",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x57b00c3ccef1b6bd6962fb9ca463c4e0b38e76f4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7276619",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
+    "ts": "2026-12-09T06:13:04.162396",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb3cf15f10ce065bab2f8857a1c49b85ddc5e4723",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278003",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $3.10?",
+    "ts": "2026-12-09T06:13:05.213611",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb3cf15f10ce065bab2f8857a1c49b85ddc5e4723",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278004",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $3.00?",
+    "ts": "2026-12-09T06:13:06.262073",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb3cf15f10ce065bab2f8857a1c49b85ddc5e4723",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278005",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.90?",
+    "ts": "2026-12-09T06:13:07.303300",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb3cf15f10ce065bab2f8857a1c49b85ddc5e4723",
+    "whale_signal": "COMPRAR NO"
+  }
+]
