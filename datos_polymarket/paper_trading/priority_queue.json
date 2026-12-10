@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "678414",
+    "pregunta": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+    "ts": "2026-12-10T12:05:40.633338",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe5b49b3b107cbf33f4e0644a9ee405596bf41e3e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "678416",
+    "pregunta": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+    "ts": "2026-12-10T12:05:41.667116",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe5b49b3b107cbf33f4e0644a9ee405596bf41e3e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7404271",
+    "pregunta": "Will Iran target an Arab country by December 12, 2026?",
+    "ts": "2026-12-10T12:05:43.427612",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x62cf46cd4c3af254dccfc37a7f93de265b4b5826",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7373971",
+    "pregunta": "Russia x Ukraine prisoner exchange by December 15, 2026?",
+    "ts": "2026-12-10T12:05:45.948034",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x20e87a62372842037f969d94e3f59f12b892a4a1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7374009",
+    "pregunta": "Will Russia and Ukraine hold any diplomatic meeting by December 15, 2026?",
+    "ts": "2026-12-10T12:05:46.987181",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x20e87a62372842037f969d94e3f59f12b892a4a1",
+    "whale_signal": "COMPRAR NO"
+  }
+]
