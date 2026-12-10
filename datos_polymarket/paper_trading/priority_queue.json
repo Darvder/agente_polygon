@@ -1,26 +1,10 @@
 [
   {
-    "id": "7179198",
-    "pregunta": "Will \"Avengers: Doomsday\" score at least 75 on the Rotten Tomatoes Tomatometer?",
-    "ts": "2026-12-10T02:43:14.867629",
+    "id": "3215012",
+    "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+    "ts": "2026-12-10T02:57:11.627277",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x066db61cb41e262d3c773172ae7179d7c20c07bc",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "5194644",
-    "pregunta": "Will the median home value in Los Angeles Metro be less than $1,115,000 on December 31?",
-    "ts": "2026-12-10T02:43:17.666405",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xa234bdc751080ba6c4d2c7462523dbc27791f7eb",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "5194680",
-    "pregunta": "Will the median home value in Austin Metro be less than $397,000 on December 31?",
-    "ts": "2026-12-10T02:43:18.719317",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xa234bdc751080ba6c4d2c7462523dbc27791f7eb",
+    "whale_wallet": "0x703d865decd51379b65bc4ff5b87b2d1ffe400a3",
     "whale_signal": "COMPRAR NO"
   }
 ]
