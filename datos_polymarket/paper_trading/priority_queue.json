@@ -1,18 +1,10 @@
 [
   {
-    "id": "7277947",
-    "pregunta": "Will the average Ornn B200 rental price in March 2027 be above $10.50?",
-    "ts": "2026-12-10T04:44:50.831701",
+    "id": "2363844",
+    "pregunta": "Will Zohran Mamdani be TIME Person of the Year 2026?",
+    "ts": "2026-12-10T04:53:01.062723",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7650777",
-    "pregunta": "Will Bitcoin dip to $44,000 December 7-13?",
-    "ts": "2026-12-10T04:44:54.818173",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0xf1ef8705e9f63c790c6fffd6329aea7011718cd6",
     "whale_signal": "COMPRAR NO"
   }
 ]
