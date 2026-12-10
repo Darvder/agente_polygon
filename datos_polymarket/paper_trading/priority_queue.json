@@ -1,34 +1,42 @@
 [
   {
-    "id": "7276618",
-    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
-    "ts": "2026-12-10T00:33:37.327124",
+    "id": "7717101",
+    "pregunta": "Will Bitcoin reach $49,000 on December 10?",
+    "ts": "2026-12-10T00:48:13.157797",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277946",
-    "pregunta": "Will the average Ornn B200 rental price in March 2027 be above $11.00?",
-    "ts": "2026-12-10T00:33:38.360841",
+    "id": "7717099",
+    "pregunta": "Will Bitcoin reach $51,000 on December 10?",
+    "ts": "2026-12-10T00:48:14.301609",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277902",
-    "pregunta": "Will the average Ornn B200 rental price in January 2027 be above $9.50?",
-    "ts": "2026-12-10T00:33:39.390698",
+    "id": "7717116",
+    "pregunta": "Will Ethereum reach $1,500 on December 10?",
+    "ts": "2026-12-10T00:48:15.440825",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "3215013",
-    "pregunta": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-    "ts": "2026-12-10T00:33:41.111196",
+    "id": "7717102",
+    "pregunta": "Will Bitcoin dip to $48,000 on December 10?",
+    "ts": "2026-12-10T00:48:16.568877",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9791ef4e74a649b095c8ef2d46039e419b01a891",
+    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7464169",
+    "pregunta": "Will Gina Hinojosa be TIME Person of the Year 2026?",
+    "ts": "2026-12-10T00:48:20.154823",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x511dc158007250b1c53a53b66908352e21a23633",
     "whale_signal": "COMPRAR NO"
   }
 ]
