@@ -1,26 +1,74 @@
 [
   {
-    "id": "7278025",
-    "pregunta": "Will the average Ornn H100 rental price in March 2027 be above $3.20?",
-    "ts": "2026-12-10T00:11:11.519929",
+    "id": "2363844",
+    "pregunta": "Will Zohran Mamdani be TIME Person of the Year 2026?",
+    "ts": "2026-12-10T00:21:09.176843",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_wallet": "0x7e5972bfc25819775ee5a9d4f191919375487b8b",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7492518",
-    "pregunta": "Will Anthropic (ANT) 2027 revenue be above $100B?",
-    "ts": "2026-12-10T00:11:12.576375",
+    "id": "1818704",
+    "pregunta": "Gwyneth Paltrow as Pepper Potts?",
+    "ts": "2026-12-10T00:21:10.216442",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_wallet": "0x7e5972bfc25819775ee5a9d4f191919375487b8b",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7362352",
-    "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $7.00?",
-    "ts": "2026-12-10T00:11:13.634793",
+    "id": "6723714",
+    "pregunta": "Will Abdul El-Sayed be TIME Person of the Year 2026?",
+    "ts": "2026-12-10T00:21:11.351240",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_wallet": "0x7e5972bfc25819775ee5a9d4f191919375487b8b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2839991",
+    "pregunta": "Will any state enact a data center moratorium by December 31?",
+    "ts": "2026-12-10T00:21:13.879043",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7492521",
+    "pregunta": "Will Anthropic (ANT) 2027 revenue be above $160B?",
+    "ts": "2026-12-10T00:21:14.915385",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7715953",
+    "pregunta": "Will Anthropic (ANT) guide 2027 revenue above $110B?",
+    "ts": "2026-12-10T00:21:16.043575",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7715954",
+    "pregunta": "Will Anthropic (ANT) guide 2027 revenue above $120B?",
+    "ts": "2026-12-10T00:21:17.172237",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7715955",
+    "pregunta": "Will Anthropic (ANT) guide 2027 revenue above $130B?",
+    "ts": "2026-12-10T00:21:18.508453",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7715956",
+    "pregunta": "Will Anthropic (ANT) guide 2027 revenue above $140B?",
+    "ts": "2026-12-10T00:21:19.634005",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
     "whale_signal": "COMPRAR NO"
   }
 ]
