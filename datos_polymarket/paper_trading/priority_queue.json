@@ -1,10 +1,34 @@
 [
   {
-    "id": "7717104",
-    "pregunta": "Will Bitcoin dip to $46,000 on December 10?",
-    "ts": "2026-12-10T12:16:40.304150",
+    "id": "4338140",
+    "pregunta": "Russia x Ukraine ceasefire agreement by December 31, 2027?",
+    "ts": "2026-12-10T12:27:55.337659",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x58b3380f71bd6c706dd398a5e60bde55fa3a653c",
+    "whale_wallet": "0x67d657e52db60591b27b411f0ed1dbde811c245e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7394718",
+    "pregunta": "Russia x Ukraine energy ceasefire agreement by December 31, 2027?",
+    "ts": "2026-12-10T12:27:56.367741",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x67d657e52db60591b27b411f0ed1dbde811c245e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7494893",
+    "pregunta": "Will Bitcoin dip to $40,000 in December?",
+    "ts": "2026-12-10T12:27:57.386118",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x67d657e52db60591b27b411f0ed1dbde811c245e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7709577",
+    "pregunta": "Next Russia-Ukraine-EU Trilateral Diplomatic Meeting by March 31, 2027?",
+    "ts": "2026-12-10T12:28:07.613931",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5662a089a747257c6bc62d81274b53549f380b10",
     "whale_signal": "COMPRAR NO"
   }
 ]
