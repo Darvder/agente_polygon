@@ -1,10 +1,18 @@
 [
   {
-    "id": "7483846",
-    "pregunta": "Exact Score: SK Brann 0 - 0 SC Braga?",
-    "ts": "2026-12-10T13:26:29.426072",
+    "id": "7336151",
+    "pregunta": "Will Natural Gas (NG) hit (LOW) $3.20 in December?",
+    "ts": "2026-12-10T13:33:49.927496",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x0d2d845a6ff64e31e04a70afce8a573940767ff5",
+    "whale_wallet": "0x40604cb1f958c03bea0b18aa43e4cb0d62f33ec3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "691340",
+    "pregunta": "AI bubble burst in 2026?",
+    "ts": "2026-12-10T13:33:50.969362",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x40604cb1f958c03bea0b18aa43e4cb0d62f33ec3",
     "whale_signal": "COMPRAR NO"
   }
 ]
