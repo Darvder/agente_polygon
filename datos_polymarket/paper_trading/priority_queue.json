@@ -1,18 +1,18 @@
 [
   {
-    "id": "7559110",
-    "pregunta": "Will Satoshi move any Bitcoin by December 31, 2027?",
-    "ts": "2026-12-10T10:38:42.819921",
+    "id": "3215013",
+    "pregunta": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+    "ts": "2026-12-10T10:43:31.873317",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x1904e8cd40ed203b9feef88ca8026121a59fe75e",
+    "whale_wallet": "0xeee1b757ce93e076fdb4c1f4ff183dc302c53e28",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "679022",
-    "pregunta": "Will David Lisnard win the 2027 French presidential election?",
-    "ts": "2026-12-10T10:38:44.756785",
+    "id": "3215012",
+    "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+    "ts": "2026-12-10T10:43:33.708947",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x749dcc57de7015abfc6324ff3378dd17e6551fb3",
+    "whale_wallet": "0xd32ce89f16509d3c8f8b5e9750305a5b2bc2a4c2",
     "whale_signal": "COMPRAR NO"
   }
 ]
