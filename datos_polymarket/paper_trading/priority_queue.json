@@ -1,74 +1,34 @@
 [
   {
+    "id": "1339768",
+    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "ts": "2026-12-09T19:32:58.459834",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x56ad6bd05999e0f33ea9c05a48ccb1364a46f13e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277655",
+    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $10.50?",
+    "ts": "2026-12-09T19:33:00.221994",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x047cd5ac17f54f0bf903078a3a7eb2dc35cffe7e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
     "id": "4418549",
     "pregunta": "AI lab announces Riemann Hypothesis solution in 2026?",
-    "ts": "2026-12-09T19:22:18.451447",
+    "ts": "2026-12-09T19:33:03.328599",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x24ded84d901a743cfee095f8082b0f9f647183cb",
+    "whale_wallet": "0x047cd5ac17f54f0bf903078a3a7eb2dc35cffe7e",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "4412298",
-    "pregunta": "Will Anthropic announce a Millennium Prize solution by December 31, 2026?",
-    "ts": "2026-12-09T19:22:19.512881",
+    "id": "7494893",
+    "pregunta": "Will Bitcoin dip to $40,000 in December?",
+    "ts": "2026-12-09T19:33:06.026399",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x24ded84d901a743cfee095f8082b0f9f647183cb",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "2363845",
-    "pregunta": "Will James Talarico be TIME Person of the Year 2026?",
-    "ts": "2026-12-09T19:22:23.316025",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x2b5c2b778ae4e080ab2f64024ae9ad938d361df5",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "2363844",
-    "pregunta": "Will Zohran Mamdani be TIME Person of the Year 2026?",
-    "ts": "2026-12-09T19:22:24.359953",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x2b5c2b778ae4e080ab2f64024ae9ad938d361df5",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7464169",
-    "pregunta": "Will Gina Hinojosa be TIME Person of the Year 2026?",
-    "ts": "2026-12-09T19:22:25.406140",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x2b5c2b778ae4e080ab2f64024ae9ad938d361df5",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7464129",
-    "pregunta": "Will Annie Andrews be TIME Person of the Year 2026?",
-    "ts": "2026-12-09T19:22:26.441850",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x2b5c2b778ae4e080ab2f64024ae9ad938d361df5",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7399427",
-    "pregunta": "Will Scott Colom be TIME Person of the Year 2026?",
-    "ts": "2026-12-09T19:22:27.486179",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x2b5c2b778ae4e080ab2f64024ae9ad938d361df5",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "6976755",
-    "pregunta": "Will a single person become TIME's 2026 Person of the Year?",
-    "ts": "2026-12-09T19:22:29.367156",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x22dbd51e1a4e10fff072fa24300238c64033190f",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7464137",
-    "pregunta": "Will Joshua Turek be TIME Person of the Year 2026?",
-    "ts": "2026-12-09T19:22:30.410237",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x22dbd51e1a4e10fff072fa24300238c64033190f",
+    "whale_wallet": "0x03805a13a0b3e058f55f6c6af95389d4f431073d",
     "whale_signal": "COMPRAR NO"
   }
 ]
