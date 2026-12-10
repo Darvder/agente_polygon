@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7362305",
+    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $6.50?",
+    "ts": "2026-12-10T06:37:51.381443",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc722c1a1a0bfddf4e0edb3286f7ebce127221334",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7492521",
+    "pregunta": "Will Anthropic (ANT) 2027 revenue be above $160B?",
+    "ts": "2026-12-10T06:37:53.471396",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc722c1a1a0bfddf4e0edb3286f7ebce127221334",
+    "whale_signal": "COMPRAR NO"
+  }
+]
