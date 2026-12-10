@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "2363844",
+    "pregunta": "Will Zohran Mamdani be TIME Person of the Year 2026?",
+    "ts": "2026-12-09T23:38:59.943879",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x19bb8bf4bd5cc5cdbc43d2745e14e525fafe8070",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7650809",
+    "pregunta": "Will Ethereum dip to $1,400 December 7-13?",
+    "ts": "2026-12-09T23:39:01.872552",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  }
+]
