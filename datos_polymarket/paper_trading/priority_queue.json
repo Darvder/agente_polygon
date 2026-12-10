@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "id": "7673790",
+    "pregunta": "Will the highest temperature in Hong Kong be 23\u00b0C on December 10?",
+    "ts": "2026-12-10T01:04:56.477684",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9d78a3f710dcc877f4b29f7540723079583a883f",
+    "whale_signal": "COMPRAR NO"
+  }
+]
