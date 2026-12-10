@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "7729761",
+    "pregunta": "Will Kai Cenat finish his Marvel movie marathon by December 11, 9:59 PM ET?",
+    "ts": "2026-12-10T15:34:18.670421",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xda3eb33b7295977782959ba5e3198973551de9ca",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7679429",
+    "pregunta": "Will Kai Cenat finish his Marvel movie marathon by December 11, 11:59 PM ET?",
+    "ts": "2026-12-10T15:34:20.703042",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xda3eb33b7295977782959ba5e3198973551de9ca",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7583911",
+    "pregunta": "Will Anthropic (ANT) Q1 revenue be above $27B?",
+    "ts": "2026-12-10T15:34:23.017772",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe38144dd45632a9f59fe210038f8c0e99de13ba9",
+    "whale_signal": "COMPRAR NO"
+  }
+]
