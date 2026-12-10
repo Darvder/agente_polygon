@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "4662694",
+    "pregunta": "Will Anthropic announce bankruptcy by December 31, 2028?",
+    "ts": "2026-12-09T22:14:36.027990",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xcdf82242c9984bd8d274085ab54165633c54b8ea",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2363844",
+    "pregunta": "Will Zohran Mamdani be TIME Person of the Year 2026?",
+    "ts": "2026-12-09T22:14:38.774371",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1a94e87006b29b47873c4ef0359f7509f8a7db1d",
+    "whale_signal": "COMPRAR NO"
+  }
+]
