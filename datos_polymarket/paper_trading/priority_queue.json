@@ -1,18 +1,50 @@
 [
   {
-    "id": "4338142",
-    "pregunta": "Russia x Ukraine ceasefire agreement by November 30, 2027?",
-    "ts": "2026-12-10T18:05:53.240494",
+    "id": "3215012",
+    "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+    "ts": "2026-12-10T18:12:58.838191",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x67d657e52db60591b27b411f0ed1dbde811c245e",
+    "whale_wallet": "0x7cf93583951552553bc0d243a8582a3410ed2798",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "4338140",
-    "pregunta": "Russia x Ukraine ceasefire agreement by December 31, 2027?",
-    "ts": "2026-12-10T18:05:54.385744",
+    "id": "691340",
+    "pregunta": "AI bubble burst in 2026?",
+    "ts": "2026-12-10T18:13:00.795828",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x67d657e52db60591b27b411f0ed1dbde811c245e",
+    "whale_wallet": "0xd5b97d08ec6098407bfbf66c2786ccc9967fe44e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4566451",
+    "pregunta": "Will Ferencvaros finish top 8 in UEL league phase?",
+    "ts": "2026-12-10T18:13:03.825010",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7cbefea2f57bf129ea3446d53397b9520747c4b7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4566902",
+    "pregunta": "Will Ferencvaros finish 9th-24th in UEL league phase?",
+    "ts": "2026-12-10T18:13:08.725274",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7cbefea2f57bf129ea3446d53397b9520747c4b7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4566919",
+    "pregunta": "Will Celta Vigo finish 9th-24th in UEL league phase?",
+    "ts": "2026-12-10T18:13:09.803543",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7cbefea2f57bf129ea3446d53397b9520747c4b7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4175651",
+    "pregunta": "Will Sunderland reach the 2027 UEFA Europa League Round of 16?",
+    "ts": "2026-12-10T18:13:11.006754",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7cbefea2f57bf129ea3446d53397b9520747c4b7",
     "whale_signal": "COMPRAR NO"
   }
 ]
