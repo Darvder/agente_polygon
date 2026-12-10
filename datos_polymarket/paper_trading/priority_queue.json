@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7559110",
+    "pregunta": "Will Satoshi move any Bitcoin by December 31, 2027?",
+    "ts": "2026-12-10T10:38:42.819921",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1904e8cd40ed203b9feef88ca8026121a59fe75e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "679022",
+    "pregunta": "Will David Lisnard win the 2027 French presidential election?",
+    "ts": "2026-12-10T10:38:44.756785",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x749dcc57de7015abfc6324ff3378dd17e6551fb3",
+    "whale_signal": "COMPRAR NO"
+  }
+]
