@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7717619",
+    "pregunta": "Will the highest temperature in Shanghai be 14\u00b0C on December 12?",
+    "ts": "2026-12-10T13:18:05.383707",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x77f069c3233901628c89d0e8ea5bb510a2822b1f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7717585",
+    "pregunta": "Will the highest temperature in Tel Aviv be 19\u00b0C on December 12?",
+    "ts": "2026-12-10T13:18:06.568843",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x77f069c3233901628c89d0e8ea5bb510a2822b1f",
+    "whale_signal": "COMPRAR NO"
+  }
+]
