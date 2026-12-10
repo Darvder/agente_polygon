@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": "679022",
+    "pregunta": "Will David Lisnard win the 2027 French presidential election?",
+    "ts": "2026-12-10T15:08:29.400368",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd12f443b6a45225ae65d519a4bdef568d29ce85a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7494402",
+    "pregunta": "Will Elon Musk post 340-359 tweets from December 4 to December 11, 2026?",
+    "ts": "2026-12-10T15:08:33.255431",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8101c9090ae396887d2f69074a44c59f4643f01b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7494403",
+    "pregunta": "Will Elon Musk post 360-379 tweets from December 4 to December 11, 2026?",
+    "ts": "2026-12-10T15:08:35.326199",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8101c9090ae396887d2f69074a44c59f4643f01b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6424795",
+    "pregunta": "Israel military action against Syria by December 31, 2026?",
+    "ts": "2026-12-10T15:08:36.369336",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8101c9090ae396887d2f69074a44c59f4643f01b",
+    "whale_signal": "COMPRAR NO"
+  }
+]
