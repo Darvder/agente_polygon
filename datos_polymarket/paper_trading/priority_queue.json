@@ -2,9 +2,25 @@
   {
     "id": "6723714",
     "pregunta": "Will Abdul El-Sayed be TIME Person of the Year 2026?",
-    "ts": "2026-12-09T20:24:49.839591",
+    "ts": "2026-12-09T20:36:15.142288",
     "origen": "whale_copytrader",
     "whale_wallet": "0x8d82b48442be48dc3e39af9a3a221cf00146c7e9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5262639",
+    "pregunta": "Will Alexandria Ocasio-Cortez be TIME Person of the Year 2026?",
+    "ts": "2026-12-09T20:36:18.215381",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8d82b48442be48dc3e39af9a3a221cf00146c7e9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3215013",
+    "pregunta": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+    "ts": "2026-12-09T20:36:19.978315",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8e5d645db9fe1f799406b7af41d2e22347a9e6e4",
     "whale_signal": "COMPRAR NO"
   }
 ]
