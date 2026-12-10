@@ -1,10 +1,42 @@
 [
   {
-    "id": "3215013",
-    "pregunta": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-    "ts": "2026-12-10T11:17:44.344752",
+    "id": "6684984",
+    "pregunta": "Will FURIA Win the PGL Major Singapore 2026?",
+    "ts": "2026-12-10T11:28:02.869656",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xeee1b757ce93e076fdb4c1f4ff183dc302c53e28",
+    "whale_wallet": "0x66bae17263f56a55380d785cb3ac9cbdb303621f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7650777",
+    "pregunta": "Will Bitcoin dip to $44,000 December 7-13?",
+    "ts": "2026-12-10T11:28:04.746997",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7650811",
+    "pregunta": "Will Ethereum dip to $1,300 December 7-13?",
+    "ts": "2026-12-10T11:28:05.902550",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7650807",
+    "pregunta": "Will Ethereum reach $1,600 December 7-13?",
+    "ts": "2026-12-10T11:28:06.933795",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7650809",
+    "pregunta": "Will Ethereum dip to $1,400 December 7-13?",
+    "ts": "2026-12-10T11:28:08.085901",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
   }
 ]
