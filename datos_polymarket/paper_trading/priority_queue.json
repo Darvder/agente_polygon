@@ -1,10 +1,42 @@
 [
   {
-    "id": "3215012",
-    "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-    "ts": "2026-12-10T10:57:38.538408",
+    "id": "7681510",
+    "pregunta": "Will the price of Ethereum be above $1,400 on December 15?",
+    "ts": "2026-12-10T11:03:03.461347",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xcbf33cdb7e3e15ba3910a7344131e16db1bbee91",
+    "whale_wallet": "0x17dbae6fecba1c02bd673887b3cd94b75529c1e8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7611453",
+    "pregunta": "Will the price of Bitcoin be above $46,000 on December 12?",
+    "ts": "2026-12-10T11:03:04.616521",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17dbae6fecba1c02bd673887b3cd94b75529c1e8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7681550",
+    "pregunta": "Will the price of Bitcoin be above $44,000 on December 15?",
+    "ts": "2026-12-10T11:03:05.770674",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17dbae6fecba1c02bd673887b3cd94b75529c1e8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7611430",
+    "pregunta": "Will the price of Bitcoin be between $44,000 and $46,000 on December 12?",
+    "ts": "2026-12-10T11:03:06.923560",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17dbae6fecba1c02bd673887b3cd94b75529c1e8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "679022",
+    "pregunta": "Will David Lisnard win the 2027 French presidential election?",
+    "ts": "2026-12-10T11:03:09.540250",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x95b3948a47963e04d1496a68f54fe72dbe021df1",
     "whale_signal": "COMPRAR NO"
   }
 ]
