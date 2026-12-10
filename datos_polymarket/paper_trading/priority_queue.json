@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": "7464169",
+    "pregunta": "Will Gina Hinojosa be TIME Person of the Year 2026?",
+    "ts": "2026-12-09T21:33:16.905987",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17b8dd10eb8657c495fe04a469c956fcc301d5d1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7464129",
+    "pregunta": "Will Annie Andrews be TIME Person of the Year 2026?",
+    "ts": "2026-12-09T21:33:19.834411",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1bc32be106439240f59aa25668e613831a5cdc6e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7464137",
+    "pregunta": "Will Joshua Turek be TIME Person of the Year 2026?",
+    "ts": "2026-12-09T21:33:20.873133",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1bc32be106439240f59aa25668e613831a5cdc6e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5262639",
+    "pregunta": "Will Alexandria Ocasio-Cortez be TIME Person of the Year 2026?",
+    "ts": "2026-12-09T21:33:21.904867",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1bc32be106439240f59aa25668e613831a5cdc6e",
+    "whale_signal": "COMPRAR NO"
+  }
+]
