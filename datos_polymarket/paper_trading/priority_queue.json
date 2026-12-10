@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "7278025",
+    "pregunta": "Will the average Ornn H100 rental price in March 2027 be above $3.20?",
+    "ts": "2026-12-10T00:11:11.519929",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7492518",
+    "pregunta": "Will Anthropic (ANT) 2027 revenue be above $100B?",
+    "ts": "2026-12-10T00:11:12.576375",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362352",
+    "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $7.00?",
+    "ts": "2026-12-10T00:11:13.634793",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  }
+]
