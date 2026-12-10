@@ -1,10 +1,18 @@
 [
   {
-    "id": "3215013",
-    "pregunta": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-    "ts": "2026-12-10T04:24:14.163325",
+    "id": "7515206",
+    "pregunta": "Will Andi Amran Sulaiman be the next Vice President of Indonesia?",
+    "ts": "2026-12-10T04:38:41.242061",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x74e8ca4e8d9502b8740402d902b92dfe129e438f",
+    "whale_wallet": "0x20efb102ec2854cea37c927fbc116aab9e09992c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7494402",
+    "pregunta": "Will Elon Musk post 340-359 tweets from December 4 to December 11, 2026?",
+    "ts": "2026-12-10T04:38:44.478987",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc4d5a24a240ec9f52669e3251e0473fd0c5687cf",
     "whale_signal": "COMPRAR NO"
   }
 ]
