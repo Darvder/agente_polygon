@@ -1,16 +1,24 @@
 [
   {
-    "id": "7277653",
-    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $11.50?",
-    "ts": "2026-12-10T17:18:07.354448",
+    "id": "1339768",
+    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "ts": "2026-12-10T17:24:58.560271",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
+    "whale_wallet": "0x19e60d23a8fba10bba4459eac669e129c64b3d37",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277465",
-    "pregunta": "Will the average Ornn B300 rental price in December 2026 be above $11.50?",
-    "ts": "2026-12-10T17:18:17.008266",
+    "id": "701503",
+    "pregunta": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+    "ts": "2026-12-10T17:24:59.606242",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x19e60d23a8fba10bba4459eac669e129c64b3d37",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6831496",
+    "pregunta": "US x Iran Effective Ceasefire by November 30?",
+    "ts": "2026-12-10T17:25:02.296027",
     "origen": "whale_copytrader",
     "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
     "whale_signal": "COMPRAR NO"
