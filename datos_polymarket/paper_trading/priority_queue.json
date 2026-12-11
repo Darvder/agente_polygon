@@ -1,82 +1,10 @@
 [
   {
-    "id": "7278038",
-    "pregunta": "Will the average Ornn H100 rental price in June 2027 be above $2.80?",
-    "ts": "2026-12-11T09:16:49.552276",
+    "id": "7660144",
+    "pregunta": "Will the price of Bitcoin be above $46,000 on December 14?",
+    "ts": "2026-12-11T09:22:50.545874",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7278037",
-    "pregunta": "Will the average Ornn H100 rental price in June 2027 be above $3.00?",
-    "ts": "2026-12-11T09:16:50.753191",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7277879",
-    "pregunta": "Will the average Ornn B300 rental price in December 2027 be above $10.00?",
-    "ts": "2026-12-11T09:16:51.956359",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7277860",
-    "pregunta": "Will the average Ornn B300 rental price in September 2027 be above $10.00?",
-    "ts": "2026-12-11T09:16:53.151765",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7277637",
-    "pregunta": "Will the average Ornn B200 rental price in December 2026 be above $8.60?",
-    "ts": "2026-12-11T09:16:54.212564",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "920403",
-    "pregunta": "Variational FDV above $1B one day after launch?",
-    "ts": "2026-12-11T09:16:57.125515",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xd0b99d4e92d82748acaef349f85a6e9bba4a74d8",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "1339768",
-    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-    "ts": "2026-12-11T09:16:59.035120",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x03805a13a0b3e058f55f6c6af95389d4f431073d",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7494893",
-    "pregunta": "Will Bitcoin dip to $40,000 in December?",
-    "ts": "2026-12-11T09:17:00.084262",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x03805a13a0b3e058f55f6c6af95389d4f431073d",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7738724",
-    "pregunta": "Will Bitcoin dip to $44,000 on December 11?",
-    "ts": "2026-12-11T09:17:02.215305",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7738790",
-    "pregunta": "Will XRP dip to $0.75 on December 11?",
-    "ts": "2026-12-11T09:17:03.266585",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
+    "whale_wallet": "0xe94bf89e66b852d60866667bddf7bff9dad65abe",
     "whale_signal": "COMPRAR NO"
   }
 ]
