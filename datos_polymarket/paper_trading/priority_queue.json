@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "679022",
+    "pregunta": "Will David Lisnard win the 2027 French presidential election?",
+    "ts": "2026-12-11T08:42:23.716059",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa2ac9772ec9477f2afc0ead7454014cc6cfc7f76",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7624979",
+    "pregunta": "Will the match end in a draw?",
+    "ts": "2026-12-11T08:42:24.821792",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa2ac9772ec9477f2afc0ead7454014cc6cfc7f76",
+    "whale_signal": "COMPRAR NO"
+  }
+]
