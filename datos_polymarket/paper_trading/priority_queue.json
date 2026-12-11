@@ -1,34 +1,18 @@
 [
   {
-    "id": "7559111",
-    "pregunta": "Will Satoshi move any Bitcoin by June 30, 2027?",
-    "ts": "2026-12-11T08:17:50.187361",
+    "id": "4904275",
+    "pregunta": "Will Claude Opus 5.6+ debut at an output token price of at least $20 by June 30, 2027?",
+    "ts": "2026-12-11T08:26:05.307686",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x76d834b64b854b1bfb9e168be2b184f47e4968fc",
+    "whale_wallet": "0x5a0d0c6eee71b96db16e5e271e0fa724be8dfa97",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7561665",
-    "pregunta": "Will Bitcoin reach $57,500 in December?",
-    "ts": "2026-12-11T08:17:51.251574",
+    "id": "4895505",
+    "pregunta": "Next Claude Opus (5.6+) released by December 31, 2026?",
+    "ts": "2026-12-11T08:26:06.327841",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x76d834b64b854b1bfb9e168be2b184f47e4968fc",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7494893",
-    "pregunta": "Will Bitcoin dip to $40,000 in December?",
-    "ts": "2026-12-11T08:17:53.100108",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7580398",
-    "pregunta": "Will the price of Bitcoin be between $46,000 and $48,000 on December 11?",
-    "ts": "2026-12-11T08:17:54.283985",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0x5a0d0c6eee71b96db16e5e271e0fa724be8dfa97",
     "whale_signal": "COMPRAR NO"
   }
 ]
