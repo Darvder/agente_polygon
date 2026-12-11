@@ -1,26 +1,26 @@
 [
   {
-    "id": "7536962",
-    "pregunta": "Will JOLTS Job Openings be between 7.5M and 7.6M in November?",
-    "ts": "2026-12-11T04:04:25.021959",
+    "id": "7278017",
+    "pregunta": "Will the average Ornn H100 rental price in February 2027 be above $2.80?",
+    "ts": "2026-12-11T04:16:11.428767",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xde18162d38cd41fd8c27872584d9451120427ca8",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "1393322",
-    "pregunta": "Predict.fun FDV above $600M one day after launch?",
-    "ts": "2026-12-11T04:04:26.886775",
+    "id": "7362366",
+    "pregunta": "Will the average Ornn H200 rental price in February 2027 be above $6.00?",
+    "ts": "2026-12-11T04:16:12.483608",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8ac5587343a63a2b0df2ba8e70489bbaeb85c897",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "1393324",
     "pregunta": "Predict.fun FDV above $1B one day after launch?",
-    "ts": "2026-12-11T04:04:27.931992",
+    "ts": "2026-12-11T04:16:14.355505",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8ac5587343a63a2b0df2ba8e70489bbaeb85c897",
+    "whale_wallet": "0xba0d049aa32383efdcb1b5e6535dcd984c369a6e",
     "whale_signal": "COMPRAR NO"
   }
 ]
