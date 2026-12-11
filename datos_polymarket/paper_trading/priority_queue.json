@@ -1,10 +1,26 @@
 [
   {
-    "id": "6684994",
-    "pregunta": "Will Natus Vincere Win the PGL Major Singapore 2026?",
-    "ts": "2026-12-11T12:35:02.131651",
+    "id": "7394331",
+    "pregunta": "Next Z.ai GLM (5.5+) released by December 31, 2026?",
+    "ts": "2026-12-11T12:43:04.817256",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb07526682e5ef2f284bace1eb8ca5ed70743cfe6",
+    "whale_wallet": "0x736539924a5602b37a03a54fc12c1cc8f98964da",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7687730",
+    "pregunta": "Will GPT Astra 6.3+ be released on December 11, 2026?",
+    "ts": "2026-12-11T12:43:05.960954",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x736539924a5602b37a03a54fc12c1cc8f98964da",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7685008",
+    "pregunta": "Next GPT Sol (6.3+) released by December 18, 2026?",
+    "ts": "2026-12-11T12:43:07.027363",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x736539924a5602b37a03a54fc12c1cc8f98964da",
     "whale_signal": "COMPRAR NO"
   }
 ]
