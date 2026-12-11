@@ -1,26 +1,10 @@
 [
   {
-    "id": "7650780",
-    "pregunta": "Will Bitcoin dip to $42,000 December 7-13?",
-    "ts": "2026-12-11T00:54:45.201058",
+    "id": "3748067",
+    "pregunta": "Will Bitcoin hit $100k by December 31, 2027?",
+    "ts": "2026-12-11T01:07:13.243314",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x1a4b78a33f4ce0c60892e8fed590d24207d12eff",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7503886",
-    "pregunta": "US x Iran effective ceasefire continues through December 22, 2026?",
-    "ts": "2026-12-11T00:54:46.261035",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x1a4b78a33f4ce0c60892e8fed590d24207d12eff",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "4418549",
-    "pregunta": "AI lab announces Riemann Hypothesis solution in 2026?",
-    "ts": "2026-12-11T00:54:47.300657",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x1a4b78a33f4ce0c60892e8fed590d24207d12eff",
+    "whale_wallet": "0xcc500cbcc8b7cf5bd21975ebbea34f21b5644c82",
     "whale_signal": "COMPRAR NO"
   }
 ]
