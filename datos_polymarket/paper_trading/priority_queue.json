@@ -1,26 +1,10 @@
 [
   {
-    "id": "7697386",
-    "pregunta": "Will the highest temperature in Shanghai be 11\u00b0C on December 11?",
-    "ts": "2026-12-10T21:11:00.294444",
+    "id": "3215013",
+    "pregunta": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+    "ts": "2026-12-10T21:26:37.126465",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9c237ad435792d8d435bb7df9105330640597c89",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7697546",
-    "pregunta": "Will the highest temperature in Chengdu be 11\u00b0C on December 11?",
-    "ts": "2026-12-10T21:11:01.466152",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x9c237ad435792d8d435bb7df9105330640597c89",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7697504",
-    "pregunta": "Will the highest temperature in Beijing be -1\u00b0C on December 11?",
-    "ts": "2026-12-10T21:11:02.542418",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x9c237ad435792d8d435bb7df9105330640597c89",
+    "whale_wallet": "0xfbe66593e49c4e7a7180a2582f041158bfb800f8",
     "whale_signal": "COMPRAR NO"
   }
 ]
