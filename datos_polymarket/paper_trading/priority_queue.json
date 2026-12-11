@@ -1,10 +1,18 @@
 [
   {
-    "id": "3748067",
-    "pregunta": "Will Bitcoin hit $100k by December 31, 2027?",
-    "ts": "2026-12-11T01:07:13.243314",
+    "id": "5727014",
+    "pregunta": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
+    "ts": "2026-12-11T01:15:55.017181",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xcc500cbcc8b7cf5bd21975ebbea34f21b5644c82",
+    "whale_wallet": "0x5cd5c8d7a17c78d7389d8b87b611aed83322ac33",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5727013",
+    "pregunta": "No change in Bank of England\u2019s interest rates after December 2026 meeting?",
+    "ts": "2026-12-11T01:15:56.051351",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5cd5c8d7a17c78d7389d8b87b611aed83322ac33",
     "whale_signal": "COMPRAR NO"
   }
 ]
