@@ -1,10 +1,18 @@
 [
   {
-    "id": "7580395",
-    "pregunta": "Will the price of Bitcoin be between $44,000 and $46,000 on December 11?",
-    "ts": "2026-12-10T23:17:24.998881",
+    "id": "561975",
+    "pregunta": "Will Marco Rubio win the 2028 Republican presidential nomination?",
+    "ts": "2026-12-10T23:27:21.161885",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x01008a5f4a3a4dea26850cdfd8cbcab0c57dccc6",
+    "whale_wallet": "0xf24482c8a844463322a9941203ec791f07bc9b9e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6723102",
+    "pregunta": "Marco Rubio out as Secretary of State by March 31, 2027?",
+    "ts": "2026-12-10T23:27:23.300716",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6d9fc316c3b8377060a44b852ba664adbfd59790",
     "whale_signal": "COMPRAR NO"
   }
 ]
