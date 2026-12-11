@@ -1,10 +1,90 @@
 [
   {
-    "id": "2243897",
-    "pregunta": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
-    "ts": "2026-12-11T15:46:17.923322",
+    "id": "7591402",
+    "pregunta": "Will Micron (MU) close at $740-$760 on the final day of trading of the week of Dec 7 \u2013 Dec 11?",
+    "ts": "2026-12-11T15:53:10.744514",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
+    "whale_wallet": "0x38d812aff0b79f3bf5da2a477f780bcc163eea7c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7590917",
+    "pregunta": "Will Google (GOOGL) close at $265-$270 on the final day of trading of the week of Dec 7 \u2013 Dec 11?",
+    "ts": "2026-12-11T15:53:12.962105",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x38d812aff0b79f3bf5da2a477f780bcc163eea7c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7591234",
+    "pregunta": "Will Palantir (PLTR) close at $178-$180 on the final day of trading of the week of Dec 7 \u2013 Dec 11?",
+    "ts": "2026-12-11T15:53:14.126623",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x38d812aff0b79f3bf5da2a477f780bcc163eea7c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7591500",
+    "pregunta": "Will Micron (MU) finish week of December 7 above $760?",
+    "ts": "2026-12-11T15:53:18.314249",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7590755",
+    "pregunta": "Will Apple (AAPL) close at $335-$340 on the final day of trading of the week of Dec 7 \u2013 Dec 11?",
+    "ts": "2026-12-11T15:53:19.471202",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7591544",
+    "pregunta": "Will SpaceX (SPCX) finish week of December 7 above $140?",
+    "ts": "2026-12-11T15:53:20.625181",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7591465",
+    "pregunta": "Will SpaceX (SPCX) close at $135-$140 on the final day of trading of the week of Dec 7 \u2013 Dec 11?",
+    "ts": "2026-12-11T15:53:21.785740",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7591498",
+    "pregunta": "Will Micron (MU) finish week of December 7 above $750?",
+    "ts": "2026-12-11T15:53:22.940234",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7590947",
+    "pregunta": "Will Google (GOOGL) finish week of December 7 above $270?",
+    "ts": "2026-12-11T15:53:24.089271",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7722274",
+    "pregunta": "Will Apple (AAPL) close above $340 on December 11?",
+    "ts": "2026-12-11T15:53:25.250301",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7722333",
+    "pregunta": "Will Google (GOOGL) close above $270 on December 11?",
+    "ts": "2026-12-11T15:53:26.297315",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
     "whale_signal": "COMPRAR NO"
   }
 ]
