@@ -1,18 +1,98 @@
 [
   {
-    "id": "7638248",
-    "pregunta": "Will the price of Bitcoin be between $44,000 and $46,000 on December 13?",
-    "ts": "2026-12-11T14:44:32.635259",
+    "id": "7591355",
+    "pregunta": "Will Palantir (PLTR) finish week of December 7 above $178?",
+    "ts": "2026-12-11T15:02:45.277799",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7638294",
-    "pregunta": "Will the price of Bitcoin be above $46,000 on December 13?",
-    "ts": "2026-12-11T14:44:33.669442",
+    "id": "7722333",
+    "pregunta": "Will Google (GOOGL) close above $270 on December 11?",
+    "ts": "2026-12-11T15:02:46.300243",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7591358",
+    "pregunta": "Will Palantir (PLTR) finish week of December 7 above $179?",
+    "ts": "2026-12-11T15:02:47.486440",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7591467",
+    "pregunta": "Will SpaceX (SPCX) close at $140-$145 on the final day of trading of the week of Dec 7 \u2013 Dec 11?",
+    "ts": "2026-12-11T15:02:48.675094",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7591079",
+    "pregunta": "Will NVIDIA (NVDA) close at $125-$130 on the final day of trading of the week of Dec 7 \u2013 Dec 11?",
+    "ts": "2026-12-11T15:02:49.856275",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7722327",
+    "pregunta": "Will Amazon (AMZN) close above $250 on December 11?",
+    "ts": "2026-12-11T15:02:51.043914",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7591544",
+    "pregunta": "Will SpaceX (SPCX) finish week of December 7 above $140?",
+    "ts": "2026-12-11T15:02:52.064469",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7591365",
+    "pregunta": "Will Palantir (PLTR) finish week of December 7 above $181?",
+    "ts": "2026-12-11T15:02:53.084678",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7722358",
+    "pregunta": "Will NVIDIA (NVDA) close above $130 on December 11?",
+    "ts": "2026-12-11T15:02:54.268861",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7591402",
+    "pregunta": "Will Micron (MU) close at $740-$760 on the final day of trading of the week of Dec 7 \u2013 Dec 11?",
+    "ts": "2026-12-11T15:02:55.456957",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7591234",
+    "pregunta": "Will Palantir (PLTR) close at $178-$180 on the final day of trading of the week of Dec 7 \u2013 Dec 11?",
+    "ts": "2026-12-11T15:02:56.643369",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2243897",
+    "pregunta": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
+    "ts": "2026-12-11T15:03:20.998177",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x38f50488b14a87769e0c5cd6c514b6c2e8ec6824",
     "whale_signal": "COMPRAR NO"
   }
 ]
