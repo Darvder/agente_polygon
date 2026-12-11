@@ -1,10 +1,26 @@
 [
   {
-    "id": "3848215",
-    "pregunta": "Will Willem II be relegated from the 2026-27 Eredivisie?",
-    "ts": "2026-12-10T22:24:38.216388",
+    "id": "7494893",
+    "pregunta": "Will Bitcoin dip to $40,000 in December?",
+    "ts": "2026-12-10T22:37:00.243701",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb3054a6512f11dd794f0b56e96e0714cbcba2383",
+    "whale_wallet": "0xa55771fced93da3cea427d3233c96602910a5e8a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7494909",
+    "pregunta": "Will Ethereum dip to $1,200 in December?",
+    "ts": "2026-12-10T22:37:01.423219",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa55771fced93da3cea427d3233c96602910a5e8a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7515205",
+    "pregunta": "Will Sugiono be the next Vice President of Indonesia?",
+    "ts": "2026-12-10T22:37:03.256041",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7f2364d39805105b594609eca3c7207427aa40b4",
     "whale_signal": "COMPRAR NO"
   }
 ]
