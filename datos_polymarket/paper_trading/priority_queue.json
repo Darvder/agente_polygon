@@ -1,42 +1,34 @@
 [
   {
-    "id": "7638294",
-    "pregunta": "Will the price of Bitcoin be above $46,000 on December 13?",
-    "ts": "2026-12-11T16:05:45.678821",
+    "id": "7404249",
+    "pregunta": "Iran full airspace closure by March 31, 2027?",
+    "ts": "2026-12-11T16:14:41.367720",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_wallet": "0x08458f7e9d2858027de579e4c3ca305475496b6f",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7638248",
-    "pregunta": "Will the price of Bitcoin be between $44,000 and $46,000 on December 13?",
-    "ts": "2026-12-11T16:05:46.877770",
+    "id": "7404247",
+    "pregunta": "Iran full airspace closure by February 28, 2027?",
+    "ts": "2026-12-11T16:14:42.556589",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_wallet": "0x08458f7e9d2858027de579e4c3ca305475496b6f",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7660144",
-    "pregunta": "Will the price of Bitcoin be above $46,000 on December 14?",
-    "ts": "2026-12-11T16:05:48.076064",
+    "id": "7404245",
+    "pregunta": "Iran full airspace closure by January 31, 2027?",
+    "ts": "2026-12-11T16:14:44.782906",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_wallet": "0x08458f7e9d2858027de579e4c3ca305475496b6f",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7660142",
-    "pregunta": "Will the price of Bitcoin be above $44,000 on December 14?",
-    "ts": "2026-12-11T16:05:49.264936",
+    "id": "7393476",
+    "pregunta": "Iran full airspace closure by December 15, 2026?",
+    "ts": "2026-12-11T16:14:46.608023",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7611450",
-    "pregunta": "Will the price of Ethereum be between $1,400 and $1,500 on December 12?",
-    "ts": "2026-12-11T16:05:50.305455",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_wallet": "0xa9aca75fb5d8f04c2ec9eeb0eb0c30d2e526c5d1",
     "whale_signal": "COMPRAR NO"
   }
 ]
