@@ -1,10 +1,26 @@
 [
   {
-    "id": "7726288",
-    "pregunta": "Will December 2026 CPI YoY be 3.5%?",
-    "ts": "2026-12-11T17:53:14.616020",
+    "id": "7729379",
+    "pregunta": "Will December 2026 CPI MoM be 0.1%?",
+    "ts": "2026-12-11T18:04:03.532156",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x0ffcad4963e25dc150774363f4061ebe840c8236",
+    "whale_wallet": "0x7e5972bfc25819775ee5a9d4f191919375487b8b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7726301",
+    "pregunta": "Will December 2026 Core CPI YoY be 2.8%?",
+    "ts": "2026-12-11T18:04:07.660589",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x38a54d2d3c7d7c96b4a86d839420409c1428e97f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3956999",
+    "pregunta": "Will OpenAI IPO by March 31 2027?",
+    "ts": "2026-12-11T18:04:08.705551",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x38a54d2d3c7d7c96b4a86d839420409c1428e97f",
     "whale_signal": "COMPRAR NO"
   }
 ]
