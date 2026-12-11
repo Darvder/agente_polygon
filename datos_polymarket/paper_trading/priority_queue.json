@@ -1,18 +1,26 @@
 [
   {
-    "id": "679022",
-    "pregunta": "Will David Lisnard win the 2027 French presidential election?",
-    "ts": "2026-12-10T21:03:38.647880",
+    "id": "7697386",
+    "pregunta": "Will the highest temperature in Shanghai be 11\u00b0C on December 11?",
+    "ts": "2026-12-10T21:11:00.294444",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7765c06951572ed999908d9a65e3df1cca74ebf4",
+    "whale_wallet": "0x9c237ad435792d8d435bb7df9105330640597c89",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "679018",
-    "pregunta": "Will Marine Le Pen win the 2027 French presidential election?",
-    "ts": "2026-12-10T21:03:39.699694",
+    "id": "7697546",
+    "pregunta": "Will the highest temperature in Chengdu be 11\u00b0C on December 11?",
+    "ts": "2026-12-10T21:11:01.466152",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7765c06951572ed999908d9a65e3df1cca74ebf4",
+    "whale_wallet": "0x9c237ad435792d8d435bb7df9105330640597c89",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7697504",
+    "pregunta": "Will the highest temperature in Beijing be -1\u00b0C on December 11?",
+    "ts": "2026-12-10T21:11:02.542418",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9c237ad435792d8d435bb7df9105330640597c89",
     "whale_signal": "COMPRAR NO"
   }
 ]
