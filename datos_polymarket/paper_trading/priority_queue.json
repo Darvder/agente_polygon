@@ -1,26 +1,42 @@
 [
   {
-    "id": "7394719",
-    "pregunta": "Russia x Ukraine energy ceasefire agreement by January 31, 2027?",
-    "ts": "2026-12-11T13:05:22.020101",
+    "id": "7704666",
+    "pregunta": "Will Bitcoin dip to $45,000 by December 31, 2026?",
+    "ts": "2026-12-11T13:13:58.497208",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa0bca9bdd8540da95060ed1fafb78aa03835d428",
+    "whale_wallet": "0xc427980d20632c60c5a43fb689540c7f6f776f4d",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "2243897",
-    "pregunta": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
-    "ts": "2026-12-11T13:05:25.009693",
+    "id": "7561663",
+    "pregunta": "Will Bitcoin reach $55,000 in December?",
+    "ts": "2026-12-11T13:13:59.527988",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x217ab24700da222475b51c720d4e92fb61e086db",
+    "whale_wallet": "0xc427980d20632c60c5a43fb689540c7f6f776f4d",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "4338143",
     "pregunta": "Russia x Ukraine ceasefire agreement by January 31, 2027?",
-    "ts": "2026-12-11T13:05:26.039544",
+    "ts": "2026-12-11T13:14:04.490240",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x217ab24700da222475b51c720d4e92fb61e086db",
+    "whale_wallet": "0x67d657e52db60591b27b411f0ed1dbde811c245e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7715954",
+    "pregunta": "Will Anthropic (ANT) guide 2027 revenue above $120B?",
+    "ts": "2026-12-11T13:14:06.161478",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x831449c4b94607dd3367023c61525aea99a90b88",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5730959",
+    "pregunta": "Will General Mills Q2 organic net sales growth be between -1.5% and 0%?",
+    "ts": "2026-12-11T13:14:07.288432",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x831449c4b94607dd3367023c61525aea99a90b88",
     "whale_signal": "COMPRAR NO"
   }
 ]
