@@ -1,42 +1,50 @@
 [
   {
-    "id": "7494893",
-    "pregunta": "Will Bitcoin dip to $40,000 in December?",
-    "ts": "2026-12-11T12:14:18.236200",
+    "id": "6424795",
+    "pregunta": "Israel military action against Syria by December 31, 2026?",
+    "ts": "2026-12-11T12:28:08.144405",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0xe5982977b7979d9196e0f8585399bcf8e8912f57",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7494909",
-    "pregunta": "Will Ethereum dip to $1,200 in December?",
-    "ts": "2026-12-11T12:14:19.279827",
+    "id": "3701687",
+    "pregunta": "Russia x Ukraine ceasefire agreement by March 31, 2027?",
+    "ts": "2026-12-11T12:28:09.184943",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0xe5982977b7979d9196e0f8585399bcf8e8912f57",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "2243897",
     "pregunta": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
-    "ts": "2026-12-11T12:14:23.228428",
+    "ts": "2026-12-11T12:28:10.227566",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x97d37d16d1774785197bfa23ffed625a8e493f3c",
+    "whale_wallet": "0xe5982977b7979d9196e0f8585399bcf8e8912f57",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7372129",
-    "pregunta": "Russia x Ukraine energy ceasefire agreement by June 30, 2027?",
-    "ts": "2026-12-11T12:14:24.269652",
+    "id": "4338143",
+    "pregunta": "Russia x Ukraine ceasefire agreement by January 31, 2027?",
+    "ts": "2026-12-11T12:28:11.271862",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x97d37d16d1774785197bfa23ffed625a8e493f3c",
+    "whale_wallet": "0xe5982977b7979d9196e0f8585399bcf8e8912f57",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7523772",
-    "pregunta": "Russia x Ukraine Peace Combo by June 30, 2027?",
-    "ts": "2026-12-11T12:14:25.433413",
+    "id": "678414",
+    "pregunta": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+    "ts": "2026-12-11T12:28:13.742234",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x97d37d16d1774785197bfa23ffed625a8e493f3c",
+    "whale_wallet": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4338144",
+    "pregunta": "Russia x Ukraine ceasefire agreement by February 28, 2027?",
+    "ts": "2026-12-11T12:28:14.789509",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5a218c7ad04135830a45c41aaed7294df7809318",
     "whale_signal": "COMPRAR NO"
   }
 ]
