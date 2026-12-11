@@ -1,90 +1,42 @@
 [
   {
-    "id": "1393324",
-    "pregunta": "Predict.fun FDV above $1B one day after launch?",
-    "ts": "2026-12-11T06:34:15.772474",
+    "id": "6684986",
+    "pregunta": "Will Spirit Win the PGL Major Singapore 2026?",
+    "ts": "2026-12-11T06:36:48.739601",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8a9777a7d3079e208afc08de2ccdf744de78593d",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "1393323",
-    "pregunta": "Predict.fun FDV above $800M one day after launch?",
-    "ts": "2026-12-11T06:34:18.828820",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x8a9777a7d3079e208afc08de2ccdf744de78593d",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7179306",
-    "pregunta": "Howard Lutnick out as Secretary of Commerce by March 31, 2027?",
-    "ts": "2026-12-11T06:34:20.864943",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xb51b3beffd13cde071ed799e70a7b0b598e8b4d9",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "1048199",
-    "pregunta": "Taylor Swift pregnant before 2027?",
-    "ts": "2026-12-11T06:34:21.882246",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xb51b3beffd13cde071ed799e70a7b0b598e8b4d9",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7029711",
-    "pregunta": "Will Marco Rubio leave the Trump administration before 2028?",
-    "ts": "2026-12-11T06:34:23.062820",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xb51b3beffd13cde071ed799e70a7b0b598e8b4d9",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "6723102",
-    "pregunta": "Marco Rubio out as Secretary of State by March 31, 2027?",
-    "ts": "2026-12-11T06:34:24.079099",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xb51b3beffd13cde071ed799e70a7b0b598e8b4d9",
+    "whale_wallet": "0x9a796d1f7abb43779dc3410488447a70bc04eeda",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "7580428",
     "pregunta": "Will the price of Bitcoin be above $46,000 on December 11?",
-    "ts": "2026-12-11T06:34:25.921427",
+    "ts": "2026-12-11T06:36:51.276963",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0xc2e6fcc15a1f255f3be43df64cc025f3fdedcc3a",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7580398",
-    "pregunta": "Will the price of Bitcoin be between $46,000 and $48,000 on December 11?",
-    "ts": "2026-12-11T06:34:26.941554",
+    "id": "7698862",
+    "pregunta": "Will the highest temperature in Dallas be between 70-71\u00b0F on December 11?",
+    "ts": "2026-12-11T06:36:52.301326",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0xc2e6fcc15a1f255f3be43df64cc025f3fdedcc3a",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7580430",
-    "pregunta": "Will the price of Bitcoin be above $48,000 on December 11?",
-    "ts": "2026-12-11T06:34:27.958124",
+    "id": "7523808",
+    "pregunta": "Will CoreWeave default before 2028?",
+    "ts": "2026-12-11T06:36:54.103607",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0x1229233bad2fd7462955c6383448904b5432df38",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7722333",
-    "pregunta": "Will Google (GOOGL) close above $270 on December 11?",
-    "ts": "2026-12-11T06:34:32.164489",
+    "id": "677169",
+    "pregunta": "Will US GDP growth in 2026 be greater than 2.5%?",
+    "ts": "2026-12-11T06:36:55.125467",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7722334",
-    "pregunta": "Will Google (GOOGL) close above $275 on December 11?",
-    "ts": "2026-12-11T06:34:33.358103",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_wallet": "0x1229233bad2fd7462955c6383448904b5432df38",
     "whale_signal": "COMPRAR NO"
   }
 ]
