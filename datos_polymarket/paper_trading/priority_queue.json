@@ -1,26 +1,26 @@
 [
   {
-    "id": "7277730",
-    "pregunta": "Will the average Ornn B300 rental price in March 2027 be above $11.00?",
-    "ts": "2026-12-11T10:26:21.767644",
+    "id": "7494893",
+    "pregunta": "Will Bitcoin dip to $40,000 in December?",
+    "ts": "2026-12-11T10:39:44.383999",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7362306",
-    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
-    "ts": "2026-12-11T10:26:22.843745",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "7580428",
     "pregunta": "Will the price of Bitcoin be above $46,000 on December 11?",
-    "ts": "2026-12-11T10:26:24.749766",
+    "ts": "2026-12-11T10:39:45.432274",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1adaf3665d99553d2b26ff677b4d682f8dd4b36",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7737443",
+    "pregunta": "Will Perplexity default before 2028?",
+    "ts": "2026-12-11T10:39:49.306544",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4462e46cf0d31466693058893f4913e2411fbfdf",
     "whale_signal": "COMPRAR NO"
   }
 ]
