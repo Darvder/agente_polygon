@@ -1,34 +1,66 @@
 [
   {
-    "id": "1393322",
-    "pregunta": "Predict.fun FDV above $600M one day after launch?",
-    "ts": "2026-12-11T05:44:28.765182",
+    "id": "7580398",
+    "pregunta": "Will the price of Bitcoin be between $46,000 and $48,000 on December 11?",
+    "ts": "2026-12-11T05:56:27.822403",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x05ab749a8554fb7c852238c271d384bae6798145",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "1393321",
-    "pregunta": "Predict.fun FDV above $500M one day after launch?",
-    "ts": "2026-12-11T05:44:29.802149",
+    "id": "1339768",
+    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "ts": "2026-12-11T05:56:29.520859",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x05ab749a8554fb7c852238c271d384bae6798145",
+    "whale_wallet": "0xa5761fa386787d4bb7fb9f866acf034647538678",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7697745",
-    "pregunta": "Will the highest temperature in Jeddah be 29\u00b0C on December 11?",
-    "ts": "2026-12-11T05:44:33.159759",
+    "id": "7580428",
+    "pregunta": "Will the price of Bitcoin be above $46,000 on December 11?",
+    "ts": "2026-12-11T05:56:31.230132",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x881713021866ab84467b2b552b6cd7a51ac9cda8",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7697744",
-    "pregunta": "Will the highest temperature in Jeddah be 28\u00b0C on December 11?",
-    "ts": "2026-12-11T05:44:34.191119",
+    "id": "7580430",
+    "pregunta": "Will the price of Bitcoin be above $48,000 on December 11?",
+    "ts": "2026-12-11T05:56:32.251432",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x881713021866ab84467b2b552b6cd7a51ac9cda8",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7611453",
+    "pregunta": "Will the price of Bitcoin be above $46,000 on December 12?",
+    "ts": "2026-12-11T05:56:33.277535",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7611430",
+    "pregunta": "Will the price of Bitcoin be between $44,000 and $46,000 on December 12?",
+    "ts": "2026-12-11T05:56:34.299814",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3740664",
+    "pregunta": "Will Labor win the third-most seats in the next Victorian state election?",
+    "ts": "2026-12-11T05:56:36.007756",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3bf2b9b5801d3171314aa9a3d685de9fff4370a4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7670003",
+    "pregunta": "Will Tom Arceneaux win the 2026 Shreveport mayoral runoff?",
+    "ts": "2026-12-11T05:56:37.028903",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3bf2b9b5801d3171314aa9a3d685de9fff4370a4",
     "whale_signal": "COMPRAR NO"
   }
 ]
