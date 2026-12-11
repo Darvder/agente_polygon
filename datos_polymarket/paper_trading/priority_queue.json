@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "1393323",
+    "pregunta": "Predict.fun FDV above $800M one day after launch?",
+    "ts": "2026-12-11T07:25:49.262962",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8a9777a7d3079e208afc08de2ccdf744de78593d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1393324",
+    "pregunta": "Predict.fun FDV above $1B one day after launch?",
+    "ts": "2026-12-11T07:25:51.302100",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8a9777a7d3079e208afc08de2ccdf744de78593d",
+    "whale_signal": "COMPRAR NO"
+  }
+]
