@@ -1,18 +1,10 @@
 [
   {
-    "id": "7561663",
-    "pregunta": "Will Bitcoin reach $55,000 in December?",
-    "ts": "2026-12-10T19:23:41.613959",
+    "id": "679022",
+    "pregunta": "Will David Lisnard win the 2027 French presidential election?",
+    "ts": "2026-12-10T19:34:28.217316",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa9fe4929d4ea1525ca03bd0ff68ea1fbf9e7f135",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7003381",
-    "pregunta": "Will Social Democratic Party win the most seats in the 2027 Finnish parliamentary election?",
-    "ts": "2026-12-10T19:23:43.713987",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
+    "whale_wallet": "0x592306c26c00c4d9ede9ee341aa39bb2782649cd",
     "whale_signal": "COMPRAR NO"
   }
 ]
