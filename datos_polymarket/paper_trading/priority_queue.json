@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "2883733",
+    "pregunta": "Will the U.S. lift CAATSA sanctions on Turkey by December 31, 2026?",
+    "ts": "2026-12-10T23:07:01.793475",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x808aee7fddb14ca58f4358c94fe9c194fc2def3f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "716942",
+    "pregunta": "Will there be at least 10000 measles cases in the U.S. in 2026?",
+    "ts": "2026-12-10T23:07:02.831389",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x808aee7fddb14ca58f4358c94fe9c194fc2def3f",
+    "whale_signal": "COMPRAR NO"
+  }
+]
