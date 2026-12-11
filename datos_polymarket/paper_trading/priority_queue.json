@@ -1,34 +1,42 @@
 [
   {
-    "id": "6684984",
-    "pregunta": "Will FURIA Win the PGL Major Singapore 2026?",
-    "ts": "2026-12-11T12:01:35.109578",
+    "id": "7494893",
+    "pregunta": "Will Bitcoin dip to $40,000 in December?",
+    "ts": "2026-12-11T12:14:18.236200",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9a796d1f7abb43779dc3410488447a70bc04eeda",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7294785",
-    "pregunta": "Will a team from Americas win the PGL Major Singapore 2026?",
-    "ts": "2026-12-11T12:01:36.355206",
+    "id": "7494909",
+    "pregunta": "Will Ethereum dip to $1,200 in December?",
+    "ts": "2026-12-11T12:14:19.279827",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9a796d1f7abb43779dc3410488447a70bc04eeda",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7294783",
-    "pregunta": "Will a team from Europe win the PGL Major Singapore 2026?",
-    "ts": "2026-12-11T12:01:37.556465",
+    "id": "2243897",
+    "pregunta": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
+    "ts": "2026-12-11T12:14:23.228428",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9a796d1f7abb43779dc3410488447a70bc04eeda",
+    "whale_wallet": "0x97d37d16d1774785197bfa23ffed625a8e493f3c",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "561975",
-    "pregunta": "Will Marco Rubio win the 2028 Republican presidential nomination?",
-    "ts": "2026-12-11T12:01:39.462617",
+    "id": "7372129",
+    "pregunta": "Russia x Ukraine energy ceasefire agreement by June 30, 2027?",
+    "ts": "2026-12-11T12:14:24.269652",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x5a75758a4a13d3322b1e7a2b30f48c6763bfbeb3",
+    "whale_wallet": "0x97d37d16d1774785197bfa23ffed625a8e493f3c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7523772",
+    "pregunta": "Russia x Ukraine Peace Combo by June 30, 2027?",
+    "ts": "2026-12-11T12:14:25.433413",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x97d37d16d1774785197bfa23ffed625a8e493f3c",
     "whale_signal": "COMPRAR NO"
   }
 ]
