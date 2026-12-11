@@ -1,18 +1,26 @@
 [
   {
-    "id": "1393323",
-    "pregunta": "Predict.fun FDV above $800M one day after launch?",
-    "ts": "2026-12-11T07:25:49.262962",
+    "id": "7729925",
+    "pregunta": "Will Bitcoin reach $48,000 December 7-13?",
+    "ts": "2026-12-11T07:33:28.677443",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8a9777a7d3079e208afc08de2ccdf744de78593d",
+    "whale_wallet": "0x3822ee51d8846d46fd57e1287ee26884369bb720",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "1393324",
-    "pregunta": "Predict.fun FDV above $1B one day after launch?",
-    "ts": "2026-12-11T07:25:51.302100",
+    "id": "7580398",
+    "pregunta": "Will the price of Bitcoin be between $46,000 and $48,000 on December 11?",
+    "ts": "2026-12-11T07:33:29.872704",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8a9777a7d3079e208afc08de2ccdf744de78593d",
+    "whale_wallet": "0x3822ee51d8846d46fd57e1287ee26884369bb720",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7580395",
+    "pregunta": "Will the price of Bitcoin be between $44,000 and $46,000 on December 11?",
+    "ts": "2026-12-11T07:33:31.064803",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3822ee51d8846d46fd57e1287ee26884369bb720",
     "whale_signal": "COMPRAR NO"
   }
 ]
