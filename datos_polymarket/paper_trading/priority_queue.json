@@ -1,82 +1,42 @@
 [
   {
+    "id": "7404245",
+    "pregunta": "Iran full airspace closure by January 31, 2027?",
+    "ts": "2026-12-11T16:36:33.600988",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x93521335308a270795daa9f073b5406938b12227",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
     "id": "7404247",
     "pregunta": "Iran full airspace closure by February 28, 2027?",
-    "ts": "2026-12-11T16:26:32.522382",
+    "ts": "2026-12-11T16:36:34.623542",
     "origen": "whale_copytrader",
     "whale_wallet": "0x93521335308a270795daa9f073b5406938b12227",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7393476",
-    "pregunta": "Iran full airspace closure by December 15, 2026?",
-    "ts": "2026-12-11T16:26:33.547982",
+    "id": "7404249",
+    "pregunta": "Iran full airspace closure by March 31, 2027?",
+    "ts": "2026-12-11T16:36:35.650129",
     "origen": "whale_copytrader",
     "whale_wallet": "0x93521335308a270795daa9f073b5406938b12227",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7492518",
-    "pregunta": "Will Anthropic (ANT) 2027 revenue be above $100B?",
-    "ts": "2026-12-11T16:26:35.298136",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xadaf137fbfe5e20ed662fa72bb69a4ab6fce3da0",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7492519",
-    "pregunta": "Will Anthropic (ANT) 2027 revenue be above $120B?",
-    "ts": "2026-12-11T16:26:36.416699",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xadaf137fbfe5e20ed662fa72bb69a4ab6fce3da0",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7568815",
-    "pregunta": "Etched deal with a major AI lab announced before 2028?",
-    "ts": "2026-12-11T16:26:37.538110",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xadaf137fbfe5e20ed662fa72bb69a4ab6fce3da0",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "3957123",
-    "pregunta": "Will OpenAI IPO by June 30, 2027?",
-    "ts": "2026-12-11T16:26:39.584115",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xadaf137fbfe5e20ed662fa72bb69a4ab6fce3da0",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7665496",
-    "pregunta": "Will Anduril IPO before 2028?",
-    "ts": "2026-12-11T16:26:40.700890",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xadaf137fbfe5e20ed662fa72bb69a4ab6fce3da0",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "6531030",
-    "pregunta": "Will Anthropic have the best Code Arena | WebDev AI at the end of December 2026?",
-    "ts": "2026-12-11T16:26:42.328646",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xf7b7009844425e328f135856273c30659be3e490",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "6531031",
-    "pregunta": "Will OpenAI have the best Code Arena | WebDev AI at the end of December 2026?",
-    "ts": "2026-12-11T16:26:43.351977",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xf7b7009844425e328f135856273c30659be3e490",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "3128768",
     "pregunta": "Iran full airspace closure by December 31?",
-    "ts": "2026-12-11T16:26:44.376483",
+    "ts": "2026-12-11T16:36:36.670632",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf7b7009844425e328f135856273c30659be3e490",
+    "whale_wallet": "0x93521335308a270795daa9f073b5406938b12227",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7534556",
+    "pregunta": "Will Miguel Tellado be the next Spanish Minister of Defence?",
+    "ts": "2026-12-11T16:36:38.509992",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb5e83a636f2d77c0c25e2d2abaca753ea204a5f9",
     "whale_signal": "COMPRAR NO"
   }
 ]
