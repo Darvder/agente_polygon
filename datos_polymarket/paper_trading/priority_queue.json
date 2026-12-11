@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": "7301692",
+    "pregunta": "Will Nscale IPO by December 31, 2027?",
+    "ts": "2026-12-10T21:43:04.639368",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xadaf137fbfe5e20ed662fa72bb69a4ab6fce3da0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7301691",
+    "pregunta": "Will Nscale IPO by June 30, 2027?",
+    "ts": "2026-12-10T21:43:05.661030",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xadaf137fbfe5e20ed662fa72bb69a4ab6fce3da0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7301690",
+    "pregunta": "Will Nscale IPO by March 31, 2027?",
+    "ts": "2026-12-10T21:43:06.679354",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xadaf137fbfe5e20ed662fa72bb69a4ab6fce3da0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7301693",
+    "pregunta": "Will Crusoe IPO by June 30, 2027?",
+    "ts": "2026-12-10T21:43:07.700236",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xadaf137fbfe5e20ed662fa72bb69a4ab6fce3da0",
+    "whale_signal": "COMPRAR NO"
+  }
+]
