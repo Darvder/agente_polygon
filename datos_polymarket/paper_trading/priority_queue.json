@@ -1,42 +1,18 @@
 [
   {
-    "id": "7727047",
-    "pregunta": "Will the price of Bitcoin be above $50,000 on December 17?",
-    "ts": "2026-12-11T14:37:34.960063",
+    "id": "7638248",
+    "pregunta": "Will the price of Bitcoin be between $44,000 and $46,000 on December 13?",
+    "ts": "2026-12-11T14:44:32.635259",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x81a6b35b86b36090d38779d717f2fe60f442b93b",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7705690",
-    "pregunta": "Will the price of Bitcoin be above $50,000 on December 16?",
-    "ts": "2026-12-11T14:37:35.994950",
+    "id": "7638294",
+    "pregunta": "Will the price of Bitcoin be above $46,000 on December 13?",
+    "ts": "2026-12-11T14:44:33.669442",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x81a6b35b86b36090d38779d717f2fe60f442b93b",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7027913",
-    "pregunta": "Will the Fed hike-pause-hike in the next three decisions (Dec-Jan-Mar)?",
-    "ts": "2026-12-11T14:37:38.567861",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x80a4552cdcde3b861b8adc146ab1fbd4711022cc",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7027912",
-    "pregunta": "Will the Fed hike-hike-pause in the next three decisions (Dec-Jan-Mar)?",
-    "ts": "2026-12-11T14:37:39.604895",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x80a4552cdcde3b861b8adc146ab1fbd4711022cc",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7027911",
-    "pregunta": "Will the Fed hike-hike-hike in the next three decisions (Dec-Jan-Mar)?",
-    "ts": "2026-12-11T14:37:40.649875",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x80a4552cdcde3b861b8adc146ab1fbd4711022cc",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
     "whale_signal": "COMPRAR NO"
   }
 ]
