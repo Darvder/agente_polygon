@@ -1,18 +1,50 @@
 [
   {
-    "id": "7278017",
-    "pregunta": "Will the average Ornn H100 rental price in February 2027 be above $2.80?",
-    "ts": "2026-12-10T20:36:19.910476",
+    "id": "7573546",
+    "pregunta": "Will 195+ ships transit the Bab el-Mandeb Strait week of December 7?",
+    "ts": "2026-12-10T20:44:48.766260",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x047cd5ac17f54f0bf903078a3a7eb2dc35cffe7e",
+    "whale_wallet": "0x30f67d821c57a54e25e5e521dbd3b5b18309004f",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277666",
-    "pregunta": "Will the average Ornn B300 rental price in February 2027 be above $10.00?",
-    "ts": "2026-12-10T20:36:22.244436",
+    "id": "7729377",
+    "pregunta": "Will December 2026 CPI MoM be -0.1% (negative)?",
+    "ts": "2026-12-10T20:44:49.794216",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x047cd5ac17f54f0bf903078a3a7eb2dc35cffe7e",
+    "whale_wallet": "0x30f67d821c57a54e25e5e521dbd3b5b18309004f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7729378",
+    "pregunta": "Will December 2026 CPI MoM be 0.0%?",
+    "ts": "2026-12-10T20:44:50.822925",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x30f67d821c57a54e25e5e521dbd3b5b18309004f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7342260",
+    "pregunta": "Will at least 8 ships transit the Strait of Hormuz on any day by December 31, 2026?",
+    "ts": "2026-12-10T20:44:51.849058",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x30f67d821c57a54e25e5e521dbd3b5b18309004f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7580402",
+    "pregunta": "Will the price of Ethereum be above $1,500 on December 11?",
+    "ts": "2026-12-10T20:44:53.442219",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7650774",
+    "pregunta": "Will Bitcoin dip to $46,000 December 7-13?",
+    "ts": "2026-12-10T20:44:54.481933",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
   }
 ]
