@@ -1,26 +1,42 @@
 [
   {
-    "id": "3215013",
-    "pregunta": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-    "ts": "2026-12-10T22:02:37.778501",
+    "id": "6684985",
+    "pregunta": "Will Vitality Win the PGL Major Singapore 2026?",
+    "ts": "2026-12-10T22:12:30.363412",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xeee1b757ce93e076fdb4c1f4ff183dc302c53e28",
+    "whale_wallet": "0x26d6f472f29d33fb3592fd1ce164a4c00c8f56ef",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7611430",
-    "pregunta": "Will the price of Bitcoin be between $44,000 and $46,000 on December 12?",
-    "ts": "2026-12-10T22:02:40.555930",
+    "id": "1393324",
+    "pregunta": "Predict.fun FDV above $1B one day after launch?",
+    "ts": "2026-12-10T22:12:32.171540",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_wallet": "0x2f28c1d2d8c0aee287e9c05a0603274ff533ba03",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7611453",
-    "pregunta": "Will the price of Bitcoin be above $46,000 on December 12?",
-    "ts": "2026-12-10T22:02:41.717767",
+    "id": "1393322",
+    "pregunta": "Predict.fun FDV above $600M one day after launch?",
+    "ts": "2026-12-10T22:12:33.231294",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_wallet": "0x2f28c1d2d8c0aee287e9c05a0603274ff533ba03",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1393323",
+    "pregunta": "Predict.fun FDV above $800M one day after launch?",
+    "ts": "2026-12-10T22:12:34.404240",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2f28c1d2d8c0aee287e9c05a0603274ff533ba03",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1393321",
+    "pregunta": "Predict.fun FDV above $500M one day after launch?",
+    "ts": "2026-12-10T22:12:35.475345",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2f28c1d2d8c0aee287e9c05a0603274ff533ba03",
     "whale_signal": "COMPRAR NO"
   }
 ]
