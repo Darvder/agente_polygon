@@ -1,66 +1,34 @@
 [
   {
-    "id": "7580398",
-    "pregunta": "Will the price of Bitcoin be between $46,000 and $48,000 on December 11?",
-    "ts": "2026-12-11T05:56:27.822403",
+    "id": "7711647",
+    "pregunta": "David Zini out as head of Shin Bet by June 30, 2027?",
+    "ts": "2026-12-11T06:03:35.659062",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0xb4f2592e67c333e73c923547cfe05e768180e5fa",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "1339768",
-    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-    "ts": "2026-12-11T05:56:29.520859",
+    "id": "7711646",
+    "pregunta": "David Zini out as head of Shin Bet by March 31, 2027?",
+    "ts": "2026-12-11T06:03:36.843986",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa5761fa386787d4bb7fb9f866acf034647538678",
+    "whale_wallet": "0xb4f2592e67c333e73c923547cfe05e768180e5fa",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7580428",
-    "pregunta": "Will the price of Bitcoin be above $46,000 on December 11?",
-    "ts": "2026-12-11T05:56:31.230132",
+    "id": "7729422",
+    "pregunta": "Will Bitcoin reach $50,000 in December?",
+    "ts": "2026-12-11T06:03:39.498998",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_wallet": "0x240bb9d7dc5c68df8d622506b27c68da523eb9cf",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7580430",
-    "pregunta": "Will the price of Bitcoin be above $48,000 on December 11?",
-    "ts": "2026-12-11T05:56:32.251432",
+    "id": "7580708",
+    "pregunta": "Will Bitcoin reach $52,500 in December?",
+    "ts": "2026-12-11T06:03:40.680772",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7611453",
-    "pregunta": "Will the price of Bitcoin be above $46,000 on December 12?",
-    "ts": "2026-12-11T05:56:33.277535",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7611430",
-    "pregunta": "Will the price of Bitcoin be between $44,000 and $46,000 on December 12?",
-    "ts": "2026-12-11T05:56:34.299814",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "3740664",
-    "pregunta": "Will Labor win the third-most seats in the next Victorian state election?",
-    "ts": "2026-12-11T05:56:36.007756",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x3bf2b9b5801d3171314aa9a3d685de9fff4370a4",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7670003",
-    "pregunta": "Will Tom Arceneaux win the 2026 Shreveport mayoral runoff?",
-    "ts": "2026-12-11T05:56:37.028903",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x3bf2b9b5801d3171314aa9a3d685de9fff4370a4",
+    "whale_wallet": "0x240bb9d7dc5c68df8d622506b27c68da523eb9cf",
     "whale_signal": "COMPRAR NO"
   }
 ]
