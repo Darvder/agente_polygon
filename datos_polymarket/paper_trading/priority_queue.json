@@ -1,18 +1,50 @@
 [
   {
-    "id": "679022",
-    "pregunta": "Will David Lisnard win the 2027 French presidential election?",
-    "ts": "2026-12-11T08:42:23.716059",
+    "id": "7738720",
+    "pregunta": "Will Bitcoin reach $48,000 on December 11?",
+    "ts": "2026-12-11T08:55:34.305062",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa2ac9772ec9477f2afc0ead7454014cc6cfc7f76",
+    "whale_wallet": "0xc6a2910714d2febe8730f8386277641f7c1fc9b7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7624979",
-    "pregunta": "Will the match end in a draw?",
-    "ts": "2026-12-11T08:42:24.821792",
+    "id": "7729422",
+    "pregunta": "Will Bitcoin reach $50,000 in December?",
+    "ts": "2026-12-11T08:55:37.124995",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa2ac9772ec9477f2afc0ead7454014cc6cfc7f76",
+    "whale_wallet": "0x388347b80c42a644fd5266171ee72d0440ef6bb0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7729423",
+    "pregunta": "Will Ethereum reach $1,500 in December?",
+    "ts": "2026-12-11T08:55:38.147315",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x388347b80c42a644fd5266171ee72d0440ef6bb0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7508651",
+    "pregunta": "Will Ethereum reach $1,700 in December?",
+    "ts": "2026-12-11T08:55:39.167191",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x388347b80c42a644fd5266171ee72d0440ef6bb0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7494903",
+    "pregunta": "Will Ethereum reach $1,800 in December?",
+    "ts": "2026-12-11T08:55:40.298926",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x388347b80c42a644fd5266171ee72d0440ef6bb0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7494910",
+    "pregunta": "Will Ethereum dip to $1,100 in December?",
+    "ts": "2026-12-11T08:55:41.320176",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x388347b80c42a644fd5266171ee72d0440ef6bb0",
     "whale_signal": "COMPRAR NO"
   }
 ]
