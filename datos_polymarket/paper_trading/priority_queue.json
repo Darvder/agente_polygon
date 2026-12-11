@@ -1,1 +1,74 @@
-[]
+[
+  {
+    "id": "7277726",
+    "pregunta": "Will the average Ornn B300 rental price in March 2027 be above $13.00?",
+    "ts": "2026-12-11T10:11:38.436495",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "679018",
+    "pregunta": "Will Marine Le Pen win the 2027 French presidential election?",
+    "ts": "2026-12-11T10:11:39.527741",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362307",
+    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
+    "ts": "2026-12-11T10:11:40.566354",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2757901",
+    "pregunta": "Will Dejan \u0160o\u0161ki\u0107 be the next Prime Minister of Serbia?",
+    "ts": "2026-12-11T10:11:42.464655",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x138fce66178b996650d8da53fc8302d611cdae9b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362304",
+    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $6.75?",
+    "ts": "2026-12-11T10:11:46.247966",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0787a58e205a70320db638113fe8da18c8800ca3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362306",
+    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
+    "ts": "2026-12-11T10:11:47.289948",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0787a58e205a70320db638113fe8da18c8800ca3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362366",
+    "pregunta": "Will the average Ornn H200 rental price in February 2027 be above $6.00?",
+    "ts": "2026-12-11T10:11:48.492423",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0787a58e205a70320db638113fe8da18c8800ca3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3215013",
+    "pregunta": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+    "ts": "2026-12-11T10:11:49.530593",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0787a58e205a70320db638113fe8da18c8800ca3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7276618",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
+    "ts": "2026-12-11T10:11:50.569717",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0787a58e205a70320db638113fe8da18c8800ca3",
+    "whale_signal": "COMPRAR NO"
+  }
+]
