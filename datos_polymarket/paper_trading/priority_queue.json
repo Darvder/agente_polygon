@@ -1,18 +1,42 @@
 [
   {
-    "id": "7580428",
-    "pregunta": "Will the price of Bitcoin be above $46,000 on December 11?",
-    "ts": "2026-12-11T04:55:36.247636",
+    "id": "4838928",
+    "pregunta": "AI bubble burst by June 30, 2027?",
+    "ts": "2026-12-11T05:04:29.290103",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0xfbfd14dd4bb607373119de95f1d4b21c3b6c0029",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "1048199",
-    "pregunta": "Taylor Swift pregnant before 2027?",
-    "ts": "2026-12-11T04:55:40.485435",
+    "id": "691340",
+    "pregunta": "AI bubble burst in 2026?",
+    "ts": "2026-12-11T05:04:30.489521",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf92a950992181e21874dd1b36c7e5666c443a517",
+    "whale_wallet": "0xfbfd14dd4bb607373119de95f1d4b21c3b6c0029",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7711646",
+    "pregunta": "David Zini out as head of Shin Bet by March 31, 2027?",
+    "ts": "2026-12-11T05:04:33.792536",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x36da5ca5d1d4b79f1c2ebbb09be8c13834568218",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7729926",
+    "pregunta": "Will Bitcoin reach $50,000 December 7-13?",
+    "ts": "2026-12-11T05:04:35.670679",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x21c52a310ce110d58270e2d5a9676c217a5e3533",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7650777",
+    "pregunta": "Will Bitcoin dip to $44,000 December 7-13?",
+    "ts": "2026-12-11T05:04:36.688597",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x21c52a310ce110d58270e2d5a9676c217a5e3533",
     "whale_signal": "COMPRAR NO"
   }
 ]
