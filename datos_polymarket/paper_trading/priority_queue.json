@@ -1,10 +1,18 @@
 [
   {
-    "id": "701503",
-    "pregunta": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-    "ts": "2026-12-11T04:40:51.892112",
+    "id": "7359669",
+    "pregunta": "Will Core PCE YoY be 3.3% in November?",
+    "ts": "2026-12-11T04:53:05.464975",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x606d65fca4f80b75926c106d0ac8d3ce90bf1aaf",
+    "whale_wallet": "0x9d4a9ff98bdce01ff8081362f676749db0c85887",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7107382",
+    "pregunta": "Marine Le Pen French presidential odds runner-up on December 31?",
+    "ts": "2026-12-11T04:53:07.892708",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x67d657e52db60591b27b411f0ed1dbde811c245e",
     "whale_signal": "COMPRAR NO"
   }
 ]
