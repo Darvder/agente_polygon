@@ -1,34 +1,10 @@
 [
   {
-    "id": "6684994",
-    "pregunta": "Will Natus Vincere Win the PGL Major Singapore 2026?",
-    "ts": "2026-12-12T00:17:05.013734",
+    "id": "7638252",
+    "pregunta": "Will the price of Ethereum be above $1,500 on December 13?",
+    "ts": "2026-12-12T00:22:56.111230",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x3b3b3d0d70a24ff0823704d4f5c0ba59aea0d6fd",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7717629",
-    "pregunta": "Will the highest temperature in Singapore be 32\u00b0C on December 12?",
-    "ts": "2026-12-12T00:17:08.076863",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xce0b1054a2adb61a3efe8bcd42acc8d40154b974",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7717683",
-    "pregunta": "Will the highest temperature in Beijing be -2\u00b0C on December 12?",
-    "ts": "2026-12-12T00:17:09.193671",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xce0b1054a2adb61a3efe8bcd42acc8d40154b974",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7717741",
-    "pregunta": "Will the highest temperature in Istanbul be 13\u00b0C on December 12?",
-    "ts": "2026-12-12T00:17:10.315610",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xce0b1054a2adb61a3efe8bcd42acc8d40154b974",
+    "whale_wallet": "0x301e286fd88abb7cda0a19a24e4dc4823c4db752",
     "whale_signal": "COMPRAR NO"
   }
 ]
