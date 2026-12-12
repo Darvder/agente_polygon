@@ -1,34 +1,10 @@
 [
   {
-    "id": "2495040",
-    "pregunta": "Will the 10-year Japanese government bond yield on the last reported day of 2026 be between 2.4% and 2.6%?",
-    "ts": "2026-12-12T15:54:14.563359",
+    "id": "7277466",
+    "pregunta": "Will the average Ornn B300 rental price in December 2026 be above $11.00?",
+    "ts": "2026-12-12T16:06:35.530029",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x48185887c8dc95de60ee89722f1d0ee7894cbf0b",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "2495041",
-    "pregunta": "Will the 10-year Japanese government bond yield on the last reported day of 2026 be between 2.6% and 2.8%?",
-    "ts": "2026-12-12T15:54:15.742453",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x48185887c8dc95de60ee89722f1d0ee7894cbf0b",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7681552",
-    "pregunta": "Will the price of Ethereum be between $1,400 and $1,500 on December 15?",
-    "ts": "2026-12-12T15:54:18.534575",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7681510",
-    "pregunta": "Will the price of Ethereum be above $1,400 on December 15?",
-    "ts": "2026-12-12T15:54:19.568102",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
+    "whale_wallet": "0xf9f207b77137caa79c6c4516abdef3133db45cba",
     "whale_signal": "COMPRAR NO"
   }
 ]
