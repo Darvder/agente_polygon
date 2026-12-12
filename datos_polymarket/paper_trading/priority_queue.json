@@ -1,50 +1,18 @@
 [
   {
-    "id": "7739148",
-    "pregunta": "Will the highest temperature in Busan be 11\u00b0C on December 13?",
-    "ts": "2026-12-12T09:18:23.544223",
+    "id": "3128768",
+    "pregunta": "Iran full airspace closure by December 31?",
+    "ts": "2026-12-12T09:27:16.344479",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb16e2d3d3170eca773e31cceb6b56dde944b8780",
+    "whale_wallet": "0xa9f2d6b4a8b0b322ddb2f837c2852c1b47056c8e",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7739975",
-    "pregunta": "Will the lowest temperature in New York City be between 40-41\u00b0F on December 13?",
-    "ts": "2026-12-12T09:18:24.586616",
+    "id": "7612069",
+    "pregunta": "Will Bitcoin dip to $42,500 in December?",
+    "ts": "2026-12-12T09:27:18.216828",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb16e2d3d3170eca773e31cceb6b56dde944b8780",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7741235",
-    "pregunta": "Will the highest temperature in Mexico City be 22\u00b0C on December 13?",
-    "ts": "2026-12-12T09:18:25.628872",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xb16e2d3d3170eca773e31cceb6b56dde944b8780",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7761454",
-    "pregunta": "Will the highest temperature in Madrid be 11\u00b0C on December 14?",
-    "ts": "2026-12-12T09:18:26.672492",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xb16e2d3d3170eca773e31cceb6b56dde944b8780",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7739149",
-    "pregunta": "Will the highest temperature in Busan be 12\u00b0C on December 13?",
-    "ts": "2026-12-12T09:18:27.901297",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xb16e2d3d3170eca773e31cceb6b56dde944b8780",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7719392",
-    "pregunta": "Will the highest temperature in Chicago be between 54-55\u00b0F on December 12?",
-    "ts": "2026-12-12T09:18:28.943578",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xb16e2d3d3170eca773e31cceb6b56dde944b8780",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   }
 ]
