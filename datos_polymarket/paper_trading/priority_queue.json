@@ -1,18 +1,10 @@
 [
   {
-    "id": "7638252",
-    "pregunta": "Will the price of Ethereum be above $1,500 on December 13?",
-    "ts": "2026-12-11T20:45:49.620357",
+    "id": "4418549",
+    "pregunta": "AI lab announces Riemann Hypothesis solution in 2026?",
+    "ts": "2026-12-11T20:52:53.397401",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x71a70f24538d885d1b45f9cea158a2cdf2e56fcf",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7729927",
-    "pregunta": "Will Ethereum reach $1,500 December 7-13?",
-    "ts": "2026-12-11T20:45:51.762421",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x301e286fd88abb7cda0a19a24e4dc4823c4db752",
+    "whale_wallet": "0xffb5ecf270bf59b4a006afbc476091fe0d9f7d34",
     "whale_signal": "COMPRAR NO"
   }
 ]
