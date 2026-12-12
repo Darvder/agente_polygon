@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "2054233",
+    "pregunta": "Will Fran\u00e7ois Hollande be on the ballot for the 2027 French presidential election?",
+    "ts": "2026-12-12T12:24:58.567274",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4d0121458bb2f96c6440c0f3835d675ad3ce1645",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7729537",
+    "pregunta": "Raphinha: Anytime Goalscorer",
+    "ts": "2026-12-12T12:25:00.339191",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9c4fe54fac3952bbced1da8b3c5301fe6fc20b9e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7729542",
+    "pregunta": "Anthony Gordon: Anytime Goalscorer",
+    "ts": "2026-12-12T12:25:01.464492",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9c4fe54fac3952bbced1da8b3c5301fe6fc20b9e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7774778",
+    "pregunta": "Karim Adeyemi: Anytime Goalscorer",
+    "ts": "2026-12-12T12:25:02.589763",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9c4fe54fac3952bbced1da8b3c5301fe6fc20b9e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7426765",
+    "pregunta": "Will Saracens win?",
+    "ts": "2026-12-12T12:25:04.335718",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7a328bf249cc103fc4ff7ba4be61ca77006b9882",
+    "whale_signal": "COMPRAR NO"
+  }
+]
