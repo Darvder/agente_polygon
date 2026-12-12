@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "678414",
+    "pregunta": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+    "ts": "2026-12-11T20:13:44.483724",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x84eeecd1b7e901ca0f3c36842f9f7a44301564b4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3128768",
+    "pregunta": "Iran full airspace closure by December 31?",
+    "ts": "2026-12-11T20:13:46.395868",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x67d657e52db60591b27b411f0ed1dbde811c245e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "678416",
+    "pregunta": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+    "ts": "2026-12-11T20:13:47.433501",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x67d657e52db60591b27b411f0ed1dbde811c245e",
+    "whale_signal": "COMPRAR NO"
+  }
+]
