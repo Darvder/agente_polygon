@@ -1,10 +1,34 @@
 [
   {
-    "id": "7494909",
-    "pregunta": "Will Ethereum dip to $1,200 in December?",
-    "ts": "2026-12-12T10:26:35.147725",
+    "id": "679018",
+    "pregunta": "Will Marine Le Pen win the 2027 French presidential election?",
+    "ts": "2026-12-12T10:32:49.356330",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8ee47e2eae0b855d6b2ad9604f2b92e3d591d610",
+    "whale_wallet": "0x072afc0a066adc5b75c989de372adb952268cee6",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3956999",
+    "pregunta": "Will OpenAI IPO by March 31 2027?",
+    "ts": "2026-12-12T10:32:51.124986",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xadaf137fbfe5e20ed662fa72bb69a4ab6fce3da0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7492519",
+    "pregunta": "Will Anthropic (ANT) 2027 revenue be above $120B?",
+    "ts": "2026-12-12T10:32:52.155831",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xadaf137fbfe5e20ed662fa72bb69a4ab6fce3da0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7665553",
+    "pregunta": "Will WHOOP IPO before 2028?",
+    "ts": "2026-12-12T10:32:53.185567",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xadaf137fbfe5e20ed662fa72bb69a4ab6fce3da0",
     "whale_signal": "COMPRAR NO"
   }
 ]
