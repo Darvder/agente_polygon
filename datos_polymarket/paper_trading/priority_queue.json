@@ -1,34 +1,18 @@
 [
   {
-    "id": "7278030",
-    "pregunta": "Will the average Ornn H100 rental price in March 2027 be above $2.20?",
-    "ts": "2026-12-12T18:16:48.536534",
+    "id": "7773989",
+    "pregunta": "Will the Fed's upper bound reach 5.25% or higher in 2027?",
+    "ts": "2026-12-12T18:22:16.398905",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf3fa24ccca4b2eb320eed99828cdec812eb87be3",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7278029",
-    "pregunta": "Will the average Ornn H100 rental price in March 2027 be above $2.40?",
-    "ts": "2026-12-12T18:16:49.579406",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xf3fa24ccca4b2eb320eed99828cdec812eb87be3",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "3128768",
-    "pregunta": "Iran full airspace closure by December 31?",
-    "ts": "2026-12-12T18:16:51.491209",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
+    "whale_wallet": "0xb7ef580a13f0463561170074bece5fb7bbd3812c",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "7393476",
     "pregunta": "Iran full airspace closure by December 15, 2026?",
-    "ts": "2026-12-12T18:16:52.531456",
+    "ts": "2026-12-12T18:22:18.130585",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
+    "whale_wallet": "0x879247bf7570a40d193dd3bb9118820e0b194174",
     "whale_signal": "COMPRAR NO"
   }
 ]
