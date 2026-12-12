@@ -1,10 +1,34 @@
 [
   {
-    "id": "7596124",
-    "pregunta": "Will Elon Musk post 340-359 tweets from December 8 to December 15, 2026?",
-    "ts": "2026-12-12T04:05:41.717079",
+    "id": "7277653",
+    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $11.50?",
+    "ts": "2026-12-12T04:14:32.457250",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x6864204009ba1e137989983eafee8644cb3f294b",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7491739",
+    "pregunta": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 430m and 445m?",
+    "ts": "2026-12-12T04:14:34.349190",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278017",
+    "pregunta": "Will the average Ornn H100 rental price in February 2027 be above $2.80?",
+    "ts": "2026-12-12T04:14:35.536841",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278004",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $3.00?",
+    "ts": "2026-12-12T04:14:36.576731",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
     "whale_signal": "COMPRAR NO"
   }
 ]
