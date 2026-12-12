@@ -1,10 +1,58 @@
 [
   {
-    "id": "7638252",
-    "pregunta": "Will the price of Ethereum be above $1,500 on December 13?",
-    "ts": "2026-12-12T00:22:56.111230",
+    "id": "7760840",
+    "pregunta": "Will Bitcoin reach $48,000 on December 12?",
+    "ts": "2026-12-12T00:37:09.602996",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x301e286fd88abb7cda0a19a24e4dc4823c4db752",
+    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7760936",
+    "pregunta": "Will XRP dip to $0.75 on December 12?",
+    "ts": "2026-12-12T00:37:10.780908",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7729927",
+    "pregunta": "Will Ethereum reach $1,500 December 7-13?",
+    "ts": "2026-12-12T00:37:11.832102",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277666",
+    "pregunta": "Will the average Ornn B300 rental price in February 2027 be above $10.00?",
+    "ts": "2026-12-12T00:37:16.449600",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf3fa24ccca4b2eb320eed99828cdec812eb87be3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277667",
+    "pregunta": "Will the average Ornn B300 rental price in February 2027 be above $9.00?",
+    "ts": "2026-12-12T00:37:17.618488",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf3fa24ccca4b2eb320eed99828cdec812eb87be3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362307",
+    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
+    "ts": "2026-12-12T00:37:18.676807",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf3fa24ccca4b2eb320eed99828cdec812eb87be3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362305",
+    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $6.50?",
+    "ts": "2026-12-12T00:37:19.726300",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf3fa24ccca4b2eb320eed99828cdec812eb87be3",
     "whale_signal": "COMPRAR NO"
   }
 ]
