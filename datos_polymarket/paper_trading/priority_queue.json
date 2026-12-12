@@ -1,34 +1,18 @@
 [
   {
-    "id": "7638335",
-    "pregunta": "Will the price of Solana be above $60 on December 13?",
-    "ts": "2026-12-12T02:17:05.085668",
+    "id": "7745904",
+    "pregunta": "US x Iran effective ceasefire continues through December 18, 2026?",
+    "ts": "2026-12-12T02:26:58.014083",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
+    "whale_wallet": "0x1eb8b5d4edeebe6087c02e0cbad94cde72060782",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7638325",
-    "pregunta": "Will the price of Solana be between $60 and $70 on December 13?",
-    "ts": "2026-12-12T02:17:06.113646",
+    "id": "7503886",
+    "pregunta": "US x Iran effective ceasefire continues through December 22, 2026?",
+    "ts": "2026-12-12T02:26:59.035847",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7638357",
-    "pregunta": "Will the price of XRP be above $0.80 on December 13?",
-    "ts": "2026-12-12T02:17:07.136150",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "678414",
-    "pregunta": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
-    "ts": "2026-12-12T02:17:09.841289",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xf1d5baedaf20abc202474fb3fe958858012c54d5",
+    "whale_wallet": "0x1eb8b5d4edeebe6087c02e0cbad94cde72060782",
     "whale_signal": "COMPRAR NO"
   }
 ]
