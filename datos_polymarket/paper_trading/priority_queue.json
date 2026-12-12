@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "690683",
+    "pregunta": "Will Variational launch a token by December 31, 2026?",
+    "ts": "2026-12-12T18:45:45.767999",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x663b5de4c77ce13d0837a7b280d642b4786f67be",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2244951",
+    "pregunta": "Arc FDV above $3B one day after launch?",
+    "ts": "2026-12-12T18:45:46.892341",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x663b5de4c77ce13d0837a7b280d642b4786f67be",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1339768",
+    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "ts": "2026-12-12T18:45:47.916626",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x663b5de4c77ce13d0837a7b280d642b4786f67be",
+    "whale_signal": "COMPRAR NO"
+  }
+]
