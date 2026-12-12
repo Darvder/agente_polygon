@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "7773991",
+    "pregunta": "Will the Fed's upper bound reach 4.75% or higher in 2027?",
+    "ts": "2026-12-12T13:44:44.363615",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7773989",
+    "pregunta": "Will the Fed's upper bound reach 5.25% or higher in 2027?",
+    "ts": "2026-12-12T13:44:47.417523",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7773988",
+    "pregunta": "Will the Fed's upper bound reach 5.5% or higher in 2027?",
+    "ts": "2026-12-12T13:44:48.435378",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_signal": "COMPRAR NO"
+  }
+]
