@@ -1,26 +1,18 @@
 [
   {
-    "id": "7155713",
-    "pregunta": "US announces end of Iranian blockade by January 31, 2027?",
-    "ts": "2026-12-12T14:30:58.084603",
+    "id": "7650809",
+    "pregunta": "Will Ethereum dip to $1,400 December 7-13?",
+    "ts": "2026-12-12T14:42:03.191057",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf0f86cdb6872730ca12c84ff8b014a539b8c325f",
+    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7717521",
-    "pregunta": "Will the highest temperature in Paris be 8\u00b0C on December 12?",
-    "ts": "2026-12-12T14:31:00.568739",
+    "id": "7760843",
+    "pregunta": "Will Bitcoin dip to $47,000 on December 12?",
+    "ts": "2026-12-12T14:42:07.693468",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x881713021866ab84467b2b552b6cd7a51ac9cda8",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7717522",
-    "pregunta": "Will the highest temperature in Paris be 9\u00b0C on December 12?",
-    "ts": "2026-12-12T14:31:01.706938",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x881713021866ab84467b2b552b6cd7a51ac9cda8",
+    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
     "whale_signal": "COMPRAR NO"
   }
 ]
