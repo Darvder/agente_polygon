@@ -1,26 +1,34 @@
 [
   {
-    "id": "7362306",
-    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
-    "ts": "2026-12-12T02:06:15.177634",
+    "id": "7638335",
+    "pregunta": "Will the price of Solana be above $60 on December 13?",
+    "ts": "2026-12-12T02:17:05.085668",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7362305",
-    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $6.50?",
-    "ts": "2026-12-12T02:06:17.216645",
+    "id": "7638325",
+    "pregunta": "Will the price of Solana be between $60 and $70 on December 13?",
+    "ts": "2026-12-12T02:17:06.113646",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7276617",
-    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $3.00?",
-    "ts": "2026-12-12T02:06:18.235405",
+    "id": "7638357",
+    "pregunta": "Will the price of XRP be above $0.80 on December 13?",
+    "ts": "2026-12-12T02:17:07.136150",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "678414",
+    "pregunta": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+    "ts": "2026-12-12T02:17:09.841289",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf1d5baedaf20abc202474fb3fe958858012c54d5",
     "whale_signal": "COMPRAR NO"
   }
 ]
