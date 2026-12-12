@@ -1,26 +1,34 @@
 [
   {
-    "id": "3128768",
-    "pregunta": "Iran full airspace closure by December 31?",
-    "ts": "2026-12-12T12:36:38.900592",
+    "id": "920403",
+    "pregunta": "Variational FDV above $1B one day after launch?",
+    "ts": "2026-12-12T12:44:38.423106",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
+    "whale_wallet": "0x03755e6557ea48255f0a99c0022eea52455ea565",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7393476",
-    "pregunta": "Iran full airspace closure by December 15, 2026?",
-    "ts": "2026-12-12T12:36:39.931189",
+    "id": "920402",
+    "pregunta": "Variational FDV above $800M one day after launch?",
+    "ts": "2026-12-12T12:44:39.460826",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
+    "whale_wallet": "0x03755e6557ea48255f0a99c0022eea52455ea565",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "5178321",
-    "pregunta": "Will \"Avengers: Doomsday\" score at least 70 on the Rotten Tomatoes Tomatometer?",
-    "ts": "2026-12-12T12:36:42.809852",
+    "id": "690683",
+    "pregunta": "Will Variational launch a token by December 31, 2026?",
+    "ts": "2026-12-12T12:44:40.497479",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x5a45565906b8478fe456a0d313ce8839b3e7f628",
+    "whale_wallet": "0x03755e6557ea48255f0a99c0022eea52455ea565",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7488576",
+    "pregunta": "US x Iran effective ceasefire continues through January 31, 2027?",
+    "ts": "2026-12-12T12:44:43.331877",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x09cc4da8a3e39237aa74b445a300565e33d0421a",
     "whale_signal": "COMPRAR NO"
   }
 ]
