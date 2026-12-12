@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "7511415",
+    "pregunta": "Ilhan Omar federally charged by June 30, 2027?",
+    "ts": "2026-12-11T21:43:45.770227",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xdf17f4a8dd01a4cfa6fc3da323a2baee5f8697d1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7523914",
+    "pregunta": "Will Joshua win by KO/TKO?",
+    "ts": "2026-12-11T21:43:48.648227",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3bea95fa9eace38f1f9cccb489c31251f992f95a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7523913",
+    "pregunta": "Will Fury win by KO/TKO?",
+    "ts": "2026-12-11T21:43:49.690276",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3bea95fa9eace38f1f9cccb489c31251f992f95a",
+    "whale_signal": "COMPRAR NO"
+  }
+]
