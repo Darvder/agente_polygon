@@ -1,18 +1,34 @@
 [
   {
-    "id": "691340",
-    "pregunta": "AI bubble burst in 2026?",
-    "ts": "2026-12-12T17:23:59.343136",
+    "id": "3215012",
+    "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+    "ts": "2026-12-12T17:34:02.752011",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7c8d4676594566523bdf70af6803e777aa8722a6",
+    "whale_wallet": "0x7e5972bfc25819775ee5a9d4f191919375487b8b",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7560183",
-    "pregunta": "Pete Hegseth out as Secretary of Defense by June 30, 2027?",
-    "ts": "2026-12-12T17:24:01.056238",
+    "id": "7729379",
+    "pregunta": "Will December 2026 CPI MoM be 0.1%?",
+    "ts": "2026-12-12T17:34:03.775706",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x17b8dd10eb8657c495fe04a469c956fcc301d5d1",
+    "whale_wallet": "0x7e5972bfc25819775ee5a9d4f191919375487b8b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7687762",
+    "pregunta": "Will GPT Astra 6.3+ debut with an HLE-Diamond score of 70% or higher?",
+    "ts": "2026-12-12T17:34:05.482274",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2b670a311561dcaf741d8155451774d3fa7fb814",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2318183",
+    "pregunta": "Will Russia capture all of Chasiv Yar by December 31?",
+    "ts": "2026-12-12T17:34:08.195422",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf5e838e17d89abf525b808e44209c29f4de4a1ce",
     "whale_signal": "COMPRAR NO"
   }
 ]
