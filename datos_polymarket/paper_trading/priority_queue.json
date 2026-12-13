@@ -1,18 +1,34 @@
 [
   {
-    "id": "7278014",
-    "pregunta": "Will the average Ornn H100 rental price in February 2027 be above $3.40?",
-    "ts": "2026-12-13T04:04:55.065466",
+    "id": "5426105",
+    "pregunta": "Syrian troops enter Yemen by December 31, 2026?",
+    "ts": "2026-12-13T04:15:27.976949",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_wallet": "0x518aa183f31bcdf6cce8ced4d6fc5aba09cf0c68",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "561261",
-    "pregunta": "Will Jon Ossoff win the 2028 US Presidential Election?",
-    "ts": "2026-12-13T04:04:56.901072",
+    "id": "7704664",
+    "pregunta": "Will Bitcoin reach $55,000 by December 31, 2026?",
+    "ts": "2026-12-13T04:15:29.986614",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9007b8994b636bd240493efbd57080d023da5a5e",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7638287",
+    "pregunta": "Will the price of Ethereum be between $1,400 and $1,500 on December 13?",
+    "ts": "2026-12-13T04:15:31.178014",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6684984",
+    "pregunta": "Will FURIA Win the PGL Major Singapore 2026?",
+    "ts": "2026-12-13T04:15:32.985989",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x79821cec62d0c713f6f3ae466cea7bdba07e6aaa",
     "whale_signal": "COMPRAR NO"
   }
 ]
