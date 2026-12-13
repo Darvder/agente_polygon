@@ -1,18 +1,18 @@
 [
   {
-    "id": "7761355",
-    "pregunta": "Will the highest temperature in Wellington be 19\u00b0C on December 14?",
-    "ts": "2026-12-12T22:29:05.393479",
+    "id": "7748255",
+    "pregunta": "Will Bitcoin dip to $46,000 December 7-13?",
+    "ts": "2026-12-12T22:35:16.494842",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x6a27991fdaf3d46d168e4b29c8c0baf699f60b5c",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7393476",
-    "pregunta": "Iran full airspace closure by December 15, 2026?",
-    "ts": "2026-12-12T22:29:07.145788",
+    "id": "7638287",
+    "pregunta": "Will the price of Ethereum be between $1,400 and $1,500 on December 13?",
+    "ts": "2026-12-12T22:35:17.621873",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x2b5c2b778ae4e080ab2f64024ae9ad938d361df5",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   }
 ]
