@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "4566249",
+    "pregunta": "Will Aston Villa finish top 8 in UCL league phase?",
+    "ts": "2026-12-13T01:02:01.470953",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe8823f6c467b6fcfc9a388cc73964248a8a6339e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7739002",
+    "pregunta": "Will the highest temperature in Hong Kong be 24\u00b0C on December 13?",
+    "ts": "2026-12-13T01:02:05.081210",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc60bb547dbdf59c8d1746bc8a754accc3809d9f7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7738928",
+    "pregunta": "Will the highest temperature in Seoul (Incheon) be 8\u00b0C on December 13?",
+    "ts": "2026-12-13T01:02:07.066385",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x15463d7c82ad6df69260a9def5e19c8ff838778b",
+    "whale_signal": "COMPRAR NO"
+  }
+]
