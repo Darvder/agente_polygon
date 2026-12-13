@@ -1,16 +1,16 @@
 {
   "capital_inicial": 1000.0,
-  "capital_actual": 1833.55,
-  "capital_en_riesgo": 659.58,
-  "n_ciclos": 49228,
-  "ultima_corrida": "2026-12-13 09:34",
-  "n_tp": 1334,
+  "capital_actual": 1910.75,
+  "capital_en_riesgo": 615.04,
+  "n_ciclos": 49229,
+  "ultima_corrida": "2026-12-13 09:45",
+  "n_tp": 1335,
   "n_sl": 892,
   "n_time": 0,
   "simulacion_micro": {
     "capital_inicial": 70.0,
-    "capital_actual": 40.2,
-    "capital_en_riesgo": 127.6,
+    "capital_actual": 54.73,
+    "capital_en_riesgo": 119.27,
     "max_positions": 18,
     "max_positions_per_wallet": 3,
     "min_capital_per_trade": 7.19,
@@ -18,7 +18,7 @@
     "risk_pct_per_trade": 0.05,
     "take_profit_pct": 0.6,
     "stop_loss_pct": -0.5,
-    "n_tp": 782,
+    "n_tp": 783,
     "n_sl": 526,
     "posiciones_abiertas": [
       {
@@ -91,7 +91,7 @@
         "pregunta": "Will Anthropic's valuation hit (LOW) $800B by December 31?",
         "outcome": "No",
         "precio_token_entrada": 0.8155,
-        "precio_actual": 0.9695,
+        "precio_actual": 0.97,
         "precio_cierre": "",
         "pct_cambio": 0.0,
         "monto_usdc": 6.29,
@@ -191,7 +191,7 @@
         "pregunta": "Will Bitcoin dip to $35,000 by December 31, 2026?",
         "outcome": "No",
         "precio_token_entrada": 0.6275,
-        "precio_actual": 0.901,
+        "precio_actual": 0.9005,
         "precio_cierre": "",
         "pct_cambio": 0.0,
         "monto_usdc": 6.94,
@@ -360,26 +360,6 @@
         "pnl_realizado": 0.0,
         "razon_cierre": "",
         "tx_hash": "0x714a6437d9b72410155fae32b603fc13b63b11196d51afdd3c3b270f05361ce7"
-      },
-      {
-        "fecha_entrada": "2026-12-13",
-        "fecha_entrada_dt": "2026-12-13 08:57",
-        "target_wallet": "0x7f43ee30c9a8ac45b6ef37408bba4ba3bd8ff942",
-        "market_id": "7559982",
-        "condition_id": "0x01d7d732604386c46dbcda42577911d2b4000000000000000000000000000000",
-        "token_id": "833670201110271112197272999720787988354288055954862859931272274142319083521",
-        "pregunta": "CIRG publishes a second statement by January 31, 2027?",
-        "outcome": "No",
-        "precio_token_entrada": 0.45,
-        "precio_actual": 0.705,
-        "precio_cierre": "",
-        "pct_cambio": 0.0,
-        "monto_usdc": 8.33,
-        "estado": "ABIERTA",
-        "fecha_cierre_real": "",
-        "pnl_realizado": 0.0,
-        "razon_cierre": "",
-        "tx_hash": "0x780280dbc6bea5734153305a3815ffac93ff60be7650c0406ed9be597874f128"
       }
     ],
     "historial_cerradas": [
@@ -26542,6 +26522,26 @@
         "pnl_realizado": 2.71,
         "razon_cierre": "RESOLVED_EXIT",
         "tx_hash": "0xe89660e79e357c1c805db38931e9f6141b2a9f6eea68c53ca5db22f27f26985a"
+      },
+      {
+        "fecha_entrada": "2026-12-13",
+        "fecha_entrada_dt": "2026-12-13 08:57",
+        "target_wallet": "0x7f43ee30c9a8ac45b6ef37408bba4ba3bd8ff942",
+        "market_id": "7559982",
+        "condition_id": "0x01d7d732604386c46dbcda42577911d2b4000000000000000000000000000000",
+        "token_id": "833670201110271112197272999720787988354288055954862859931272274142319083521",
+        "pregunta": "CIRG publishes a second statement by January 31, 2027?",
+        "outcome": "No",
+        "precio_token_entrada": 0.45,
+        "precio_actual": 0.785,
+        "precio_cierre": 0.785,
+        "pct_cambio": 0.7444,
+        "monto_usdc": 8.33,
+        "estado": "CERRADA",
+        "fecha_cierre_real": "2026-12-13 09:45",
+        "pnl_realizado": 6.2,
+        "razon_cierre": "TAKE_PROFIT",
+        "tx_hash": "0x780280dbc6bea5734153305a3815ffac93ff60be7650c0406ed9be597874f128"
       }
     ]
   }

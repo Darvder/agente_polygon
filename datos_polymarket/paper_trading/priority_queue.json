@@ -1,34 +1,18 @@
 [
   {
-    "id": "7277635",
-    "pregunta": "Will the average Ornn B200 rental price in December 2026 be above $9.00?",
-    "ts": "2026-12-13T09:33:02.974806",
+    "id": "7729927",
+    "pregunta": "Will Ethereum reach $1,500 December 7-13?",
+    "ts": "2026-12-13T09:44:24.564573",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
+    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7638250",
-    "pregunta": "Will the price of Bitcoin be between $46,000 and $48,000 on December 13?",
-    "ts": "2026-12-13T09:33:09.787463",
+    "id": "7787343",
+    "pregunta": "Will Bitcoin reach $49,000 on December 13?",
+    "ts": "2026-12-13T09:44:25.583403",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x3822ee51d8846d46fd57e1287ee26884369bb720",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7638253",
-    "pregunta": "Will the price of Bitcoin be between $48,000 and $50,000 on December 13?",
-    "ts": "2026-12-13T09:33:10.952639",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x3822ee51d8846d46fd57e1287ee26884369bb720",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7362306",
-    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
-    "ts": "2026-12-13T09:33:12.724529",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xc722c1a1a0bfddf4e0edb3286f7ebce127221334",
+    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
     "whale_signal": "COMPRAR NO"
   }
 ]
