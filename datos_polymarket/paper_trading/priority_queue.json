@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7729927",
+    "pregunta": "Will Ethereum reach $1,500 December 7-13?",
+    "ts": "2026-12-13T02:51:44.662527",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7729926",
+    "pregunta": "Will Bitcoin reach $50,000 December 7-13?",
+    "ts": "2026-12-13T02:51:45.906533",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  }
+]
