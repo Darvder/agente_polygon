@@ -1,10 +1,42 @@
 [
   {
-    "id": "7638253",
-    "pregunta": "Will the price of Bitcoin be between $48,000 and $50,000 on December 13?",
-    "ts": "2026-12-13T03:18:08.216800",
+    "id": "7287078",
+    "pregunta": "Jensen Huang announced resignation or removal again by March 31, 2027?",
+    "ts": "2026-12-13T03:26:56.609808",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0x5cd5c8d7a17c78d7389d8b87b611aed83322ac33",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7393476",
+    "pregunta": "Iran full airspace closure by December 15, 2026?",
+    "ts": "2026-12-13T03:26:57.629229",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5cd5c8d7a17c78d7389d8b87b611aed83322ac33",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7761409",
+    "pregunta": "Will the highest temperature in Hong Kong be 22\u00b0C on December 14?",
+    "ts": "2026-12-13T03:26:59.368173",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1b29fd072a61e82c870034e25bd81169ef70f288",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7761553",
+    "pregunta": "Will the highest temperature in Busan be 11\u00b0C on December 14?",
+    "ts": "2026-12-13T03:27:00.498403",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1b29fd072a61e82c870034e25bd81169ef70f288",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4797668",
+    "pregunta": "Will the 10-year Treasury yield dip below 4.7% before 2027?",
+    "ts": "2026-12-13T03:27:02.372101",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4959175440b8f38229b32f2f036057f6893ea6f5",
     "whale_signal": "COMPRAR NO"
   }
 ]
