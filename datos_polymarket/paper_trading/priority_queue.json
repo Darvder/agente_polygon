@@ -1,10 +1,42 @@
 [
   {
-    "id": "7278018",
-    "pregunta": "Will the average Ornn H100 rental price in February 2027 be above $2.60?",
-    "ts": "2026-12-13T02:25:51.643366",
+    "id": "7278004",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $3.00?",
+    "ts": "2026-12-13T02:33:21.103990",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
+    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278005",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.90?",
+    "ts": "2026-12-13T02:33:22.149522",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278006",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.80?",
+    "ts": "2026-12-13T02:33:23.211047",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1048199",
+    "pregunta": "Taylor Swift pregnant before 2027?",
+    "ts": "2026-12-13T02:33:25.138194",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5cd5c8d7a17c78d7389d8b87b611aed83322ac33",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277635",
+    "pregunta": "Will the average Ornn B200 rental price in December 2026 be above $9.00?",
+    "ts": "2026-12-13T02:33:27.985444",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1a4b78a33f4ce0c60892e8fed590d24207d12eff",
     "whale_signal": "COMPRAR NO"
   }
 ]
