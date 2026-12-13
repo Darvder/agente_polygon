@@ -1,18 +1,34 @@
 [
   {
-    "id": "7729927",
-    "pregunta": "Will Ethereum reach $1,500 December 7-13?",
-    "ts": "2026-12-13T02:51:44.662527",
+    "id": "7638253",
+    "pregunta": "Will the price of Bitcoin be between $48,000 and $50,000 on December 13?",
+    "ts": "2026-12-13T03:05:34.248388",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7729926",
-    "pregunta": "Will Bitcoin reach $50,000 December 7-13?",
-    "ts": "2026-12-13T02:51:45.906533",
+    "id": "1339768",
+    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "ts": "2026-12-13T03:05:35.985013",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_wallet": "0xde08226dad08854372e6992d661f4d2715950ad0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7494893",
+    "pregunta": "Will Bitcoin dip to $40,000 in December?",
+    "ts": "2026-12-13T03:05:37.021837",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xde08226dad08854372e6992d661f4d2715950ad0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7002406",
+    "pregunta": "Will Pen\u00e9lope Cruz win Best Supporting Actress \u2013 Motion Picture at the 84th Golden Globes?",
+    "ts": "2026-12-13T03:05:38.145562",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xde08226dad08854372e6992d661f4d2715950ad0",
     "whale_signal": "COMPRAR NO"
   }
 ]
