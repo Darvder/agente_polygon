@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "7756765",
+    "pregunta": "Will Micron Technology, Inc. (MU) hit (HIGH) $840 Week of December 14 2026?",
+    "ts": "2026-12-13T12:13:53.050393",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7c30ee60b7f53f80211ca65df99d48cce53b7673",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7747382",
+    "pregunta": "Will the price of Bitcoin be above $50,000 on December 18?",
+    "ts": "2026-12-13T12:13:59.649372",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x81a6b35b86b36090d38779d717f2fe60f442b93b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7775530",
+    "pregunta": "Will the price of Bitcoin be above $50,000 on December 19?",
+    "ts": "2026-12-13T12:14:00.813832",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x81a6b35b86b36090d38779d717f2fe60f442b93b",
+    "whale_signal": "COMPRAR NO"
+  }
+]
