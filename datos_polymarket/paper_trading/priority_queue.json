@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "678416",
+    "pregunta": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+    "ts": "2026-12-12T19:01:59.307221",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xecaa8806a9a05049d7d5260a33dc924220e377a9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4412298",
+    "pregunta": "Will Anthropic announce a Millennium Prize solution by December 31, 2026?",
+    "ts": "2026-12-12T19:02:03.068665",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa45fd80cebd05390a9155c7f61b8b7b91890d6cb",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2839991",
+    "pregunta": "Will any state enact a data center moratorium by December 31?",
+    "ts": "2026-12-12T19:02:04.246422",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa45fd80cebd05390a9155c7f61b8b7b91890d6cb",
+    "whale_signal": "COMPRAR NO"
+  }
+]
