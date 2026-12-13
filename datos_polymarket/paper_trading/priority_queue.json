@@ -1,10 +1,58 @@
 [
   {
-    "id": "7287078",
-    "pregunta": "Jensen Huang announced resignation or removal again by March 31, 2027?",
-    "ts": "2026-12-13T18:18:54.555721",
+    "id": "7393476",
+    "pregunta": "Iran full airspace closure by December 15, 2026?",
+    "ts": "2026-12-13T18:22:40.223657",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x65feca346cdeaa861471af2dd5a2d4dac0d9911e",
+    "whale_wallet": "0x67d657e52db60591b27b411f0ed1dbde811c245e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7027913",
+    "pregunta": "Will the Fed hike-pause-hike in the next three decisions (Dec-Jan-Mar)?",
+    "ts": "2026-12-13T18:22:41.372713",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x67d657e52db60591b27b411f0ed1dbde811c245e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "678414",
+    "pregunta": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+    "ts": "2026-12-13T18:22:42.391341",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x67d657e52db60591b27b411f0ed1dbde811c245e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7681484",
+    "pregunta": "Next Claude Opus (5.6+) released by December 25, 2026?",
+    "ts": "2026-12-13T18:22:43.548063",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x67d657e52db60591b27b411f0ed1dbde811c245e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7404249",
+    "pregunta": "Iran full airspace closure by March 31, 2027?",
+    "ts": "2026-12-13T18:22:45.701423",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x67d657e52db60591b27b411f0ed1dbde811c245e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1345235",
+    "pregunta": "Will OpenAI not IPO by December 31, 2027?",
+    "ts": "2026-12-13T18:22:46.847008",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x67d657e52db60591b27b411f0ed1dbde811c245e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3529260",
+    "pregunta": "Will Atl\u00e9tico Bucaramanga win the 2026-II Colombia Primera A?",
+    "ts": "2026-12-13T18:22:49.701467",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5b6331e7ff0831a3fe2ed12004747db1a9c911a4",
     "whale_signal": "COMPRAR NO"
   }
 ]
