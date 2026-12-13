@@ -1,10 +1,50 @@
 [
   {
-    "id": "7760913",
-    "pregunta": "Will Ethereum dip to $1,450 on December 12?",
-    "ts": "2026-12-12T19:53:24.587112",
+    "id": "7761378",
+    "pregunta": "Will the highest temperature in Munich be 6\u00b0C on December 14?",
+    "ts": "2026-12-12T20:03:00.724238",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_wallet": "0x77f069c3233901628c89d0e8ea5bb510a2822b1f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7761533",
+    "pregunta": "Will the highest temperature in Moscow be -3\u00b0C on December 14?",
+    "ts": "2026-12-12T20:03:01.914625",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x77f069c3233901628c89d0e8ea5bb510a2822b1f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7761456",
+    "pregunta": "Will the highest temperature in Madrid be 13\u00b0C on December 14?",
+    "ts": "2026-12-12T20:03:03.098660",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x77f069c3233901628c89d0e8ea5bb510a2822b1f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7763606",
+    "pregunta": "Will the highest temperature in New York City be between 64-65\u00b0F on December 14?",
+    "ts": "2026-12-12T20:03:04.283838",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x77f069c3233901628c89d0e8ea5bb510a2822b1f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7763763",
+    "pregunta": "Will the highest temperature in Dallas be between 52-53\u00b0F on December 14?",
+    "ts": "2026-12-12T20:03:05.467377",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x77f069c3233901628c89d0e8ea5bb510a2822b1f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7764951",
+    "pregunta": "Will the highest temperature in Toronto be 6\u00b0C on December 14?",
+    "ts": "2026-12-12T20:03:06.643356",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x77f069c3233901628c89d0e8ea5bb510a2822b1f",
     "whale_signal": "COMPRAR NO"
   }
 ]
