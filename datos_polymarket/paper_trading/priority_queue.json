@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "7748255",
+    "pregunta": "Will Bitcoin dip to $46,000 December 7-13?",
+    "ts": "2026-12-12T22:14:20.985328",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7704688",
+    "pregunta": "Will Ethereum dip to $1,250 by December 31, 2026?",
+    "ts": "2026-12-12T22:14:22.007683",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7492522",
+    "pregunta": "Will Anthropic (ANT) 2027 revenue be above $180B?",
+    "ts": "2026-12-12T22:14:26.771911",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
+    "whale_signal": "COMPRAR NO"
+  }
+]
