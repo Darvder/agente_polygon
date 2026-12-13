@@ -1,10 +1,26 @@
 [
   {
-    "id": "7714417",
-    "pregunta": "Will Kai Cenat's Marvel marathon peak viewers be between 150,000 and 169,999?",
-    "ts": "2026-12-13T13:27:01.769070",
+    "id": "7706421",
+    "pregunta": "Will Periodic Labs be acquired or acquihired before 2028?",
+    "ts": "2026-12-13T13:36:39.847106",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
+    "whale_wallet": "0x831449c4b94607dd3367023c61525aea99a90b88",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7540706",
+    "pregunta": "Will the Central Bank of Colombia make no change to the monetary policy interest rate at the March meeting?",
+    "ts": "2026-12-13T13:36:41.040807",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x831449c4b94607dd3367023c61525aea99a90b88",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7670508",
+    "pregunta": "Will Mike Johnston win the 2027 Denver mayoral election?",
+    "ts": "2026-12-13T13:36:42.077060",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x831449c4b94607dd3367023c61525aea99a90b88",
     "whale_signal": "COMPRAR NO"
   }
 ]
