@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7763606",
+    "pregunta": "Will the highest temperature in New York City be between 64-65\u00b0F on December 14?",
+    "ts": "2026-12-12T20:34:11.411623",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x77f069c3233901628c89d0e8ea5bb510a2822b1f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7764938",
+    "pregunta": "Will the highest temperature in Buenos Aires be 29\u00b0C on December 14?",
+    "ts": "2026-12-12T20:34:12.459853",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x77f069c3233901628c89d0e8ea5bb510a2822b1f",
+    "whale_signal": "COMPRAR NO"
+  }
+]
