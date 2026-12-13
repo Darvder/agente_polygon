@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "7523817",
+    "pregunta": "Will Reflection default before 2028?",
+    "ts": "2026-12-13T06:52:45.053894",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2371741",
+    "pregunta": "Will \"Dune: Part Three\" be nominated for Best Picture at the 99th Academy Awards?",
+    "ts": "2026-12-13T06:52:47.035575",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x68e8049ec165ab4517a0d02a73ed307b2bd68661",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7182935",
+    "pregunta": "Next GPT Sol (6.3+) released by December 31, 2026?",
+    "ts": "2026-12-13T06:52:48.222807",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x68e8049ec165ab4517a0d02a73ed307b2bd68661",
+    "whale_signal": "COMPRAR NO"
+  }
+]
