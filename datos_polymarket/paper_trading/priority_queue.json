@@ -1,10 +1,18 @@
 [
   {
-    "id": "7780692",
-    "pregunta": "US announces end of Iranian blockade by June 30, 2027?",
-    "ts": "2026-12-13T03:54:38.780027",
+    "id": "7278014",
+    "pregunta": "Will the average Ornn H100 rental price in February 2027 be above $3.40?",
+    "ts": "2026-12-13T04:04:55.065466",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xd056d2e765630ee61850a7c743a30e20d2e2f1be",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "561261",
+    "pregunta": "Will Jon Ossoff win the 2028 US Presidential Election?",
+    "ts": "2026-12-13T04:04:56.901072",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9007b8994b636bd240493efbd57080d023da5a5e",
     "whale_signal": "COMPRAR NO"
   }
 ]
