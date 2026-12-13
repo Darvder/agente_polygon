@@ -1,34 +1,18 @@
 [
   {
-    "id": "5426105",
-    "pregunta": "Syrian troops enter Yemen by December 31, 2026?",
-    "ts": "2026-12-13T04:15:27.976949",
+    "id": "7790314",
+    "pregunta": "Ethereum above 1,480 on December 13, 5AM ET?",
+    "ts": "2026-12-13T04:24:31.851808",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x518aa183f31bcdf6cce8ced4d6fc5aba09cf0c68",
+    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7704664",
-    "pregunta": "Will Bitcoin reach $55,000 by December 31, 2026?",
-    "ts": "2026-12-13T04:15:29.986614",
+    "id": "7727047",
+    "pregunta": "Will the price of Bitcoin be above $50,000 on December 17?",
+    "ts": "2026-12-13T04:24:33.033074",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7638287",
-    "pregunta": "Will the price of Ethereum be between $1,400 and $1,500 on December 13?",
-    "ts": "2026-12-13T04:15:31.178014",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "6684984",
-    "pregunta": "Will FURIA Win the PGL Major Singapore 2026?",
-    "ts": "2026-12-13T04:15:32.985989",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x79821cec62d0c713f6f3ae466cea7bdba07e6aaa",
+    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
     "whale_signal": "COMPRAR NO"
   }
 ]
