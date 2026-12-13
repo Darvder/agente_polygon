@@ -1,26 +1,18 @@
 [
   {
-    "id": "7748255",
-    "pregunta": "Will Bitcoin dip to $46,000 December 7-13?",
-    "ts": "2026-12-12T22:14:20.985328",
+    "id": "7761355",
+    "pregunta": "Will the highest temperature in Wellington be 19\u00b0C on December 14?",
+    "ts": "2026-12-12T22:29:05.393479",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_wallet": "0x6a27991fdaf3d46d168e4b29c8c0baf699f60b5c",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7704688",
-    "pregunta": "Will Ethereum dip to $1,250 by December 31, 2026?",
-    "ts": "2026-12-12T22:14:22.007683",
+    "id": "7393476",
+    "pregunta": "Iran full airspace closure by December 15, 2026?",
+    "ts": "2026-12-12T22:29:07.145788",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7492522",
-    "pregunta": "Will Anthropic (ANT) 2027 revenue be above $180B?",
-    "ts": "2026-12-12T22:14:26.771911",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
+    "whale_wallet": "0x2b5c2b778ae4e080ab2f64024ae9ad938d361df5",
     "whale_signal": "COMPRAR NO"
   }
 ]
