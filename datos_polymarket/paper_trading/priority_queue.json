@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "3128768",
+    "pregunta": "Iran full airspace closure by December 31?",
+    "ts": "2026-12-12T21:24:50.751150",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6831496",
+    "pregunta": "US x Iran Effective Ceasefire by November 30?",
+    "ts": "2026-12-12T21:24:51.900644",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_signal": "COMPRAR NO"
+  }
+]
