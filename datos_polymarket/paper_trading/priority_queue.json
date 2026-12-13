@@ -1,18 +1,34 @@
 [
   {
-    "id": "7748255",
-    "pregunta": "Will Bitcoin dip to $46,000 December 7-13?",
-    "ts": "2026-12-13T12:23:12.245954",
+    "id": "6404285",
+    "pregunta": "Will the Reserve Bank of New Zealand make no change to the official cash rate at the March meeting?",
+    "ts": "2026-12-13T12:34:24.889135",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_wallet": "0x831449c4b94607dd3367023c61525aea99a90b88",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7729927",
-    "pregunta": "Will Ethereum reach $1,500 December 7-13?",
-    "ts": "2026-12-13T12:23:13.260313",
+    "id": "7592007",
+    "pregunta": "Will Meta guide 2027 capex above $220B?",
+    "ts": "2026-12-13T12:34:25.906818",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_wallet": "0x831449c4b94607dd3367023c61525aea99a90b88",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7657955",
+    "pregunta": "Will Spotify's top song on Christmas 2026 be 'All I Want For Christmas Is You'?",
+    "ts": "2026-12-13T12:34:29.115055",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x47ae6d13566c3418c4795c98ced1f197575eee94",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "678414",
+    "pregunta": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+    "ts": "2026-12-13T12:34:30.134045",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x47ae6d13566c3418c4795c98ced1f197575eee94",
     "whale_signal": "COMPRAR NO"
   }
 ]
