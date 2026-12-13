@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "5194535",
+    "pregunta": "Will the Iranian regime fall before 2028?",
+    "ts": "2026-12-13T07:37:43.045347",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4f0e8b2ebadaa5acb3c1f8b14d43608f3fd48775",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7650574",
+    "pregunta": "Will Julien Sale win the 2026 Mauritius Open?",
+    "ts": "2026-12-13T07:37:45.020427",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xdebbe89ceb32828a99648bca497684f5209ceedb",
+    "whale_signal": "COMPRAR NO"
+  }
+]
