@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7638677",
+    "pregunta": "Will Bitcoin dip to $45,000 in December?",
+    "ts": "2026-12-13T10:26:04.082619",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xcfb57aa646e1b88404068407acb44275d1e5e880",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7780692",
+    "pregunta": "US announces end of Iranian blockade by June 30, 2027?",
+    "ts": "2026-12-13T10:26:07.298211",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x835c559079ed1168e0f92d086fa7ff6e33cb4cb7",
+    "whale_signal": "COMPRAR NO"
+  }
+]
