@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": "7278006",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.80?",
+    "ts": "2026-12-13T00:01:46.706191",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x80a4552cdcde3b861b8adc146ab1fbd4711022cc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "679022",
+    "pregunta": "Will David Lisnard win the 2027 French presidential election?",
+    "ts": "2026-12-13T00:01:49.268058",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x56ae0b5c21c44343b85b776142d083c68dff9bad",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7739063",
+    "pregunta": "Will the highest temperature in Taipei be 31\u00b0C on December 13?",
+    "ts": "2026-12-13T00:01:51.071617",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc878c6a7ba8ad896a897fe82e48b93fb66dfa6f3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7739062",
+    "pregunta": "Will the highest temperature in Taipei be 30\u00b0C on December 13?",
+    "ts": "2026-12-13T00:01:52.111731",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc878c6a7ba8ad896a897fe82e48b93fb66dfa6f3",
+    "whale_signal": "COMPRAR NO"
+  }
+]
