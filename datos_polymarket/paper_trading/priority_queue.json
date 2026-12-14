@@ -1,34 +1,18 @@
 [
   {
-    "id": "7807922",
-    "pregunta": "Will Bitcoin dip to $46,000 December 14-20?",
-    "ts": "2026-12-14T08:32:38.596994",
+    "id": "7807999",
+    "pregunta": "Will Ethereum dip to $1,400 December 14-20?",
+    "ts": "2026-12-14T08:37:56.343563",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xcc500cbcc8b7cf5bd21975ebbea34f21b5644c82",
+    "whale_wallet": "0x252d7bae5ec87553dcafb23e275c202ac0d3c456",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7807924",
-    "pregunta": "Will Bitcoin dip to $44,000 December 14-20?",
-    "ts": "2026-12-14T08:32:39.614718",
+    "id": "7807995",
+    "pregunta": "Will Ethereum reach $1,600 December 14-20?",
+    "ts": "2026-12-14T08:37:58.164575",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xcc500cbcc8b7cf5bd21975ebbea34f21b5644c82",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "5727014",
-    "pregunta": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
-    "ts": "2026-12-14T08:32:42.286453",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x17b8dd10eb8657c495fe04a469c956fcc301d5d1",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7746051",
-    "pregunta": "Marco Rubio out as Secretary of State by June 30, 2027?",
-    "ts": "2026-12-14T08:32:43.304209",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x17b8dd10eb8657c495fe04a469c956fcc301d5d1",
+    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
     "whale_signal": "COMPRAR NO"
   }
 ]
