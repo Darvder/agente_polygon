@@ -1,10 +1,34 @@
 [
   {
-    "id": "7807928",
-    "pregunta": "Will Bitcoin dip to $45,000 on December 14?",
-    "ts": "2026-12-14T04:47:46.367696",
+    "id": "3867081",
+    "pregunta": "Will Zcash dip to $600 by December 31, 2026?",
+    "ts": "2026-12-14T04:58:33.186798",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
+    "whale_wallet": "0xc4567fe2a835b23f40db07f567ba0efbbdc98996",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3867083",
+    "pregunta": "Will Zcash dip to $500 by December 31, 2026?",
+    "ts": "2026-12-14T04:58:34.217875",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc4567fe2a835b23f40db07f567ba0efbbdc98996",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1560214",
+    "pregunta": "Multipli.fi FDV above $300M one day after launch?",
+    "ts": "2026-12-14T04:58:35.253670",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc4567fe2a835b23f40db07f567ba0efbbdc98996",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7494967",
+    "pregunta": "Will XRP dip to $0.60 in December?",
+    "ts": "2026-12-14T04:58:37.215629",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc2dbb83dd39f9d604dbc5eee1f541baaee996865",
     "whale_signal": "COMPRAR NO"
   }
 ]
