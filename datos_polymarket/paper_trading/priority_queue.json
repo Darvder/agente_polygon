@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "7568817",
+    "pregunta": "OpenAI's Broadcom chip serves a public model before 2028?",
+    "ts": "2026-12-14T18:16:20.683216",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x831449c4b94607dd3367023c61525aea99a90b88",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7729422",
+    "pregunta": "Will Bitcoin reach $50,000 in December?",
+    "ts": "2026-12-14T18:16:23.489554",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0b698bb07ddbbd61b0f044e3bb1ef54667139a41",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1339768",
+    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "ts": "2026-12-14T18:16:27.294353",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0dd38654d92b97849a9bd88ee947baed507c7c76",
+    "whale_signal": "COMPRAR NO"
+  }
+]
