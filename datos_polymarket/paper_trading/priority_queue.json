@@ -1,26 +1,42 @@
 [
   {
-    "id": "7362358",
-    "pregunta": "Will the average Ornn H200 rental price in March 2027 be above $5.00?",
-    "ts": "2026-12-14T05:05:32.353708",
+    "id": "7488574",
+    "pregunta": "US x Iran effective ceasefire continues through December 15, 2026?",
+    "ts": "2026-12-14T05:15:19.180173",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x5285317299793f2be34cb7b98240f17e3492bd80",
+    "whale_wallet": "0xf2b05d854e0af18e70b76e96534e2e7f7a04b26b",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7362348",
-    "pregunta": "Will the average Ornn H200 rental price in March 2027 be above $7.00?",
-    "ts": "2026-12-14T05:05:33.386552",
+    "id": "7746053",
+    "pregunta": "Marco Rubio out as Secretary of State by February 28, 2027?",
+    "ts": "2026-12-14T05:15:20.935051",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x5285317299793f2be34cb7b98240f17e3492bd80",
+    "whale_wallet": "0xc544d7aaac05359024ab00a3891a9d124f7d05d2",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7278029",
-    "pregunta": "Will the average Ornn H100 rental price in March 2027 be above $2.40?",
-    "ts": "2026-12-14T05:05:34.419302",
+    "id": "7681509",
+    "pregunta": "Will the price of Bitcoin be between $46,000 and $48,000 on December 15?",
+    "ts": "2026-12-14T05:15:22.697701",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x5285317299793f2be34cb7b98240f17e3492bd80",
+    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7807924",
+    "pregunta": "Will Bitcoin dip to $44,000 December 14-20?",
+    "ts": "2026-12-14T05:15:23.729780",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7660144",
+    "pregunta": "Will the price of Bitcoin be above $46,000 on December 14?",
+    "ts": "2026-12-14T05:15:24.760712",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
     "whale_signal": "COMPRAR NO"
   }
 ]
