@@ -1,10 +1,34 @@
 [
   {
-    "id": "1115419",
-    "pregunta": "Will a coin launched in 2026 end the year above $20B FDV?",
-    "ts": "2026-12-14T08:16:59.061915",
+    "id": "7807922",
+    "pregunta": "Will Bitcoin dip to $46,000 December 14-20?",
+    "ts": "2026-12-14T08:32:38.596994",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf30c077e30ff727bec6c483ed118d33f4032ddfb",
+    "whale_wallet": "0xcc500cbcc8b7cf5bd21975ebbea34f21b5644c82",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7807924",
+    "pregunta": "Will Bitcoin dip to $44,000 December 14-20?",
+    "ts": "2026-12-14T08:32:39.614718",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xcc500cbcc8b7cf5bd21975ebbea34f21b5644c82",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5727014",
+    "pregunta": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
+    "ts": "2026-12-14T08:32:42.286453",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17b8dd10eb8657c495fe04a469c956fcc301d5d1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7746051",
+    "pregunta": "Marco Rubio out as Secretary of State by June 30, 2027?",
+    "ts": "2026-12-14T08:32:43.304209",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17b8dd10eb8657c495fe04a469c956fcc301d5d1",
     "whale_signal": "COMPRAR NO"
   }
 ]
