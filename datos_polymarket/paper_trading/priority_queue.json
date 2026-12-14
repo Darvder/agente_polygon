@@ -1,10 +1,34 @@
 [
   {
-    "id": "7746051",
-    "pregunta": "Marco Rubio out as Secretary of State by June 30, 2027?",
-    "ts": "2026-12-14T13:07:56.294147",
+    "id": "7491739",
+    "pregunta": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 430m and 445m?",
+    "ts": "2026-12-14T13:14:35.099278",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x80cf0749b26556cb2ce5bad513388309865d614d",
+    "whale_wallet": "0x712ff6df3887ef407655e2f7711bc1d03e859fe6",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7754088",
+    "pregunta": "Will Trump say \"Russia\" or \"Russian\" or \"Putin\" during his bilateral meeting with Xi Jinping?",
+    "ts": "2026-12-14T13:14:38.141654",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xde18162d38cd41fd8c27872584d9451120427ca8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7754085",
+    "pregunta": "Will Trump say \"Nuclear\" during his bilateral meeting with Xi Jinping?",
+    "ts": "2026-12-14T13:14:39.306560",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xde18162d38cd41fd8c27872584d9451120427ca8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7754090",
+    "pregunta": "Will Trump say \"Friend of mine\" during his bilateral meeting with Xi Jinping?",
+    "ts": "2026-12-14T13:14:40.459003",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xde18162d38cd41fd8c27872584d9451120427ca8",
     "whale_signal": "COMPRAR NO"
   }
 ]
