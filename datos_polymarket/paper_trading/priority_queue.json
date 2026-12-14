@@ -1,26 +1,34 @@
 [
   {
-    "id": "7681489",
-    "pregunta": "Next Claude Opus (5.6+) released by December 18, 2026?",
-    "ts": "2026-12-13T19:06:24.065685",
+    "id": "7705652",
+    "pregunta": "Will the price of Bitcoin be between $46,000 and $48,000 on December 16?",
+    "ts": "2026-12-13T19:22:59.365675",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xed71335ec71385e5b7553aa180dd68fbb379d7ce",
+    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7681483",
-    "pregunta": "Next Claude Opus (5.6+) released by December 30, 2026?",
-    "ts": "2026-12-13T19:06:25.204173",
+    "id": "7568816",
+    "pregunta": "Anthropic announces its own chip before 2028?",
+    "ts": "2026-12-13T19:23:03.307788",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xed71335ec71385e5b7553aa180dd68fbb379d7ce",
+    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "4895505",
-    "pregunta": "Next Claude Opus (5.6+) released by December 31, 2026?",
-    "ts": "2026-12-13T19:06:26.339030",
+    "id": "7583912",
+    "pregunta": "Will Anthropic (ANT) Q1 revenue be above $29B?",
+    "ts": "2026-12-13T19:23:05.629016",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xed71335ec71385e5b7553aa180dd68fbb379d7ce",
+    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7583911",
+    "pregunta": "Will Anthropic (ANT) Q1 revenue be above $27B?",
+    "ts": "2026-12-13T19:23:06.697747",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
     "whale_signal": "COMPRAR NO"
   }
 ]
