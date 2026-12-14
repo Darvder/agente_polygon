@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "id": "7494893",
+    "pregunta": "Will Bitcoin dip to $40,000 in December?",
+    "ts": "2026-12-14T10:47:13.000826",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1018fa33923d8b0f4b0f8a0822ee045d46027264",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277893",
+    "pregunta": "Will the average Ornn B300 rental price in December 2028 be above $9.00?",
+    "ts": "2026-12-14T10:47:15.440379",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277869",
+    "pregunta": "Will the average Ornn B300 rental price in September 2027 be above $7.00?",
+    "ts": "2026-12-14T10:47:16.462062",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277894",
+    "pregunta": "Will the average Ornn B300 rental price in December 2028 be above $8.00?",
+    "ts": "2026-12-14T10:47:17.487994",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277976",
+    "pregunta": "Will the average Ornn B200 rental price in September 2027 be above $5.00?",
+    "ts": "2026-12-14T10:47:18.509895",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277863",
+    "pregunta": "Will the average Ornn B300 rental price in September 2027 be above $9.00?",
+    "ts": "2026-12-14T10:47:19.540472",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277866",
+    "pregunta": "Will the average Ornn B300 rental price in September 2027 be above $8.00?",
+    "ts": "2026-12-14T10:47:20.565710",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_signal": "COMPRAR NO"
+  }
+]
