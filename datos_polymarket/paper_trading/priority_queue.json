@@ -1,34 +1,18 @@
 [
   {
-    "id": "679022",
-    "pregunta": "Will David Lisnard win the 2027 French presidential election?",
-    "ts": "2026-12-14T04:23:35.061778",
+    "id": "7807925",
+    "pregunta": "Will Bitcoin dip to $46,000 on December 14?",
+    "ts": "2026-12-14T04:35:54.264634",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x56ae0b5c21c44343b85b776142d083c68dff9bad",
+    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7660144",
-    "pregunta": "Will the price of Bitcoin be above $46,000 on December 14?",
-    "ts": "2026-12-14T04:23:36.971607",
+    "id": "7808004",
+    "pregunta": "Will Ethereum dip to $1,450 on December 14?",
+    "ts": "2026-12-14T04:35:55.384168",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7727021",
-    "pregunta": "Will the price of Bitcoin be between $46,000 and $48,000 on December 17?",
-    "ts": "2026-12-14T04:23:38.124068",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7660119",
-    "pregunta": "Will the price of Bitcoin be between $44,000 and $46,000 on December 14?",
-    "ts": "2026-12-14T04:23:39.283583",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
+    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
     "whale_signal": "COMPRAR NO"
   }
 ]
