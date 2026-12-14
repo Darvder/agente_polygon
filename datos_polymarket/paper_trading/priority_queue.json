@@ -1,10 +1,18 @@
 [
   {
-    "id": "7737437",
-    "pregunta": "Will Cohere default before 2028?",
-    "ts": "2026-12-14T07:16:43.699537",
+    "id": "7299076",
+    "pregunta": "Will Perplexity be acquired before 2028?",
+    "ts": "2026-12-14T07:26:23.529959",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xe38144dd45632a9f59fe210038f8c0e99de13ba9",
+    "whale_wallet": "0xf903c4cd098184e67a06a04f9b8fdb36e7bbe028",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7555970",
+    "pregunta": "Will Connor Storrie be named People's Sexiest Man Alive in 2027?",
+    "ts": "2026-12-14T07:26:24.566004",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf903c4cd098184e67a06a04f9b8fdb36e7bbe028",
     "whale_signal": "COMPRAR NO"
   }
 ]
