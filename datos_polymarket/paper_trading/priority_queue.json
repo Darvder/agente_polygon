@@ -1,26 +1,82 @@
 [
   {
-    "id": "678414",
-    "pregunta": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
-    "ts": "2026-12-14T12:07:42.430946",
+    "id": "7547642",
+    "pregunta": "Will Crude Oil reach a new all-time high by December 31, 2027?",
+    "ts": "2026-12-14T12:16:53.377747",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9a3fa403a6666eef75f92f181fcf13f9c051914a",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "3128768",
-    "pregunta": "Iran full airspace closure by December 31?",
-    "ts": "2026-12-14T12:07:46.318407",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x67d657e52db60591b27b411f0ed1dbde811c245e",
+    "whale_wallet": "0xcaab19659b995951a44cc992447cb2ad5be324dd",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "7393476",
     "pregunta": "Iran full airspace closure by December 15, 2026?",
-    "ts": "2026-12-14T12:07:48.399498",
+    "ts": "2026-12-14T12:16:55.063817",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x67d657e52db60591b27b411f0ed1dbde811c245e",
+    "whale_wallet": "0x0c233406ed2e9022effc3fd63eb22f4d92fc01c6",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2244950",
+    "pregunta": "Arc FDV above $2B one day after launch?",
+    "ts": "2026-12-14T12:16:56.839240",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa3e9a711841e655def080044768452b60f4263d0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2362843",
+    "pregunta": "GMGN FDV above $400M one day after launch",
+    "ts": "2026-12-14T12:16:57.952242",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa3e9a711841e655def080044768452b60f4263d0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2491287",
+    "pregunta": "Base FDV above $5B one day after launch?",
+    "ts": "2026-12-14T12:16:58.975740",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa3e9a711841e655def080044768452b60f4263d0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2189826",
+    "pregunta": "Tuyo FDV above $1B one day after launch?",
+    "ts": "2026-12-14T12:17:00.001947",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa3e9a711841e655def080044768452b60f4263d0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3343804",
+    "pregunta": "Beezie FDV above $250M one day after launch?",
+    "ts": "2026-12-14T12:17:01.021566",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa3e9a711841e655def080044768452b60f4263d0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4841661",
+    "pregunta": "Will Jumper's FDV be greater than $200M one day after launch?",
+    "ts": "2026-12-14T12:17:02.041186",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa3e9a711841e655def080044768452b60f4263d0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "678416",
+    "pregunta": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+    "ts": "2026-12-14T12:17:03.755611",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x066db61cb41e262d3c773172ae7179d7c20c07bc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7491740",
+    "pregunta": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 445m and 460m?",
+    "ts": "2026-12-14T12:17:04.774753",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x066db61cb41e262d3c773172ae7179d7c20c07bc",
     "whale_signal": "COMPRAR NO"
   }
 ]
