@@ -1,10 +1,18 @@
 [
   {
-    "id": "2737233",
-    "pregunta": "Iran leadership change by June 30, 2027?",
-    "ts": "2026-12-13T20:34:09.091293",
+    "id": "678416",
+    "pregunta": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+    "ts": "2026-12-13T20:45:52.090373",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x93fb8127a1b21a112b11af936361225df0563e4a",
+    "whale_wallet": "0x0ceddde3485c8d903ff2066a60eb3c8265a08192",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "678414",
+    "pregunta": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+    "ts": "2026-12-13T20:45:53.157885",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0ceddde3485c8d903ff2066a60eb3c8265a08192",
     "whale_signal": "COMPRAR NO"
   }
 ]
