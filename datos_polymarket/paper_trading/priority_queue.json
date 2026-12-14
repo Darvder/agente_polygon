@@ -1,10 +1,18 @@
 [
   {
-    "id": "6654951",
-    "pregunta": "Trump impeached and removed before 2028?",
-    "ts": "2026-12-14T07:52:32.748680",
+    "id": "7808002",
+    "pregunta": "Will Ethereum reach $1,500 on December 14?",
+    "ts": "2026-12-14T08:07:05.028256",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x0dde1b35552efae5aa3759aedb6fa7b2d6f594c3",
+    "whale_wallet": "0xcd80365a4647afd47939d00e5eac4015292ef990",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7747378",
+    "pregunta": "Will the price of Bitcoin be above $46,000 on December 18?",
+    "ts": "2026-12-14T08:07:06.215971",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xcd80365a4647afd47939d00e5eac4015292ef990",
     "whale_signal": "COMPRAR NO"
   }
 ]
