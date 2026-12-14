@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7711521",
+    "pregunta": "Over $30M committed to the Teneo public sale?",
+    "ts": "2026-12-14T14:33:29.319948",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1b68b355920f23e4843b4d40dfcab23f21f1f1f0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7711515",
+    "pregunta": "Over $10M committed to the Folio public sale?",
+    "ts": "2026-12-14T14:33:30.440794",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1b68b355920f23e4843b4d40dfcab23f21f1f1f0",
+    "whale_signal": "COMPRAR NO"
+  }
+]
