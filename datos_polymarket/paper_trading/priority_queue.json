@@ -1,18 +1,42 @@
 [
   {
-    "id": "7796123",
-    "pregunta": "Will GPT Astra 6.3+ debut at a score of at least 1440 by June 30, 2027?",
-    "ts": "2026-12-14T12:24:21.241092",
+    "id": "7276619",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
+    "ts": "2026-12-14T12:35:17.030488",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x61803c5b7d2302a283196183c2d1e881fef8a245",
+    "whale_wallet": "0x80a4552cdcde3b861b8adc146ab1fbd4711022cc",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7027911",
-    "pregunta": "Will the Fed hike-hike-hike in the next three decisions (Dec-Jan-Mar)?",
-    "ts": "2026-12-14T12:24:22.949487",
+    "id": "7278003",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $3.10?",
+    "ts": "2026-12-14T12:35:18.078937",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb4d2b5c75b176f364beefe9dffb605c8b161fa62",
+    "whale_wallet": "0x80a4552cdcde3b861b8adc146ab1fbd4711022cc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278016",
+    "pregunta": "Will the average Ornn H100 rental price in February 2027 be above $3.00?",
+    "ts": "2026-12-14T12:35:19.143476",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x80a4552cdcde3b861b8adc146ab1fbd4711022cc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277654",
+    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $11.00?",
+    "ts": "2026-12-14T12:35:20.189447",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x80a4552cdcde3b861b8adc146ab1fbd4711022cc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3215012",
+    "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+    "ts": "2026-12-14T12:35:21.230426",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x80a4552cdcde3b861b8adc146ab1fbd4711022cc",
     "whale_signal": "COMPRAR NO"
   }
 ]
