@@ -1,18 +1,26 @@
 [
   {
-    "id": "7276618",
-    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
-    "ts": "2026-12-14T06:53:26.898661",
+    "id": "7808002",
+    "pregunta": "Will Ethereum reach $1,500 on December 14?",
+    "ts": "2026-12-14T07:07:56.949488",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
+    "whale_wallet": "0x252d7bae5ec87553dcafb23e275c202ac0d3c456",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "678416",
-    "pregunta": "Will Avengers: Doomsday be the top grossing movie of 2026?",
-    "ts": "2026-12-14T06:53:31.846748",
+    "id": "7277466",
+    "pregunta": "Will the average Ornn B300 rental price in December 2026 be above $11.00?",
+    "ts": "2026-12-14T07:07:58.872014",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf7aa193b1d7c880db7f8e2bde9177c4559a8ddd6",
+    "whale_wallet": "0xe95e726d0ca927874f3998d815bfec51d19261f2",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1818704",
+    "pregunta": "Gwyneth Paltrow as Pepper Potts?",
+    "ts": "2026-12-14T07:07:59.997884",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe95e726d0ca927874f3998d815bfec51d19261f2",
     "whale_signal": "COMPRAR NO"
   }
 ]
