@@ -1,48 +1,8 @@
 [
   {
-    "id": "7787345",
-    "pregunta": "Will Bitcoin dip to $47,000 on December 13?",
-    "ts": "2026-12-13T21:09:41.206754",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "691340",
-    "pregunta": "AI bubble burst in 2026?",
-    "ts": "2026-12-13T21:09:43.763027",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x3ffe0f919dc7bac333dd33c0d5204bf8d0b426f4",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7714479",
-    "pregunta": "Will Iran target a Gulf State by December 15, 2026?",
-    "ts": "2026-12-13T21:09:45.446758",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xf7b7009844425e328f135856273c30659be3e490",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7714480",
-    "pregunta": "Will Iran target a Gulf State by December 31, 2026?",
-    "ts": "2026-12-13T21:09:46.500410",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xf7b7009844425e328f135856273c30659be3e490",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7714481",
-    "pregunta": "Will Iran target a Gulf State by January 31, 2027?",
-    "ts": "2026-12-13T21:09:47.550080",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xf7b7009844425e328f135856273c30659be3e490",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7404263",
-    "pregunta": "Will Iran target Kuwait by December 12, 2026?",
-    "ts": "2026-12-13T21:09:48.688202",
+    "id": "7745904",
+    "pregunta": "US x Iran effective ceasefire continues through December 18, 2026?",
+    "ts": "2026-12-13T21:13:03.168834",
     "origen": "whale_copytrader",
     "whale_wallet": "0xf7b7009844425e328f135856273c30659be3e490",
     "whale_signal": "COMPRAR NO"
@@ -50,7 +10,23 @@
   {
     "id": "7404265",
     "pregunta": "Will Iran target Kuwait by December 31, 2026?",
-    "ts": "2026-12-13T21:09:49.729685",
+    "ts": "2026-12-13T21:13:04.341586",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf7b7009844425e328f135856273c30659be3e490",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7714479",
+    "pregunta": "Will Iran target a Gulf State by December 15, 2026?",
+    "ts": "2026-12-13T21:13:05.515663",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf7b7009844425e328f135856273c30659be3e490",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7714481",
+    "pregunta": "Will Iran target a Gulf State by January 31, 2027?",
+    "ts": "2026-12-13T21:13:06.705795",
     "origen": "whale_copytrader",
     "whale_wallet": "0xf7b7009844425e328f135856273c30659be3e490",
     "whale_signal": "COMPRAR NO"
@@ -58,15 +34,7 @@
   {
     "id": "7503886",
     "pregunta": "US x Iran effective ceasefire continues through December 22, 2026?",
-    "ts": "2026-12-13T21:09:50.775466",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xf7b7009844425e328f135856273c30659be3e490",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7745904",
-    "pregunta": "US x Iran effective ceasefire continues through December 18, 2026?",
-    "ts": "2026-12-13T21:09:51.824035",
+    "ts": "2026-12-13T21:13:07.752406",
     "origen": "whale_copytrader",
     "whale_wallet": "0xf7b7009844425e328f135856273c30659be3e490",
     "whale_signal": "COMPRAR NO"
@@ -74,7 +42,7 @@
   {
     "id": "7745903",
     "pregunta": "US x Iran effective ceasefire continues through December 25, 2026?",
-    "ts": "2026-12-13T21:09:52.866998",
+    "ts": "2026-12-13T21:13:08.800719",
     "origen": "whale_copytrader",
     "whale_wallet": "0xf7b7009844425e328f135856273c30659be3e490",
     "whale_signal": "COMPRAR NO"
@@ -82,7 +50,7 @@
   {
     "id": "7488575",
     "pregunta": "US x Iran effective ceasefire continues through December 31, 2026?",
-    "ts": "2026-12-13T21:09:53.913146",
+    "ts": "2026-12-13T21:13:09.859217",
     "origen": "whale_copytrader",
     "whale_wallet": "0xf7b7009844425e328f135856273c30659be3e490",
     "whale_signal": "COMPRAR NO"
@@ -90,9 +58,49 @@
   {
     "id": "7503885",
     "pregunta": "US x Iran effective ceasefire continues through January 15, 2027?",
-    "ts": "2026-12-13T21:09:54.952850",
+    "ts": "2026-12-13T21:13:10.900258",
     "origen": "whale_copytrader",
     "whale_wallet": "0xf7b7009844425e328f135856273c30659be3e490",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7404272",
+    "pregunta": "Will Iran target an Arab country by December 31, 2026?",
+    "ts": "2026-12-13T21:13:12.046785",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf7b7009844425e328f135856273c30659be3e490",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7714480",
+    "pregunta": "Will Iran target a Gulf State by December 31, 2026?",
+    "ts": "2026-12-13T21:13:13.224989",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf7b7009844425e328f135856273c30659be3e490",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7488574",
+    "pregunta": "US x Iran effective ceasefire continues through December 15, 2026?",
+    "ts": "2026-12-13T21:13:14.290732",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf7b7009844425e328f135856273c30659be3e490",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7488576",
+    "pregunta": "US x Iran effective ceasefire continues through January 31, 2027?",
+    "ts": "2026-12-13T21:13:15.335056",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf7b7009844425e328f135856273c30659be3e490",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7612115",
+    "pregunta": "Will Ethereum dip to $1,300 in December?",
+    "ts": "2026-12-13T21:13:21.525679",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
   }
 ]
