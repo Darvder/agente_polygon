@@ -1,26 +1,34 @@
 [
   {
-    "id": "5426105",
-    "pregunta": "Syrian troops enter Yemen by December 31, 2026?",
-    "ts": "2026-12-13T22:26:15.678096",
+    "id": "2299954",
+    "pregunta": "Will Anthropic's valuation hit (HIGH) $2.0T by December 31?",
+    "ts": "2026-12-13T22:37:36.937877",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x38f50488b14a87769e0c5cd6c514b6c2e8ec6824",
+    "whale_wallet": "0x8b8762de175b0c9c86453239e0dabbedd6d73e8d",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7393476",
-    "pregunta": "Iran full airspace closure by December 15, 2026?",
-    "ts": "2026-12-13T22:26:16.710554",
+    "id": "7660121",
+    "pregunta": "Will the price of Bitcoin be between $46,000 and $48,000 on December 14?",
+    "ts": "2026-12-13T22:37:40.379795",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x38f50488b14a87769e0c5cd6c514b6c2e8ec6824",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "6992354",
-    "pregunta": "Will the next Russia-Ukraine senior diplomatic meeting take place in the UAE by December 31, 2027?",
-    "ts": "2026-12-13T22:26:17.741642",
+    "id": "7660123",
+    "pregunta": "Will the price of Bitcoin be between $48,000 and $50,000 on December 14?",
+    "ts": "2026-12-13T22:37:41.511772",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x38f50488b14a87769e0c5cd6c514b6c2e8ec6824",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7660144",
+    "pregunta": "Will the price of Bitcoin be above $46,000 on December 14?",
+    "ts": "2026-12-13T22:37:42.531114",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
     "whale_signal": "COMPRAR NO"
   }
 ]
