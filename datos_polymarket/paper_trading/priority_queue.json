@@ -1,10 +1,18 @@
 [
   {
-    "id": "5727013",
-    "pregunta": "No change in Bank of England\u2019s interest rates after December 2026 meeting?",
-    "ts": "2026-12-14T06:17:35.412045",
+    "id": "7807926",
+    "pregunta": "Will Bitcoin dip to $42,000 December 14-20?",
+    "ts": "2026-12-14T06:28:59.183093",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x674887d1ac838099a48b629dff53f25b7b87ee08",
+    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7638677",
+    "pregunta": "Will Bitcoin dip to $45,000 in December?",
+    "ts": "2026-12-14T06:29:00.915379",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x47fa97505bb03643a6f08d153cb6fcdfc17ba66f",
     "whale_signal": "COMPRAR NO"
   }
 ]
