@@ -1,18 +1,10 @@
 [
   {
-    "id": "7808002",
-    "pregunta": "Will Ethereum reach $1,500 on December 14?",
-    "ts": "2026-12-14T08:07:05.028256",
+    "id": "1115419",
+    "pregunta": "Will a coin launched in 2026 end the year above $20B FDV?",
+    "ts": "2026-12-14T08:16:59.061915",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xcd80365a4647afd47939d00e5eac4015292ef990",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7747378",
-    "pregunta": "Will the price of Bitcoin be above $46,000 on December 18?",
-    "ts": "2026-12-14T08:07:06.215971",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xcd80365a4647afd47939d00e5eac4015292ef990",
+    "whale_wallet": "0xf30c077e30ff727bec6c483ed118d33f4032ddfb",
     "whale_signal": "COMPRAR NO"
   }
 ]
