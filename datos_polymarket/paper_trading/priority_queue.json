@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "7829893",
+    "pregunta": "Will Bitcoin dip to $42,000 on December 15?",
+    "ts": "2026-12-15T02:37:48.479676",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xdb5ad26b68d77ae966d29e7180147272ab7a3965",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7612073",
+    "pregunta": "Will Bitcoin dip to $35,000 in December?",
+    "ts": "2026-12-15T02:37:56.993179",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7875b62d93522284742de2bd49c2729ac477e0ef",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7807929",
+    "pregunta": "Will Bitcoin dip to $40,000 December 14-20?",
+    "ts": "2026-12-15T02:37:58.013323",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7875b62d93522284742de2bd49c2729ac477e0ef",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7807932",
+    "pregunta": "Will Bitcoin dip to $38,000 December 14-20?",
+    "ts": "2026-12-15T02:37:59.033664",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7875b62d93522284742de2bd49c2729ac477e0ef",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7829896",
+    "pregunta": "Will Bitcoin dip to $41,000 on December 15?",
+    "ts": "2026-12-15T02:38:00.053524",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7875b62d93522284742de2bd49c2729ac477e0ef",
+    "whale_signal": "COMPRAR NO"
+  }
+]
