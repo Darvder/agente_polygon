@@ -1,10 +1,50 @@
 [
   {
-    "id": "3957123",
-    "pregunta": "Will OpenAI IPO by June 30, 2027?",
-    "ts": "2026-12-15T14:07:29.634772",
+    "id": "7835501",
+    "pregunta": "Will the total domestic gross for \"Avengers: Doomsday\" be between $1B and $1.05B by December 31?",
+    "ts": "2026-12-15T14:18:59.669642",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf27de6607cbd15be1133619b9807ff63fb86e6d3",
+    "whale_wallet": "0x0b090e1addd505e8cb344b11dc615e8155adf554",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7831819",
+    "pregunta": "Will the highest temperature in Miami be between 76-77\u00b0F on December 17?",
+    "ts": "2026-12-15T14:19:03.403847",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x77f069c3233901628c89d0e8ea5bb510a2822b1f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7810596",
+    "pregunta": "Will the highest temperature in Houston be between 68-69\u00b0F on December 16?",
+    "ts": "2026-12-15T14:19:05.057327",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x77f069c3233901628c89d0e8ea5bb510a2822b1f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7810585",
+    "pregunta": "Will the highest temperature in Austin be between 68-69\u00b0F on December 16?",
+    "ts": "2026-12-15T14:19:06.101506",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x77f069c3233901628c89d0e8ea5bb510a2822b1f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7808583",
+    "pregunta": "Will the highest temperature in Munich be 8\u00b0C on December 16?",
+    "ts": "2026-12-15T14:19:07.122927",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x77f069c3233901628c89d0e8ea5bb510a2822b1f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7810562",
+    "pregunta": "Will the highest temperature in Miami be between 72-73\u00b0F on December 16?",
+    "ts": "2026-12-15T14:19:08.169080",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x77f069c3233901628c89d0e8ea5bb510a2822b1f",
     "whale_signal": "COMPRAR NO"
   }
 ]
