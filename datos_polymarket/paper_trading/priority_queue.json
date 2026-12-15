@@ -1,18 +1,26 @@
 [
   {
-    "id": "7727041",
-    "pregunta": "Will the price of Bitcoin be above $44,000 on December 17?",
-    "ts": "2026-12-15T18:24:43.614841",
+    "id": "7612069",
+    "pregunta": "Will Bitcoin dip to $42,500 in December?",
+    "ts": "2026-12-15T18:37:17.383310",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0xd1ef6e6d55b7cc34bdf8273720437e2d7a72c86c",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7747378",
-    "pregunta": "Will the price of Bitcoin be above $46,000 on December 18?",
-    "ts": "2026-12-15T18:24:45.271959",
+    "id": "679018",
+    "pregunta": "Will Marine Le Pen win the 2027 French presidential election?",
+    "ts": "2026-12-15T18:37:19.239672",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_wallet": "0x45e856f0023259664606b6c370e82d072b24cc6c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3215013",
+    "pregunta": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+    "ts": "2026-12-15T18:37:20.270845",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x45e856f0023259664606b6c370e82d072b24cc6c",
     "whale_signal": "COMPRAR NO"
   }
 ]
