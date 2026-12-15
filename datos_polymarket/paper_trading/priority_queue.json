@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "3215013",
+    "pregunta": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+    "ts": "2026-12-15T14:46:15.073948",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbded63dd8cc9cff81219917d443b4cfdeb915ae9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362307",
+    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
+    "ts": "2026-12-15T14:46:18.909817",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "679018",
+    "pregunta": "Will Marine Le Pen win the 2027 French presidential election?",
+    "ts": "2026-12-15T14:46:22.867221",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x79c6e976282ee57c021f696ac6272bd3f7ea337c",
+    "whale_signal": "COMPRAR NO"
+  }
+]
