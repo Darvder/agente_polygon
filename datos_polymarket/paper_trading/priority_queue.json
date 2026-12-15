@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "678414",
+    "pregunta": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+    "ts": "2026-12-14T23:16:34.145653",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6c104a31c105ab2573a42e0f178f961e4496df5c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3392758",
+    "pregunta": "Will Microsoft be the third-largest company in the world by market cap on December 31?",
+    "ts": "2026-12-14T23:16:37.016429",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x86c3f724c0ad24d0ca094f58b6fbe72b771d143e",
+    "whale_signal": "COMPRAR NO"
+  }
+]
