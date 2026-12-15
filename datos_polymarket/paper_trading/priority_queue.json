@@ -1,10 +1,18 @@
 [
   {
-    "id": "7745904",
-    "pregunta": "US x Iran effective ceasefire continues through December 18, 2026?",
-    "ts": "2026-12-14T19:23:42.088948",
+    "id": "1339768",
+    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "ts": "2026-12-14T19:31:59.236294",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x112dad32d8e94685d75d1d511242bbf78e0018b9",
+    "whale_wallet": "0x03805a13a0b3e058f55f6c6af95389d4f431073d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7494893",
+    "pregunta": "Will Bitcoin dip to $40,000 in December?",
+    "ts": "2026-12-14T19:32:00.277473",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x03805a13a0b3e058f55f6c6af95389d4f431073d",
     "whale_signal": "COMPRAR NO"
   }
 ]
