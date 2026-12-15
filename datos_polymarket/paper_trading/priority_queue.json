@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "7371825",
+    "pregunta": "Will \"Avengers: Doomsday\" reach $1B domestic box office by January 15?",
+    "ts": "2026-12-15T10:22:12.972679",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x066db61cb41e262d3c773172ae7179d7c20c07bc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7179199",
+    "pregunta": "Will \"Avengers: Doomsday\" score at least 65 on the Rotten Tomatoes Tomatometer?",
+    "ts": "2026-12-15T10:22:15.013330",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x066db61cb41e262d3c773172ae7179d7c20c07bc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3848378",
+    "pregunta": "Will Getafe be relegated from the 2026-27 LaLiga?",
+    "ts": "2026-12-15T10:22:16.873967",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x30eead8be2dbf57303b78eb9e7404d37c9bca587",
+    "whale_signal": "COMPRAR NO"
+  }
+]
