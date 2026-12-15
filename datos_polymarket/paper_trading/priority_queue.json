@@ -1,34 +1,26 @@
 [
   {
-    "id": "7727017",
-    "pregunta": "Will the price of Ethereum be above $1,300 on December 17?",
-    "ts": "2026-12-14T23:44:42.475925",
+    "id": "7612069",
+    "pregunta": "Will Bitcoin dip to $42,500 in December?",
+    "ts": "2026-12-14T23:55:51.622006",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_wallet": "0x154bd192aa734e343056f51a2559288ff78d54c5",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7705682",
-    "pregunta": "Will the price of Bitcoin be above $44,000 on December 16?",
-    "ts": "2026-12-14T23:44:43.508638",
+    "id": "5673503",
+    "pregunta": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?",
+    "ts": "2026-12-14T23:55:53.557435",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_wallet": "0x1a4b78a33f4ce0c60892e8fed590d24207d12eff",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7705648",
-    "pregunta": "Will the price of Bitcoin be between $42,000 and $44,000 on December 16?",
-    "ts": "2026-12-14T23:44:44.551965",
+    "id": "5673504",
+    "pregunta": "Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the December meeting?",
+    "ts": "2026-12-14T23:55:55.882116",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "1339768",
-    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-    "ts": "2026-12-14T23:44:46.278309",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x98e46f965edee1ef104e6f95d116e2748d59fdc0",
+    "whale_wallet": "0x1a4b78a33f4ce0c60892e8fed590d24207d12eff",
     "whale_signal": "COMPRAR NO"
   }
 ]
