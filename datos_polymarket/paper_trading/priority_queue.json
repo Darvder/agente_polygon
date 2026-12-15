@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7819998",
+    "pregunta": "Will Bitcoin reach $48,000 December 14-20?",
+    "ts": "2026-12-15T16:14:48.370328",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7807919",
+    "pregunta": "Will Bitcoin reach $50,000 December 14-20?",
+    "ts": "2026-12-15T16:14:49.401803",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  }
+]
