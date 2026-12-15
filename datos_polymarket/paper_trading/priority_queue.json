@@ -1,26 +1,10 @@
 [
   {
-    "id": "7681547",
-    "pregunta": "Will the price of Bitcoin be above $42,000 on December 15?",
-    "ts": "2026-12-15T03:04:17.013043",
+    "id": "4418561",
+    "pregunta": "AI lab announces Beal conjecture solution in 2026?",
+    "ts": "2026-12-15T03:14:46.986360",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xdfa633fc711f49b6ede7d86a23a5322d1822779a",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7807932",
-    "pregunta": "Will Bitcoin dip to $38,000 December 14-20?",
-    "ts": "2026-12-15T03:04:18.044904",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xdfa633fc711f49b6ede7d86a23a5322d1822779a",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "1818702",
-    "pregunta": "Tom Holland as Spider-Man?",
-    "ts": "2026-12-15T03:04:20.338356",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x17b8dd10eb8657c495fe04a469c956fcc301d5d1",
+    "whale_wallet": "0xfde17cffbbbeec78f9f89d0df4d08fe7ab1a3690",
     "whale_signal": "COMPRAR NO"
   }
 ]
