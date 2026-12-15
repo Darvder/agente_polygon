@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "5084231",
+    "pregunta": "Will Macklin Celebrini record 80+ points in the 2026-27 regular season?",
+    "ts": "2026-12-15T00:12:18.099373",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9cdda449d7cedf1072d74982a5dc2349df3d3e97",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6986409",
+    "pregunta": "Will the South African Reserve Bank make no change to the repo rate at the May meeting?",
+    "ts": "2026-12-15T00:12:19.956542",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc0ec257ffa15b93e2102c29523b7175376556e3d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7557169",
+    "pregunta": "Will the Bank of England make no change to the Bank Rate at the April meeting?",
+    "ts": "2026-12-15T00:12:20.978092",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc0ec257ffa15b93e2102c29523b7175376556e3d",
+    "whale_signal": "COMPRAR NO"
+  }
+]
