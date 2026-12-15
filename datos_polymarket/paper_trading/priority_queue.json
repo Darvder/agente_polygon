@@ -1,26 +1,50 @@
 [
   {
-    "id": "1818702",
-    "pregunta": "Tom Holland as Spider-Man?",
-    "ts": "2026-12-15T03:44:55.603393",
+    "id": "678416",
+    "pregunta": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+    "ts": "2026-12-15T03:52:15.828972",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xff1e352d5310eab17d1e9fd7e00ec33f16c05e2d",
+    "whale_wallet": "0x2b5c2b778ae4e080ab2f64024ae9ad938d361df5",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "2299954",
-    "pregunta": "Will Anthropic's valuation hit (HIGH) $2.0T by December 31?",
-    "ts": "2026-12-15T03:44:57.958075",
+    "id": "7491736",
+    "pregunta": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
+    "ts": "2026-12-15T03:52:16.881307",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xecef7a84f071df83cd6a8c40561ac2f8f28275fa",
+    "whale_wallet": "0x2b5c2b778ae4e080ab2f64024ae9ad938d361df5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7491737",
+    "pregunta": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 400m and 415m?",
+    "ts": "2026-12-15T03:52:17.921757",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2b5c2b778ae4e080ab2f64024ae9ad938d361df5",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "678414",
     "pregunta": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
-    "ts": "2026-12-15T03:44:58.978722",
+    "ts": "2026-12-15T03:52:18.973198",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xecef7a84f071df83cd6a8c40561ac2f8f28275fa",
+    "whale_wallet": "0x2b5c2b778ae4e080ab2f64024ae9ad938d361df5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7730636",
+    "pregunta": "Robert Downey Jr. as Iron Man?",
+    "ts": "2026-12-15T03:52:20.142074",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2b5c2b778ae4e080ab2f64024ae9ad938d361df5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7681553",
+    "pregunta": "Will the price of Bitcoin be above $46,000 on December 15?",
+    "ts": "2026-12-15T03:52:21.907011",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x58b3380f71bd6c706dd398a5e60bde55fa3a653c",
     "whale_signal": "COMPRAR NO"
   }
 ]
