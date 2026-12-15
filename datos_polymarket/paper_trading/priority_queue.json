@@ -1,26 +1,74 @@
 [
   {
-    "id": "7371825",
-    "pregunta": "Will \"Avengers: Doomsday\" reach $1B domestic box office by January 15?",
-    "ts": "2026-12-15T10:22:12.972679",
+    "id": "7737767",
+    "pregunta": "Will no Fed rate cuts happen in 2027?",
+    "ts": "2026-12-15T10:27:17.775355",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x066db61cb41e262d3c773172ae7179d7c20c07bc",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7179199",
-    "pregunta": "Will \"Avengers: Doomsday\" score at least 65 on the Rotten Tomatoes Tomatometer?",
-    "ts": "2026-12-15T10:22:15.013330",
+    "id": "7126288",
+    "pregunta": "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?",
+    "ts": "2026-12-15T10:27:18.800973",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x066db61cb41e262d3c773172ae7179d7c20c07bc",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "3848378",
-    "pregunta": "Will Getafe be relegated from the 2026-27 LaLiga?",
-    "ts": "2026-12-15T10:22:16.873967",
+    "id": "7000401",
+    "pregunta": "Will UK GDP growth in Q4 2026 be between 0.2% and 0.3%?",
+    "ts": "2026-12-15T10:27:20.850367",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x30eead8be2dbf57303b78eb9e7404d37c9bca587",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7756777",
+    "pregunta": "Will Micron Technology, Inc. (MU) hit (LOW) $660 Week of December 14 2026?",
+    "ts": "2026-12-15T10:27:22.667694",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7494893",
+    "pregunta": "Will Bitcoin dip to $40,000 in December?",
+    "ts": "2026-12-15T10:27:24.464796",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x765e6a480ae3f05c3f2e6c50f4575f17f9cd36dd",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7780502",
+    "pregunta": "Will WTI Crude Oil (WTI) hit (HIGH) $80 in December?",
+    "ts": "2026-12-15T10:27:26.155820",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7756767",
+    "pregunta": "Will Micron Technology, Inc. (MU) hit (HIGH) $810 Week of December 14 2026?",
+    "ts": "2026-12-15T10:27:27.270694",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7351315",
+    "pregunta": "Will South Korea ETF (EWY) hit (LOW) $114 in December?",
+    "ts": "2026-12-15T10:27:28.394077",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7756773",
+    "pregunta": "Will Micron Technology, Inc. (MU) hit (LOW) $720 Week of December 14 2026?",
+    "ts": "2026-12-15T10:27:29.513461",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
     "whale_signal": "COMPRAR NO"
   }
 ]
