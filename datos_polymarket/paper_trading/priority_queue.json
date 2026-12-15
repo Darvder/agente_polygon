@@ -1,50 +1,26 @@
 [
   {
-    "id": "678416",
-    "pregunta": "Will Avengers: Doomsday be the top grossing movie of 2026?",
-    "ts": "2026-12-15T03:52:15.828972",
+    "id": "7580708",
+    "pregunta": "Will Bitcoin reach $52,500 in December?",
+    "ts": "2026-12-15T04:08:16.036836",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x2b5c2b778ae4e080ab2f64024ae9ad938d361df5",
+    "whale_wallet": "0x1018fa33923d8b0f4b0f8a0822ee045d46027264",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7491736",
-    "pregunta": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
-    "ts": "2026-12-15T03:52:16.881307",
+    "id": "7494894",
+    "pregunta": "Will Bitcoin dip to $37,500 in December?",
+    "ts": "2026-12-15T04:08:17.066812",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x2b5c2b778ae4e080ab2f64024ae9ad938d361df5",
+    "whale_wallet": "0x1018fa33923d8b0f4b0f8a0822ee045d46027264",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7491737",
-    "pregunta": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 400m and 415m?",
-    "ts": "2026-12-15T03:52:17.921757",
+    "id": "1339768",
+    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "ts": "2026-12-15T04:08:18.920339",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x2b5c2b778ae4e080ab2f64024ae9ad938d361df5",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "678414",
-    "pregunta": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
-    "ts": "2026-12-15T03:52:18.973198",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x2b5c2b778ae4e080ab2f64024ae9ad938d361df5",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7730636",
-    "pregunta": "Robert Downey Jr. as Iron Man?",
-    "ts": "2026-12-15T03:52:20.142074",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x2b5c2b778ae4e080ab2f64024ae9ad938d361df5",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7681553",
-    "pregunta": "Will the price of Bitcoin be above $46,000 on December 15?",
-    "ts": "2026-12-15T03:52:21.907011",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x58b3380f71bd6c706dd398a5e60bde55fa3a653c",
+    "whale_wallet": "0x0dd38654d92b97849a9bd88ee947baed507c7c76",
     "whale_signal": "COMPRAR NO"
   }
 ]
