@@ -1,10 +1,18 @@
 [
   {
-    "id": "7807926",
-    "pregunta": "Will Bitcoin dip to $42,000 December 14-20?",
-    "ts": "2026-12-15T12:52:56.192992",
+    "id": "6439064",
+    "pregunta": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
+    "ts": "2026-12-15T13:04:49.675265",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0x7056f248c5098cce2fb0a062cdd2ab0f8318c95c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7512271",
+    "pregunta": "Will the total domestic gross for \"Avengers: Doomsday\" be between $1.2B and $1.3B by January 31?",
+    "ts": "2026-12-15T13:04:50.708187",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7056f248c5098cce2fb0a062cdd2ab0f8318c95c",
     "whale_signal": "COMPRAR NO"
   }
 ]
