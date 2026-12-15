@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "3748067",
+    "pregunta": "Will Bitcoin hit $100k by December 31, 2027?",
+    "ts": "2026-12-15T18:51:52.287212",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x48185887c8dc95de60ee89722f1d0ee7894cbf0b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7155685",
+    "pregunta": "Cuban regime falls by December 31, 2027?",
+    "ts": "2026-12-15T18:51:57.658441",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0fafcd98288de61a3350b24b8a1ecc1284bdd0d9",
+    "whale_signal": "COMPRAR NO"
+  }
+]
