@@ -1,26 +1,18 @@
 [
   {
-    "id": "7829882",
-    "pregunta": "Will Bitcoin reach $46,000 on December 15?",
-    "ts": "2026-12-15T04:47:49.977921",
+    "id": "679018",
+    "pregunta": "Will Marine Le Pen win the 2027 French presidential election?",
+    "ts": "2026-12-15T04:57:54.939861",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xc6a2910714d2febe8730f8386277641f7c1fc9b7",
+    "whale_wallet": "0x23d81ba9371e576015c1e562db09c689f56b0288",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7829890",
-    "pregunta": "Will Bitcoin dip to $43,000 on December 15?",
-    "ts": "2026-12-15T04:47:51.005495",
+    "id": "2371057",
+    "pregunta": "Will Jean-Luc M\u00e9lenchon advance to the second round of the next French presidential election?",
+    "ts": "2026-12-15T04:57:56.135353",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xc6a2910714d2febe8730f8386277641f7c1fc9b7",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7829884",
-    "pregunta": "Will Bitcoin reach $45,000 on December 15?",
-    "ts": "2026-12-15T04:47:52.033336",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xc6a2910714d2febe8730f8386277641f7c1fc9b7",
+    "whale_wallet": "0x23d81ba9371e576015c1e562db09c689f56b0288",
     "whale_signal": "COMPRAR NO"
   }
 ]
