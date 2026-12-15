@@ -1,10 +1,66 @@
 [
   {
-    "id": "7477567",
-    "pregunta": "Will a team from LPL (China) win First Stand 2027?",
-    "ts": "2026-12-15T00:57:14.596477",
+    "id": "7821744",
+    "pregunta": "Will Databricks' valuation hit (LOW) $160B by June 30, 2027?",
+    "ts": "2026-12-15T01:03:57.744836",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xcf070b9ed273abd6185a4253713ce8e64c0ec770",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7821784",
+    "pregunta": "Will Stripe's valuation hit (HIGH) $175B by June 30, 2027?",
+    "ts": "2026-12-15T01:03:58.891281",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7821859",
+    "pregunta": "Will Stripe's valuation hit (LOW) $125B by December 31, 2027?",
+    "ts": "2026-12-15T01:04:00.052639",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7179199",
+    "pregunta": "Will \"Avengers: Doomsday\" score at least 65 on the Rotten Tomatoes Tomatometer?",
+    "ts": "2026-12-15T01:04:01.112050",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5178322",
+    "pregunta": "Will \"Avengers: Doomsday\" score at least 80 on the Rotten Tomatoes Tomatometer?",
+    "ts": "2026-12-15T01:04:02.264785",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7821842",
+    "pregunta": "Will Anduril's valuation hit (HIGH) $150B by December 31, 2027?",
+    "ts": "2026-12-15T01:04:03.413256",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7821747",
+    "pregunta": "Will Perplexity's valuation hit (HIGH) $35B by June 30, 2027?",
+    "ts": "2026-12-15T01:04:04.643397",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "678416",
+    "pregunta": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+    "ts": "2026-12-15T01:04:11.584310",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd218e474776403a330142299f7796e8ba32eb5c9",
     "whale_signal": "COMPRAR NO"
   }
 ]
