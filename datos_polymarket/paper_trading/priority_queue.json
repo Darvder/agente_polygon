@@ -1,10 +1,34 @@
 [
   {
-    "id": "7807928",
-    "pregunta": "Will Bitcoin dip to $45,000 on December 14?",
-    "ts": "2026-12-14T20:15:22.621006",
+    "id": "3585430",
+    "pregunta": "Tesla and SpaceX merger officially announced by December 31, 2027?",
+    "ts": "2026-12-14T20:23:29.149672",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0x9d736920e486176e7df7a76fa218f1ebd853216b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "691340",
+    "pregunta": "AI bubble burst in 2026?",
+    "ts": "2026-12-14T20:23:31.192769",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9d736920e486176e7df7a76fa218f1ebd853216b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1339768",
+    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "ts": "2026-12-14T20:23:33.600965",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x66bb22bb1ebded36917f72b69c3b225ba521d920",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7360808",
+    "pregunta": "Will Anthropic (ANT) Q4 revenue be above $22.5B?",
+    "ts": "2026-12-14T20:23:35.346026",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf797d4d1c038d1eb0593edae0e66bf8e4b2e0bf2",
     "whale_signal": "COMPRAR NO"
   }
 ]
