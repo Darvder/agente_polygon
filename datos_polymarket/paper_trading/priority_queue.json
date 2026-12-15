@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "2299954",
+    "pregunta": "Will Anthropic's valuation hit (HIGH) $2.0T by December 31?",
+    "ts": "2026-12-15T07:56:31.238603",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd06f0f7719df1b3b75b607923536b3250825d4a6",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7829890",
+    "pregunta": "Will Bitcoin dip to $43,000 on December 15?",
+    "ts": "2026-12-15T07:56:34.680804",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0100f1a36f952615e6e36e13ebe92d2b9929a303",
+    "whale_signal": "COMPRAR NO"
+  }
+]
