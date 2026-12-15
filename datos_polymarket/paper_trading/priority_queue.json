@@ -1,10 +1,66 @@
 [
   {
-    "id": "4412298",
-    "pregunta": "Will Anthropic announce a Millennium Prize solution by December 31, 2026?",
-    "ts": "2026-12-15T06:17:21.315252",
+    "id": "561974",
+    "pregunta": "Will J.D. Vance win the 2028 Republican presidential nomination?",
+    "ts": "2026-12-15T06:25:35.588698",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x1e55408f217f58facdf1d663c74cfa7f55e9e3e2",
+    "whale_wallet": "0xb5d19b53c973be1097119c9ddc48fcb18fff6e35",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "679018",
+    "pregunta": "Will Marine Le Pen win the 2027 French presidential election?",
+    "ts": "2026-12-15T06:25:37.486315",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1337c68978b6cac4f1b85a5556313eb3325baf38",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2371049",
+    "pregunta": "Will David Lisnard advance to the second round of the next French presidential election?",
+    "ts": "2026-12-15T06:25:38.548467",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1337c68978b6cac4f1b85a5556313eb3325baf38",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7747373",
+    "pregunta": "Will the price of Bitcoin be above $42,000 on December 18?",
+    "ts": "2026-12-15T06:25:42.516761",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7808003",
+    "pregunta": "Will Ethereum dip to $1,200 December 14-20?",
+    "ts": "2026-12-15T06:25:43.563187",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7673267",
+    "pregunta": "Will Donald Trump post 60-79 Truth Social posts from December 11 to December 18, 2026?",
+    "ts": "2026-12-15T06:25:47.656712",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xde18162d38cd41fd8c27872584d9451120427ca8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7829866",
+    "pregunta": "Will Donald Trump post 40-59 Truth Social posts from December 18 to December 25, 2026?",
+    "ts": "2026-12-15T06:25:48.823465",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xde18162d38cd41fd8c27872584d9451120427ca8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7673265",
+    "pregunta": "Will Donald Trump post 40-59 Truth Social posts from December 11 to December 18, 2026?",
+    "ts": "2026-12-15T06:25:49.985997",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xde18162d38cd41fd8c27872584d9451120427ca8",
     "whale_signal": "COMPRAR NO"
   }
 ]
