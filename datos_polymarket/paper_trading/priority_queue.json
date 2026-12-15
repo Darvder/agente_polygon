@@ -1,10 +1,18 @@
 [
   {
-    "id": "561975",
-    "pregunta": "Will Marco Rubio win the 2028 Republican presidential nomination?",
-    "ts": "2026-12-15T12:07:08.738224",
+    "id": "691340",
+    "pregunta": "AI bubble burst in 2026?",
+    "ts": "2026-12-15T12:14:55.416885",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xe58f1c1c7ee8efd3306ae5a4bcf482f807f175a4",
+    "whale_wallet": "0xa18c5cf2bc6eec389d2d512582ae14654b99d792",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7705684",
+    "pregunta": "Will the price of Bitcoin be above $46,000 on December 16?",
+    "ts": "2026-12-15T12:14:57.322579",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0cdff1e562faf5ece704ef15f6a9fc4232e7ec9e",
     "whale_signal": "COMPRAR NO"
   }
 ]
