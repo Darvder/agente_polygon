@@ -1,10 +1,26 @@
 [
   {
-    "id": "4412298",
-    "pregunta": "Will Anthropic announce a Millennium Prize solution by December 31, 2026?",
-    "ts": "2026-12-15T13:44:04.137766",
+    "id": "7505089",
+    "pregunta": "Will Dario Amodei be the Financial Times Person of the Year for 2026?",
+    "ts": "2026-12-15T13:54:59.520015",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x44c1dfe43260c94ed4f1d00de2e1f80fb113ebc1",
+    "whale_wallet": "0xd218e474776403a330142299f7796e8ba32eb5c9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3215013",
+    "pregunta": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+    "ts": "2026-12-15T13:55:00.560507",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd218e474776403a330142299f7796e8ba32eb5c9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3215012",
+    "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+    "ts": "2026-12-15T13:55:02.406842",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7cf93583951552553bc0d243a8582a3410ed2798",
     "whale_signal": "COMPRAR NO"
   }
 ]
