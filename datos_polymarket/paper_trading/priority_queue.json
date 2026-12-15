@@ -1,18 +1,42 @@
 [
   {
-    "id": "678416",
-    "pregunta": "Will Avengers: Doomsday be the top grossing movie of 2026?",
-    "ts": "2026-12-15T05:46:48.718611",
+    "id": "7829882",
+    "pregunta": "Will Bitcoin reach $46,000 on December 15?",
+    "ts": "2026-12-15T05:58:25.411508",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x2b5c2b778ae4e080ab2f64024ae9ad938d361df5",
+    "whale_wallet": "0xa42dcbd880f9b32ad8ea06ef78d3323295f12e9a",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7819117",
-    "pregunta": "Will the price of Bitcoin be above $46,000 on December 21?",
-    "ts": "2026-12-15T05:46:50.568573",
+    "id": "7829890",
+    "pregunta": "Will Bitcoin dip to $43,000 on December 15?",
+    "ts": "2026-12-15T05:58:26.450782",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8cc8560dfbd3b39a7aee6d1209876ebad9f1f1b3",
+    "whale_wallet": "0xa42dcbd880f9b32ad8ea06ef78d3323295f12e9a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7681483",
+    "pregunta": "Next Claude Opus (5.6+) released by December 30, 2026?",
+    "ts": "2026-12-15T05:58:28.329407",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x67d657e52db60591b27b411f0ed1dbde811c245e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7612073",
+    "pregunta": "Will Bitcoin dip to $35,000 in December?",
+    "ts": "2026-12-15T05:58:31.444324",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x67d657e52db60591b27b411f0ed1dbde811c245e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4412299",
+    "pregunta": "Will Anthropic announce a Millennium Prize solution by December 31, 2027?",
+    "ts": "2026-12-15T05:58:32.484792",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x67d657e52db60591b27b411f0ed1dbde811c245e",
     "whale_signal": "COMPRAR NO"
   }
 ]
