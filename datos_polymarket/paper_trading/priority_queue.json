@@ -1,18 +1,26 @@
 [
   {
-    "id": "7729422",
-    "pregunta": "Will Bitcoin reach $50,000 in December?",
-    "ts": "2026-12-15T03:34:34.281421",
+    "id": "1818702",
+    "pregunta": "Tom Holland as Spider-Man?",
+    "ts": "2026-12-15T03:44:55.603393",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9ad794b2aaabbb61ed1361264f47d3838b3e4084",
+    "whale_wallet": "0xff1e352d5310eab17d1e9fd7e00ec33f16c05e2d",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "1339768",
-    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-    "ts": "2026-12-15T03:34:37.645385",
+    "id": "2299954",
+    "pregunta": "Will Anthropic's valuation hit (HIGH) $2.0T by December 31?",
+    "ts": "2026-12-15T03:44:57.958075",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0xecef7a84f071df83cd6a8c40561ac2f8f28275fa",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "678414",
+    "pregunta": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+    "ts": "2026-12-15T03:44:58.978722",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xecef7a84f071df83cd6a8c40561ac2f8f28275fa",
     "whale_signal": "COMPRAR NO"
   }
 ]
