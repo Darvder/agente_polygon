@@ -1,10 +1,26 @@
 [
   {
-    "id": "7362375",
-    "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $5.50?",
-    "ts": "2026-12-16T01:46:58.826237",
+    "id": "2321401",
+    "pregunta": "Will the Philippine Senate convict Sara Duterte? ",
+    "ts": "2026-12-16T01:55:41.639279",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_wallet": "0x9643188b2cc632d157691605aeef5e69f370b7f3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7155684",
+    "pregunta": "Cuban regime falls by June 30, 2027?",
+    "ts": "2026-12-16T01:55:44.213844",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xebadef53e65c8c9ffafa5216b6ff40b9d85900ba",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7404247",
+    "pregunta": "Iran full airspace closure by February 28, 2027?",
+    "ts": "2026-12-16T01:55:46.425368",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xebadef53e65c8c9ffafa5216b6ff40b9d85900ba",
     "whale_signal": "COMPRAR NO"
   }
 ]
