@@ -1,26 +1,18 @@
 [
   {
-    "id": "7505089",
-    "pregunta": "Will Dario Amodei be the Financial Times Person of the Year for 2026?",
-    "ts": "2026-12-16T18:03:22.136241",
+    "id": "7612069",
+    "pregunta": "Will Bitcoin dip to $42,500 in December?",
+    "ts": "2026-12-16T18:23:03.316848",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xd218e474776403a330142299f7796e8ba32eb5c9",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7505092",
-    "pregunta": "Will Kevin Warsh be the Financial Times Person of the Year for 2026?",
-    "ts": "2026-12-16T18:03:23.296275",
+    "id": "7494894",
+    "pregunta": "Will Bitcoin dip to $37,500 in December?",
+    "ts": "2026-12-16T18:23:07.039661",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xd218e474776403a330142299f7796e8ba32eb5c9",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "3377275",
-    "pregunta": "Will \"NAZA\" win Best Documentary Feature Film at the 99th Academy Awards?",
-    "ts": "2026-12-16T18:03:25.128756",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xd2b9ae6ae4206b11e8eee90fadbfa7542738b7dd",
+    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
     "whale_signal": "COMPRAR NO"
   }
 ]
