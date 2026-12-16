@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "1818696",
+    "pregunta": "Benedict Cumberbatch as Doctor Strange?",
+    "ts": "2026-12-16T08:44:40.816655",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17b8dd10eb8657c495fe04a469c956fcc301d5d1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7562429",
+    "pregunta": "Will secp256k1 be broken by December 31, 2027?",
+    "ts": "2026-12-16T08:44:44.976127",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x97d37d16d1774785197bfa23ffed625a8e493f3c",
+    "whale_signal": "COMPRAR NO"
+  }
+]
