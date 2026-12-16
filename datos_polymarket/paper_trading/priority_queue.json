@@ -1,34 +1,98 @@
 [
   {
-    "id": "701503",
-    "pregunta": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-    "ts": "2026-12-16T02:30:41.186289",
+    "id": "7362307",
+    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
+    "ts": "2026-12-16T02:35:26.245545",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x4a9027a16dec5e8b05e194aec7825cb2f6af03b5",
+    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7704688",
-    "pregunta": "Will Ethereum dip to $1,250 by December 31, 2026?",
-    "ts": "2026-12-16T02:30:42.206131",
+    "id": "7278028",
+    "pregunta": "Will the average Ornn H100 rental price in March 2027 be above $2.60?",
+    "ts": "2026-12-16T02:35:28.336080",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x4a9027a16dec5e8b05e194aec7825cb2f6af03b5",
+    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7155684",
-    "pregunta": "Cuban regime falls by June 30, 2027?",
-    "ts": "2026-12-16T02:30:44.033388",
+    "id": "7278039",
+    "pregunta": "Will the average Ornn H100 rental price in June 2027 be above $2.60?",
+    "ts": "2026-12-16T02:35:29.530813",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x234f4ceec4db55c50b9723066bf9cb5690c20d2b",
+    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7155685",
-    "pregunta": "Cuban regime falls by December 31, 2027?",
-    "ts": "2026-12-16T02:30:45.059194",
+    "id": "7278040",
+    "pregunta": "Will the average Ornn H100 rental price in June 2027 be above $2.40?",
+    "ts": "2026-12-16T02:35:30.576741",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x234f4ceec4db55c50b9723066bf9cb5690c20d2b",
+    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7830658",
+    "pregunta": "Will the highest temperature in Shenzhen be 17\u00b0C on December 17?",
+    "ts": "2026-12-16T02:35:34.015661",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1c5ffac27dcb6bf6ad8e60a23fa9daf2c3cffca2",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7830363",
+    "pregunta": "Will the highest temperature in Lucknow be 21\u00b0C on December 17?",
+    "ts": "2026-12-16T02:35:35.061365",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1c5ffac27dcb6bf6ad8e60a23fa9daf2c3cffca2",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7810596",
+    "pregunta": "Will the highest temperature in Houston be between 68-69\u00b0F on December 16?",
+    "ts": "2026-12-16T02:35:36.254441",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1c5ffac27dcb6bf6ad8e60a23fa9daf2c3cffca2",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7808580",
+    "pregunta": "Will the highest temperature in Munich be 5\u00b0C on December 16?",
+    "ts": "2026-12-16T02:35:37.443621",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1c5ffac27dcb6bf6ad8e60a23fa9daf2c3cffca2",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7808651",
+    "pregunta": "Will the highest temperature in Milan be 9\u00b0C on December 16?",
+    "ts": "2026-12-16T02:35:38.489169",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1c5ffac27dcb6bf6ad8e60a23fa9daf2c3cffca2",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7808579",
+    "pregunta": "Will the highest temperature in Munich be 4\u00b0C on December 16?",
+    "ts": "2026-12-16T02:35:39.526934",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1c5ffac27dcb6bf6ad8e60a23fa9daf2c3cffca2",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7808652",
+    "pregunta": "Will the highest temperature in Milan be 10\u00b0C on December 16?",
+    "ts": "2026-12-16T02:35:40.565441",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1c5ffac27dcb6bf6ad8e60a23fa9daf2c3cffca2",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7831817",
+    "pregunta": "Will the highest temperature in Miami be between 72-73\u00b0F on December 17?",
+    "ts": "2026-12-16T02:35:41.756489",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1c5ffac27dcb6bf6ad8e60a23fa9daf2c3cffca2",
     "whale_signal": "COMPRAR NO"
   }
 ]
