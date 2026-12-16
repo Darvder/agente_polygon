@@ -1,34 +1,74 @@
 [
   {
-    "id": "3748379",
-    "pregunta": "Will Ethereum hit $3k by June 30, 2027?",
-    "ts": "2026-12-16T13:53:28.298170",
+    "id": "7849885",
+    "pregunta": "Will Luigi Mangione be sentenced to life in federal prison?",
+    "ts": "2026-12-16T14:06:33.379675",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x48185887c8dc95de60ee89722f1d0ee7894cbf0b",
+    "whale_wallet": "0x345788662909567370d2c240dac6c050132985c7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "3748381",
-    "pregunta": "Will Ethereum hit $3k by December 31, 2027?",
-    "ts": "2026-12-16T13:53:29.406065",
+    "id": "6439064",
+    "pregunta": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
+    "ts": "2026-12-16T14:06:34.404573",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x48185887c8dc95de60ee89722f1d0ee7894cbf0b",
+    "whale_wallet": "0x345788662909567370d2c240dac6c050132985c7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "3748380",
-    "pregunta": "Will Ethereum hit $3k by September 30, 2027?",
-    "ts": "2026-12-16T13:53:30.428129",
+    "id": "2321401",
+    "pregunta": "Will the Philippine Senate convict Sara Duterte? ",
+    "ts": "2026-12-16T14:06:35.429005",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x48185887c8dc95de60ee89722f1d0ee7894cbf0b",
+    "whale_wallet": "0x345788662909567370d2c240dac6c050132985c7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7843092",
-    "pregunta": "Will South Korea ETF (EWY) hit (HIGH) $122 Week of December 14 2026?",
-    "ts": "2026-12-16T13:53:32.826539",
+    "id": "7523812",
+    "pregunta": "Will Nscale default before 2028?",
+    "ts": "2026-12-16T14:06:36.450831",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x38d812aff0b79f3bf5da2a477f780bcc163eea7c",
+    "whale_wallet": "0x345788662909567370d2c240dac6c050132985c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7807926",
+    "pregunta": "Will Bitcoin dip to $42,000 December 14-20?",
+    "ts": "2026-12-16T14:06:39.099974",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7704688",
+    "pregunta": "Will Ethereum dip to $1,250 by December 31, 2026?",
+    "ts": "2026-12-16T14:06:41.148752",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7807932",
+    "pregunta": "Will Bitcoin dip to $38,000 December 14-20?",
+    "ts": "2026-12-16T14:06:46.014574",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1018fa33923d8b0f4b0f8a0822ee045d46027264",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7729422",
+    "pregunta": "Will Bitcoin reach $50,000 in December?",
+    "ts": "2026-12-16T14:06:47.036298",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1018fa33923d8b0f4b0f8a0822ee045d46027264",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7494894",
+    "pregunta": "Will Bitcoin dip to $37,500 in December?",
+    "ts": "2026-12-16T14:06:48.064238",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1018fa33923d8b0f4b0f8a0822ee045d46027264",
     "whale_signal": "COMPRAR NO"
   }
 ]
