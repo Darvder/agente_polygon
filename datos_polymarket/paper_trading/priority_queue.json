@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "3215013",
+    "pregunta": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+    "ts": "2026-12-16T00:56:51.288362",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5cd5c8d7a17c78d7389d8b87b611aed83322ac33",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7276618",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
+    "ts": "2026-12-16T00:56:52.987552",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc88752d3d3fcb5a441b81c90d20752c870aaa11d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362307",
+    "pregunta": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
+    "ts": "2026-12-16T00:56:54.011430",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc88752d3d3fcb5a441b81c90d20752c870aaa11d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7705682",
+    "pregunta": "Will the price of Bitcoin be above $44,000 on December 16?",
+    "ts": "2026-12-16T00:56:55.706455",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc2e6fcc15a1f255f3be43df64cc025f3fdedcc3a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7780692",
+    "pregunta": "US announces end of Iranian blockade by June 30, 2027?",
+    "ts": "2026-12-16T00:56:57.490249",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5a8ef1f94b1383e63dd455f0e48942b795bcb63a",
+    "whale_signal": "COMPRAR NO"
+  }
+]
