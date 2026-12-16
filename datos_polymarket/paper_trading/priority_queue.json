@@ -1,18 +1,10 @@
 [
   {
-    "id": "1818691",
-    "pregunta": "Benedict Wong as Wong?",
-    "ts": "2026-12-16T12:27:47.319136",
+    "id": "7560590",
+    "pregunta": "Cloudflare warning revealed as an elliptic-curve weakness by March 31?",
+    "ts": "2026-12-16T12:37:16.240034",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xff1e352d5310eab17d1e9fd7e00ec33f16c05e2d",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "1818696",
-    "pregunta": "Benedict Cumberbatch as Doctor Strange?",
-    "ts": "2026-12-16T12:27:48.362286",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xff1e352d5310eab17d1e9fd7e00ec33f16c05e2d",
+    "whale_wallet": "0x0787a58e205a70320db638113fe8da18c8800ca3",
     "whale_signal": "COMPRAR NO"
   }
 ]
