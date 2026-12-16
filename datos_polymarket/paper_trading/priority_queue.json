@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7843216",
+    "pregunta": "Will Bitcoin reach $46,000 December 14-20?",
+    "ts": "2026-12-16T03:24:19.035212",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xcc500cbcc8b7cf5bd21975ebbea34f21b5644c82",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7807929",
+    "pregunta": "Will Bitcoin dip to $40,000 December 14-20?",
+    "ts": "2026-12-16T03:24:26.360133",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x10d1621578a6986ebbf4b12701df3ce5c6fad66d",
+    "whale_signal": "COMPRAR NO"
+  }
+]
