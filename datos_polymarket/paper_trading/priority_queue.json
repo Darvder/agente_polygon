@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "6999516",
+    "pregunta": "Will 4 Jensen Huang affairs be reported by December 31?",
+    "ts": "2026-12-15T23:31:49.426716",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x99518fa0d201e7542ea2b852809da5a5c8d811bd",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6999519",
+    "pregunta": "Will 7 or more Jensen Huang affairs be reported by December 31?",
+    "ts": "2026-12-15T23:31:50.498064",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x99518fa0d201e7542ea2b852809da5a5c8d811bd",
+    "whale_signal": "COMPRAR NO"
+  }
+]
