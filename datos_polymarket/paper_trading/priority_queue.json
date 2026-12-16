@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7819999",
+    "pregunta": "Will Ethereum reach $1,500 December 14-20?",
+    "ts": "2026-12-16T11:02:27.979226",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17dbae6fecba1c02bd673887b3cd94b75529c1e8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7833951",
+    "pregunta": "Will Amazon (AMZN) close above $245 on December 16?",
+    "ts": "2026-12-16T11:02:29.018675",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17dbae6fecba1c02bd673887b3cd94b75529c1e8",
+    "whale_signal": "COMPRAR NO"
+  }
+]
