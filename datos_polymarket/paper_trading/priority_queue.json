@@ -1,34 +1,42 @@
 [
   {
-    "id": "7362367",
-    "pregunta": "Will the average Ornn H200 rental price in June 2027 be above $6.00?",
-    "ts": "2026-12-15T22:29:02.536985",
+    "id": "7277726",
+    "pregunta": "Will the average Ornn B300 rental price in March 2027 be above $13.00?",
+    "ts": "2026-12-15T22:38:32.504064",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x5a0d0c6eee71b96db16e5e271e0fa724be8dfa97",
+    "whale_wallet": "0xd6ddc6559313bcc819f1df1b3647f3930da998ee",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7362346",
-    "pregunta": "Will the average Ornn H200 rental price in September 2027 be above $6.00?",
-    "ts": "2026-12-15T22:29:03.580154",
+    "id": "7277663",
+    "pregunta": "Will the average Ornn B300 rental price in February 2027 be above $13.00?",
+    "ts": "2026-12-15T22:38:33.717540",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x5a0d0c6eee71b96db16e5e271e0fa724be8dfa97",
+    "whale_wallet": "0xd6ddc6559313bcc819f1df1b3647f3930da998ee",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7362344",
-    "pregunta": "Will the average Ornn H200 rental price in December 2027 be above $8.00?",
-    "ts": "2026-12-15T22:29:04.647118",
+    "id": "7362358",
+    "pregunta": "Will the average Ornn H200 rental price in March 2027 be above $5.00?",
+    "ts": "2026-12-15T22:38:34.763630",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x5a0d0c6eee71b96db16e5e271e0fa724be8dfa97",
+    "whale_wallet": "0xd6ddc6559313bcc819f1df1b3647f3930da998ee",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7362353",
-    "pregunta": "Will the average Ornn H200 rental price in December 2027 be above $6.00?",
-    "ts": "2026-12-15T22:29:07.619909",
+    "id": "7362369",
+    "pregunta": "Will the average Ornn H200 rental price in February 2027 be above $5.00?",
+    "ts": "2026-12-15T22:38:35.969655",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_wallet": "0xd6ddc6559313bcc819f1df1b3647f3930da998ee",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7706416",
+    "pregunta": "Will Safe Superintelligence (SSI) be acquired or acquihired before 2028?",
+    "ts": "2026-12-15T22:38:38.923553",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1713994e7f85988d5ff8f3dd4087baf31dc8cf11",
     "whale_signal": "COMPRAR NO"
   }
 ]
