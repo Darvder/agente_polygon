@@ -1,10 +1,42 @@
 [
   {
-    "id": "7403818",
-    "pregunta": "Another NVIDIA board member announced resignation or removal by December 31, 2027?",
-    "ts": "2026-12-16T15:49:19.696838",
+    "id": "7819999",
+    "pregunta": "Will Ethereum reach $1,500 December 14-20?",
+    "ts": "2026-12-16T15:57:18.902529",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x2b670a311561dcaf741d8155451774d3fa7fb814",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7704688",
+    "pregunta": "Will Ethereum dip to $1,250 by December 31, 2026?",
+    "ts": "2026-12-16T15:57:19.925042",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7807929",
+    "pregunta": "Will Bitcoin dip to $40,000 December 14-20?",
+    "ts": "2026-12-16T15:57:20.944476",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1818699",
+    "pregunta": "Brie Larson as Captain Marvel?",
+    "ts": "2026-12-16T15:57:23.556257",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7e5972bfc25819775ee5a9d4f191919375487b8b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2321401",
+    "pregunta": "Will the Philippine Senate convict Sara Duterte? ",
+    "ts": "2026-12-16T15:57:25.453327",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x582f1202dfbcd701711735637a6ba191978cae77",
     "whale_signal": "COMPRAR NO"
   }
 ]
