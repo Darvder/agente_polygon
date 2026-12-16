@@ -1,10 +1,50 @@
 [
   {
-    "id": "7276618",
-    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
-    "ts": "2026-12-16T00:24:13.176542",
+    "id": "5194667",
+    "pregunta": "Will the median home value in NYC be between $445,000 and $458,000 on December 31?",
+    "ts": "2026-12-16T00:35:14.039661",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xc88752d3d3fcb5a441b81c90d20752c870aaa11d",
+    "whale_wallet": "0xf9f207b77137caa79c6c4516abdef3133db45cba",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277655",
+    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $10.50?",
+    "ts": "2026-12-16T00:35:15.090060",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf9f207b77137caa79c6c4516abdef3133db45cba",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7511045",
+    "pregunta": "Will \"Dune: Part Three\" + \"Avengers: Doomsday\" Combined Opening Weekend Box Office be between 500m and 550m?",
+    "ts": "2026-12-16T00:35:17.286317",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x76b8356b60b9bcac7458022c5f3c0337eeab4c9c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7511044",
+    "pregunta": "Will \"Dune: Part Three\" + \"Avengers: Doomsday\" Combined Opening Weekend Box Office be between 450m and 500m?",
+    "ts": "2026-12-16T00:35:18.482967",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x76b8356b60b9bcac7458022c5f3c0337eeab4c9c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7512268",
+    "pregunta": "Will the total domestic gross for \"Avengers: Doomsday\" be less than $1B by January 31?",
+    "ts": "2026-12-16T00:35:19.955758",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x76b8356b60b9bcac7458022c5f3c0337eeab4c9c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7512271",
+    "pregunta": "Will the total domestic gross for \"Avengers: Doomsday\" be between $1.2B and $1.3B by January 31?",
+    "ts": "2026-12-16T00:35:21.151723",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x76b8356b60b9bcac7458022c5f3c0337eeab4c9c",
     "whale_signal": "COMPRAR NO"
   }
 ]
