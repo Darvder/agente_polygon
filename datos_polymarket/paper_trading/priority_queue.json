@@ -1,10 +1,26 @@
 [
   {
-    "id": "6999516",
-    "pregunta": "Will 4 Jensen Huang affairs be reported by December 31?",
-    "ts": "2026-12-15T21:40:17.426697",
+    "id": "7276619",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
+    "ts": "2026-12-15T21:48:06.397317",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x037edc7d8a99ce2d688b8e183cc446d83e80af90",
+    "whale_wallet": "0x40471b34671887546013ceb58740625c2efe7293",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277855",
+    "pregunta": "Will the average Ornn B300 rental price in September 2027 be above $12.00?",
+    "ts": "2026-12-15T21:48:07.593704",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x40471b34671887546013ceb58740625c2efe7293",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277852",
+    "pregunta": "Will the average Ornn B300 rental price in September 2027 be above $13.00?",
+    "ts": "2026-12-15T21:48:08.891144",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x40471b34671887546013ceb58740625c2efe7293",
     "whale_signal": "COMPRAR NO"
   }
 ]
