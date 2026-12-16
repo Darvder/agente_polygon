@@ -1,10 +1,26 @@
 [
   {
-    "id": "7729422",
-    "pregunta": "Will Bitcoin reach $50,000 in December?",
-    "ts": "2026-12-16T09:47:46.339107",
+    "id": "3215012",
+    "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+    "ts": "2026-12-16T09:54:46.469494",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x5fbf72d3dee75b24d8e60a2c2329603b0c128925",
+    "whale_wallet": "0x032eb1bc893940263ad0b01889f262fc232f2a9e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7705649",
+    "pregunta": "Will the price of Bitcoin be between $44,000 and $46,000 on December 16?",
+    "ts": "2026-12-16T09:54:49.151825",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x03805a13a0b3e058f55f6c6af95389d4f431073d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7705682",
+    "pregunta": "Will the price of Bitcoin be above $44,000 on December 16?",
+    "ts": "2026-12-16T09:54:50.199411",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x03805a13a0b3e058f55f6c6af95389d4f431073d",
     "whale_signal": "COMPRAR NO"
   }
 ]
