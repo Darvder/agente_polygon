@@ -1,34 +1,34 @@
 [
   {
-    "id": "7854175",
-    "pregunta": "Will Ethereum dip to $1,350 on December 16?",
-    "ts": "2026-12-16T04:24:24.559825",
+    "id": "7729422",
+    "pregunta": "Will Bitcoin reach $50,000 in December?",
+    "ts": "2026-12-16T04:32:59.657801",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x4d6e3a0404b4c2455090d2a2f05d816edcedf977",
+    "whale_wallet": "0x240bb9d7dc5c68df8d622506b27c68da523eb9cf",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7612069",
-    "pregunta": "Will Bitcoin dip to $42,500 in December?",
-    "ts": "2026-12-16T04:24:25.725371",
+    "id": "7580708",
+    "pregunta": "Will Bitcoin reach $52,500 in December?",
+    "ts": "2026-12-16T04:33:00.710301",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x4d6e3a0404b4c2455090d2a2f05d816edcedf977",
+    "whale_wallet": "0x240bb9d7dc5c68df8d622506b27c68da523eb9cf",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "6654951",
-    "pregunta": "Trump impeached and removed before 2028?",
-    "ts": "2026-12-16T04:24:27.703985",
+    "id": "7819998",
+    "pregunta": "Will Bitcoin reach $48,000 December 14-20?",
+    "ts": "2026-12-16T04:33:01.879238",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x1bdddeed9fe6b1cc086a87a1f6f8ba3b2d7b31ac",
+    "whale_wallet": "0x240bb9d7dc5c68df8d622506b27c68da523eb9cf",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277638",
-    "pregunta": "Will the average Ornn B200 rental price in December 2026 be above $8.40?",
-    "ts": "2026-12-16T04:24:29.567839",
+    "id": "7819379",
+    "pregunta": "Will Bitcoin reach $47,500 in December?",
+    "ts": "2026-12-16T04:33:03.035777",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x3c46ad7364f7f9bdb424516987c1ae0f91dd7893",
+    "whale_wallet": "0x240bb9d7dc5c68df8d622506b27c68da523eb9cf",
     "whale_signal": "COMPRAR NO"
   }
 ]
