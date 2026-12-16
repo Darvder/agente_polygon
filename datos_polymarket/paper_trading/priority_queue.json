@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "690683",
+    "pregunta": "Will Variational launch a token by December 31, 2026?",
+    "ts": "2026-12-16T05:40:30.073887",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3eedf40fc4b73cf145b6e5e35d7c6ca645e4cb2a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4617382",
+    "pregunta": "Fed rate cut by July 2027 meeting?",
+    "ts": "2026-12-16T05:40:33.136355",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x54e15a0a77e3147ac78831804e5dde13cb589d5a",
+    "whale_signal": "COMPRAR NO"
+  }
+]
