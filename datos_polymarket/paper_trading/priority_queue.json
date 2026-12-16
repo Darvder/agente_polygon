@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "6999518",
+    "pregunta": "Will 6 Jensen Huang affairs be reported by December 31?",
+    "ts": "2026-12-15T19:53:50.766204",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x05aaeb23ff4d85c8b5eaff8360ddca40afba20f0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7807926",
+    "pregunta": "Will Bitcoin dip to $42,000 December 14-20?",
+    "ts": "2026-12-15T19:53:52.425451",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  }
+]
