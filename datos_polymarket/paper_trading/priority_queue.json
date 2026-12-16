@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7808590",
+    "pregunta": "Will the highest temperature in Tel Aviv be 14\u00b0C on December 16?",
+    "ts": "2026-12-16T03:07:31.950365",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6dfbcad2e9b057a0188a6ffac5465c72ee8e8186",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5176809",
+    "pregunta": "Will OpenAI have the #1 AI model at the end of December 2026?",
+    "ts": "2026-12-16T03:07:33.813374",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf2aa8381a08ec33467fbcdd0843aa31cb8d521fb",
+    "whale_signal": "COMPRAR NO"
+  }
+]
