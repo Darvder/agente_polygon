@@ -1,18 +1,26 @@
 [
   {
-    "id": "7494893",
-    "pregunta": "Will Bitcoin dip to $40,000 in December?",
-    "ts": "2026-12-16T10:35:37.196398",
+    "id": "7706412",
+    "pregunta": "Will Google acquire or acquihire an AI lab before 2028?",
+    "ts": "2026-12-16T10:46:48.308258",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xc2e6fcc15a1f255f3be43df64cc025f3fdedcc3a",
+    "whale_wallet": "0x1713994e7f85988d5ff8f3dd4087baf31dc8cf11",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7494894",
-    "pregunta": "Will Bitcoin dip to $37,500 in December?",
-    "ts": "2026-12-16T10:35:38.222717",
+    "id": "7668625",
+    "pregunta": "Israel military action against Syria by January 31, 2027?",
+    "ts": "2026-12-16T10:46:49.402624",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xc2e6fcc15a1f255f3be43df64cc025f3fdedcc3a",
+    "whale_wallet": "0x1713994e7f85988d5ff8f3dd4087baf31dc8cf11",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7706413",
+    "pregunta": "Will Nvidia acquire or acquihire an AI lab before 2028?",
+    "ts": "2026-12-16T10:46:51.850080",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1713994e7f85988d5ff8f3dd4087baf31dc8cf11",
     "whale_signal": "COMPRAR NO"
   }
 ]
