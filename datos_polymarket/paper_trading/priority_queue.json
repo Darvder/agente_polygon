@@ -1,18 +1,26 @@
 [
   {
-    "id": "7491736",
-    "pregunta": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
-    "ts": "2026-12-16T11:26:31.438935",
+    "id": "2420428",
+    "pregunta": "Will Bola Tinubu win the 2027 Nigerian Presidential Election?",
+    "ts": "2026-12-16T11:35:37.391065",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7056f248c5098cce2fb0a062cdd2ab0f8318c95c",
+    "whale_wallet": "0xa85f12a7c9537a3ee8c7907d6f630770e1d8d9ec",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7494930",
-    "pregunta": "Will Solana dip to $40 in December?",
-    "ts": "2026-12-16T11:26:34.504785",
+    "id": "3215012",
+    "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+    "ts": "2026-12-16T11:35:39.294292",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xcd0651cc02e0079fc8d9b8db7845517b64b9337b",
+    "whale_wallet": "0xd218e474776403a330142299f7796e8ba32eb5c9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7491736",
+    "pregunta": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
+    "ts": "2026-12-16T11:35:41.255665",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc3e9c2280bbf850d4b6ae7601b053f7e53a19afa",
     "whale_signal": "COMPRAR NO"
   }
 ]
