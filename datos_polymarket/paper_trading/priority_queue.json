@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "1818699",
+    "pregunta": "Brie Larson as Captain Marvel?",
+    "ts": "2026-12-16T18:57:43.982143",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7e5972bfc25819775ee5a9d4f191919375487b8b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1818700",
+    "pregunta": "Mark Ruffalo as Hulk?",
+    "ts": "2026-12-16T18:57:45.165667",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7e5972bfc25819775ee5a9d4f191919375487b8b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1818695",
+    "pregunta": "Teyonah Parris as Monica Rambeau?",
+    "ts": "2026-12-16T18:57:46.345947",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7e5972bfc25819775ee5a9d4f191919375487b8b",
+    "whale_signal": "COMPRAR NO"
+  }
+]
