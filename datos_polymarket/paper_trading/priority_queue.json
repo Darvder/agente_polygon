@@ -1,18 +1,34 @@
 [
   {
-    "id": "7491737",
-    "pregunta": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 400m and 415m?",
-    "ts": "2026-12-16T02:12:14.485420",
+    "id": "701503",
+    "pregunta": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+    "ts": "2026-12-16T02:30:41.186289",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x03805a13a0b3e058f55f6c6af95389d4f431073d",
+    "whale_wallet": "0x4a9027a16dec5e8b05e194aec7825cb2f6af03b5",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7705682",
-    "pregunta": "Will the price of Bitcoin be above $44,000 on December 16?",
-    "ts": "2026-12-16T02:12:16.837781",
+    "id": "7704688",
+    "pregunta": "Will Ethereum dip to $1,250 by December 31, 2026?",
+    "ts": "2026-12-16T02:30:42.206131",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xc2e6fcc15a1f255f3be43df64cc025f3fdedcc3a",
+    "whale_wallet": "0x4a9027a16dec5e8b05e194aec7825cb2f6af03b5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7155684",
+    "pregunta": "Cuban regime falls by June 30, 2027?",
+    "ts": "2026-12-16T02:30:44.033388",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x234f4ceec4db55c50b9723066bf9cb5690c20d2b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7155685",
+    "pregunta": "Cuban regime falls by December 31, 2027?",
+    "ts": "2026-12-16T02:30:45.059194",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x234f4ceec4db55c50b9723066bf9cb5690c20d2b",
     "whale_signal": "COMPRAR NO"
   }
 ]
