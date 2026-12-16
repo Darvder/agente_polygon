@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "6324660",
+    "pregunta": "Will the U.S. 30-year Fixed-Rate Mortgage hit 7.00% (LOW) by December 31, 2026?",
+    "ts": "2026-12-16T14:44:46.327226",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x43f7f0c3effde3c61b4257849bfc6e30912e35e5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5194667",
+    "pregunta": "Will the median home value in NYC be between $445,000 and $458,000 on December 31?",
+    "ts": "2026-12-16T14:44:47.531066",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x43f7f0c3effde3c61b4257849bfc6e30912e35e5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7726285",
+    "pregunta": "Will December 2026 CPI YoY be 3.2% or lower?",
+    "ts": "2026-12-16T14:44:48.571500",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x43f7f0c3effde3c61b4257849bfc6e30912e35e5",
+    "whale_signal": "COMPRAR NO"
+  }
+]
