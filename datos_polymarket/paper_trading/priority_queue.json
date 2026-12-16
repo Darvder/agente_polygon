@@ -1,10 +1,90 @@
 [
   {
-    "id": "7835454",
-    "pregunta": "Will no Politburo member be purged by June 30, 2027?",
-    "ts": "2026-12-15T23:54:02.285487",
+    "id": "3572730",
+    "pregunta": "Will CMI declare the Riemann Hypothesis solved by December 31, 2027?",
+    "ts": "2026-12-16T00:04:37.648085",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x04560ce4285463cfddd87a334618beb15399c88a",
+    "whale_wallet": "0x3a591e337729dd9f891f6d94ba77d01c3a626c6f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3090817",
+    "pregunta": "Will CMI declare a Millennium Prize Problem solved by December 31, 2027?",
+    "ts": "2026-12-16T00:04:38.679482",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3a591e337729dd9f891f6d94ba77d01c3a626c6f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7492403",
+    "pregunta": "Will a polynomial-time classical factoring algorithm be found by December 31, 2027?",
+    "ts": "2026-12-16T00:04:39.809612",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3a591e337729dd9f891f6d94ba77d01c3a626c6f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5194535",
+    "pregunta": "Will the Iranian regime fall before 2028?",
+    "ts": "2026-12-16T00:04:40.846987",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3a591e337729dd9f891f6d94ba77d01c3a626c6f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5203096",
+    "pregunta": "Russia military action against an EU country by December 31, 2027?",
+    "ts": "2026-12-16T00:04:41.880523",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3a591e337729dd9f891f6d94ba77d01c3a626c6f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5458444",
+    "pregunta": "Iran coup attempt by December 31, 2027?",
+    "ts": "2026-12-16T00:04:43.003992",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3a591e337729dd9f891f6d94ba77d01c3a626c6f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7491736",
+    "pregunta": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
+    "ts": "2026-12-16T00:04:46.816491",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7491737",
+    "pregunta": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 400m and 415m?",
+    "ts": "2026-12-16T00:04:47.903275",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7029711",
+    "pregunta": "Will Marco Rubio leave the Trump administration before 2028?",
+    "ts": "2026-12-16T00:04:49.033778",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7514699",
+    "pregunta": "Taylor Swift pregnant before 2028?",
+    "ts": "2026-12-16T00:04:52.220215",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7587385",
+    "pregunta": "Taylor Swift pregnant by June 30, 2027?",
+    "ts": "2026-12-16T00:04:53.253596",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
     "whale_signal": "COMPRAR NO"
   }
 ]
