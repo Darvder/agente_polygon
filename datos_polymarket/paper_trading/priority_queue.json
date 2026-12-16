@@ -1,10 +1,18 @@
 [
   {
-    "id": "7730636",
-    "pregunta": "Robert Downey Jr. as Iron Man?",
-    "ts": "2026-12-16T12:42:54.072798",
+    "id": "7854163",
+    "pregunta": "Will Bitcoin dip to $41,000 on December 16?",
+    "ts": "2026-12-16T12:52:29.978210",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x38f50488b14a87769e0c5cd6c514b6c2e8ec6824",
+    "whale_wallet": "0x0100f1a36f952615e6e36e13ebe92d2b9929a303",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6949118",
+    "pregunta": "Will Gemini Krypton debut with an HLE-Diamond score of 50% or higher?",
+    "ts": "2026-12-16T12:52:31.904514",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf0f86cdb6872730ca12c84ff8b014a539b8c325f",
     "whale_signal": "COMPRAR NO"
   }
 ]
