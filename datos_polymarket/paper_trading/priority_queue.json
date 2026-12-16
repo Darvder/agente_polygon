@@ -1,18 +1,66 @@
 [
   {
-    "id": "7843216",
-    "pregunta": "Will Bitcoin reach $46,000 December 14-20?",
-    "ts": "2026-12-15T23:06:36.455919",
+    "id": "2054233",
+    "pregunta": "Will Fran\u00e7ois Hollande be on the ballot for the 2027 French presidential election?",
+    "ts": "2026-12-15T23:15:13.573305",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xcc500cbcc8b7cf5bd21975ebbea34f21b5644c82",
+    "whale_wallet": "0x7523cafcee7bcf2db9a79d80e0d79b88a9a54c4c",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7807926",
-    "pregunta": "Will Bitcoin dip to $42,000 December 14-20?",
-    "ts": "2026-12-15T23:06:37.476727",
+    "id": "1818699",
+    "pregunta": "Brie Larson as Captain Marvel?",
+    "ts": "2026-12-15T23:15:15.544582",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xcc500cbcc8b7cf5bd21975ebbea34f21b5644c82",
+    "whale_wallet": "0x5a2409487d0a03ecbe444c8784b0efc371477d0d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1818695",
+    "pregunta": "Teyonah Parris as Monica Rambeau?",
+    "ts": "2026-12-15T23:15:16.705080",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5a2409487d0a03ecbe444c8784b0efc371477d0d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2772258",
+    "pregunta": "Will Spider-Man die in Avengers: Doomsday?",
+    "ts": "2026-12-15T23:15:17.855639",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5a2409487d0a03ecbe444c8784b0efc371477d0d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7612073",
+    "pregunta": "Will Bitcoin dip to $35,000 in December?",
+    "ts": "2026-12-15T23:15:19.671481",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe01069845e5f21c1cd1b438087f5badb24f65147",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7491736",
+    "pregunta": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
+    "ts": "2026-12-15T23:15:20.710795",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe01069845e5f21c1cd1b438087f5badb24f65147",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7287079",
+    "pregunta": "Jensen Huang announced resignation or removal again by December 31, 2027?",
+    "ts": "2026-12-15T23:15:22.650044",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x67d657e52db60591b27b411f0ed1dbde811c245e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6264960",
+    "pregunta": "Will Rockstar release GTA VI on PC after March 2027?",
+    "ts": "2026-12-15T23:15:23.801775",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x67d657e52db60591b27b411f0ed1dbde811c245e",
     "whale_signal": "COMPRAR NO"
   }
 ]
