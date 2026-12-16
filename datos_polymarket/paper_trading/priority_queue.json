@@ -1,18 +1,50 @@
 [
   {
-    "id": "7819999",
-    "pregunta": "Will Ethereum reach $1,500 December 14-20?",
-    "ts": "2026-12-16T11:02:27.979226",
+    "id": "3215012",
+    "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+    "ts": "2026-12-16T11:15:15.876044",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x17dbae6fecba1c02bd673887b3cd94b75529c1e8",
+    "whale_wallet": "0x7cf93583951552553bc0d243a8582a3410ed2798",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7833951",
-    "pregunta": "Will Amazon (AMZN) close above $245 on December 16?",
-    "ts": "2026-12-16T11:02:29.018675",
+    "id": "7756775",
+    "pregunta": "Will Micron Technology, Inc. (MU) hit (LOW) $690 Week of December 14 2026?",
+    "ts": "2026-12-16T11:15:21.944979",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x17dbae6fecba1c02bd673887b3cd94b75529c1e8",
+    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7756118",
+    "pregunta": "Will Alphabet Inc. (GOOGL) hit (LOW) $245 Week of December 14 2026?",
+    "ts": "2026-12-16T11:15:23.082040",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7494894",
+    "pregunta": "Will Bitcoin dip to $37,500 in December?",
+    "ts": "2026-12-16T11:15:26.190429",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2431414",
+    "pregunta": "Will OpenAI have the best AI model at the end of December 2026?",
+    "ts": "2026-12-16T11:15:42.347712",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17b8dd10eb8657c495fe04a469c956fcc301d5d1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1818699",
+    "pregunta": "Brie Larson as Captain Marvel?",
+    "ts": "2026-12-16T11:15:43.379557",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17b8dd10eb8657c495fe04a469c956fcc301d5d1",
     "whale_signal": "COMPRAR NO"
   }
 ]
