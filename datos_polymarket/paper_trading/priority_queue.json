@@ -1,10 +1,18 @@
 [
   {
-    "id": "716942",
-    "pregunta": "Will there be at least 10000 measles cases in the U.S. in 2026?",
-    "ts": "2026-12-16T02:02:20.981009",
+    "id": "7491737",
+    "pregunta": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 400m and 415m?",
+    "ts": "2026-12-16T02:12:14.485420",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x3f3bfc6d754e416699793901ffb12ddeee9f1d77",
+    "whale_wallet": "0x03805a13a0b3e058f55f6c6af95389d4f431073d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7705682",
+    "pregunta": "Will the price of Bitcoin be above $44,000 on December 16?",
+    "ts": "2026-12-16T02:12:16.837781",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc2e6fcc15a1f255f3be43df64cc025f3fdedcc3a",
     "whale_signal": "COMPRAR NO"
   }
 ]
