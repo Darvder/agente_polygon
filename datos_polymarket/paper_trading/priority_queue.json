@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "7518914",
+    "pregunta": "Will the US federal government take a stake in NVIDIA by March 31, 2027?",
+    "ts": "2026-12-16T19:54:36.927783",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd52b8dcb4b812c4056faf41164a6f6c73f4c5c72",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277947",
+    "pregunta": "Will the average Ornn B200 rental price in March 2027 be above $10.50?",
+    "ts": "2026-12-16T19:54:46.331396",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9efda3d6354152901fc4706c3b1a9ce50b45ad00",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277946",
+    "pregunta": "Will the average Ornn B200 rental price in March 2027 be above $11.00?",
+    "ts": "2026-12-16T19:54:47.374464",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9efda3d6354152901fc4706c3b1a9ce50b45ad00",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4595915",
+    "pregunta": "Will Trump be impeached by December 31, 2027?",
+    "ts": "2026-12-16T19:54:50.792585",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3f3bfc6d754e416699793901ffb12ddeee9f1d77",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7179306",
+    "pregunta": "Howard Lutnick out as Secretary of Commerce by March 31, 2027?",
+    "ts": "2026-12-16T19:54:53.897218",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3f3bfc6d754e416699793901ffb12ddeee9f1d77",
+    "whale_signal": "COMPRAR NO"
+  }
+]
