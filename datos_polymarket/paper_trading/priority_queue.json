@@ -1,10 +1,18 @@
 [
   {
-    "id": "7587385",
-    "pregunta": "Taylor Swift pregnant by June 30, 2027?",
-    "ts": "2026-12-17T01:33:20.499148",
+    "id": "7819998",
+    "pregunta": "Will Bitcoin reach $48,000 December 14-20?",
+    "ts": "2026-12-17T01:48:03.319719",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x88b3426bf74d59d838406de3e25872c7537bbad4",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7494967",
+    "pregunta": "Will XRP dip to $0.60 in December?",
+    "ts": "2026-12-17T01:48:04.335754",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   }
 ]
