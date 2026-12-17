@@ -1,18 +1,26 @@
 [
   {
-    "id": "7747355",
-    "pregunta": "Will the price of Bitcoin be between $46,000 and $48,000 on December 18?",
-    "ts": "2026-12-17T02:13:00.825253",
+    "id": "7494967",
+    "pregunta": "Will XRP dip to $0.60 in December?",
+    "ts": "2026-12-17T02:26:03.004363",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb238d98cb1c2856a4fd4c659aef64280bd392d11",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7727021",
-    "pregunta": "Will the price of Bitcoin be between $46,000 and $48,000 on December 17?",
-    "ts": "2026-12-17T02:13:01.958885",
+    "id": "7830658",
+    "pregunta": "Will the highest temperature in Shenzhen be 17\u00b0C on December 17?",
+    "ts": "2026-12-17T02:26:05.995556",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb238d98cb1c2856a4fd4c659aef64280bd392d11",
+    "whale_wallet": "0x6dfbcad2e9b057a0188a6ffac5465c72ee8e8186",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7830660",
+    "pregunta": "Will the highest temperature in Shenzhen be 18\u00b0C on December 17?",
+    "ts": "2026-12-17T02:26:07.066605",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6dfbcad2e9b057a0188a6ffac5465c72ee8e8186",
     "whale_signal": "COMPRAR NO"
   }
 ]
