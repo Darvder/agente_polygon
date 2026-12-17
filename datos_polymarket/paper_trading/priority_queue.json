@@ -1,42 +1,114 @@
 [
   {
-    "id": "7581014",
-    "pregunta": "Will NVIDIA (NVDA) hit (HIGH) $144 in December?",
-    "ts": "2026-12-17T12:18:02.172533",
+    "id": "7726302",
+    "pregunta": "Will December 2026 Core CPI YoY be 2.9%?",
+    "ts": "2026-12-17T12:28:26.980591",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x17559efac103ac7f361be37ec0b93888d4c55aac",
+    "whale_wallet": "0x2db27f4b7f6ce9b085e34013e91cb67702e4de50",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7336017",
-    "pregunta": "Will Micron Technology, Inc. (MU) hit (HIGH) $900 in December?",
-    "ts": "2026-12-17T12:18:03.325183",
+    "id": "7511044",
+    "pregunta": "Will \"Dune: Part Three\" + \"Avengers: Doomsday\" Combined Opening Weekend Box Office be between 450m and 500m?",
+    "ts": "2026-12-17T12:28:28.114190",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x17559efac103ac7f361be37ec0b93888d4c55aac",
+    "whale_wallet": "0x2db27f4b7f6ce9b085e34013e91cb67702e4de50",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7748067",
-    "pregunta": "Will Micron Technology, Inc. (MU) hit (LOW) $720 in December?",
-    "ts": "2026-12-17T12:18:04.495218",
+    "id": "6439063",
+    "pregunta": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 360m and 400m?",
+    "ts": "2026-12-17T12:28:29.878168",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x17559efac103ac7f361be37ec0b93888d4c55aac",
+    "whale_wallet": "0x3504755541dfe2a3ffd844ecb6ba2ca25bf5a832",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7686892",
-    "pregunta": "Will Micron Technology, Inc. (MU) hit (LOW) $660 in December?",
-    "ts": "2026-12-17T12:18:05.653901",
+    "id": "6404249",
+    "pregunta": "Will the Bank of Russia make no change to the key rate at the February meeting?",
+    "ts": "2026-12-17T12:28:31.010231",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x17559efac103ac7f361be37ec0b93888d4c55aac",
+    "whale_wallet": "0x3504755541dfe2a3ffd844ecb6ba2ca25bf5a832",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7336100",
-    "pregunta": "Will South Korea ETF (EWY) hit (LOW) $118 in December?",
-    "ts": "2026-12-17T12:18:06.811816",
+    "id": "678447",
+    "pregunta": "Will Avengers: Doomsday have the best domestic opening weekend in 2026?",
+    "ts": "2026-12-17T12:28:32.044887",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x17559efac103ac7f361be37ec0b93888d4c55aac",
+    "whale_wallet": "0x3504755541dfe2a3ffd844ecb6ba2ca25bf5a832",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7741702",
+    "pregunta": "Will 7+ ships transit the Strait of Hormuz on any day week of December 14?",
+    "ts": "2026-12-17T12:28:33.083136",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3504755541dfe2a3ffd844ecb6ba2ca25bf5a832",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7179131",
+    "pregunta": "Will \"Jumanji: Open World\" score at least 45 on the Rotten Tomatoes Tomatometer?",
+    "ts": "2026-12-17T12:28:34.117689",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3504755541dfe2a3ffd844ecb6ba2ca25bf5a832",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7852691",
+    "pregunta": "Will Anthropic be the first company to reach 80% on the Vals Index?",
+    "ts": "2026-12-17T12:28:35.997592",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x389fffb8d93abf7aeebed476f4a6a707ee53480a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7881704",
+    "pregunta": "Will 96+ senators vote to override Trump's veto of Epstein Files Transparency Act II?",
+    "ts": "2026-12-17T12:28:37.031123",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x389fffb8d93abf7aeebed476f4a6a707ee53480a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7670136",
+    "pregunta": "Scott Bessent publicly testifies before Congress by January 31?",
+    "ts": "2026-12-17T12:28:38.159657",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x389fffb8d93abf7aeebed476f4a6a707ee53480a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6404224",
+    "pregunta": "Will the Bank of England increase the Bank Rate by 25 bps at the February meeting?",
+    "ts": "2026-12-17T12:28:39.198611",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x389fffb8d93abf7aeebed476f4a6a707ee53480a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6439064",
+    "pregunta": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
+    "ts": "2026-12-17T12:28:40.234003",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x389fffb8d93abf7aeebed476f4a6a707ee53480a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7673265",
+    "pregunta": "Will Donald Trump post 40-59 Truth Social posts from December 11 to December 18, 2026?",
+    "ts": "2026-12-17T12:28:41.271053",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x389fffb8d93abf7aeebed476f4a6a707ee53480a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7491736",
+    "pregunta": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
+    "ts": "2026-12-17T12:28:44.052145",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0700457a378f2a0bdbf6bac34b8c4ed487319d5f",
     "whale_signal": "COMPRAR NO"
   }
 ]
