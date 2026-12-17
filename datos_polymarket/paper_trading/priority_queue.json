@@ -1,10 +1,26 @@
 [
   {
-    "id": "7182841",
-    "pregunta": "Will the next Gemini model family be named Gemini Krypton?",
-    "ts": "2026-12-17T05:14:24.628116",
+    "id": "7854652",
+    "pregunta": "Will the highest temperature in Hong Kong be 20\u00b0C on December 18?",
+    "ts": "2026-12-17T05:22:29.303667",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x92d1e9ec85a66b99c7c80ef05c02f91fe3f5c85d",
+    "whale_wallet": "0x9d78a3f710dcc877f4b29f7540723079583a883f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7854654",
+    "pregunta": "Will the highest temperature in Hong Kong be 22\u00b0C on December 18?",
+    "ts": "2026-12-17T05:22:30.489740",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9d78a3f710dcc877f4b29f7540723079583a883f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7875944",
+    "pregunta": "Will the highest temperature in Hong Kong be 18\u00b0C on December 19?",
+    "ts": "2026-12-17T05:22:31.535661",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9d78a3f710dcc877f4b29f7540723079583a883f",
     "whale_signal": "COMPRAR NO"
   }
 ]
