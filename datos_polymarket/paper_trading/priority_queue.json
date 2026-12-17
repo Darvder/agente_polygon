@@ -1,26 +1,34 @@
 [
   {
-    "id": "2371049",
-    "pregunta": "Will David Lisnard advance to the second round of the next French presidential election?",
-    "ts": "2026-12-17T17:16:14.696548",
+    "id": "2371760",
+    "pregunta": "Will Tom Cruise be nominated for Best Actor at the 99th Academy Awards?",
+    "ts": "2026-12-17T17:23:05.549501",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x29de10b510725d4a9dc0a87cb43b7267f0b21ec7",
+    "whale_wallet": "0x17b8dd10eb8657c495fe04a469c956fcc301d5d1",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "1105742",
-    "pregunta": "Will Delcy Rodr\u00edguez be the leader of Venezuela end of 2026?",
-    "ts": "2026-12-17T17:16:17.330442",
+    "id": "7560183",
+    "pregunta": "Pete Hegseth out as Secretary of Defense by June 30, 2027?",
+    "ts": "2026-12-17T17:23:13.264609",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf67f72df65797a85dc9fd44d57adfe5b7b4a31cf",
+    "whale_wallet": "0x17b8dd10eb8657c495fe04a469c956fcc301d5d1",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "1105744",
-    "pregunta": "Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?",
-    "ts": "2026-12-17T17:16:18.365962",
+    "id": "1818702",
+    "pregunta": "Tom Holland as Spider-Man?",
+    "ts": "2026-12-17T17:23:20.165071",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf67f72df65797a85dc9fd44d57adfe5b7b4a31cf",
+    "whale_wallet": "0x7e5972bfc25819775ee5a9d4f191919375487b8b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1818699",
+    "pregunta": "Brie Larson as Captain Marvel?",
+    "ts": "2026-12-17T17:23:21.214782",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7e5972bfc25819775ee5a9d4f191919375487b8b",
     "whale_signal": "COMPRAR NO"
   }
 ]
