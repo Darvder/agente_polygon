@@ -1,10 +1,26 @@
 [
   {
-    "id": "5727014",
-    "pregunta": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
-    "ts": "2026-12-17T01:06:17.808364",
+    "id": "7362353",
+    "pregunta": "Will the average Ornn H200 rental price in December 2027 be above $6.00?",
+    "ts": "2026-12-17T01:21:10.966033",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x17b8dd10eb8657c495fe04a469c956fcc301d5d1",
+    "whale_wallet": "0x40471b34671887546013ceb58740625c2efe7293",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278023",
+    "pregunta": "Will the average Ornn H100 rental price in March 2027 be above $3.60?",
+    "ts": "2026-12-17T01:21:12.147583",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x40471b34671887546013ceb58740625c2efe7293",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278024",
+    "pregunta": "Will the average Ornn H100 rental price in March 2027 be above $3.40?",
+    "ts": "2026-12-17T01:21:13.165855",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x40471b34671887546013ceb58740625c2efe7293",
     "whale_signal": "COMPRAR NO"
   }
 ]
