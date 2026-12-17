@@ -1,26 +1,10 @@
 [
   {
-    "id": "7494893",
-    "pregunta": "Will Bitcoin dip to $40,000 in December?",
-    "ts": "2026-12-17T09:58:36.547411",
+    "id": "7819379",
+    "pregunta": "Will Bitcoin reach $47,500 in December?",
+    "ts": "2026-12-17T10:05:14.396045",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8ce76e812c324777df9c40148aef08a5063f362b",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7547625",
-    "pregunta": "Will Crude Oil reach a new all-time high by June 30, 2027?",
-    "ts": "2026-12-17T09:58:38.262280",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xcaab19659b995951a44cc992447cb2ad5be324dd",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "4892018",
-    "pregunta": "Next GPT Luna (6.1+) released by December 31, 2026?",
-    "ts": "2026-12-17T09:58:39.974551",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xe1f9663776c28a526e4a0f1596cb026581cff95d",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   }
 ]
