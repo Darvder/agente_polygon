@@ -1,18 +1,26 @@
 [
   {
-    "id": "7727043",
-    "pregunta": "Will the price of Bitcoin be above $46,000 on December 17?",
-    "ts": "2026-12-16T20:35:08.692861",
+    "id": "4412322",
+    "pregunta": "AI labs announce 1 Millennium solution in 2026?",
+    "ts": "2026-12-16T20:44:29.168298",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x55be7aa03ecfbe37aa5460db791205f7ac9ddca3",
+    "whale_wallet": "0xb07526682e5ef2f284bace1eb8ca5ed70743cfe6",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7819998",
+    "pregunta": "Will Bitcoin reach $48,000 December 14-20?",
+    "ts": "2026-12-16T20:44:31.852929",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7321a0dfc47ac47e47296ef04b408a736197a13f",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "7612073",
     "pregunta": "Will Bitcoin dip to $35,000 in December?",
-    "ts": "2026-12-16T20:35:10.606411",
+    "ts": "2026-12-16T20:44:34.758945",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x03805a13a0b3e058f55f6c6af95389d4f431073d",
+    "whale_wallet": "0x794410664e5346e52b526a406f14cee5d0bf05a1",
     "whale_signal": "COMPRAR NO"
   }
 ]
