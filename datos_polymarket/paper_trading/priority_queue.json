@@ -1,10 +1,18 @@
 [
   {
-    "id": "7107374",
-    "pregunta": "Marine Le Pen French presidential odds leader on December 31?",
-    "ts": "2026-12-17T09:18:07.136906",
+    "id": "7390308",
+    "pregunta": "Jensen Huang announced resignation or removal again by June 30, 2027?",
+    "ts": "2026-12-17T09:27:30.179195",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x072afc0a066adc5b75c989de372adb952268cee6",
+    "whale_wallet": "0xb51b3beffd13cde071ed799e70a7b0b598e8b4d9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7747378",
+    "pregunta": "Will the price of Bitcoin be above $46,000 on December 18?",
+    "ts": "2026-12-17T09:27:31.913931",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x55be7aa03ecfbe37aa5460db791205f7ac9ddca3",
     "whale_signal": "COMPRAR NO"
   }
 ]
