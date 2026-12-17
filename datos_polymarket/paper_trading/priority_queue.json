@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "7029712",
+    "pregunta": "Will Scott Bessent leave the Trump administration before 2028?",
+    "ts": "2026-12-17T10:57:35.031551",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3f3bfc6d754e416699793901ffb12ddeee9f1d77",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7029719",
+    "pregunta": "Will Russell Vought leave the Trump administration before 2028?",
+    "ts": "2026-12-17T10:57:36.282968",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3f3bfc6d754e416699793901ffb12ddeee9f1d77",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1339768",
+    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "ts": "2026-12-17T10:57:37.369303",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3f3bfc6d754e416699793901ffb12ddeee9f1d77",
+    "whale_signal": "COMPRAR NO"
+  }
+]
