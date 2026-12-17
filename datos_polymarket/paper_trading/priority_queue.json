@@ -1,42 +1,34 @@
 [
   {
-    "id": "7518914",
-    "pregunta": "Will the US federal government take a stake in NVIDIA by March 31, 2027?",
-    "ts": "2026-12-16T19:54:36.927783",
+    "id": "7747373",
+    "pregunta": "Will the price of Bitcoin be above $42,000 on December 18?",
+    "ts": "2026-12-16T20:08:12.354832",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xd52b8dcb4b812c4056faf41164a6f6c73f4c5c72",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277947",
-    "pregunta": "Will the average Ornn B200 rental price in March 2027 be above $10.50?",
-    "ts": "2026-12-16T19:54:46.331396",
+    "id": "7819999",
+    "pregunta": "Will Ethereum reach $1,500 December 14-20?",
+    "ts": "2026-12-16T20:08:13.374390",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9efda3d6354152901fc4706c3b1a9ce50b45ad00",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277946",
-    "pregunta": "Will the average Ornn B200 rental price in March 2027 be above $11.00?",
-    "ts": "2026-12-16T19:54:47.374464",
+    "id": "7747376",
+    "pregunta": "Will the price of Bitcoin be above $44,000 on December 18?",
+    "ts": "2026-12-16T20:08:14.392739",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9efda3d6354152901fc4706c3b1a9ce50b45ad00",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "4595915",
-    "pregunta": "Will Trump be impeached by December 31, 2027?",
-    "ts": "2026-12-16T19:54:50.792585",
+    "id": "7850566",
+    "pregunta": "Will \"Avengers: Doomsday\" score at least 46 on the Rotten Tomatoes Tomatometer?",
+    "ts": "2026-12-16T20:08:16.389240",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x3f3bfc6d754e416699793901ffb12ddeee9f1d77",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7179306",
-    "pregunta": "Howard Lutnick out as Secretary of Commerce by March 31, 2027?",
-    "ts": "2026-12-16T19:54:53.897218",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x3f3bfc6d754e416699793901ffb12ddeee9f1d77",
+    "whale_wallet": "0x6b25c5c4d1e681d2203297803793ad8c732b7a69",
     "whale_signal": "COMPRAR NO"
   }
 ]
