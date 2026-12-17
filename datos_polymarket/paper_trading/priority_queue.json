@@ -1,34 +1,42 @@
 [
   {
-    "id": "7871855",
-    "pregunta": "Will NVIDIA close above its Jensen-return close by February 26, 2027?",
-    "ts": "2026-12-17T00:04:24.889799",
+    "id": "7780692",
+    "pregunta": "US announces end of Iranian blockade by June 30, 2027?",
+    "ts": "2026-12-17T00:16:29.793869",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
+    "whale_wallet": "0x30c16e063c3be66d93acf14c06e2741e348f9f91",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7825528",
-    "pregunta": "Will Jensen Huang be arrested by December 31, 2027?",
-    "ts": "2026-12-17T00:04:27.020597",
+    "id": "7155711",
+    "pregunta": "US announces end of Iranian blockade by February 28, 2027?",
+    "ts": "2026-12-17T00:16:30.841076",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
+    "whale_wallet": "0x30c16e063c3be66d93acf14c06e2741e348f9f91",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7819998",
-    "pregunta": "Will Bitcoin reach $48,000 December 14-20?",
-    "ts": "2026-12-17T00:04:29.027608",
+    "id": "7870928",
+    "pregunta": "Next Gemini Decision (2.1+) released by March 31, 2027?",
+    "ts": "2026-12-17T00:16:32.773657",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xc3fc0f553c9320af6f7fb5121a91622c867783dc",
+    "whale_wallet": "0x9578af80708f271f705e27867dcf6ec653acf066",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7830604",
-    "pregunta": "Will the highest temperature in Wuhan be 2\u00b0C on December 17?",
-    "ts": "2026-12-17T00:04:31.175017",
+    "id": "7852711",
+    "pregunta": "Will any AI model score 75% or higher on the Vals Index by March 31, 2027?",
+    "ts": "2026-12-17T00:16:33.937978",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9fb0c41fcd13554e2220fd3afa8a6b02b4443aa0",
+    "whale_wallet": "0x9578af80708f271f705e27867dcf6ec653acf066",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7870929",
+    "pregunta": "Next Gemini Decision (2.1+) released by June 30, 2027?",
+    "ts": "2026-12-17T00:16:34.980549",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9578af80708f271f705e27867dcf6ec653acf066",
     "whale_signal": "COMPRAR NO"
   }
 ]
