@@ -1,34 +1,42 @@
 [
   {
-    "id": "3215012",
-    "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-    "ts": "2026-12-17T12:08:04.002706",
+    "id": "7581014",
+    "pregunta": "Will NVIDIA (NVDA) hit (HIGH) $144 in December?",
+    "ts": "2026-12-17T12:18:02.172533",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x30e443872ddf63b2908a49f92cd690c304a55102",
+    "whale_wallet": "0x17559efac103ac7f361be37ec0b93888d4c55aac",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "6404247",
-    "pregunta": "Will the Bank of Russia decrease the key rate by 50+ bps at the February meeting?",
-    "ts": "2026-12-17T12:08:05.706416",
+    "id": "7336017",
+    "pregunta": "Will Micron Technology, Inc. (MU) hit (HIGH) $900 in December?",
+    "ts": "2026-12-17T12:18:03.325183",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xc26fdb408ee1ea1658b32004ff58d41a715b4f20",
+    "whale_wallet": "0x17559efac103ac7f361be37ec0b93888d4c55aac",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "6404248",
-    "pregunta": "Will the Bank of Russia decrease the key rate by 25 bps at the February meeting?",
-    "ts": "2026-12-17T12:08:06.728161",
+    "id": "7748067",
+    "pregunta": "Will Micron Technology, Inc. (MU) hit (LOW) $720 in December?",
+    "ts": "2026-12-17T12:18:04.495218",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xc26fdb408ee1ea1658b32004ff58d41a715b4f20",
+    "whale_wallet": "0x17559efac103ac7f361be37ec0b93888d4c55aac",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "6404249",
-    "pregunta": "Will the Bank of Russia make no change to the key rate at the February meeting?",
-    "ts": "2026-12-17T12:08:07.751159",
+    "id": "7686892",
+    "pregunta": "Will Micron Technology, Inc. (MU) hit (LOW) $660 in December?",
+    "ts": "2026-12-17T12:18:05.653901",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xc26fdb408ee1ea1658b32004ff58d41a715b4f20",
+    "whale_wallet": "0x17559efac103ac7f361be37ec0b93888d4c55aac",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7336100",
+    "pregunta": "Will South Korea ETF (EWY) hit (LOW) $118 in December?",
+    "ts": "2026-12-17T12:18:06.811816",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17559efac103ac7f361be37ec0b93888d4c55aac",
     "whale_signal": "COMPRAR NO"
   }
 ]
