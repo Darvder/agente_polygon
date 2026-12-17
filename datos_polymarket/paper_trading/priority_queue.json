@@ -1,10 +1,50 @@
 [
   {
-    "id": "7727044",
-    "pregunta": "Will the price of Ethereum be between $1,400 and $1,500 on December 17?",
-    "ts": "2026-12-17T06:29:31.380584",
+    "id": "6439046",
+    "pregunta": "Will \"Dune: Part Three\" Opening Weekend Box Office be between 70m and 90m?",
+    "ts": "2026-12-17T06:35:31.815878",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
+    "whale_wallet": "0x7056f248c5098cce2fb0a062cdd2ab0f8318c95c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1105744",
+    "pregunta": "Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?",
+    "ts": "2026-12-17T06:35:33.520665",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x257a07393f5bd9343884bed932703569ecfd27ee",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4895505",
+    "pregunta": "Next Claude Opus (5.6+) released by December 31, 2026?",
+    "ts": "2026-12-17T06:35:35.286027",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf2d065680e85731bbc7d5dabfd3c776d2d11ff3e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7681486",
+    "pregunta": "Next Claude Opus (5.6+) released by December 28, 2026?",
+    "ts": "2026-12-17T06:35:36.317238",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf2d065680e85731bbc7d5dabfd3c776d2d11ff3e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7681485",
+    "pregunta": "Next Claude Opus (5.6+) released by December 29, 2026?",
+    "ts": "2026-12-17T06:35:37.348986",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf2d065680e85731bbc7d5dabfd3c776d2d11ff3e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7681483",
+    "pregunta": "Next Claude Opus (5.6+) released by December 30, 2026?",
+    "ts": "2026-12-17T06:35:38.380881",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf2d065680e85731bbc7d5dabfd3c776d2d11ff3e",
     "whale_signal": "COMPRAR NO"
   }
 ]
