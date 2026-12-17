@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "2371049",
+    "pregunta": "Will David Lisnard advance to the second round of the next French presidential election?",
+    "ts": "2026-12-17T17:16:14.696548",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x29de10b510725d4a9dc0a87cb43b7267f0b21ec7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1105742",
+    "pregunta": "Will Delcy Rodr\u00edguez be the leader of Venezuela end of 2026?",
+    "ts": "2026-12-17T17:16:17.330442",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf67f72df65797a85dc9fd44d57adfe5b7b4a31cf",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1105744",
+    "pregunta": "Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?",
+    "ts": "2026-12-17T17:16:18.365962",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf67f72df65797a85dc9fd44d57adfe5b7b4a31cf",
+    "whale_signal": "COMPRAR NO"
+  }
+]
