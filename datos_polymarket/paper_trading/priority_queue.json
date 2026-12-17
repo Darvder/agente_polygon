@@ -1,18 +1,34 @@
 [
   {
-    "id": "3215013",
-    "pregunta": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-    "ts": "2026-12-17T12:00:17.763099",
+    "id": "3215012",
+    "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+    "ts": "2026-12-17T12:08:04.002706",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xd218e474776403a330142299f7796e8ba32eb5c9",
+    "whale_wallet": "0x30e443872ddf63b2908a49f92cd690c304a55102",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "3215012",
-    "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-    "ts": "2026-12-17T12:00:21.456044",
+    "id": "6404247",
+    "pregunta": "Will the Bank of Russia decrease the key rate by 50+ bps at the February meeting?",
+    "ts": "2026-12-17T12:08:05.706416",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x3f02a8b650d4b30449e83616f2165460209ca51c",
+    "whale_wallet": "0xc26fdb408ee1ea1658b32004ff58d41a715b4f20",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6404248",
+    "pregunta": "Will the Bank of Russia decrease the key rate by 25 bps at the February meeting?",
+    "ts": "2026-12-17T12:08:06.728161",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc26fdb408ee1ea1658b32004ff58d41a715b4f20",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6404249",
+    "pregunta": "Will the Bank of Russia make no change to the key rate at the February meeting?",
+    "ts": "2026-12-17T12:08:07.751159",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc26fdb408ee1ea1658b32004ff58d41a715b4f20",
     "whale_signal": "COMPRAR NO"
   }
 ]
