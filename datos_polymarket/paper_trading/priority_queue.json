@@ -1,26 +1,42 @@
 [
   {
-    "id": "7362353",
-    "pregunta": "Will the average Ornn H200 rental price in December 2027 be above $6.00?",
-    "ts": "2026-12-17T01:21:10.966033",
+    "id": "5727014",
+    "pregunta": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
+    "ts": "2026-12-17T01:28:05.360676",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x40471b34671887546013ceb58740625c2efe7293",
+    "whale_wallet": "0x47948d6a1d1d07cc83effa0709a6d6aa3d1c2564",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7278023",
-    "pregunta": "Will the average Ornn H100 rental price in March 2027 be above $3.60?",
-    "ts": "2026-12-17T01:21:12.147583",
+    "id": "7276619",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
+    "ts": "2026-12-17T01:28:07.118846",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x40471b34671887546013ceb58740625c2efe7293",
+    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7278024",
-    "pregunta": "Will the average Ornn H100 rental price in March 2027 be above $3.40?",
-    "ts": "2026-12-17T01:21:13.165855",
+    "id": "7277467",
+    "pregunta": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
+    "ts": "2026-12-17T01:28:08.156802",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x40471b34671887546013ceb58740625c2efe7293",
+    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7706415",
+    "pregunta": "Will Thinking Machines Lab be acquired or acquihired before 2028?",
+    "ts": "2026-12-17T01:28:09.888743",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x96537ec480e72827a00e930cdde44a6bd33855d0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7155711",
+    "pregunta": "US announces end of Iranian blockade by February 28, 2027?",
+    "ts": "2026-12-17T01:28:11.620865",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xcf921c8a5d4e7879b8a5ca2e2135ea5014ea61e3",
     "whale_signal": "COMPRAR NO"
   }
 ]
