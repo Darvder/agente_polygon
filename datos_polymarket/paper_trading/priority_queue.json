@@ -1,26 +1,34 @@
 [
   {
-    "id": "7029712",
-    "pregunta": "Will Scott Bessent leave the Trump administration before 2028?",
-    "ts": "2026-12-17T10:57:35.031551",
+    "id": "7586228",
+    "pregunta": "Will NVIDIA be the 2nd largest company by market cap end of January 2027?",
+    "ts": "2026-12-17T11:07:52.706073",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x3f3bfc6d754e416699793901ffb12ddeee9f1d77",
+    "whale_wallet": "0x022c64c0c56ef5789ef985dae34a4f9a7e934873",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7029719",
-    "pregunta": "Will Russell Vought leave the Trump administration before 2028?",
-    "ts": "2026-12-17T10:57:36.282968",
+    "id": "7107374",
+    "pregunta": "Marine Le Pen French presidential odds leader on December 31?",
+    "ts": "2026-12-17T11:07:53.753901",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x3f3bfc6d754e416699793901ffb12ddeee9f1d77",
+    "whale_wallet": "0x022c64c0c56ef5789ef985dae34a4f9a7e934873",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "1339768",
-    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-    "ts": "2026-12-17T10:57:37.369303",
+    "id": "7704688",
+    "pregunta": "Will Ethereum dip to $1,250 by December 31, 2026?",
+    "ts": "2026-12-17T11:07:55.659023",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x3f3bfc6d754e416699793901ffb12ddeee9f1d77",
+    "whale_wallet": "0xc2e5359b204c4296b7e1a07603fe0b657486b3a5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7107375",
+    "pregunta": "David Lisnard French presidential odds leader on December 31?",
+    "ts": "2026-12-17T11:07:57.735991",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd218e474776403a330142299f7796e8ba32eb5c9",
     "whale_signal": "COMPRAR NO"
   }
 ]
