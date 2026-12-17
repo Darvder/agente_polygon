@@ -1,18 +1,10 @@
 [
   {
-    "id": "4895505",
-    "pregunta": "Next Claude Opus (5.6+) released by December 31, 2026?",
-    "ts": "2026-12-17T12:34:45.590796",
+    "id": "7875477",
+    "pregunta": "Will Bitcoin reach $47,000 on December 17?",
+    "ts": "2026-12-17T12:48:09.458945",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x62cf46cd4c3af254dccfc37a7f93de265b4b5826",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7681487",
-    "pregunta": "Next Claude Opus (5.6+) released by December 24, 2026?",
-    "ts": "2026-12-17T12:34:46.752477",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x62cf46cd4c3af254dccfc37a7f93de265b4b5826",
+    "whale_wallet": "0xa1adaf3665d99553d2b26ff677b4d682f8dd4b36",
     "whale_signal": "COMPRAR NO"
   }
 ]
