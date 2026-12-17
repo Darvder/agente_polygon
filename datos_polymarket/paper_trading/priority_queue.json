@@ -1,42 +1,10 @@
 [
   {
-    "id": "7494894",
-    "pregunta": "Will Bitcoin dip to $37,500 in December?",
-    "ts": "2026-12-17T01:01:52.803870",
+    "id": "5727014",
+    "pregunta": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
+    "ts": "2026-12-17T01:06:17.808364",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7875494",
-    "pregunta": "Will Ethereum dip to $1,350 on December 17?",
-    "ts": "2026-12-17T01:01:53.989617",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7807926",
-    "pregunta": "Will Bitcoin dip to $42,000 December 14-20?",
-    "ts": "2026-12-17T01:01:55.010201",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "2321401",
-    "pregunta": "Will the Philippine Senate convict Sara Duterte? ",
-    "ts": "2026-12-17T01:01:57.714088",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xdcaa2cf1ee2132a9f53ef3b95eb69ab60f88eeeb",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7875477",
-    "pregunta": "Will Bitcoin reach $47,000 on December 17?",
-    "ts": "2026-12-17T01:01:59.714575",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xc6a2910714d2febe8730f8386277641f7c1fc9b7",
+    "whale_wallet": "0x17b8dd10eb8657c495fe04a469c956fcc301d5d1",
     "whale_signal": "COMPRAR NO"
   }
 ]
