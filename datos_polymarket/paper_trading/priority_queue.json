@@ -1,10 +1,42 @@
 [
   {
-    "id": "7704688",
-    "pregunta": "Will Ethereum dip to $1,250 by December 31, 2026?",
-    "ts": "2026-12-16T21:34:32.176035",
+    "id": "7779145",
+    "pregunta": "Trump declassifies new UFO files by December 31, 2026?",
+    "ts": "2026-12-16T21:49:00.859408",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_wallet": "0x38f50488b14a87769e0c5cd6c514b6c2e8ec6824",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7814940",
+    "pregunta": "Trump declassifies new UFO files by January 8, 2027?",
+    "ts": "2026-12-16T21:49:01.896180",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x38f50488b14a87769e0c5cd6c514b6c2e8ec6824",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7796103",
+    "pregunta": "Trump declassifies new UFO files by January 15, 2027?",
+    "ts": "2026-12-16T21:49:03.087307",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x38f50488b14a87769e0c5cd6c514b6c2e8ec6824",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6765309",
+    "pregunta": "Next US president 60+ years old at inauguration?",
+    "ts": "2026-12-16T21:49:04.693397",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x38f50488b14a87769e0c5cd6c514b6c2e8ec6824",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7477575",
+    "pregunta": "Will the RSA-1024 challenge number be factored by December 31, 2027?",
+    "ts": "2026-12-16T21:49:07.926777",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb7ef580a13f0463561170074bece5fb7bbd3812c",
     "whale_signal": "COMPRAR NO"
   }
 ]
