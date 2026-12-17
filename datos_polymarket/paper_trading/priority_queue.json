@@ -1,26 +1,42 @@
 [
   {
-    "id": "4412322",
-    "pregunta": "AI labs announce 1 Millennium solution in 2026?",
-    "ts": "2026-12-16T20:44:29.168298",
+    "id": "7747376",
+    "pregunta": "Will the price of Bitcoin be above $44,000 on December 18?",
+    "ts": "2026-12-16T20:58:37.170984",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb07526682e5ef2f284bace1eb8ca5ed70743cfe6",
+    "whale_wallet": "0x7de1485258106dcc8d200394c19994aa9b75e0de",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7819998",
-    "pregunta": "Will Bitcoin reach $48,000 December 14-20?",
-    "ts": "2026-12-16T20:44:31.852929",
+    "id": "7850566",
+    "pregunta": "Will \"Avengers: Doomsday\" score at least 46 on the Rotten Tomatoes Tomatometer?",
+    "ts": "2026-12-16T20:58:39.260811",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7321a0dfc47ac47e47296ef04b408a736197a13f",
+    "whale_wallet": "0x7e5972bfc25819775ee5a9d4f191919375487b8b",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7612073",
-    "pregunta": "Will Bitcoin dip to $35,000 in December?",
-    "ts": "2026-12-16T20:44:34.758945",
+    "id": "1818695",
+    "pregunta": "Teyonah Parris as Monica Rambeau?",
+    "ts": "2026-12-16T20:58:40.447081",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x794410664e5346e52b526a406f14cee5d0bf05a1",
+    "whale_wallet": "0x7e5972bfc25819775ee5a9d4f191919375487b8b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7587385",
+    "pregunta": "Taylor Swift pregnant by June 30, 2027?",
+    "ts": "2026-12-16T20:58:42.473044",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x88b3426bf74d59d838406de3e25872c7537bbad4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7737767",
+    "pregunta": "Will no Fed rate cuts happen in 2027?",
+    "ts": "2026-12-16T20:58:43.512337",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x88b3426bf74d59d838406de3e25872c7537bbad4",
     "whale_signal": "COMPRAR NO"
   }
 ]
