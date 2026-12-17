@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": "5194535",
+    "pregunta": "Will the Iranian regime fall before 2028?",
+    "ts": "2026-12-17T04:27:09.780422",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8b4bca1d794779e66e023d44391b2a86c5ab541b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "676812",
+    "pregunta": "SpaceX Starship fully reusable before 2027?",
+    "ts": "2026-12-17T04:27:12.692497",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x90f7180856b033ea45200d892a7bc49fd1662501",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7819998",
+    "pregunta": "Will Bitcoin reach $48,000 December 14-20?",
+    "ts": "2026-12-17T04:27:16.665565",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7807926",
+    "pregunta": "Will Bitcoin dip to $42,000 December 14-20?",
+    "ts": "2026-12-17T04:27:19.731414",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  }
+]
