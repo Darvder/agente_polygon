@@ -1,10 +1,18 @@
 [
   {
-    "id": "2772252",
-    "pregunta": "Will Loki die in Avengers: Doomsday?",
-    "ts": "2026-12-17T11:23:16.837249",
+    "id": "6439064",
+    "pregunta": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
+    "ts": "2026-12-17T11:37:38.721466",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7e31a5e9c31638483614e9fd9f945bb34692454d",
+    "whale_wallet": "0x03805a13a0b3e058f55f6c6af95389d4f431073d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7862626",
+    "pregunta": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 375m and 385m?",
+    "ts": "2026-12-17T11:37:40.524555",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4462e46cf0d31466693058893f4913e2411fbfdf",
     "whale_signal": "COMPRAR NO"
   }
 ]
