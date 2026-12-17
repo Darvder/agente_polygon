@@ -1,26 +1,18 @@
 [
   {
-    "id": "7775527",
-    "pregunta": "Will the price of Ethereum be between $1,500 and $1,600 on December 19?",
-    "ts": "2026-12-17T10:26:59.915906",
+    "id": "3215013",
+    "pregunta": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+    "ts": "2026-12-17T10:33:45.884630",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_wallet": "0x7cf93583951552553bc0d243a8582a3410ed2798",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "7727043",
     "pregunta": "Will the price of Bitcoin be above $46,000 on December 17?",
-    "ts": "2026-12-17T10:27:00.952900",
+    "ts": "2026-12-17T10:33:50.687844",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7727020",
-    "pregunta": "Will the price of Bitcoin be between $44,000 and $46,000 on December 17?",
-    "ts": "2026-12-17T10:27:02.132346",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   }
 ]
