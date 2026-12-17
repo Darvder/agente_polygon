@@ -1,18 +1,42 @@
 [
   {
-    "id": "6439064",
-    "pregunta": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
-    "ts": "2026-12-17T00:55:11.714682",
+    "id": "7494894",
+    "pregunta": "Will Bitcoin dip to $37,500 in December?",
+    "ts": "2026-12-17T01:01:52.803870",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x03805a13a0b3e058f55f6c6af95389d4f431073d",
+    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7805921",
-    "pregunta": "Will Australia win?",
-    "ts": "2026-12-17T00:55:16.710401",
+    "id": "7875494",
+    "pregunta": "Will Ethereum dip to $1,350 on December 17?",
+    "ts": "2026-12-17T01:01:53.989617",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x6df1bd42411b29f0d263f58da72c9efdfa54ea12",
+    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7807926",
+    "pregunta": "Will Bitcoin dip to $42,000 December 14-20?",
+    "ts": "2026-12-17T01:01:55.010201",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2321401",
+    "pregunta": "Will the Philippine Senate convict Sara Duterte? ",
+    "ts": "2026-12-17T01:01:57.714088",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xdcaa2cf1ee2132a9f53ef3b95eb69ab60f88eeeb",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7875477",
+    "pregunta": "Will Bitcoin reach $47,000 on December 17?",
+    "ts": "2026-12-17T01:01:59.714575",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc6a2910714d2febe8730f8386277641f7c1fc9b7",
     "whale_signal": "COMPRAR NO"
   }
 ]
