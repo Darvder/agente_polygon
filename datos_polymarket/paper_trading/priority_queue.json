@@ -1,26 +1,50 @@
 [
   {
-    "id": "7494967",
-    "pregunta": "Will XRP dip to $0.60 in December?",
-    "ts": "2026-12-17T02:26:03.004363",
+    "id": "3748381",
+    "pregunta": "Will Ethereum hit $3k by December 31, 2027?",
+    "ts": "2026-12-17T02:39:03.699338",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0x9c109249830ee92dcaab6ac22aeab02d354943fe",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7830658",
-    "pregunta": "Will the highest temperature in Shenzhen be 17\u00b0C on December 17?",
-    "ts": "2026-12-17T02:26:05.995556",
+    "id": "7362370",
+    "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $6.00?",
+    "ts": "2026-12-17T02:39:06.325591",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x6dfbcad2e9b057a0188a6ffac5465c72ee8e8186",
+    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7830660",
-    "pregunta": "Will the highest temperature in Shenzhen be 18\u00b0C on December 17?",
-    "ts": "2026-12-17T02:26:07.066605",
+    "id": "7362375",
+    "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $5.50?",
+    "ts": "2026-12-17T02:39:07.361496",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x6dfbcad2e9b057a0188a6ffac5465c72ee8e8186",
+    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362358",
+    "pregunta": "Will the average Ornn H200 rental price in March 2027 be above $5.00?",
+    "ts": "2026-12-17T02:39:08.393663",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278028",
+    "pregunta": "Will the average Ornn H100 rental price in March 2027 be above $2.60?",
+    "ts": "2026-12-17T02:39:09.428159",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278009",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.50?",
+    "ts": "2026-12-17T02:39:13.726063",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
     "whale_signal": "COMPRAR NO"
   }
 ]
