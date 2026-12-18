@@ -1,26 +1,10 @@
 [
   {
-    "id": "3055228",
-    "pregunta": "Will Spider-Man: Brand New Day have the 2nd best domestic opening weekend in 2026?",
-    "ts": "2026-12-18T09:39:01.786849",
+    "id": "7819998",
+    "pregunta": "Will Bitcoin reach $48,000 December 14-20?",
+    "ts": "2026-12-18T09:51:31.156055",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x2b5c2b778ae4e080ab2f64024ae9ad938d361df5",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7882672",
-    "pregunta": "Will NVIDIA (NVDA) hit (LOW) $132 Week of December 14 2026?",
-    "ts": "2026-12-18T09:39:06.662952",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7756359",
-    "pregunta": "Will NVIDIA (NVDA) hit (HIGH) $140 Week of December 14 2026?",
-    "ts": "2026-12-18T09:39:07.795477",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   }
 ]
