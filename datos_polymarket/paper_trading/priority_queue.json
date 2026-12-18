@@ -1,18 +1,66 @@
 [
   {
-    "id": "6654951",
-    "pregunta": "Trump impeached and removed before 2028?",
-    "ts": "2026-12-18T00:23:27.218340",
+    "id": "7775464",
+    "pregunta": "Will the price of Ethereum be above $1,400 on December 19?",
+    "ts": "2026-12-18T00:33:55.772653",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9b559c039873cd794668492af33b748b6b0a1167",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7708964",
-    "pregunta": "Trump impeached and removed by September 30, 2027?",
-    "ts": "2026-12-18T00:23:28.419788",
+    "id": "7799425",
+    "pregunta": "Will the price of Bitcoin be above $46,000 on December 20?",
+    "ts": "2026-12-18T00:33:56.881835",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9b559c039873cd794668492af33b748b6b0a1167",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7799393",
+    "pregunta": "Will the price of Bitcoin be between $46,000 and $48,000 on December 20?",
+    "ts": "2026-12-18T00:33:57.930735",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7775526",
+    "pregunta": "Will the price of Bitcoin be above $46,000 on December 19?",
+    "ts": "2026-12-18T00:33:58.978444",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7775465",
+    "pregunta": "Will the price of Bitcoin be between $44,000 and $46,000 on December 19?",
+    "ts": "2026-12-18T00:34:00.135279",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7775524",
+    "pregunta": "Will the price of Bitcoin be above $44,000 on December 19?",
+    "ts": "2026-12-18T00:34:01.177177",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7747349",
+    "pregunta": "Will the price of Bitcoin be between $42,000 and $44,000 on December 18?",
+    "ts": "2026-12-18T00:34:02.333979",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7747376",
+    "pregunta": "Will the price of Bitcoin be above $44,000 on December 18?",
+    "ts": "2026-12-18T00:34:03.381755",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
     "whale_signal": "COMPRAR NO"
   }
 ]
