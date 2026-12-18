@@ -1,122 +1,42 @@
 [
   {
-    "id": "7345802",
-    "pregunta": "Will Claude go down 5-7 times in December 2026?",
-    "ts": "2026-12-18T11:04:12.543996",
+    "id": "2431413",
+    "pregunta": "Will Anthropic have the best AI model at the end of December 2026?",
+    "ts": "2026-12-18T11:17:31.906519",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa2770432a5e6bd24c347c976b0d815db1f2c1182",
+    "whale_wallet": "0xd218e474776403a330142299f7796e8ba32eb5c9",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "5176992",
-    "pregunta": "Will Google be the second-best Math AI lab at the end of December 2026?",
-    "ts": "2026-12-18T11:04:14.220574",
+    "id": "7673304",
+    "pregunta": "Will Elon Musk post 320-339 tweets from December 11 to December 18, 2026?",
+    "ts": "2026-12-18T11:17:32.931130",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x4b72b21f7e9999d568d9b93f0be110257d9938d5",
+    "whale_wallet": "0xd218e474776403a330142299f7796e8ba32eb5c9",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "5176996",
-    "pregunta": "Will OpenAI have the best Math AI model at the end of December 2026?",
-    "ts": "2026-12-18T11:04:15.237558",
+    "id": "7879550",
+    "pregunta": "Will NVIDIA (NVDA) close above $135 on December 18?",
+    "ts": "2026-12-18T11:17:34.736278",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x4b72b21f7e9999d568d9b93f0be110257d9938d5",
+    "whale_wallet": "0x17559efac103ac7f361be37ec0b93888d4c55aac",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7589911",
-    "pregunta": "Will any AI model reach 1575 Math Arena Score by March 31, 2027?",
-    "ts": "2026-12-18T11:04:16.254367",
+    "id": "1125399",
+    "pregunta": "Will S&P 500 (SPX) close at $6,500-$7,000 in December?",
+    "ts": "2026-12-18T11:17:35.852431",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x4b72b21f7e9999d568d9b93f0be110257d9938d5",
+    "whale_wallet": "0x17559efac103ac7f361be37ec0b93888d4c55aac",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7589913",
-    "pregunta": "Will any AI model reach 1585 Math Arena Score by March 31, 2027?",
-    "ts": "2026-12-18T11:04:17.272698",
+    "id": "7756358",
+    "pregunta": "Will NVIDIA (NVDA) finish week of December 14 above $135?",
+    "ts": "2026-12-18T11:17:36.965744",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x4b72b21f7e9999d568d9b93f0be110257d9938d5",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "1831672",
-    "pregunta": "Will any AI model reach 1575 Math Arena Score by December 31, 2026?",
-    "ts": "2026-12-18T11:04:18.289828",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x4b72b21f7e9999d568d9b93f0be110257d9938d5",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "6530711",
-    "pregunta": "Will Google have the best Math AI model at the end of January 2027?",
-    "ts": "2026-12-18T11:04:19.307005",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x4b72b21f7e9999d568d9b93f0be110257d9938d5",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "5176973",
-    "pregunta": "Will Anthropic be the second-best Math AI lab at the end of December 2026?",
-    "ts": "2026-12-18T11:04:20.325851",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x4b72b21f7e9999d568d9b93f0be110257d9938d5",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "5176805",
-    "pregunta": "Will Z.ai be the third-best Math AI lab at the end of December 2026?",
-    "ts": "2026-12-18T11:04:21.355989",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x4b72b21f7e9999d568d9b93f0be110257d9938d5",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "6530730",
-    "pregunta": "Will OpenAI have the best Math AI model at the end of January 2027?",
-    "ts": "2026-12-18T11:04:22.372960",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x4b72b21f7e9999d568d9b93f0be110257d9938d5",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "5176769",
-    "pregunta": "Will Anthropic be the third-best Math AI lab at the end of December 2026?",
-    "ts": "2026-12-18T11:04:23.390268",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x4b72b21f7e9999d568d9b93f0be110257d9938d5",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "5176965",
-    "pregunta": "Will Google have the best Math AI model at the end of December 2026?",
-    "ts": "2026-12-18T11:04:24.408094",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x4b72b21f7e9999d568d9b93f0be110257d9938d5",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7876247",
-    "pregunta": "Will the highest temperature in Guangzhou be 13\u00b0C on December 19?",
-    "ts": "2026-12-18T11:04:27.547287",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xf3618ba9f63638ab77e85553c67dbb9aaeba783a",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7876059",
-    "pregunta": "Will the highest temperature in Wuhan be 3\u00b0C on December 19?",
-    "ts": "2026-12-18T11:04:28.565794",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xf3618ba9f63638ab77e85553c67dbb9aaeba783a",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7747358",
-    "pregunta": "Will the price of Ethereum be above $1,500 on December 18?",
-    "ts": "2026-12-18T11:04:30.255281",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0x17559efac103ac7f361be37ec0b93888d4c55aac",
     "whale_signal": "COMPRAR NO"
   }
 ]
