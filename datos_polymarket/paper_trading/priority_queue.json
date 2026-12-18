@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "7276620",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $2.70?",
+    "ts": "2026-12-18T01:38:22.668845",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277638",
+    "pregunta": "Will the average Ornn B200 rental price in December 2026 be above $8.40?",
+    "ts": "2026-12-18T01:38:23.735796",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7881662",
+    "pregunta": "Will JD Vance say \"Charlie\" or \"Kirk\" 10+ times during his AmericaFest 2026 speech?",
+    "ts": "2026-12-18T01:38:27.897750",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x23679ad688b8a568110d2218350a76980de44be4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7346348",
+    "pregunta": "Will OpenAI be the best AI lab on January 15, 2027?",
+    "ts": "2026-12-18T01:38:29.075007",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x23679ad688b8a568110d2218350a76980de44be4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7346368",
+    "pregunta": "Will OpenAI be the best AI lab at the end of January 2027?",
+    "ts": "2026-12-18T01:38:30.253053",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x23679ad688b8a568110d2218350a76980de44be4",
+    "whale_signal": "COMPRAR NO"
+  }
+]
