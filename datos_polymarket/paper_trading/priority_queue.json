@@ -1,10 +1,18 @@
 [
   {
-    "id": "7883003",
-    "pregunta": "Will Bitcoin dip to $44,000 December 14-20?",
-    "ts": "2026-12-17T23:09:36.310098",
+    "id": "7362353",
+    "pregunta": "Will the average Ornn H200 rental price in December 2027 be above $6.00?",
+    "ts": "2026-12-17T23:15:42.006510",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xe94bf89e66b852d60866667bddf7bff9dad65abe",
+    "whale_wallet": "0x40471b34671887546013ceb58740625c2efe7293",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278032",
+    "pregunta": "Will the average Ornn H100 rental price in June 2027 be above $4.00?",
+    "ts": "2026-12-17T23:15:43.163813",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x40471b34671887546013ceb58740625c2efe7293",
     "whale_signal": "COMPRAR NO"
   }
 ]
