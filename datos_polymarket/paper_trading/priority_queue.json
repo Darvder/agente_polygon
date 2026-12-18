@@ -1,26 +1,50 @@
 [
   {
-    "id": "7848858",
-    "pregunta": "Skydive available on Windows by January 31, 2027?",
-    "ts": "2026-12-18T14:05:08.693174",
+    "id": "7398143",
+    "pregunta": "Houthis capture Taiz city by January 31, 2027?",
+    "ts": "2026-12-18T14:17:43.020357",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa7536b6adb49a4bf3e19eab1d404b0255303051b",
+    "whale_wallet": "0xcb889a14fa7ec8cc18d35b71a1acef298cab7af2",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7506891",
-    "pregunta": "Russia x Ukraine ceasefire by June 30, 2027?",
-    "ts": "2026-12-18T14:05:09.734820",
+    "id": "7751490",
+    "pregunta": "Howard Lutnick out as Secretary of Commerce by January 31, 2027?",
+    "ts": "2026-12-18T14:17:44.059537",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa7536b6adb49a4bf3e19eab1d404b0255303051b",
+    "whale_wallet": "0xcb889a14fa7ec8cc18d35b71a1acef298cab7af2",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "5998481",
-    "pregunta": "Russia x Ukraine ceasefire by March 31, 2027?",
-    "ts": "2026-12-18T14:05:10.832528",
+    "id": "7734901",
+    "pregunta": "Will Ra'am join the new Israeli government within 60 days of its formation?",
+    "ts": "2026-12-18T14:17:45.244073",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa7536b6adb49a4bf3e19eab1d404b0255303051b",
+    "whale_wallet": "0xcb889a14fa7ec8cc18d35b71a1acef298cab7af2",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1818699",
+    "pregunta": "Brie Larson as Captain Marvel?",
+    "ts": "2026-12-18T14:17:47.073044",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x22047e2733b674a9bad45651c088ef4757d28c7e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1818695",
+    "pregunta": "Teyonah Parris as Monica Rambeau?",
+    "ts": "2026-12-18T14:17:48.113796",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x22047e2733b674a9bad45651c088ef4757d28c7e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7503886",
+    "pregunta": "US x Iran effective ceasefire continues through December 22, 2026?",
+    "ts": "2026-12-18T14:17:50.777819",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa362543050f4b969905f84f1ba2d21a2c06cd2b1",
     "whale_signal": "COMPRAR NO"
   }
 ]
