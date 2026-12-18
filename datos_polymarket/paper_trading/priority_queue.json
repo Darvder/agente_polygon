@@ -1,26 +1,34 @@
 [
   {
-    "id": "7277655",
-    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $10.50?",
-    "ts": "2026-12-18T00:52:42.207967",
+    "id": "7126288",
+    "pregunta": "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?",
+    "ts": "2026-12-18T01:10:13.633113",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_wallet": "0x88b3426bf74d59d838406de3e25872c7537bbad4",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277952",
-    "pregunta": "Will the average Ornn B200 rental price in March 2027 be above $8.00?",
-    "ts": "2026-12-18T00:52:43.391427",
+    "id": "7895394",
+    "pregunta": "Will Bitcoin dip to $44,000 on December 18?",
+    "ts": "2026-12-18T01:10:16.675088",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_wallet": "0xeee92f1cc6d6e0ad0b4ffda20b01cf3678e27ecb",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277920",
-    "pregunta": "Will the average Ornn B200 rental price in February 2027 be above $8.00?",
-    "ts": "2026-12-18T00:52:44.575452",
+    "id": "7747378",
+    "pregunta": "Will the price of Bitcoin be above $46,000 on December 18?",
+    "ts": "2026-12-18T01:10:17.694373",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
+    "whale_wallet": "0xeee92f1cc6d6e0ad0b4ffda20b01cf3678e27ecb",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7580708",
+    "pregunta": "Will Bitcoin reach $52,500 in December?",
+    "ts": "2026-12-18T01:10:19.558172",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   }
 ]
