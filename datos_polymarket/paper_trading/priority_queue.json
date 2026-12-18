@@ -1,26 +1,42 @@
 [
   {
-    "id": "6999516",
-    "pregunta": "Will 4 Jensen Huang affairs be reported by December 31?",
-    "ts": "2026-12-18T15:46:15.283221",
+    "id": "2299954",
+    "pregunta": "Will Anthropic's valuation hit (HIGH) $2.0T by December 31?",
+    "ts": "2026-12-18T16:06:51.159219",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x99518fa0d201e7542ea2b852809da5a5c8d811bd",
+    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7775526",
-    "pregunta": "Will the price of Bitcoin be above $46,000 on December 19?",
-    "ts": "2026-12-18T15:46:18.320805",
+    "id": "7867363",
+    "pregunta": "Will Anthropic (ANT) 2027 revenue be above $220B?",
+    "ts": "2026-12-18T16:06:53.307427",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x55be7aa03ecfbe37aa5460db791205f7ac9ddca3",
+    "whale_wallet": "0xd52b8dcb4b812c4056faf41164a6f6c73f4c5c72",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7799425",
-    "pregunta": "Will the price of Bitcoin be above $46,000 on December 20?",
-    "ts": "2026-12-18T15:46:19.344164",
+    "id": "7871854",
+    "pregunta": "Will NVIDIA close above its Jensen-return close by January 29, 2027?",
+    "ts": "2026-12-18T16:06:55.331886",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x55be7aa03ecfbe37aa5460db791205f7ac9ddca3",
+    "whale_wallet": "0x4388640a35b4ecebc33f8c73b58a2b988c615050",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7871856",
+    "pregunta": "Will NVIDIA close above its Jensen-return close by March 31, 2027?",
+    "ts": "2026-12-18T16:06:56.374544",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4388640a35b4ecebc33f8c73b58a2b988c615050",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7871855",
+    "pregunta": "Will NVIDIA close above its Jensen-return close by February 26, 2027?",
+    "ts": "2026-12-18T16:06:57.562111",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4388640a35b4ecebc33f8c73b58a2b988c615050",
     "whale_signal": "COMPRAR NO"
   }
 ]
