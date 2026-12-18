@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": "2371760",
+    "pregunta": "Will Tom Cruise be nominated for Best Actor at the 99th Academy Awards?",
+    "ts": "2026-12-17T19:17:24.401760",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17b8dd10eb8657c495fe04a469c956fcc301d5d1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7371829",
+    "pregunta": "Will \"Avengers: Doomsday\" not reach $1B domestic box office by January 31?",
+    "ts": "2026-12-17T19:17:37.649050",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x225b7c9aaf6108ded29b9fda9939aa671ef6422a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6439061",
+    "pregunta": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 300m and 340m?",
+    "ts": "2026-12-17T19:17:38.684712",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x225b7c9aaf6108ded29b9fda9939aa671ef6422a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6439062",
+    "pregunta": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 340m and 360m?",
+    "ts": "2026-12-17T19:17:39.721737",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x225b7c9aaf6108ded29b9fda9939aa671ef6422a",
+    "whale_signal": "COMPRAR NO"
+  }
+]
