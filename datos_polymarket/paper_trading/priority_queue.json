@@ -1,26 +1,34 @@
 [
   {
-    "id": "1339768",
-    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-    "ts": "2026-12-18T16:44:47.597404",
+    "id": "2467467",
+    "pregunta": "Will Solana dip to $50 by December 31, 2026?",
+    "ts": "2026-12-18T16:58:34.386225",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xde08226dad08854372e6992d661f4d2715950ad0",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "716942",
-    "pregunta": "Will there be at least 10000 measles cases in the U.S. in 2026?",
-    "ts": "2026-12-18T16:44:48.643620",
+    "id": "7799394",
+    "pregunta": "Will the price of Ethereum be above $1,500 on December 20?",
+    "ts": "2026-12-18T16:58:47.069314",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xde08226dad08854372e6992d661f4d2715950ad0",
+    "whale_wallet": "0x10d1621578a6986ebbf4b12701df3ce5c6fad66d",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "2431413",
-    "pregunta": "Will Anthropic have the best AI model at the end of December 2026?",
-    "ts": "2026-12-18T16:44:49.683550",
+    "id": "1818695",
+    "pregunta": "Teyonah Parris as Monica Rambeau?",
+    "ts": "2026-12-18T16:58:50.021720",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xde08226dad08854372e6992d661f4d2715950ad0",
+    "whale_wallet": "0xdfb93f5919c6cdebe1b4b3e9321ab01602a51566",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1818699",
+    "pregunta": "Brie Larson as Captain Marvel?",
+    "ts": "2026-12-18T16:58:51.117858",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xdfb93f5919c6cdebe1b4b3e9321ab01602a51566",
     "whale_signal": "COMPRAR NO"
   }
 ]
