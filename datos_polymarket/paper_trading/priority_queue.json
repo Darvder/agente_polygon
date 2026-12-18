@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "2431414",
+    "pregunta": "Will OpenAI have the best AI model at the end of December 2026?",
+    "ts": "2026-12-18T03:32:45.005836",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x24ded84d901a743cfee095f8082b0f9f647183cb",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7673304",
+    "pregunta": "Will Elon Musk post 320-339 tweets from December 11 to December 18, 2026?",
+    "ts": "2026-12-18T03:32:47.569837",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x047cd5ac17f54f0bf903078a3a7eb2dc35cffe7e",
+    "whale_signal": "COMPRAR NO"
+  }
+]
