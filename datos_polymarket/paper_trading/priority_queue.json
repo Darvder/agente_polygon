@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "id": "2244162",
+    "pregunta": "Will 3jane launch a token by June 30, 2027?",
+    "ts": "2026-12-18T04:32:45.665977",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6c6578f2fa62b307d71e9c6fcc543dbce5bb3e45",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4841659",
+    "pregunta": "Will Jumper's FDV be greater than $100M one day after launch?",
+    "ts": "2026-12-18T04:32:46.846937",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6c6578f2fa62b307d71e9c6fcc543dbce5bb3e45",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4841660",
+    "pregunta": "Will Jumper's FDV be greater than $150M one day after launch?",
+    "ts": "2026-12-18T04:32:47.873180",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6c6578f2fa62b307d71e9c6fcc543dbce5bb3e45",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1720181",
+    "pregunta": "QFEX FDV above $80M one day after launch?",
+    "ts": "2026-12-18T04:32:49.060633",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6c6578f2fa62b307d71e9c6fcc543dbce5bb3e45",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1720178",
+    "pregunta": "QFEX FDV above $50M one day after launch?",
+    "ts": "2026-12-18T04:32:50.250898",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6c6578f2fa62b307d71e9c6fcc543dbce5bb3e45",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1818699",
+    "pregunta": "Brie Larson as Captain Marvel?",
+    "ts": "2026-12-18T04:32:54.614334",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x047cd5ac17f54f0bf903078a3a7eb2dc35cffe7e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7673303",
+    "pregunta": "Will Elon Musk post 300-319 tweets from December 11 to December 18, 2026?",
+    "ts": "2026-12-18T04:32:56.838105",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x047cd5ac17f54f0bf903078a3a7eb2dc35cffe7e",
+    "whale_signal": "COMPRAR NO"
+  }
+]
