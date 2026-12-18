@@ -1,10 +1,34 @@
 [
   {
-    "id": "1105744",
-    "pregunta": "Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?",
-    "ts": "2026-12-18T10:23:06.258868",
+    "id": "7755842",
+    "pregunta": "Will Apple (AAPL) close at $330-$335 on the final day of trading of the week of Dec 14 \u2013 Dec 18?",
+    "ts": "2026-12-18T10:37:38.945462",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x879247bf7570a40d193dd3bb9118820e0b194174",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7882715",
+    "pregunta": "Will SpaceX (SPCX) hit (LOW) $145 Week of December 14 2026?",
+    "ts": "2026-12-18T10:37:39.973467",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7756031",
+    "pregunta": "Will Google (GOOGL) close at $275-$280 on the final day of trading of the week of Dec 14 \u2013 Dec 18?",
+    "ts": "2026-12-18T10:37:41.090654",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7756836",
+    "pregunta": "Will SpaceX (SPCX) hit (HIGH) $155 Week of December 14 2026?",
+    "ts": "2026-12-18T10:37:42.113288",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
     "whale_signal": "COMPRAR NO"
   }
 ]
