@@ -1,10 +1,18 @@
 [
   {
-    "id": "7277951",
-    "pregunta": "Will the average Ornn B200 rental price in March 2027 be above $8.50?",
-    "ts": "2026-12-17T22:17:59.467594",
+    "id": "1818699",
+    "pregunta": "Brie Larson as Captain Marvel?",
+    "ts": "2026-12-17T22:22:33.386169",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_wallet": "0x7e5972bfc25819775ee5a9d4f191919375487b8b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1818702",
+    "pregunta": "Tom Holland as Spider-Man?",
+    "ts": "2026-12-17T22:22:34.432490",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7e5972bfc25819775ee5a9d4f191919375487b8b",
     "whale_signal": "COMPRAR NO"
   }
 ]
