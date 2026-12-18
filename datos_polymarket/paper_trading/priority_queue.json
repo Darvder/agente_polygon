@@ -1,18 +1,26 @@
 [
   {
-    "id": "7853189",
-    "pregunta": "Will the Republicans win the Louisiana Senate race in 2028?",
-    "ts": "2026-12-18T17:08:19.293342",
+    "id": "7799394",
+    "pregunta": "Will the price of Ethereum be above $1,500 on December 20?",
+    "ts": "2026-12-18T17:19:00.266992",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x1bc616898fd147db105687a5bcf4a42d5d910744",
+    "whale_wallet": "0x71a70f24538d885d1b45f9cea158a2cdf2e56fcf",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7836055",
-    "pregunta": "Will the Democrats win the Idaho Senate race in 2028?",
-    "ts": "2026-12-18T17:08:20.403000",
+    "id": "7819097",
+    "pregunta": "Will the price of Ethereum be above $1,500 on December 21?",
+    "ts": "2026-12-18T17:19:01.284192",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x1bc616898fd147db105687a5bcf4a42d5d910744",
+    "whale_wallet": "0x71a70f24538d885d1b45f9cea158a2cdf2e56fcf",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7775466",
+    "pregunta": "Will the price of Ethereum be above $1,500 on December 19?",
+    "ts": "2026-12-18T17:19:02.301785",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x71a70f24538d885d1b45f9cea158a2cdf2e56fcf",
     "whale_signal": "COMPRAR NO"
   }
 ]
