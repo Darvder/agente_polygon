@@ -1,34 +1,42 @@
 [
   {
-    "id": "1105744",
-    "pregunta": "Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?",
-    "ts": "2026-12-17T23:38:05.131550",
+    "id": "7278006",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.80?",
+    "ts": "2026-12-17T23:48:25.965625",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x97d1a1072955f50df44fb3b7621f1cc4921818ef",
+    "whale_wallet": "0x80a4552cdcde3b861b8adc146ab1fbd4711022cc",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7398143",
-    "pregunta": "Houthis capture Taiz city by January 31, 2027?",
-    "ts": "2026-12-17T23:38:06.164235",
+    "id": "7278017",
+    "pregunta": "Will the average Ornn H100 rental price in February 2027 be above $2.80?",
+    "ts": "2026-12-17T23:48:27.104045",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x97d1a1072955f50df44fb3b7621f1cc4921818ef",
+    "whale_wallet": "0x80a4552cdcde3b861b8adc146ab1fbd4711022cc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1105744",
+    "pregunta": "Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?",
+    "ts": "2026-12-17T23:48:28.768241",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x879247bf7570a40d193dd3bb9118820e0b194174",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "7398142",
     "pregunta": "Houthis capture Taiz city by March 31, 2027?",
-    "ts": "2026-12-17T23:38:07.188557",
+    "ts": "2026-12-17T23:48:29.914017",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x97d1a1072955f50df44fb3b7621f1cc4921818ef",
+    "whale_wallet": "0x879247bf7570a40d193dd3bb9118820e0b194174",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7342216",
-    "pregunta": "Will the 7-day average ship traffic through the Bab el-Mandeb Strait reach 32+ by January 31?",
-    "ts": "2026-12-17T23:38:08.312842",
+    "id": "7398143",
+    "pregunta": "Houthis capture Taiz city by January 31, 2027?",
+    "ts": "2026-12-17T23:48:30.950697",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x97d1a1072955f50df44fb3b7621f1cc4921818ef",
+    "whale_wallet": "0x879247bf7570a40d193dd3bb9118820e0b194174",
     "whale_signal": "COMPRAR NO"
   }
 ]
