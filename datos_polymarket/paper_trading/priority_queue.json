@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "7756034",
+    "pregunta": "Will Google (GOOGL) close at $280-$285 on the final day of trading of the week of Dec 14 \u2013 Dec 18?",
+    "ts": "2026-12-18T14:48:08.678520",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7755983",
+    "pregunta": "Will Amazon.com, Inc. (AMZN) hit (HIGH) $268 Week of December 14 2026?",
+    "ts": "2026-12-18T14:48:09.719403",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7756161",
+    "pregunta": "Will Meta (META) finish week of December 14 above $710?",
+    "ts": "2026-12-18T14:48:10.756915",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7879534",
+    "pregunta": "Will Meta (META) close above $710 on December 18?",
+    "ts": "2026-12-18T14:48:11.798279",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7755957",
+    "pregunta": "Will Amazon (AMZN) close at $265-$270 on the final day of trading of the week of Dec 14 \u2013 Dec 18?",
+    "ts": "2026-12-18T14:48:12.836830",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7879519",
+    "pregunta": "Will Amazon (AMZN) close above $265 on December 18?",
+    "ts": "2026-12-18T14:48:14.030319",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  }
+]
