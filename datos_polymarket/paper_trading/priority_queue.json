@@ -1,10 +1,18 @@
 [
   {
-    "id": "7673303",
-    "pregunta": "Will Elon Musk post 300-319 tweets from December 11 to December 18, 2026?",
-    "ts": "2026-12-18T06:18:12.285296",
+    "id": "7104937",
+    "pregunta": "JD Vance Republican nomination odds leader on March 31?",
+    "ts": "2026-12-18T06:29:57.499399",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x94700fded82ba336a5c98fcfd006814a1368989d",
+    "whale_wallet": "0x80a4552cdcde3b861b8adc146ab1fbd4711022cc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7747377",
+    "pregunta": "Will the price of Ethereum be between $1,400 and $1,500 on December 18?",
+    "ts": "2026-12-18T06:30:04.940679",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
     "whale_signal": "COMPRAR NO"
   }
 ]
