@@ -1,18 +1,26 @@
 [
   {
-    "id": "7362353",
-    "pregunta": "Will the average Ornn H200 rental price in December 2027 be above $6.00?",
-    "ts": "2026-12-17T23:15:42.006510",
+    "id": "4662694",
+    "pregunta": "Will Anthropic announce bankruptcy by December 31, 2028?",
+    "ts": "2026-12-17T23:24:30.192777",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x40471b34671887546013ceb58740625c2efe7293",
+    "whale_wallet": "0x1229233bad2fd7462955c6383448904b5432df38",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7278032",
-    "pregunta": "Will the average Ornn H100 rental price in June 2027 be above $4.00?",
-    "ts": "2026-12-17T23:15:43.163813",
+    "id": "678447",
+    "pregunta": "Will Avengers: Doomsday have the best domestic opening weekend in 2026?",
+    "ts": "2026-12-17T23:24:32.194381",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x40471b34671887546013ceb58740625c2efe7293",
+    "whale_wallet": "0x819dfea4ffa9c4d3ef27f00e2dbac7e9e93507f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6439063",
+    "pregunta": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 360m and 400m?",
+    "ts": "2026-12-17T23:24:33.232399",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x819dfea4ffa9c4d3ef27f00e2dbac7e9e93507f1",
     "whale_signal": "COMPRAR NO"
   }
 ]
