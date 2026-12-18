@@ -1,26 +1,34 @@
 [
   {
-    "id": "7799425",
-    "pregunta": "Will the price of Bitcoin be above $46,000 on December 20?",
-    "ts": "2026-12-18T12:33:00.576170",
+    "id": "7494893",
+    "pregunta": "Will Bitcoin dip to $40,000 in December?",
+    "ts": "2026-12-18T12:48:32.871940",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x55be7aa03ecfbe37aa5460db791205f7ac9ddca3",
+    "whale_wallet": "0xde08226dad08854372e6992d661f4d2715950ad0",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7866395",
-    "pregunta": "Will the price of Bitcoin be above $46,000 on December 23?",
-    "ts": "2026-12-18T12:33:01.764953",
+    "id": "7179306",
+    "pregunta": "Howard Lutnick out as Secretary of Commerce by March 31, 2027?",
+    "ts": "2026-12-18T12:48:33.923526",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x55be7aa03ecfbe37aa5460db791205f7ac9ddca3",
+    "whale_wallet": "0xde08226dad08854372e6992d661f4d2715950ad0",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7775526",
-    "pregunta": "Will the price of Bitcoin be above $46,000 on December 19?",
-    "ts": "2026-12-18T12:33:02.802575",
+    "id": "1370609",
+    "pregunta": "Will OpenAI be the first company to have an AI model hit 1550 on Chatbot Arena in 2026?",
+    "ts": "2026-12-18T12:48:35.081975",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x55be7aa03ecfbe37aa5460db791205f7ac9ddca3",
+    "whale_wallet": "0xde08226dad08854372e6992d661f4d2715950ad0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7405308",
+    "pregunta": "Will NVIDIA (NVDA) close above $150 end of December?",
+    "ts": "2026-12-18T12:48:36.985663",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17dbae6fecba1c02bd673887b3cd94b75529c1e8",
     "whale_signal": "COMPRAR NO"
   }
 ]
