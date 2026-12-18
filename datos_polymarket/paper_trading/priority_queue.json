@@ -1,114 +1,34 @@
 [
   {
-    "id": "3860600",
-    "pregunta": "Will Russia announce a new forced mobilization by December 31, 2026?",
-    "ts": "2026-12-18T17:25:34.949714",
+    "id": "690683",
+    "pregunta": "Will Variational launch a token by December 31, 2026?",
+    "ts": "2026-12-18T17:33:33.053105",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x2cf7ea94f3ad6bdb4668ce5409aa233703f3294a",
+    "whale_wallet": "0xc5b4c83887f4b93da022c093879fcb31a0f361f9",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "1818699",
-    "pregunta": "Brie Larson as Captain Marvel?",
-    "ts": "2026-12-18T17:25:37.334988",
+    "id": "7857430",
+    "pregunta": "Will the highest temperature in Austin be 70\u00b0F or higher on December 18?",
+    "ts": "2026-12-18T17:33:34.965050",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x608532073e9727f4b442204ebf6fc6de3b5c4219",
+    "whale_wallet": "0xe95f39f96ebd38d9a6c1716bec4caabfc4788e05",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7681491",
-    "pregunta": "Next Claude Opus (5.6+) released by December 22, 2026?",
-    "ts": "2026-12-18T17:25:39.005964",
+    "id": "7857429",
+    "pregunta": "Will the highest temperature in Austin be between 68-69\u00b0F on December 18?",
+    "ts": "2026-12-18T17:33:36.120122",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x1f0df9d4a214123ccd4fff298ea32fe0e939e2d2",
+    "whale_wallet": "0xe95f39f96ebd38d9a6c1716bec4caabfc4788e05",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7681488",
-    "pregunta": "Next Claude Opus (5.6+) released by December 23, 2026?",
-    "ts": "2026-12-18T17:25:40.024223",
+    "id": "7859093",
+    "pregunta": "Will the highest temperature in San Francisco be between 58-59\u00b0F on December 18?",
+    "ts": "2026-12-18T17:33:37.258828",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x1f0df9d4a214123ccd4fff298ea32fe0e939e2d2",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7681492",
-    "pregunta": "Next Claude Opus (5.6+) released by December 21, 2026?",
-    "ts": "2026-12-18T17:25:41.042738",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x1f0df9d4a214123ccd4fff298ea32fe0e939e2d2",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7681487",
-    "pregunta": "Next Claude Opus (5.6+) released by December 24, 2026?",
-    "ts": "2026-12-18T17:25:42.067737",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x1f0df9d4a214123ccd4fff298ea32fe0e939e2d2",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7681484",
-    "pregunta": "Next Claude Opus (5.6+) released by December 25, 2026?",
-    "ts": "2026-12-18T17:25:43.085653",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x1f0df9d4a214123ccd4fff298ea32fe0e939e2d2",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7681486",
-    "pregunta": "Next Claude Opus (5.6+) released by December 28, 2026?",
-    "ts": "2026-12-18T17:25:44.196423",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x1f0df9d4a214123ccd4fff298ea32fe0e939e2d2",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "5126095",
-    "pregunta": "Next Claude Sonnet (5.6+) released by December 31, 2026?",
-    "ts": "2026-12-18T17:25:45.214825",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x1f0df9d4a214123ccd4fff298ea32fe0e939e2d2",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7404089",
-    "pregunta": "Next Claude Sonnet (5.6+) released by December 21, 2026?",
-    "ts": "2026-12-18T17:25:46.232816",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x1f0df9d4a214123ccd4fff298ea32fe0e939e2d2",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7433842",
-    "pregunta": "Will the next Claude Sonnet model (5.6+) be released on December 21, 2026?",
-    "ts": "2026-12-18T17:25:47.250509",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x1f0df9d4a214123ccd4fff298ea32fe0e939e2d2",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7404141",
-    "pregunta": "Will the next Claude Opus model (5.6+) be released on December 21, 2026?",
-    "ts": "2026-12-18T17:25:48.270371",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x1f0df9d4a214123ccd4fff298ea32fe0e939e2d2",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "4892018",
-    "pregunta": "Next GPT Luna (6.1+) released by December 31, 2026?",
-    "ts": "2026-12-18T17:25:49.385633",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x1f0df9d4a214123ccd4fff298ea32fe0e939e2d2",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "4895505",
-    "pregunta": "Next Claude Opus (5.6+) released by December 31, 2026?",
-    "ts": "2026-12-18T17:25:50.413617",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x1f0df9d4a214123ccd4fff298ea32fe0e939e2d2",
+    "whale_wallet": "0xe95f39f96ebd38d9a6c1716bec4caabfc4788e05",
     "whale_signal": "COMPRAR NO"
   }
 ]
