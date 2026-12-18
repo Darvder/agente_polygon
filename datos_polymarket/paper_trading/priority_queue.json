@@ -1,18 +1,26 @@
 [
   {
-    "id": "3215013",
-    "pregunta": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-    "ts": "2026-12-18T09:05:40.023365",
+    "id": "1818699",
+    "pregunta": "Brie Larson as Captain Marvel?",
+    "ts": "2026-12-18T09:15:12.621059",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7cf93583951552553bc0d243a8582a3410ed2798",
+    "whale_wallet": "0x7e5972bfc25819775ee5a9d4f191919375487b8b",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "3215012",
-    "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-    "ts": "2026-12-18T09:05:41.784951",
+    "id": "1818700",
+    "pregunta": "Mark Ruffalo as Hulk?",
+    "ts": "2026-12-18T09:15:13.642737",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xd32ce89f16509d3c8f8b5e9750305a5b2bc2a4c2",
+    "whale_wallet": "0x7e5972bfc25819775ee5a9d4f191919375487b8b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1818695",
+    "pregunta": "Teyonah Parris as Monica Rambeau?",
+    "ts": "2026-12-18T09:15:14.661948",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7e5972bfc25819775ee5a9d4f191919375487b8b",
     "whale_signal": "COMPRAR NO"
   }
 ]
