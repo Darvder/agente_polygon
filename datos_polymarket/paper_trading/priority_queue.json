@@ -2,9 +2,49 @@
   {
     "id": "1105744",
     "pregunta": "Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?",
-    "ts": "2026-12-18T01:57:19.994269",
+    "ts": "2026-12-18T02:04:41.551068",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x879247bf7570a40d193dd3bb9118820e0b194174",
+    "whale_wallet": "0x97d1a1072955f50df44fb3b7621f1cc4921818ef",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6404248",
+    "pregunta": "Will the Bank of Russia decrease the key rate by 25 bps at the February meeting?",
+    "ts": "2026-12-18T02:04:43.981784",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x08c95f70b0565ee01fbb30705b61aa641616a2ef",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6404249",
+    "pregunta": "Will the Bank of Russia make no change to the key rate at the February meeting?",
+    "ts": "2026-12-18T02:04:45.039183",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x08c95f70b0565ee01fbb30705b61aa641616a2ef",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6404313",
+    "pregunta": "Will the Bank of Russia make no change to the key rate at the March meeting?",
+    "ts": "2026-12-18T02:04:46.225274",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x08c95f70b0565ee01fbb30705b61aa641616a2ef",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7819265",
+    "pregunta": "Will Elon Musk post 115-139 tweets from December 17 to December 19, 2026?",
+    "ts": "2026-12-18T02:04:48.466392",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x11b71f2c8fef27a3e7174cd9b89a6a59fcb34b0f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7673303",
+    "pregunta": "Will Elon Musk post 300-319 tweets from December 11 to December 18, 2026?",
+    "ts": "2026-12-18T02:04:49.645790",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x11b71f2c8fef27a3e7174cd9b89a6a59fcb34b0f",
     "whale_signal": "COMPRAR NO"
   }
 ]
