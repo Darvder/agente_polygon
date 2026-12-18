@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "7827280",
+    "pregunta": "Will Ami Eshed be the next Israel Police Commissioner?",
+    "ts": "2026-12-18T13:36:00.743814",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4462e46cf0d31466693058893f4913e2411fbfdf",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7773994",
+    "pregunta": "Will the Fed's upper bound reach 3.75% or lower in 2027?",
+    "ts": "2026-12-18T13:36:05.756828",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8a7b576b7a53ef54876f9eca18bcd84f12d8782f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7895392",
+    "pregunta": "Will Bitcoin reach $46,000 on December 18?",
+    "ts": "2026-12-18T13:36:07.564966",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc6a2910714d2febe8730f8386277641f7c1fc9b7",
+    "whale_signal": "COMPRAR NO"
+  }
+]
