@@ -1,10 +1,26 @@
 [
   {
-    "id": "7819998",
-    "pregunta": "Will Bitcoin reach $48,000 December 14-20?",
-    "ts": "2026-12-18T09:51:31.156055",
+    "id": "7876028",
+    "pregunta": "Will the highest temperature in Chongqing be 6\u00b0C on December 19?",
+    "ts": "2026-12-18T09:56:01.557906",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0x1941ca5d7f587827da004b1b1551b0bd6429deea",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5998481",
+    "pregunta": "Russia x Ukraine ceasefire by March 31, 2027?",
+    "ts": "2026-12-18T09:56:03.564657",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x41583f2efc720b8e2682750fffb67f2806fece9f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7673304",
+    "pregunta": "Will Elon Musk post 320-339 tweets from December 11 to December 18, 2026?",
+    "ts": "2026-12-18T09:56:09.540980",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x047cd5ac17f54f0bf903078a3a7eb2dc35cffe7e",
     "whale_signal": "COMPRAR NO"
   }
 ]
