@@ -1,10 +1,18 @@
 [
   {
-    "id": "7775467",
-    "pregunta": "Will the price of Bitcoin be between $46,000 and $48,000 on December 19?",
-    "ts": "2026-12-19T01:24:25.946436",
+    "id": "7592011",
+    "pregunta": "Will Meta guide 2027 capex above $250B?",
+    "ts": "2026-12-19T01:31:50.969619",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_wallet": "0xb1ca909e848cc24ec4e220ce1c453bc290c51705",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2054239",
+    "pregunta": "Will Dominique de Villepin be on the ballot for the 2027 French presidential election?",
+    "ts": "2026-12-19T01:31:53.800684",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x04039b3e116a67715eb5a13c1486724ed66ca7ee",
     "whale_signal": "COMPRAR NO"
   }
 ]
