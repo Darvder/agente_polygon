@@ -1,18 +1,34 @@
 [
   {
-    "id": "7592011",
-    "pregunta": "Will Meta guide 2027 capex above $250B?",
-    "ts": "2026-12-19T01:31:50.969619",
+    "id": "7871853",
+    "pregunta": "Will NVIDIA close above its Jensen-return close by December 31, 2026?",
+    "ts": "2026-12-19T01:45:00.311957",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb1ca909e848cc24ec4e220ce1c453bc290c51705",
+    "whale_wallet": "0xce9b0768247ab298a71c27dfda0aa190fa1f9d9c",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "2054239",
-    "pregunta": "Will Dominique de Villepin be on the ballot for the 2027 French presidential election?",
-    "ts": "2026-12-19T01:31:53.800684",
+    "id": "5126095",
+    "pregunta": "Next Claude Sonnet (5.6+) released by December 31, 2026?",
+    "ts": "2026-12-19T01:45:01.334383",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x04039b3e116a67715eb5a13c1486724ed66ca7ee",
+    "whale_wallet": "0xce9b0768247ab298a71c27dfda0aa190fa1f9d9c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6072056",
+    "pregunta": "Will Anthropic's valuation hit (HIGH) $2.25T by December 31?",
+    "ts": "2026-12-19T01:45:02.486194",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xce9b0768247ab298a71c27dfda0aa190fa1f9d9c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2299953",
+    "pregunta": "Will Anthropic's valuation hit (HIGH) $2.5T by December 31?",
+    "ts": "2026-12-19T01:45:03.507442",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xce9b0768247ab298a71c27dfda0aa190fa1f9d9c",
     "whale_signal": "COMPRAR NO"
   }
 ]
