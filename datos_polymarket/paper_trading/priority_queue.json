@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7649692",
+    "pregunta": "Will Bitcoin's cryptography be broken by December 31, 2028?",
+    "ts": "2026-12-19T11:27:54.059738",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xcdf82242c9984bd8d274085ab54165633c54b8ea",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5123857",
+    "pregunta": "Will Texas enact a data center moratorium by December 31, 2027?",
+    "ts": "2026-12-19T11:27:55.083425",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xcdf82242c9984bd8d274085ab54165633c54b8ea",
+    "whale_signal": "COMPRAR NO"
+  }
+]
