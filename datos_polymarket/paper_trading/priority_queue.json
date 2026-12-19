@@ -1,26 +1,50 @@
 [
   {
-    "id": "7720592",
-    "pregunta": "Cho Jung-tai announced resignation or removal by March 31, 2027?",
-    "ts": "2026-12-19T04:57:09.100047",
+    "id": "7916793",
+    "pregunta": "Will Bitcoin dip to $46,000 on December 19?",
+    "ts": "2026-12-19T05:07:33.536658",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb1fea3922a1998248cf2ae51f740b9be2bb7423a",
+    "whale_wallet": "0x9c7ad89991f351f56ca88ce436bc3c67cfc8c7f1",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7514699",
-    "pregunta": "Taylor Swift pregnant before 2028?",
-    "ts": "2026-12-19T04:57:11.324693",
+    "id": "7741687",
+    "pregunta": "Will 190+ ships transit the Bab el-Mandeb Strait week of December 14?",
+    "ts": "2026-12-19T05:07:35.574251",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb1fea3922a1998248cf2ae51f740b9be2bb7423a",
+    "whale_wallet": "0x3504755541dfe2a3ffd844ecb6ba2ca25bf5a832",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "2431414",
-    "pregunta": "Will OpenAI have the best AI model at the end of December 2026?",
-    "ts": "2026-12-19T04:57:13.384785",
+    "id": "7918202",
+    "pregunta": "Will PPI YoY be 5.2% or less in December?",
+    "ts": "2026-12-19T05:07:36.622312",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb1fea3922a1998248cf2ae51f740b9be2bb7423a",
+    "whale_wallet": "0x3504755541dfe2a3ffd844ecb6ba2ca25bf5a832",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7330462",
+    "pregunta": "Will the Fear & Greed Index be between 35 and 44 on February 26?",
+    "ts": "2026-12-19T05:07:37.799980",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3504755541dfe2a3ffd844ecb6ba2ca25bf5a832",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7875910",
+    "pregunta": "Will the highest temperature in Munich be 4\u00b0C on December 19?",
+    "ts": "2026-12-19T05:07:38.985396",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3504755541dfe2a3ffd844ecb6ba2ca25bf5a832",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7875603",
+    "pregunta": "Will the highest temperature in Warsaw be 10\u00b0C or higher on December 19?",
+    "ts": "2026-12-19T05:07:40.025924",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3504755541dfe2a3ffd844ecb6ba2ca25bf5a832",
     "whale_signal": "COMPRAR NO"
   }
 ]
