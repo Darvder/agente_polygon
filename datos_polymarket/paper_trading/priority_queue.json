@@ -1,10 +1,34 @@
 [
   {
-    "id": "7346358",
-    "pregunta": "Will Google be the best AI lab at the end of January 2027?",
-    "ts": "2026-12-18T20:19:16.996582",
+    "id": "7494894",
+    "pregunta": "Will Bitcoin dip to $37,500 in December?",
+    "ts": "2026-12-18T20:22:38.894204",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xedfbf97dee28c8600797959a1289648483b23c1c",
+    "whale_wallet": "0x38e598961dd0456a7fb2e758bd433d3e59fb8a4a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7775467",
+    "pregunta": "Will the price of Bitcoin be between $46,000 and $48,000 on December 19?",
+    "ts": "2026-12-18T20:22:40.823431",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7775465",
+    "pregunta": "Will the price of Bitcoin be between $44,000 and $46,000 on December 19?",
+    "ts": "2026-12-18T20:22:41.983912",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7775526",
+    "pregunta": "Will the price of Bitcoin be above $46,000 on December 19?",
+    "ts": "2026-12-18T20:22:43.021765",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
     "whale_signal": "COMPRAR NO"
   }
 ]
