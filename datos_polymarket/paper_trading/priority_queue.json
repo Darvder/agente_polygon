@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "3215013",
+    "pregunta": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+    "ts": "2026-12-19T14:28:48.913118",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa45fd80cebd05390a9155c7f61b8b7b91890d6cb",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7745903",
+    "pregunta": "US x Iran effective ceasefire continues through December 25, 2026?",
+    "ts": "2026-12-19T14:28:52.886812",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x047cd5ac17f54f0bf903078a3a7eb2dc35cffe7e",
+    "whale_signal": "COMPRAR NO"
+  }
+]
