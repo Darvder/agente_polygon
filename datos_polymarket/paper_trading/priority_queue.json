@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "7715955",
+    "pregunta": "Will Anthropic (ANT) guide 2027 revenue above $130B?",
+    "ts": "2026-12-19T14:08:15.437828",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2b670a311561dcaf741d8155451774d3fa7fb814",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3860600",
+    "pregunta": "Will Russia announce a new forced mobilization by December 31, 2026?",
+    "ts": "2026-12-19T14:08:17.138871",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x19bb8bf4bd5cc5cdbc43d2745e14e525fafe8070",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2870605",
+    "pregunta": "Will the Ornn H200 Index be between $6.00 and $6.50 on December 31, 2026?",
+    "ts": "2026-12-19T14:08:19.987087",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xedc84058541b1ef3586be91fd56860c1de283296",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7849900",
+    "pregunta": "Will Trump be impeached by March 31, 2027?",
+    "ts": "2026-12-19T14:08:21.728523",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0849d25289cbb8d00b2958bc1972603be1afbb6d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7891367",
+    "pregunta": "Will Donald Trump be named in newly released Epstein files by March 31, 2027?",
+    "ts": "2026-12-19T14:08:22.852946",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0849d25289cbb8d00b2958bc1972603be1afbb6d",
+    "whale_signal": "COMPRAR NO"
+  }
+]
