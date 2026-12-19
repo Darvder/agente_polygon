@@ -1,10 +1,18 @@
 [
   {
-    "id": "7892402",
-    "pregunta": "Serbia blames Russia for arms factory explosion by June 30, 2027?",
-    "ts": "2026-12-19T12:17:41.366721",
+    "id": "7506891",
+    "pregunta": "Russia x Ukraine ceasefire by June 30, 2027?",
+    "ts": "2026-12-19T12:23:49.313495",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x853c37a959a5791b849e3f3225c7f5963746bd03",
+    "whale_wallet": "0xd7a26e976479d89a70643988e6db8389d68b2b21",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7866371",
+    "pregunta": "Will the price of Bitcoin be between $46,000 and $48,000 on December 23?",
+    "ts": "2026-12-19T12:23:51.129785",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
     "whale_signal": "COMPRAR NO"
   }
 ]
