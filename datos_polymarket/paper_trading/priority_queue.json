@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "5203112",
+    "pregunta": "Will Russia invade another country by December 31, 2027?",
+    "ts": "2026-12-19T06:47:01.338105",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8190816855b676a5efd8c5b344135a72337bb247",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7775467",
+    "pregunta": "Will the price of Bitcoin be between $46,000 and $48,000 on December 19?",
+    "ts": "2026-12-19T06:47:03.209484",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  }
+]
