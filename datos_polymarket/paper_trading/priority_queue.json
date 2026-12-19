@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "4199438",
+    "pregunta": "Will USD be between 2.5M and 3.0M Iranian rials on December 31?",
+    "ts": "2026-12-19T10:36:38.642875",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc427980d20632c60c5a43fb689540c7f6f776f4d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6072056",
+    "pregunta": "Will Anthropic's valuation hit (HIGH) $2.25T by December 31?",
+    "ts": "2026-12-19T10:36:39.680781",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc427980d20632c60c5a43fb689540c7f6f776f4d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7906094",
+    "pregunta": "Will Bitcoin dip to $45,000 in December?",
+    "ts": "2026-12-19T10:36:40.710480",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc427980d20632c60c5a43fb689540c7f6f776f4d",
+    "whale_signal": "COMPRAR NO"
+  }
+]
