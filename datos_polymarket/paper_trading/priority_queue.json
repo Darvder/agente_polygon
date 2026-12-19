@@ -1,18 +1,34 @@
 [
   {
-    "id": "7827298",
-    "pregunta": "Moscow air traffic suspended by December 31, 2026?",
-    "ts": "2026-12-18T23:24:16.929935",
+    "id": "7155684",
+    "pregunta": "Cuban regime falls by June 30, 2027?",
+    "ts": "2026-12-18T23:38:33.929884",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf0acc505d85f9c520fef51017bb5f0a4f63780c0",
+    "whale_wallet": "0x5685bf6758facce7d1221d3cc3ab0fdb836a62e2",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "3544701",
-    "pregunta": "Will New England Revolution be runner-up in the 2026 MLS?",
-    "ts": "2026-12-18T23:24:18.122014",
+    "id": "7492520",
+    "pregunta": "Will Anthropic (ANT) 2027 revenue be above $140B?",
+    "ts": "2026-12-18T23:38:35.967524",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf0acc505d85f9c520fef51017bb5f0a4f63780c0",
+    "whale_wallet": "0xadaf137fbfe5e20ed662fa72bb69a4ab6fce3da0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7821846",
+    "pregunta": "Will Anduril's valuation hit (LOW) $60B by December 31, 2027?",
+    "ts": "2026-12-18T23:38:37.155882",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xadaf137fbfe5e20ed662fa72bb69a4ab6fce3da0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7726397",
+    "pregunta": "Will MrBeast's next video get between 70 and 80 million views on week 1?",
+    "ts": "2026-12-18T23:38:38.997066",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf9db42cd8186e1547c85bb80f2616af109c88dc1",
     "whale_signal": "COMPRAR NO"
   }
 ]
