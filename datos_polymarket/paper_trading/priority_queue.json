@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "690683",
+    "pregunta": "Will Variational launch a token by December 31, 2026?",
+    "ts": "2026-12-19T13:40:38.729854",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf9b6a88c04843a2f7f8c516a75f5f8f1b62b896e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1339768",
+    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "ts": "2026-12-19T13:40:39.769281",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf9b6a88c04843a2f7f8c516a75f5f8f1b62b896e",
+    "whale_signal": "COMPRAR NO"
+  }
+]
