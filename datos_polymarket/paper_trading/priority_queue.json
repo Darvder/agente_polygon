@@ -1,18 +1,1 @@
-[
-  {
-    "id": "7799425",
-    "pregunta": "Will the price of Bitcoin be above $46,000 on December 20?",
-    "ts": "2026-12-18T20:39:16.977448",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x55be7aa03ecfbe37aa5460db791205f7ac9ddca3",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7866395",
-    "pregunta": "Will the price of Bitcoin be above $46,000 on December 23?",
-    "ts": "2026-12-18T20:39:18.159644",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x55be7aa03ecfbe37aa5460db791205f7ac9ddca3",
-    "whale_signal": "COMPRAR NO"
-  }
-]
+[]
