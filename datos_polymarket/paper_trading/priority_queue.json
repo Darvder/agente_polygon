@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "3860600",
+    "pregunta": "Will Russia announce a new forced mobilization by December 31, 2026?",
+    "ts": "2026-12-19T06:06:56.575223",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe1a635985295ed0be7e79efb46dfa4a8d1cd2626",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6404314",
+    "pregunta": "Will the Bank of Russia increase the key rate by 25 bps at the March meeting?",
+    "ts": "2026-12-19T06:06:57.759958",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe1a635985295ed0be7e79efb46dfa4a8d1cd2626",
+    "whale_signal": "COMPRAR NO"
+  }
+]
