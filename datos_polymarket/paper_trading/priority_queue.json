@@ -1,42 +1,34 @@
 [
   {
-    "id": "7277982",
-    "pregunta": "Will the average Ornn B200 rental price in December 2027 be above $9.00?",
-    "ts": "2026-12-19T00:34:20.885984",
+    "id": "7276620",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $2.70?",
+    "ts": "2026-12-19T00:46:10.630432",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7e25fdc916e1efd017064e49664b526912c5c7db",
+    "whale_wallet": "0x264cbb7263b0c336c58fb5a5de1773896e6bbaca",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7278041",
-    "pregunta": "Will the average Ornn H100 rental price in June 2027 be above $2.20?",
-    "ts": "2026-12-19T00:34:21.998139",
+    "id": "2000379",
+    "pregunta": "Will Avengers: Doomsday have the best domestic opening week in 2026?",
+    "ts": "2026-12-19T00:46:12.551957",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7e25fdc916e1efd017064e49664b526912c5c7db",
+    "whale_wallet": "0xecaa8806a9a05049d7d5260a33dc924220e377a9",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7916793",
-    "pregunta": "Will Bitcoin dip to $46,000 on December 19?",
-    "ts": "2026-12-19T00:34:24.780440",
+    "id": "6439062",
+    "pregunta": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 340m and 360m?",
+    "ts": "2026-12-19T00:46:13.592345",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x0100f1a36f952615e6e36e13ebe92d2b9929a303",
+    "whale_wallet": "0xecaa8806a9a05049d7d5260a33dc924220e377a9",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7799425",
-    "pregunta": "Will the price of Bitcoin be above $46,000 on December 20?",
-    "ts": "2026-12-19T00:34:26.381977",
+    "id": "7835793",
+    "pregunta": "Will \u00c9douard Philippe win the fifth-most votes in the first round of the 2027 French presidential election?",
+    "ts": "2026-12-19T00:46:15.588272",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x55be7aa03ecfbe37aa5460db791205f7ac9ddca3",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7799395",
-    "pregunta": "Will the price of Ethereum be above $1,600 on December 20?",
-    "ts": "2026-12-19T00:34:27.403058",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x55be7aa03ecfbe37aa5460db791205f7ac9ddca3",
+    "whale_wallet": "0x39a5f94e851642404751cc5310edaa180eac87f2",
     "whale_signal": "COMPRAR NO"
   }
 ]
