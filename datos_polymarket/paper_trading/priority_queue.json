@@ -1,34 +1,26 @@
 [
   {
-    "id": "7277904",
-    "pregunta": "Will the average Ornn B200 rental price in January 2027 be above $8.50?",
-    "ts": "2026-12-20T03:17:47.766186",
+    "id": "7737433",
+    "pregunta": "Will Runway default before 2028?",
+    "ts": "2026-12-20T03:25:28.939343",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277922",
-    "pregunta": "Will the average Ornn B200 rental price in February 2027 be above $7.00?",
-    "ts": "2026-12-20T03:17:48.877277",
+    "id": "6072056",
+    "pregunta": "Will Anthropic's valuation hit (HIGH) $2.25T by December 31?",
+    "ts": "2026-12-20T03:25:30.620734",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
+    "whale_wallet": "0xf28c7b2efa875580a79f8c8810deff374f51cdf8",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7278015",
-    "pregunta": "Will the average Ornn H100 rental price in February 2027 be above $3.20?",
-    "ts": "2026-12-20T03:17:49.902215",
+    "id": "7649692",
+    "pregunta": "Will Bitcoin's cryptography be broken by December 31, 2028?",
+    "ts": "2026-12-20T03:25:31.636605",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7911519",
-    "pregunta": "Will India\u2019s Unemployment Rate increase in December?",
-    "ts": "2026-12-20T03:17:54.389043",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_wallet": "0xf28c7b2efa875580a79f8c8810deff374f51cdf8",
     "whale_signal": "COMPRAR NO"
   }
 ]
