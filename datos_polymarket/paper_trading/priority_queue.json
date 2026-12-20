@@ -1,18 +1,26 @@
 [
   {
-    "id": "7935531",
-    "pregunta": "Will Bitcoin dip to $46,000 on December 20?",
-    "ts": "2026-12-20T01:56:17.575682",
+    "id": "3215013",
+    "pregunta": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+    "ts": "2026-12-20T02:08:45.250974",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x096f5aa775c6f9904508625a5c3836ffedb9194d",
+    "whale_wallet": "0x0ceddde3485c8d903ff2066a60eb3c8265a08192",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "5194659",
-    "pregunta": "Will the median home value in the US be less than $403,000 on December 31?",
-    "ts": "2026-12-20T01:56:22.990401",
+    "id": "7488575",
+    "pregunta": "US x Iran effective ceasefire continues through December 31, 2026?",
+    "ts": "2026-12-20T02:08:46.315198",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
+    "whale_wallet": "0x0ceddde3485c8d903ff2066a60eb3c8265a08192",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1339768",
+    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "ts": "2026-12-20T02:08:49.615862",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc2e6fcc15a1f255f3be43df64cc025f3fdedcc3a",
     "whale_signal": "COMPRAR NO"
   }
 ]
