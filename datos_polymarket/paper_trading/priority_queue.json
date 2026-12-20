@@ -1,34 +1,58 @@
 [
   {
-    "id": "7888606",
-    "pregunta": "Will Jean-Luc M\u00e9lenchon win the most votes in the first round of the 2027 French presidential election from Haute-Garonne?",
-    "ts": "2026-12-20T14:58:18.649282",
+    "id": "7889441",
+    "pregunta": "Will Jean-Luc M\u00e9lenchon win the most votes in the first round of the 2027 French presidential election from Martinique?",
+    "ts": "2026-12-20T15:08:53.343130",
     "origen": "whale_copytrader",
     "whale_wallet": "0xfb5148fc7223630e0967dbfa8cd920d83ab4742d",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7889489",
-    "pregunta": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Wallis-et-Futuna?",
-    "ts": "2026-12-20T14:58:19.779389",
+    "id": "3145011",
+    "pregunta": "Will The Odyssey win Best Picture at the 99th Academy Awards?",
+    "ts": "2026-12-20T15:08:55.019305",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xfb5148fc7223630e0967dbfa8cd920d83ab4742d",
+    "whale_wallet": "0x7e5972bfc25819775ee5a9d4f191919375487b8b",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7889262",
-    "pregunta": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Deux-S\u00e8vres?",
-    "ts": "2026-12-20T14:58:20.817140",
+    "id": "7746097",
+    "pregunta": "Will there be at least 11000 measles cases in the U.S. in 2026?",
+    "ts": "2026-12-20T15:08:56.150574",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xfb5148fc7223630e0967dbfa8cd920d83ab4742d",
+    "whale_wallet": "0x7e5972bfc25819775ee5a9d4f191919375487b8b",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7866395",
-    "pregunta": "Will the price of Bitcoin be above $46,000 on December 23?",
-    "ts": "2026-12-20T14:58:23.807062",
+    "id": "3215012",
+    "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+    "ts": "2026-12-20T15:08:57.184307",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xcd80365a4647afd47939d00e5eac4015292ef990",
+    "whale_wallet": "0x7e5972bfc25819775ee5a9d4f191919375487b8b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7917689",
+    "pregunta": "Will the lowest temperature in Paris be 7\u00b0C on December 21?",
+    "ts": "2026-12-20T15:08:59.980046",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1bcf9fd1bc8700984477a46d75c952ea25f6996f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7919029",
+    "pregunta": "Will the lowest temperature in New York City be between 44\u00b0F and 45\u00b0F on December 21?",
+    "ts": "2026-12-20T15:09:01.012583",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1bcf9fd1bc8700984477a46d75c952ea25f6996f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7919038",
+    "pregunta": "Will the lowest temperature in Miami be between 64\u00b0F and 65\u00b0F on December 21?",
+    "ts": "2026-12-20T15:09:02.045134",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1bcf9fd1bc8700984477a46d75c952ea25f6996f",
     "whale_signal": "COMPRAR NO"
   }
 ]
