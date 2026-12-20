@@ -1,10 +1,50 @@
 [
   {
-    "id": "7935532",
-    "pregunta": "Will Bitcoin dip to $45,000 on December 20?",
-    "ts": "2026-12-20T18:36:41.690720",
+    "id": "7935831",
+    "pregunta": "Will the highest temperature in Shanghai be 11\u00b0C on December 22?",
+    "ts": "2026-12-20T18:45:36.611025",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x646404ea0d3bd89a4c96af6f155a20b2545186bc",
+    "whale_wallet": "0x604640601895b678fe76d0e2a06d5cd1985f3f9d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7936130",
+    "pregunta": "Will the highest temperature in Qingdao be 7\u00b0C on December 22?",
+    "ts": "2026-12-20T18:45:37.790599",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x604640601895b678fe76d0e2a06d5cd1985f3f9d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7935833",
+    "pregunta": "Will the highest temperature in Shanghai be 13\u00b0C on December 22?",
+    "ts": "2026-12-20T18:45:38.827084",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x604640601895b678fe76d0e2a06d5cd1985f3f9d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7936174",
+    "pregunta": "Will the highest temperature in Manila be 31\u00b0C on December 22?",
+    "ts": "2026-12-20T18:45:40.017971",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x604640601895b678fe76d0e2a06d5cd1985f3f9d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7919016",
+    "pregunta": "Will the highest temperature in Houston be between 68\u00b0F and 69\u00b0F on December 21?",
+    "ts": "2026-12-20T18:45:41.208467",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x604640601895b678fe76d0e2a06d5cd1985f3f9d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7935878",
+    "pregunta": "Will the highest temperature in Madrid be 13\u00b0C on December 22?",
+    "ts": "2026-12-20T18:45:45.729074",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9efda3d6354152901fc4706c3b1a9ce50b45ad00",
     "whale_signal": "COMPRAR NO"
   }
 ]
