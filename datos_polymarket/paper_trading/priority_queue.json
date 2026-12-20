@@ -1,10 +1,34 @@
 [
   {
-    "id": "7799393",
-    "pregunta": "Will the price of Bitcoin be between $46,000 and $48,000 on December 20?",
-    "ts": "2026-12-20T03:05:28.385888",
+    "id": "7277904",
+    "pregunta": "Will the average Ornn B200 rental price in January 2027 be above $8.50?",
+    "ts": "2026-12-20T03:17:47.766186",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277922",
+    "pregunta": "Will the average Ornn B200 rental price in February 2027 be above $7.00?",
+    "ts": "2026-12-20T03:17:48.877277",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278015",
+    "pregunta": "Will the average Ornn H100 rental price in February 2027 be above $3.20?",
+    "ts": "2026-12-20T03:17:49.902215",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7911519",
+    "pregunta": "Will India\u2019s Unemployment Rate increase in December?",
+    "ts": "2026-12-20T03:17:54.389043",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
     "whale_signal": "COMPRAR NO"
   }
 ]
