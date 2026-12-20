@@ -1,10 +1,26 @@
 [
   {
-    "id": "1426259",
-    "pregunta": "Will Export-control chip security become law this year?",
-    "ts": "2026-12-20T05:56:09.198561",
+    "id": "7278008",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.60?",
+    "ts": "2026-12-20T06:08:21.002856",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x45183d9422c447dd1d55687edf3aef07965a1cac",
+    "whale_wallet": "0xbcdc6542f0250ab33763fe556b1379129b15e5b1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278009",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.50?",
+    "ts": "2026-12-20T06:08:22.024686",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbcdc6542f0250ab33763fe556b1379129b15e5b1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3860600",
+    "pregunta": "Will Russia announce a new forced mobilization by December 31, 2026?",
+    "ts": "2026-12-20T06:08:23.044498",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbcdc6542f0250ab33763fe556b1379129b15e5b1",
     "whale_signal": "COMPRAR NO"
   }
 ]
