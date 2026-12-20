@@ -1,10 +1,18 @@
 [
   {
-    "id": "7737435",
-    "pregunta": "Will Recursion default before 2028?",
-    "ts": "2026-12-20T07:15:12.179339",
+    "id": "561975",
+    "pregunta": "Will Marco Rubio win the 2028 Republican presidential nomination?",
+    "ts": "2026-12-20T07:37:46.749033",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf0578c221843ccc43761d15a6e04ac3f3112ab54",
+    "whale_wallet": "0x2dbb96dc34aaa6b25a7deec5595bd7ef45a2c808",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7829908",
+    "pregunta": "Will Elon Musk post 320-339 tweets from December 18 to December 25, 2026?",
+    "ts": "2026-12-20T07:37:49.246845",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc2d366b2b1e4dc8b51b6f1086d533636c38fa1a2",
     "whale_signal": "COMPRAR NO"
   }
 ]
