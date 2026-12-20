@@ -1,10 +1,18 @@
 [
   {
-    "id": "7799393",
-    "pregunta": "Will the price of Bitcoin be between $46,000 and $48,000 on December 20?",
-    "ts": "2026-12-20T01:15:54.758265",
+    "id": "5378045",
+    "pregunta": "U.S. enacts Protect College Sports Act before 2027?",
+    "ts": "2026-12-20T01:26:34.160974",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0x17b8dd10eb8657c495fe04a469c956fcc301d5d1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1345234",
+    "pregunta": "Will OpenAI\u2019s market cap be $1.5T or greater at market close on IPO day by December 31, 2027?",
+    "ts": "2026-12-20T01:26:35.975200",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8ffc0893f66f69aecce344d05f02fd48347c9529",
     "whale_signal": "COMPRAR NO"
   }
 ]
