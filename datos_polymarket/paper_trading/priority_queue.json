@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "7898351",
+    "pregunta": "Will the highest temperature in Seattle be between 38\u00b0F and 39\u00b0F on December 20?",
+    "ts": "2026-12-20T07:59:12.404704",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x881713021866ab84467b2b552b6cd7a51ac9cda8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7726397",
+    "pregunta": "Will MrBeast's next video get between 70 and 80 million views on week 1?",
+    "ts": "2026-12-20T07:59:14.367598",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb260e618bd5b0351f54cbb6b2370def471af715a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7726396",
+    "pregunta": "Will MrBeast's next video get between 60 and 70 million views on week 1?",
+    "ts": "2026-12-20T07:59:15.544409",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb260e618bd5b0351f54cbb6b2370def471af715a",
+    "whale_signal": "COMPRAR NO"
+  }
+]
