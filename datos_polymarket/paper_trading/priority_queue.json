@@ -1,66 +1,34 @@
 [
   {
-    "id": "4662695",
-    "pregunta": "Will Anthropic announce bankruptcy by December 31, 2029?",
-    "ts": "2026-12-20T03:48:16.721565",
+    "id": "5203112",
+    "pregunta": "Will Russia invade another country by December 31, 2027?",
+    "ts": "2026-12-20T03:57:39.108974",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xcdf82242c9984bd8d274085ab54165633c54b8ea",
+    "whale_wallet": "0x8190816855b676a5efd8c5b344135a72337bb247",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "4662586",
-    "pregunta": "Will OpenAI announce bankruptcy by December 31, 2029?",
-    "ts": "2026-12-20T03:48:17.836464",
+    "id": "7799393",
+    "pregunta": "Will the price of Bitcoin be between $46,000 and $48,000 on December 20?",
+    "ts": "2026-12-20T03:57:41.424441",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xcdf82242c9984bd8d274085ab54165633c54b8ea",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "5126779",
-    "pregunta": "Will Indiana enact a data center moratorium by December 31, 2027?",
-    "ts": "2026-12-20T03:48:18.860572",
+    "id": "7799425",
+    "pregunta": "Will the price of Bitcoin be above $46,000 on December 20?",
+    "ts": "2026-12-20T03:57:42.445452",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xcdf82242c9984bd8d274085ab54165633c54b8ea",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "5347190",
-    "pregunta": "Will North Carolina enact a data center moratorium by December 31, 2027?",
-    "ts": "2026-12-20T03:48:19.971693",
+    "id": "3860600",
+    "pregunta": "Will Russia announce a new forced mobilization by December 31, 2026?",
+    "ts": "2026-12-20T03:57:45.162340",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xcdf82242c9984bd8d274085ab54165633c54b8ea",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "5347191",
-    "pregunta": "Will North Carolina enact a data center moratorium by December 31, 2028?",
-    "ts": "2026-12-20T03:48:21.083698",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xcdf82242c9984bd8d274085ab54165633c54b8ea",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "5179176",
-    "pregunta": "Will Louisiana enact a data center moratorium by December 31, 2028?",
-    "ts": "2026-12-20T03:48:22.104579",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xcdf82242c9984bd8d274085ab54165633c54b8ea",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7568770",
-    "pregunta": "Virginia enacts data center moratorium before 2028?",
-    "ts": "2026-12-20T03:48:23.218265",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xcdf82242c9984bd8d274085ab54165633c54b8ea",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "5179175",
-    "pregunta": "Will Oklahoma enact a data center moratorium by December 31, 2028?",
-    "ts": "2026-12-20T03:48:24.238038",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xcdf82242c9984bd8d274085ab54165633c54b8ea",
+    "whale_wallet": "0xc5a25c8997555763efcb66a3255587772e0f9981",
     "whale_signal": "COMPRAR NO"
   }
 ]
