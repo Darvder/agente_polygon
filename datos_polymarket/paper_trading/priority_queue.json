@@ -2,7 +2,7 @@
   {
     "id": "7155685",
     "pregunta": "Cuban regime falls by December 31, 2027?",
-    "ts": "2026-12-20T16:54:27.220483",
+    "ts": "2026-12-20T16:58:01.805121",
     "origen": "whale_copytrader",
     "whale_wallet": "0x93fb8127a1b21a112b11af936361225df0563e4a",
     "whale_signal": "COMPRAR NO"
@@ -10,7 +10,7 @@
   {
     "id": "7675497",
     "pregunta": "Israel x Iran ceasefire continues through September 30, 2027?",
-    "ts": "2026-12-20T16:54:28.282247",
+    "ts": "2026-12-20T16:58:02.826286",
     "origen": "whale_copytrader",
     "whale_wallet": "0x93fb8127a1b21a112b11af936361225df0563e4a",
     "whale_signal": "COMPRAR NO"
@@ -18,7 +18,7 @@
   {
     "id": "7669611",
     "pregunta": "Israel x Iran ceasefire continues through March 31, 2027?",
-    "ts": "2026-12-20T16:54:29.454240",
+    "ts": "2026-12-20T16:58:03.846640",
     "origen": "whale_copytrader",
     "whale_wallet": "0x93fb8127a1b21a112b11af936361225df0563e4a",
     "whale_signal": "COMPRAR NO"
@@ -26,7 +26,7 @@
   {
     "id": "7675498",
     "pregunta": "Israel x Iran ceasefire continues through June 30, 2027?",
-    "ts": "2026-12-20T16:54:30.620057",
+    "ts": "2026-12-20T16:58:04.871109",
     "origen": "whale_copytrader",
     "whale_wallet": "0x93fb8127a1b21a112b11af936361225df0563e4a",
     "whale_signal": "COMPRAR NO"
@@ -34,9 +34,33 @@
   {
     "id": "5194535",
     "pregunta": "Will the Iranian regime fall before 2028?",
-    "ts": "2026-12-20T16:54:31.664200",
+    "ts": "2026-12-20T16:58:05.890893",
     "origen": "whale_copytrader",
     "whale_wallet": "0x93fb8127a1b21a112b11af936361225df0563e4a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3215013",
+    "pregunta": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+    "ts": "2026-12-20T16:58:07.623043",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5cd5c8d7a17c78d7389d8b87b611aed83322ac33",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7488576",
+    "pregunta": "US x Iran effective ceasefire continues through January 31, 2027?",
+    "ts": "2026-12-20T16:58:09.343203",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd426adbc3c4461c86099c26221c877f20e42334a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7741650",
+    "pregunta": "Will 22+ ships transit the Strait of Hormuz week of December 14?",
+    "ts": "2026-12-20T16:58:10.364118",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd426adbc3c4461c86099c26221c877f20e42334a",
     "whale_signal": "COMPRAR NO"
   }
 ]
