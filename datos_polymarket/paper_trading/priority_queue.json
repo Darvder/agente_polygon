@@ -1,18 +1,26 @@
 [
   {
-    "id": "7799425",
-    "pregunta": "Will the price of Bitcoin be above $46,000 on December 20?",
-    "ts": "2026-12-20T00:34:09.903685",
+    "id": "7488575",
+    "pregunta": "US x Iran effective ceasefire continues through December 31, 2026?",
+    "ts": "2026-12-20T00:46:37.808372",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0x0633d96d7cf7a9c50842ad6fa141474afea8d57b",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7799393",
-    "pregunta": "Will the price of Bitcoin be between $46,000 and $48,000 on December 20?",
-    "ts": "2026-12-20T00:34:10.928145",
+    "id": "7924122",
+    "pregunta": "Will 2027 be the hottest year on record?",
+    "ts": "2026-12-20T00:46:39.848169",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0xaa99a6c279d34492683db6ff1818aa1f8485dbbf",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3860600",
+    "pregunta": "Will Russia announce a new forced mobilization by December 31, 2026?",
+    "ts": "2026-12-20T00:46:42.758090",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xab60293b18fb42f614c96fbc221596e701ed2cd0",
     "whale_signal": "COMPRAR NO"
   }
 ]
