@@ -1,42 +1,26 @@
 [
   {
-    "id": "7799425",
-    "pregunta": "Will the price of Bitcoin be above $46,000 on December 20?",
-    "ts": "2026-12-20T06:48:41.269336",
+    "id": "7538672",
+    "pregunta": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Centre-Val de Loire?",
+    "ts": "2026-12-20T07:00:23.373234",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x21c52a310ce110d58270e2d5a9676c217a5e3533",
+    "whale_wallet": "0x536821d4d41778417ed5de34adafa98e28dc4eb2",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7580708",
-    "pregunta": "Will Bitcoin reach $52,500 in December?",
-    "ts": "2026-12-20T06:48:42.470519",
+    "id": "7888466",
+    "pregunta": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Eure?",
+    "ts": "2026-12-20T07:00:24.393187",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x21c52a310ce110d58270e2d5a9676c217a5e3533",
+    "whale_wallet": "0x536821d4d41778417ed5de34adafa98e28dc4eb2",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7819998",
-    "pregunta": "Will Bitcoin reach $48,000 December 14-20?",
-    "ts": "2026-12-20T06:48:43.501593",
+    "id": "7799393",
+    "pregunta": "Will the price of Bitcoin be between $46,000 and $48,000 on December 20?",
+    "ts": "2026-12-20T07:00:26.191787",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x21c52a310ce110d58270e2d5a9676c217a5e3533",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7670704",
-    "pregunta": "Will Stan VanderWerf win the 2027 Colorado Springs mayoral election?",
-    "ts": "2026-12-20T06:48:50.253197",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xb5e83a636f2d77c0c25e2d2abaca753ea204a5f9",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "6986409",
-    "pregunta": "Will the South African Reserve Bank make no change to the repo rate at the May meeting?",
-    "ts": "2026-12-20T06:48:51.296958",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xb5e83a636f2d77c0c25e2d2abaca753ea204a5f9",
+    "whale_wallet": "0xdf121673d9641eaa63a626269d3a357486a912e7",
     "whale_signal": "COMPRAR NO"
   }
 ]
