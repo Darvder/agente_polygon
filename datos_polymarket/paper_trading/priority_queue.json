@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7805923",
+    "pregunta": "Will New Zealand win?",
+    "ts": "2026-12-20T17:15:19.148396",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa2ac9772ec9477f2afc0ead7454014cc6cfc7f76",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3860600",
+    "pregunta": "Will Russia announce a new forced mobilization by December 31, 2026?",
+    "ts": "2026-12-20T17:15:21.878285",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6b09d4206318fe87f74bcb0621f5351d8c90e10f",
+    "whale_signal": "COMPRAR NO"
+  }
+]
