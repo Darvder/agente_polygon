@@ -1,18 +1,26 @@
 [
   {
-    "id": "7799392",
-    "pregunta": "Will the price of Bitcoin be between $44,000 and $46,000 on December 20?",
-    "ts": "2026-12-20T06:29:28.499843",
+    "id": "7560590",
+    "pregunta": "Cloudflare warning revealed as an elliptic-curve weakness by March 31?",
+    "ts": "2026-12-20T06:38:08.917871",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0x26640894b1d1ba87855846d437089df1c5e99556",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "7799425",
     "pregunta": "Will the price of Bitcoin be above $46,000 on December 20?",
-    "ts": "2026-12-20T06:29:29.579086",
+    "ts": "2026-12-20T06:38:10.647094",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7799392",
+    "pregunta": "Will the price of Bitcoin be between $44,000 and $46,000 on December 20?",
+    "ts": "2026-12-20T06:38:11.673500",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
     "whale_signal": "COMPRAR NO"
   }
 ]
