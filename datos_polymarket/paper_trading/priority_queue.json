@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "2054233",
+    "pregunta": "Will Fran\u00e7ois Hollande be on the ballot for the 2027 French presidential election?",
+    "ts": "2026-12-20T09:53:53.148426",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7523cafcee7bcf2db9a79d80e0d79b88a9a54c4c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5951862",
+    "pregunta": "Will China GDP growth in Q4 2026 be between 4.6% and 4.9%?",
+    "ts": "2026-12-20T09:53:55.620499",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa45fd80cebd05390a9155c7f61b8b7b91890d6cb",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5194660",
+    "pregunta": "Will the median home value in the US be between $403,000 and $407,000 on December 31?",
+    "ts": "2026-12-20T09:53:57.659121",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa45fd80cebd05390a9155c7f61b8b7b91890d6cb",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1339768",
+    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "ts": "2026-12-20T09:53:59.337530",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc2e6fcc15a1f255f3be43df64cc025f3fdedcc3a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7612069",
+    "pregunta": "Will Bitcoin dip to $42,500 in December?",
+    "ts": "2026-12-20T09:54:00.355421",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc2e6fcc15a1f255f3be43df64cc025f3fdedcc3a",
+    "whale_signal": "COMPRAR NO"
+  }
+]
