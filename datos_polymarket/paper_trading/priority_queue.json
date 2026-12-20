@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "7929937",
+    "pregunta": "Will the next Gemini model family be named Gemini Xenon?",
+    "ts": "2026-12-20T11:12:54.772318",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc004b035b67be284e0d1db56c39e865df6cac095",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7929931",
+    "pregunta": "Next Gemini Helium released by March 31, 2027?",
+    "ts": "2026-12-20T11:12:55.812713",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc004b035b67be284e0d1db56c39e865df6cac095",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7360808",
+    "pregunta": "Will Anthropic (ANT) Q4 revenue be above $22.5B?",
+    "ts": "2026-12-20T11:12:57.995041",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5ef22d20b4a452dcadbd0e59e7309a43e2fbf473",
+    "whale_signal": "COMPRAR NO"
+  }
+]
