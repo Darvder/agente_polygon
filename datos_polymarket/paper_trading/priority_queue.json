@@ -1,10 +1,18 @@
 [
   {
-    "id": "7580708",
-    "pregunta": "Will Bitcoin reach $52,500 in December?",
-    "ts": "2026-12-20T00:56:20.510328",
+    "id": "2371741",
+    "pregunta": "Will \"Dune: Part Three\" be nominated for Best Picture at the 99th Academy Awards?",
+    "ts": "2026-12-20T01:02:25.200455",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x5fbf72d3dee75b24d8e60a2c2329603b0c128925",
+    "whale_wallet": "0xf5b1051707fdc0995525fe393aceed5c2480619f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3956999",
+    "pregunta": "Will OpenAI IPO by March 31 2027?",
+    "ts": "2026-12-20T01:02:26.219253",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf5b1051707fdc0995525fe393aceed5c2480619f",
     "whale_signal": "COMPRAR NO"
   }
 ]
