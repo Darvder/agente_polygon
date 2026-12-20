@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7760864",
+    "pregunta": "Will Elon Musk post 360-379 tweets from December 15 to December 22, 2026?",
+    "ts": "2026-12-19T21:27:59.261591",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc4d5a24a240ec9f52669e3251e0473fd0c5687cf",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7612069",
+    "pregunta": "Will Bitcoin dip to $42,500 in December?",
+    "ts": "2026-12-19T21:28:02.414487",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc2e6fcc15a1f255f3be43df64cc025f3fdedcc3a",
+    "whale_signal": "COMPRAR NO"
+  }
+]
