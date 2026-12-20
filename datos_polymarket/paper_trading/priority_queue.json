@@ -1,10 +1,18 @@
 [
   {
-    "id": "7330434",
-    "pregunta": "Will the Fear & Greed Index be between 35 and 44 on December 18?",
-    "ts": "2026-12-20T01:46:01.881148",
+    "id": "7935531",
+    "pregunta": "Will Bitcoin dip to $46,000 on December 20?",
+    "ts": "2026-12-20T01:56:17.575682",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xaee811b7c7e5d961b545ac0e3f62f5f1cb181154",
+    "whale_wallet": "0x096f5aa775c6f9904508625a5c3836ffedb9194d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5194659",
+    "pregunta": "Will the median home value in the US be less than $403,000 on December 31?",
+    "ts": "2026-12-20T01:56:22.990401",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
     "whale_signal": "COMPRAR NO"
   }
 ]
