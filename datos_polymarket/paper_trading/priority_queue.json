@@ -1,10 +1,42 @@
 [
   {
-    "id": "7359100",
-    "pregunta": "Will Oracle (ORCL) get a credit rating downgrade before 2028?",
-    "ts": "2026-12-20T16:44:54.058114",
+    "id": "7155685",
+    "pregunta": "Cuban regime falls by December 31, 2027?",
+    "ts": "2026-12-20T16:54:27.220483",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xaa99a6c279d34492683db6ff1818aa1f8485dbbf",
+    "whale_wallet": "0x93fb8127a1b21a112b11af936361225df0563e4a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7675497",
+    "pregunta": "Israel x Iran ceasefire continues through September 30, 2027?",
+    "ts": "2026-12-20T16:54:28.282247",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x93fb8127a1b21a112b11af936361225df0563e4a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7669611",
+    "pregunta": "Israel x Iran ceasefire continues through March 31, 2027?",
+    "ts": "2026-12-20T16:54:29.454240",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x93fb8127a1b21a112b11af936361225df0563e4a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7675498",
+    "pregunta": "Israel x Iran ceasefire continues through June 30, 2027?",
+    "ts": "2026-12-20T16:54:30.620057",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x93fb8127a1b21a112b11af936361225df0563e4a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5194535",
+    "pregunta": "Will the Iranian regime fall before 2028?",
+    "ts": "2026-12-20T16:54:31.664200",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x93fb8127a1b21a112b11af936361225df0563e4a",
     "whale_signal": "COMPRAR NO"
   }
 ]
