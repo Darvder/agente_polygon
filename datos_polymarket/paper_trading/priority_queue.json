@@ -1,10 +1,18 @@
 [
   {
-    "id": "7560559",
-    "pregunta": "Bitcoin quantum-resistant upgrade activated by June 30, 2027?",
-    "ts": "2026-12-20T13:18:01.686036",
+    "id": "7488575",
+    "pregunta": "US x Iran effective ceasefire continues through December 31, 2026?",
+    "ts": "2026-12-20T13:27:36.948627",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x17c018f23d1bde0aa589f76570e4646938568ee9",
+    "whale_wallet": "0x80b933dc9ea4286d7288cbe5187f4a5fdad8cedc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7745901",
+    "pregunta": "US x Iran effective ceasefire continues through January 8, 2027?",
+    "ts": "2026-12-20T13:27:37.972515",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x80b933dc9ea4286d7288cbe5187f4a5fdad8cedc",
     "whale_signal": "COMPRAR NO"
   }
 ]
