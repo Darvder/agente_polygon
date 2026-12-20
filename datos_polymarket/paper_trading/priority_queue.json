@@ -1,10 +1,34 @@
 [
   {
-    "id": "7715955",
-    "pregunta": "Will Anthropic (ANT) guide 2027 revenue above $130B?",
-    "ts": "2026-12-20T14:45:26.266618",
+    "id": "7888606",
+    "pregunta": "Will Jean-Luc M\u00e9lenchon win the most votes in the first round of the 2027 French presidential election from Haute-Garonne?",
+    "ts": "2026-12-20T14:58:18.649282",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x2b670a311561dcaf741d8155451774d3fa7fb814",
+    "whale_wallet": "0xfb5148fc7223630e0967dbfa8cd920d83ab4742d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7889489",
+    "pregunta": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Wallis-et-Futuna?",
+    "ts": "2026-12-20T14:58:19.779389",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xfb5148fc7223630e0967dbfa8cd920d83ab4742d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7889262",
+    "pregunta": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Deux-S\u00e8vres?",
+    "ts": "2026-12-20T14:58:20.817140",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xfb5148fc7223630e0967dbfa8cd920d83ab4742d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7866395",
+    "pregunta": "Will the price of Bitcoin be above $46,000 on December 23?",
+    "ts": "2026-12-20T14:58:23.807062",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xcd80365a4647afd47939d00e5eac4015292ef990",
     "whale_signal": "COMPRAR NO"
   }
 ]
