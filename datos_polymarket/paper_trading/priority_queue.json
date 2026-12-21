@@ -1,34 +1,26 @@
 [
   {
-    "id": "7404161",
-    "pregunta": "Will Russia re-enter Dobropillia by January 31, 2027?",
-    "ts": "2026-12-21T06:38:48.242962",
+    "id": "7707955",
+    "pregunta": "Will the Fed increase interest rates by 25 bps after the June 2027 meeting?",
+    "ts": "2026-12-21T07:00:09.318840",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x132fb58ac326717427f31fce55ffc8266336048f",
+    "whale_wallet": "0x66e7ce01c6831b8a2503d09edd6167152ee68bcd",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7299933",
-    "pregunta": "Will Russia re-enter Dobropillia by December 31, 2026?",
-    "ts": "2026-12-21T06:38:49.362941",
+    "id": "7559110",
+    "pregunta": "Will Satoshi move any Bitcoin by December 31, 2027?",
+    "ts": "2026-12-21T07:00:11.137570",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x132fb58ac326717427f31fce55ffc8266336048f",
+    "whale_wallet": "0xfc49c8e5375ca3d8ca4546eaa3adcda309af420b",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "6404259",
-    "pregunta": "Will the Bank of Canada make no change to the target for the overnight rate at the March interest rate announcement?",
-    "ts": "2026-12-21T06:38:51.076087",
+    "id": "1339768",
+    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "ts": "2026-12-21T07:00:13.953531",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x1d5f88f1b97317cccad804374e5bd847512e634d",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "6404300",
-    "pregunta": "Will the ECB make no change to the deposit facility rate at the March meeting?",
-    "ts": "2026-12-21T06:38:52.101964",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x1d5f88f1b97317cccad804374e5bd847512e634d",
+    "whale_wallet": "0xd34bf815245d5bcea098cb0ea17df360b5c50004",
     "whale_signal": "COMPRAR NO"
   }
 ]
