@@ -1,66 +1,26 @@
 [
   {
-    "id": "7278041",
-    "pregunta": "Will the average Ornn H100 rental price in June 2027 be above $2.20?",
-    "ts": "2026-12-21T08:07:05.874969",
+    "id": "7819379",
+    "pregunta": "Will Bitcoin reach $47,500 in December?",
+    "ts": "2026-12-21T08:13:58.431017",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xd6ddc6559313bcc819f1df1b3647f3930da998ee",
+    "whale_wallet": "0x1018fa33923d8b0f4b0f8a0822ee045d46027264",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7362358",
-    "pregunta": "Will the average Ornn H200 rental price in March 2027 be above $5.00?",
-    "ts": "2026-12-21T08:07:07.003623",
+    "id": "7729422",
+    "pregunta": "Will Bitcoin reach $50,000 in December?",
+    "ts": "2026-12-21T08:13:59.475012",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xd6ddc6559313bcc819f1df1b3647f3930da998ee",
+    "whale_wallet": "0x1018fa33923d8b0f4b0f8a0822ee045d46027264",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277733",
-    "pregunta": "Will the average Ornn B300 rental price in March 2027 be above $10.00?",
-    "ts": "2026-12-21T08:07:08.034138",
+    "id": "7580708",
+    "pregunta": "Will Bitcoin reach $52,500 in December?",
+    "ts": "2026-12-21T08:14:00.515585",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xd6ddc6559313bcc819f1df1b3647f3930da998ee",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7278036",
-    "pregunta": "Will the average Ornn H100 rental price in June 2027 be above $3.20?",
-    "ts": "2026-12-21T08:07:09.159271",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xd6ddc6559313bcc819f1df1b3647f3930da998ee",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7681491",
-    "pregunta": "Next Claude Opus (5.6+) released by December 22, 2026?",
-    "ts": "2026-12-21T08:07:10.984412",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xbb002459e556abc834f753ccac4ab5964581c5f3",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7958206",
-    "pregunta": "Will the lowest temperature in Tokyo be 3\u00b0C on December 23?",
-    "ts": "2026-12-21T08:07:12.798337",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x3b22f9851d5e70162d8f66f096792b7ecdb56f69",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7936169",
-    "pregunta": "Will the lowest temperature in Tokyo be 2\u00b0C on December 22?",
-    "ts": "2026-12-21T08:07:13.920442",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x3b22f9851d5e70162d8f66f096792b7ecdb56f69",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7936172",
-    "pregunta": "Will the lowest temperature in Tokyo be 4\u00b0C on December 22?",
-    "ts": "2026-12-21T08:07:15.047970",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x3b22f9851d5e70162d8f66f096792b7ecdb56f69",
+    "whale_wallet": "0x1018fa33923d8b0f4b0f8a0822ee045d46027264",
     "whale_signal": "COMPRAR NO"
   }
 ]
