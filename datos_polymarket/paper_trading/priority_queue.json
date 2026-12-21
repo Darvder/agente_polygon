@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "7805921",
+    "pregunta": "Will Australia win?",
+    "ts": "2026-12-20T20:59:49.726637",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x765e6a480ae3f05c3f2e6c50f4575f17f9cd36dd",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7928700",
+    "pregunta": "Will 32+ ships transit the Bab el-Mandeb Strait on any day week of December 21?",
+    "ts": "2026-12-20T20:59:52.126596",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x879247bf7570a40d193dd3bb9118820e0b194174",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6703818",
+    "pregunta": "Will Trump sign a bill from the new Congress by January 31?",
+    "ts": "2026-12-20T20:59:53.151540",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x879247bf7570a40d193dd3bb9118820e0b194174",
+    "whale_signal": "COMPRAR NO"
+  }
+]
