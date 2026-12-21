@@ -1,10 +1,18 @@
 [
   {
-    "id": "3347387",
-    "pregunta": "Will Sarah Huckabee Sanders announce a presidential run before 2028?",
-    "ts": "2026-12-20T23:56:31.506088",
+    "id": "7957379",
+    "pregunta": "Will Bitcoin dip to $45,000 on December 21?",
+    "ts": "2026-12-21T00:08:18.811134",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x2c3928af89565c352afe8e2a1b25deed77a056dc",
+    "whale_wallet": "0x0100f1a36f952615e6e36e13ebe92d2b9929a303",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7957376",
+    "pregunta": "Will Bitcoin reach $46,000 on December 21?",
+    "ts": "2026-12-21T00:08:19.950483",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0100f1a36f952615e6e36e13ebe92d2b9929a303",
     "whale_signal": "COMPRAR NO"
   }
 ]
