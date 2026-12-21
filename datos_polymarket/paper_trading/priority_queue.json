@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "2757901",
+    "pregunta": "Will Dejan \u0160o\u0161ki\u0107 be the next Prime Minister of Serbia?",
+    "ts": "2026-12-21T17:06:14.620738",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xcdfb742c864b7011725b3b851291e326971497a0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7819379",
+    "pregunta": "Will Bitcoin reach $47,500 in December?",
+    "ts": "2026-12-21T17:06:17.431675",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9908053b605b55c48c3b45cb269033091056062c",
+    "whale_signal": "COMPRAR NO"
+  }
+]
