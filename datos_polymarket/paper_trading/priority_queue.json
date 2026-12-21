@@ -1,10 +1,42 @@
 [
   {
-    "id": "690683",
-    "pregunta": "Will Variational launch a token by December 31, 2026?",
-    "ts": "2026-12-21T03:49:36.374346",
+    "id": "7760860",
+    "pregunta": "Will Elon Musk post 280-299 tweets from December 15 to December 22, 2026?",
+    "ts": "2026-12-21T04:00:28.066706",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x707c97a6b47f3d52ea15cde884a3e6053f158e84",
+    "whale_wallet": "0xf28dc9a9a142ffb50522a28d5956bd880b29b24b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7819379",
+    "pregunta": "Will Bitcoin reach $47,500 in December?",
+    "ts": "2026-12-21T04:00:30.047201",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1018fa33923d8b0f4b0f8a0822ee045d46027264",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7729422",
+    "pregunta": "Will Bitcoin reach $50,000 in December?",
+    "ts": "2026-12-21T04:00:31.066643",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1018fa33923d8b0f4b0f8a0822ee045d46027264",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7681492",
+    "pregunta": "Next Claude Opus (5.6+) released by December 21, 2026?",
+    "ts": "2026-12-21T04:00:32.885655",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x63d18d0b74d3fcf779359baa97158f7ad75c5083",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4895505",
+    "pregunta": "Next Claude Opus (5.6+) released by December 31, 2026?",
+    "ts": "2026-12-21T04:00:33.905774",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x63d18d0b74d3fcf779359baa97158f7ad75c5083",
     "whale_signal": "COMPRAR NO"
   }
 ]
