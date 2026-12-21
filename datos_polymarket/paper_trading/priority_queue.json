@@ -1,26 +1,10 @@
 [
   {
-    "id": "7523813",
-    "pregunta": "Will IREN default before 2028?",
-    "ts": "2026-12-21T15:20:12.019242",
+    "id": "7404161",
+    "pregunta": "Will Russia re-enter Dobropillia by January 31, 2027?",
+    "ts": "2026-12-21T15:28:53.846191",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x96537ec480e72827a00e930cdde44a6bd33855d0",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7737435",
-    "pregunta": "Will Recursion default before 2028?",
-    "ts": "2026-12-21T15:20:13.211798",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x96537ec480e72827a00e930cdde44a6bd33855d0",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7706415",
-    "pregunta": "Will Thinking Machines Lab be acquired or acquihired before 2028?",
-    "ts": "2026-12-21T15:20:14.249010",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x96537ec480e72827a00e930cdde44a6bd33855d0",
+    "whale_wallet": "0x132fb58ac326717427f31fce55ffc8266336048f",
     "whale_signal": "COMPRAR NO"
   }
 ]
