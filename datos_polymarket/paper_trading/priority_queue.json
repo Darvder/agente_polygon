@@ -1,10 +1,58 @@
 [
   {
-    "id": "7362358",
-    "pregunta": "Will the average Ornn H200 rental price in March 2027 be above $5.00?",
-    "ts": "2026-12-21T18:43:36.237819",
+    "id": "7945314",
+    "pregunta": "Will US gas hit $3.35 (High) in December?",
+    "ts": "2026-12-21T18:58:22.246436",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf9f207b77137caa79c6c4516abdef3133db45cba",
+    "whale_wallet": "0x7a86b972c76f703814eedd4ccbe1fe186d35f8e8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277654",
+    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $11.00?",
+    "ts": "2026-12-21T18:58:24.578848",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7773990",
+    "pregunta": "Will the Fed's upper bound reach 5.0% or higher in 2027?",
+    "ts": "2026-12-21T18:58:25.602076",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6329485",
+    "pregunta": "Will US births in 2026 be between 3.56 million and 3.59 million?",
+    "ts": "2026-12-21T18:58:26.626096",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7888807",
+    "pregunta": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Loiret?",
+    "ts": "2026-12-21T18:58:27.744217",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7918202",
+    "pregunta": "Will PPI YoY be 5.2% or less in December?",
+    "ts": "2026-12-21T18:58:28.769004",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7539215",
+    "pregunta": "Will Gold (XAUUSD) hit (LOW) $3,600 in December?",
+    "ts": "2026-12-21T18:58:30.766220",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x300a3bcd6f7352847a55e2b0e3312de24cfb5cfe",
     "whale_signal": "COMPRAR NO"
   }
 ]
