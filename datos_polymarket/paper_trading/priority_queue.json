@@ -1,18 +1,18 @@
 [
   {
-    "id": "7805922",
-    "pregunta": "Will the match end in a draw?",
-    "ts": "2026-12-21T01:18:52.029093",
+    "id": "7805921",
+    "pregunta": "Will Australia win?",
+    "ts": "2026-12-21T01:28:35.586887",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x765e6a480ae3f05c3f2e6c50f4575f17f9cd36dd",
+    "whale_wallet": "0x0828e2ab9f76708970ad6fa20f457f8cc6d0a1a6",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7805921",
-    "pregunta": "Will Australia win?",
-    "ts": "2026-12-21T01:18:53.277220",
+    "id": "3848432",
+    "pregunta": "Will Union Berlin be relegated from the 2026-27 Bundesliga?",
+    "ts": "2026-12-21T01:28:38.626617",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x765e6a480ae3f05c3f2e6c50f4575f17f9cd36dd",
+    "whale_wallet": "0xd5a817163ea5acd551ee9201efbcf8b709bf9793",
     "whale_signal": "COMPRAR NO"
   }
 ]
