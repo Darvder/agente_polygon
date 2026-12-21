@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "690683",
+    "pregunta": "Will Variational launch a token by December 31, 2026?",
+    "ts": "2026-12-21T13:58:44.395897",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x03755e6557ea48255f0a99c0022eea52455ea565",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7681492",
+    "pregunta": "Next Claude Opus (5.6+) released by December 21, 2026?",
+    "ts": "2026-12-21T13:58:46.160975",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc3911f5e4a81e43cf01912f0effd88a128665973",
+    "whale_signal": "COMPRAR NO"
+  }
+]
