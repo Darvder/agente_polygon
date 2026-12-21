@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7805922",
+    "pregunta": "Will the match end in a draw?",
+    "ts": "2026-12-21T01:18:52.029093",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x765e6a480ae3f05c3f2e6c50f4575f17f9cd36dd",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7805921",
+    "pregunta": "Will Australia win?",
+    "ts": "2026-12-21T01:18:53.277220",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x765e6a480ae3f05c3f2e6c50f4575f17f9cd36dd",
+    "whale_signal": "COMPRAR NO"
+  }
+]
