@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "7559110",
+    "pregunta": "Will Satoshi move any Bitcoin by December 31, 2027?",
+    "ts": "2026-12-21T00:56:18.413021",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb10047d6a254b2ebb306d7a7d13bf59171ab6461",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7805921",
+    "pregunta": "Will Australia win?",
+    "ts": "2026-12-21T00:56:20.326778",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x765e6a480ae3f05c3f2e6c50f4575f17f9cd36dd",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7488575",
+    "pregunta": "US x Iran effective ceasefire continues through December 31, 2026?",
+    "ts": "2026-12-21T00:56:22.162984",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc5f1cbedcead49087f117aa8c0f665d46ffffc1f",
+    "whale_signal": "COMPRAR NO"
+  }
+]
