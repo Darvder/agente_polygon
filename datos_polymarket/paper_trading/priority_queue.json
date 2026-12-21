@@ -1,10 +1,26 @@
 [
   {
-    "id": "2054234",
-    "pregunta": "Will Rapha\u00ebl Glucksmann be on the ballot for the 2027 French presidential election?",
-    "ts": "2026-12-21T14:38:15.453372",
+    "id": "2431414",
+    "pregunta": "Will OpenAI have the best AI model at the end of December 2026?",
+    "ts": "2026-12-21T14:48:57.546762",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x374ea3601e6300afd54e67a09fc1b73ff7331666",
+    "whale_wallet": "0xb65b7297a3ce74994052332275d221817b409851",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2431413",
+    "pregunta": "Will Anthropic have the best AI model at the end of December 2026?",
+    "ts": "2026-12-21T14:48:59.644410",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd218e474776403a330142299f7796e8ba32eb5c9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6999516",
+    "pregunta": "Will 4 Jensen Huang affairs be reported by December 31?",
+    "ts": "2026-12-21T14:49:02.480548",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb2ca88cd9c431a0f1223029088beb0cf4f035fb0",
     "whale_signal": "COMPRAR NO"
   }
 ]
