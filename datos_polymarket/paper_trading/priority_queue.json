@@ -1,18 +1,26 @@
 [
   {
-    "id": "690683",
-    "pregunta": "Will Variational launch a token by December 31, 2026?",
-    "ts": "2026-12-21T02:09:07.392867",
+    "id": "7882334",
+    "pregunta": "Will Elon Musk post 40-64 tweets from December 19 to December 21, 2026?",
+    "ts": "2026-12-21T02:16:54.390719",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x707c97a6b47f3d52ea15cde884a3e6053f158e84",
+    "whale_wallet": "0xb1fea3922a1998248cf2ae51f740b9be2bb7423a",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7957375",
-    "pregunta": "Will Bitcoin dip to $44,000 December 21-27?",
-    "ts": "2026-12-21T02:09:10.259175",
+    "id": "7805922",
+    "pregunta": "Will the match end in a draw?",
+    "ts": "2026-12-21T02:16:56.109178",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
+    "whale_wallet": "0x1d1d408f7378a5ce9db1e796b15fb5574aebf2df",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7805923",
+    "pregunta": "Will New Zealand win?",
+    "ts": "2026-12-21T02:16:57.143655",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1d1d408f7378a5ce9db1e796b15fb5574aebf2df",
     "whale_signal": "COMPRAR NO"
   }
 ]
