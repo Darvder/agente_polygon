@@ -1,10 +1,26 @@
 [
   {
-    "id": "7506658",
-    "pregunta": "Will Sheikh Hasina return to Bangladesh by December 31?",
-    "ts": "2026-12-21T15:06:04.166483",
+    "id": "7523813",
+    "pregunta": "Will IREN default before 2028?",
+    "ts": "2026-12-21T15:20:12.019242",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9dce299e94cbfe8199a08def5d62dffd6f522e02",
+    "whale_wallet": "0x96537ec480e72827a00e930cdde44a6bd33855d0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7737435",
+    "pregunta": "Will Recursion default before 2028?",
+    "ts": "2026-12-21T15:20:13.211798",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x96537ec480e72827a00e930cdde44a6bd33855d0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7706415",
+    "pregunta": "Will Thinking Machines Lab be acquired or acquihired before 2028?",
+    "ts": "2026-12-21T15:20:14.249010",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x96537ec480e72827a00e930cdde44a6bd33855d0",
     "whale_signal": "COMPRAR NO"
   }
 ]
