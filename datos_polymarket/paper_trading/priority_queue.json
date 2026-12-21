@@ -1,18 +1,10 @@
 [
   {
-    "id": "7805921",
-    "pregunta": "Will Australia win?",
-    "ts": "2026-12-21T01:48:43.168426",
+    "id": "7819379",
+    "pregunta": "Will Bitcoin reach $47,500 in December?",
+    "ts": "2026-12-21T01:57:35.033497",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x479e330b07822ee28e20bac5e504f1b7c6b591c3",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "1426260",
-    "pregunta": "Will AI-chip export licensing become law this year?",
-    "ts": "2026-12-21T01:48:44.989084",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x5e73afb20c2b27caccdaad9e49b97fd336576697",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   }
 ]
