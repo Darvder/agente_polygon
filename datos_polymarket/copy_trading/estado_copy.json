@@ -2,15 +2,15 @@
   "capital_inicial": 1000.0,
   "capital_actual": 1883.42,
   "capital_en_riesgo": 620.6400000000001,
-  "n_ciclos": 50286,
-  "ultima_corrida": "2026-12-21 03:30",
+  "n_ciclos": 50287,
+  "ultima_corrida": "2026-12-21 03:39",
   "n_tp": 1351,
   "n_sl": 904,
   "n_time": 0,
   "simulacion_micro": {
     "capital_inicial": 70.0,
-    "capital_actual": 53.8,
-    "capital_en_riesgo": 130.51,
+    "capital_actual": 57.49,
+    "capital_en_riesgo": 121.91,
     "max_positions": 18,
     "max_positions_per_wallet": 3,
     "min_capital_per_trade": 7.9,
@@ -19,7 +19,7 @@
     "take_profit_pct": 0.6,
     "stop_loss_pct": -0.5,
     "n_tp": 800,
-    "n_sl": 536,
+    "n_sl": 537,
     "posiciones_abiertas": [
       {
         "fecha_entrada": "2026-11-24",
@@ -231,7 +231,7 @@
         "pregunta": "Will OpenAI have the best AI model at the end of December 2026?",
         "outcome": "Yes",
         "precio_token_entrada": 0.5755,
-        "precio_actual": 0.779,
+        "precio_actual": 0.7795,
         "precio_cierre": "",
         "pct_cambio": 0.0,
         "monto_usdc": 7.17,
@@ -360,26 +360,6 @@
         "pnl_realizado": 0.0,
         "razon_cierre": "",
         "tx_hash": "0x136124fd113a4f19791ba805040ce2213097e19f637252796ca10d484aaf8f1b"
-      },
-      {
-        "fecha_entrada": "2026-12-20",
-        "fecha_entrada_dt": "2026-12-20 21:54",
-        "target_wallet": "0xd077c2e9d7387bea4047a3958ff9ee16cec0f2ce",
-        "market_id": "7559111",
-        "condition_id": "0xf36edb44b661bacc57be95ed6a7062809e91a0aec6802f16aac62398dbbce69e",
-        "token_id": "97047951952304121563496605741298117347531872394965325977694011127174476586331",
-        "pregunta": "Will Satoshi move any Bitcoin by June 30, 2027?",
-        "outcome": "Yes",
-        "precio_token_entrada": 0.245,
-        "precio_actual": 0.15,
-        "precio_cierre": "",
-        "pct_cambio": 0.0,
-        "monto_usdc": 8.6,
-        "estado": "ABIERTA",
-        "fecha_cierre_real": "",
-        "pnl_realizado": 0.0,
-        "razon_cierre": "",
-        "tx_hash": "0xd311eef7353ca54924e7152bf3c3da2c6a87b203d2581c4f46a04b4eace30647"
       }
     ],
     "historial_cerradas": [
@@ -27102,6 +27082,26 @@
         "pnl_realizado": 1.33,
         "razon_cierre": "FAILSAFE_SYNC_EXIT",
         "tx_hash": "0xfc0248e104b2088bac575fb90c6456b171191b5d7cfdafa5e13296f72a4fa0dd"
+      },
+      {
+        "fecha_entrada": "2026-12-20",
+        "fecha_entrada_dt": "2026-12-20 21:54",
+        "target_wallet": "0xd077c2e9d7387bea4047a3958ff9ee16cec0f2ce",
+        "market_id": "7559111",
+        "condition_id": "0xf36edb44b661bacc57be95ed6a7062809e91a0aec6802f16aac62398dbbce69e",
+        "token_id": "97047951952304121563496605741298117347531872394965325977694011127174476586331",
+        "pregunta": "Will Satoshi move any Bitcoin by June 30, 2027?",
+        "outcome": "Yes",
+        "precio_token_entrada": 0.245,
+        "precio_actual": 0.105,
+        "precio_cierre": 0.105,
+        "pct_cambio": -0.5714,
+        "monto_usdc": 8.6,
+        "estado": "CERRADA",
+        "fecha_cierre_real": "2026-12-21 03:39",
+        "pnl_realizado": -4.91,
+        "razon_cierre": "STOP_LOSS",
+        "tx_hash": "0xd311eef7353ca54924e7152bf3c3da2c6a87b203d2581c4f46a04b4eace30647"
       }
     ]
   }
