@@ -1,18 +1,26 @@
 [
   {
-    "id": "2737233",
-    "pregunta": "Iran leadership change by June 30, 2027?",
-    "ts": "2026-12-21T06:17:55.603184",
+    "id": "7745901",
+    "pregunta": "US x Iran effective ceasefire continues through January 8, 2027?",
+    "ts": "2026-12-21T06:27:56.759931",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x1359911d098bf507069e7e22370e6f6cae3f092e",
+    "whale_wallet": "0x6758286262552cd6006c6a53abfcf693a02ae001",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7819093",
-    "pregunta": "Will the price of Bitcoin be between $44,000 and $46,000 on December 21?",
-    "ts": "2026-12-21T06:18:00.269685",
+    "id": "6999517",
+    "pregunta": "Will 5 Jensen Huang affairs be reported by December 31?",
+    "ts": "2026-12-21T06:27:58.647413",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
+    "whale_wallet": "0x9c14434c1d6e1f9a276dcef5abb2a080b6a93371",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7492522",
+    "pregunta": "Will Anthropic (ANT) 2027 revenue be above $180B?",
+    "ts": "2026-12-21T06:28:02.534648",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xdd2cc4a2ab1cb6368c8fe3e9ef2e259c61968357",
     "whale_signal": "COMPRAR NO"
   }
 ]
