@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "2737233",
+    "pregunta": "Iran leadership change by June 30, 2027?",
+    "ts": "2026-12-21T06:17:55.603184",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1359911d098bf507069e7e22370e6f6cae3f092e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7819093",
+    "pregunta": "Will the price of Bitcoin be between $44,000 and $46,000 on December 21?",
+    "ts": "2026-12-21T06:18:00.269685",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
+    "whale_signal": "COMPRAR NO"
+  }
+]
