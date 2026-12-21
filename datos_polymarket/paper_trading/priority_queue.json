@@ -1,26 +1,34 @@
 [
   {
-    "id": "7745901",
-    "pregunta": "US x Iran effective ceasefire continues through January 8, 2027?",
-    "ts": "2026-12-21T06:27:56.759931",
+    "id": "7404161",
+    "pregunta": "Will Russia re-enter Dobropillia by January 31, 2027?",
+    "ts": "2026-12-21T06:38:48.242962",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x6758286262552cd6006c6a53abfcf693a02ae001",
+    "whale_wallet": "0x132fb58ac326717427f31fce55ffc8266336048f",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "6999517",
-    "pregunta": "Will 5 Jensen Huang affairs be reported by December 31?",
-    "ts": "2026-12-21T06:27:58.647413",
+    "id": "7299933",
+    "pregunta": "Will Russia re-enter Dobropillia by December 31, 2026?",
+    "ts": "2026-12-21T06:38:49.362941",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9c14434c1d6e1f9a276dcef5abb2a080b6a93371",
+    "whale_wallet": "0x132fb58ac326717427f31fce55ffc8266336048f",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7492522",
-    "pregunta": "Will Anthropic (ANT) 2027 revenue be above $180B?",
-    "ts": "2026-12-21T06:28:02.534648",
+    "id": "6404259",
+    "pregunta": "Will the Bank of Canada make no change to the target for the overnight rate at the March interest rate announcement?",
+    "ts": "2026-12-21T06:38:51.076087",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xdd2cc4a2ab1cb6368c8fe3e9ef2e259c61968357",
+    "whale_wallet": "0x1d5f88f1b97317cccad804374e5bd847512e634d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6404300",
+    "pregunta": "Will the ECB make no change to the deposit facility rate at the March meeting?",
+    "ts": "2026-12-21T06:38:52.101964",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1d5f88f1b97317cccad804374e5bd847512e634d",
     "whale_signal": "COMPRAR NO"
   }
 ]
