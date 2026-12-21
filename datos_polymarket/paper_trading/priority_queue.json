@@ -1,10 +1,18 @@
 [
   {
-    "id": "7957367",
-    "pregunta": "Will Bitcoin reach $50,000 December 21-27?",
-    "ts": "2026-12-21T04:44:06.698470",
+    "id": "7357997",
+    "pregunta": "Will CoreWeave (CRWV) beat Q4 2026 quarterly earnings?",
+    "ts": "2026-12-21T04:58:24.135296",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xdfa633fc711f49b6ede7d86a23a5322d1822779a",
+    "whale_wallet": "0x91425024ae1fba19b0f264c8692aabf95d46a905",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1426260",
+    "pregunta": "Will AI-chip export licensing become law this year?",
+    "ts": "2026-12-21T04:58:25.249114",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x91425024ae1fba19b0f264c8692aabf95d46a905",
     "whale_signal": "COMPRAR NO"
   }
 ]
