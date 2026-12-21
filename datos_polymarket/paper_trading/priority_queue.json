@@ -1,26 +1,26 @@
 [
   {
-    "id": "7819379",
-    "pregunta": "Will Bitcoin reach $47,500 in December?",
-    "ts": "2026-12-21T08:13:58.431017",
+    "id": "7957413",
+    "pregunta": "Will Ethereum reach $1,550 on December 21?",
+    "ts": "2026-12-21T08:23:55.290367",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x1018fa33923d8b0f4b0f8a0822ee045d46027264",
+    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7729422",
-    "pregunta": "Will Bitcoin reach $50,000 in December?",
-    "ts": "2026-12-21T08:13:59.475012",
+    "id": "7957446",
+    "pregunta": "Will Solana reach $60 on December 21?",
+    "ts": "2026-12-21T08:23:56.443855",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x1018fa33923d8b0f4b0f8a0822ee045d46027264",
+    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7580708",
-    "pregunta": "Will Bitcoin reach $52,500 in December?",
-    "ts": "2026-12-21T08:14:00.515585",
+    "id": "7957448",
+    "pregunta": "Will Solana dip to $55 on December 21?",
+    "ts": "2026-12-21T08:23:57.599308",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x1018fa33923d8b0f4b0f8a0822ee045d46027264",
+    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
     "whale_signal": "COMPRAR NO"
   }
 ]
