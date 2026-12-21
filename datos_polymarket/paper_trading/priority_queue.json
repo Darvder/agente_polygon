@@ -1,10 +1,18 @@
 [
   {
-    "id": "7819379",
-    "pregunta": "Will Bitcoin reach $47,500 in December?",
-    "ts": "2026-12-21T01:57:35.033497",
+    "id": "690683",
+    "pregunta": "Will Variational launch a token by December 31, 2026?",
+    "ts": "2026-12-21T02:09:07.392867",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0x707c97a6b47f3d52ea15cde884a3e6053f158e84",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7957375",
+    "pregunta": "Will Bitcoin dip to $44,000 December 21-27?",
+    "ts": "2026-12-21T02:09:10.259175",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
     "whale_signal": "COMPRAR NO"
   }
 ]
