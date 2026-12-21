@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7760829",
+    "pregunta": "Will Donald Trump post 80-99 Truth Social posts from December 15 to December 22, 2026?",
+    "ts": "2026-12-21T11:13:26.341089",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x279c5de35108afc30b99f09e595555b428e92b82",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7760860",
+    "pregunta": "Will Elon Musk post 280-299 tweets from December 15 to December 22, 2026?",
+    "ts": "2026-12-21T11:13:32.253289",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x279c5de35108afc30b99f09e595555b428e92b82",
+    "whale_signal": "COMPRAR NO"
+  }
+]
