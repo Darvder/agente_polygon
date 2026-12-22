@@ -1,18 +1,42 @@
 [
   {
-    "id": "7649692",
-    "pregunta": "Will Bitcoin's cryptography be broken by December 31, 2028?",
-    "ts": "2026-12-21T19:16:38.263456",
+    "id": "7587385",
+    "pregunta": "Taylor Swift pregnant by June 30, 2027?",
+    "ts": "2026-12-21T19:27:01.897685",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "6999517",
-    "pregunta": "Will 5 Jensen Huang affairs be reported by December 31?",
-    "ts": "2026-12-21T19:16:41.170113",
+    "id": "7918202",
+    "pregunta": "Will PPI YoY be 5.2% or less in December?",
+    "ts": "2026-12-21T19:27:02.938239",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x30687f44db250f7d914acb4ddc9634c3400e083d",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7523812",
+    "pregunta": "Will Nscale default before 2028?",
+    "ts": "2026-12-21T19:27:04.148007",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7829131",
+    "pregunta": "Will Marco Rubio visit Cuba by June 30, 2027?",
+    "ts": "2026-12-21T19:27:05.351318",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7800133",
+    "pregunta": "Will WTI Crude Oil (WTI) hit (HIGH) $85 in December?",
+    "ts": "2026-12-21T19:27:11.632031",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x680ba60548d383b775c024b90a49031fd6251077",
     "whale_signal": "COMPRAR NO"
   }
 ]
