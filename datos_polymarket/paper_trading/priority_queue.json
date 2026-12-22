@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "7938235",
+    "pregunta": "Will the highest temperature in Sao Paulo be 35\u00b0C on December 22?",
+    "ts": "2026-12-22T12:54:13.383530",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x881713021866ab84467b2b552b6cd7a51ac9cda8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7938234",
+    "pregunta": "Will the highest temperature in Sao Paulo be 34\u00b0C on December 22?",
+    "ts": "2026-12-22T12:54:14.537108",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x881713021866ab84467b2b552b6cd7a51ac9cda8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7957372",
+    "pregunta": "Will Bitcoin reach $48,000 December 21-27?",
+    "ts": "2026-12-22T12:54:16.388529",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17dbae6fecba1c02bd673887b3cd94b75529c1e8",
+    "whale_signal": "COMPRAR NO"
+  }
+]
