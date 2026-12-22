@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": "7891795",
+    "pregunta": "Will Waymo launch in Minneapolis, MN by December 31, 2027?",
+    "ts": "2026-12-22T03:34:02.270443",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x27719c4345baba6782f9bb5c62cb1c48447d6d24",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7891796",
+    "pregunta": "Will Waymo launch in Munich, Germany by December 31, 2027?",
+    "ts": "2026-12-22T03:34:03.311882",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x27719c4345baba6782f9bb5c62cb1c48447d6d24",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7773990",
+    "pregunta": "Will the Fed's upper bound reach 5.0% or higher in 2027?",
+    "ts": "2026-12-22T03:34:05.187027",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8a7b576b7a53ef54876f9eca18bcd84f12d8782f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7837779",
+    "pregunta": "Will the price of Bitcoin be above $46,000 on December 22?",
+    "ts": "2026-12-22T03:34:07.202763",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x97bcb1873605e3b07e74898e2050974c8bf930cd",
+    "whale_signal": "COMPRAR NO"
+  }
+]
