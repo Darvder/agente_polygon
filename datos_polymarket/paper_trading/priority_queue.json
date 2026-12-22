@@ -1,10 +1,18 @@
 [
   {
-    "id": "7978119",
-    "pregunta": "Will Bitcoin reach $50,000 on December 22?",
-    "ts": "2026-12-22T18:43:03.750847",
+    "id": "6355332",
+    "pregunta": "Will the US birth rate in 2026 be 52.5 or higher?",
+    "ts": "2026-12-22T18:56:08.138276",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xcc500cbcc8b7cf5bd21975ebbea34f21b5644c82",
+    "whale_wallet": "0x9fba7e50516445d0e4a40a715db791b7645c8a1c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7126246",
+    "pregunta": "US-Canada deal to cut Section 338 tariffs by December 30, 2027?",
+    "ts": "2026-12-22T18:56:09.299053",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9fba7e50516445d0e4a40a715db791b7645c8a1c",
     "whale_signal": "COMPRAR NO"
   }
 ]
