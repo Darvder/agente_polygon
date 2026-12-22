@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7760862",
+    "pregunta": "Will Elon Musk post 320-339 tweets from December 15 to December 22, 2026?",
+    "ts": "2026-12-22T02:49:54.315320",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbac4990827365cd6458abd90c4c42cd41dc51ab2",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "559661",
+    "pregunta": "Will Jon Ossoff win the 2028 Democratic presidential nomination?",
+    "ts": "2026-12-22T02:49:56.253192",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x325ffba605229bc469235161a6cab3c154a4fd42",
+    "whale_signal": "COMPRAR NO"
+  }
+]
