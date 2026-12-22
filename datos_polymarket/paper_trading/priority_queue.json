@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "7402687",
+    "pregunta": "Will the next Claude Opus model (5.6+) debut at a score of at least 1505 by June 30, 2027?",
+    "ts": "2026-12-22T01:49:24.063862",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4db4c6223aa98013b7b3ab494643268c523ea21f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5076073",
+    "pregunta": "Will the next Claude Opus model (5.6+) debut at a score of at least 1550 by June 30, 2027?",
+    "ts": "2026-12-22T01:49:25.246234",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4db4c6223aa98013b7b3ab494643268c523ea21f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5076019",
+    "pregunta": "Will the next Claude Opus model (5.6+) debut at a score of at least 1510 by June 30, 2027?",
+    "ts": "2026-12-22T01:49:26.425660",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4db4c6223aa98013b7b3ab494643268c523ea21f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7737798",
+    "pregunta": "Will 3 Fed rate hikes happen in 2027?",
+    "ts": "2026-12-22T01:49:32.438602",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7737431",
+    "pregunta": "Will G42 default before 2028?",
+    "ts": "2026-12-22T01:49:34.335385",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_signal": "COMPRAR NO"
+  }
+]
