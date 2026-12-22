@@ -1,26 +1,42 @@
 [
   {
-    "id": "7276619",
-    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
-    "ts": "2026-12-22T18:07:31.002474",
+    "id": "7488575",
+    "pregunta": "US x Iran effective ceasefire continues through December 31, 2026?",
+    "ts": "2026-12-22T18:15:08.750826",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
+    "whale_wallet": "0x5ead05a39f5e652d67e4c22dcf6993a0869661dd",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7580708",
-    "pregunta": "Will Bitcoin reach $52,500 in December?",
-    "ts": "2026-12-22T18:07:36.328259",
+    "id": "7994639",
+    "pregunta": "Will the US nationalize AI compute by December 31, 2029?",
+    "ts": "2026-12-22T18:15:10.485383",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7994638",
+    "pregunta": "Will the US nationalize AI compute by December 31, 2028?",
+    "ts": "2026-12-22T18:15:11.502884",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7561663",
+    "pregunta": "Will Bitcoin reach $55,000 in December?",
+    "ts": "2026-12-22T18:15:13.344214",
     "origen": "whale_copytrader",
     "whale_wallet": "0xb2dcc7021ceaa78c55f42a1ea4cd75cfb16bb433",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7523818",
-    "pregunta": "Will Fluidstack default before 2028?",
-    "ts": "2026-12-22T18:07:38.254705",
+    "id": "7560590",
+    "pregunta": "Cloudflare warning revealed as an elliptic-curve weakness by March 31?",
+    "ts": "2026-12-22T18:15:14.949916",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xadaf137fbfe5e20ed662fa72bb69a4ab6fce3da0",
+    "whale_wallet": "0x9140cb3294681cc3d7b944124b87babd2c6c2449",
     "whale_signal": "COMPRAR NO"
   }
 ]
