@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7362358",
+    "pregunta": "Will the average Ornn H200 rental price in March 2027 be above $5.00?",
+    "ts": "2026-12-21T22:58:37.995618",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xcce2b7c71f21e358b8e5e797e586cbc03160d58b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7866395",
+    "pregunta": "Will the price of Bitcoin be above $46,000 on December 23?",
+    "ts": "2026-12-21T22:58:39.808416",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe392d6cc6a012f306cef646f79114eb6f351c023",
+    "whale_signal": "COMPRAR NO"
+  }
+]
