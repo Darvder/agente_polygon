@@ -2,33 +2,9 @@
   {
     "id": "7957408",
     "pregunta": "Will Ethereum reach $1,600 December 21-27?",
-    "ts": "2026-12-22T12:32:22.018262",
+    "ts": "2026-12-22T12:34:57.761020",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7580709",
-    "pregunta": "Will Ethereum reach $1,600 in December?",
-    "ts": "2026-12-22T12:32:23.060546",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7729422",
-    "pregunta": "Will Bitcoin reach $50,000 in December?",
-    "ts": "2026-12-22T12:32:24.109600",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7882168",
-    "pregunta": "Will the price of Bitcoin be above $44,000 on December 24?",
-    "ts": "2026-12-22T12:32:25.311359",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0x17dbae6fecba1c02bd673887b3cd94b75529c1e8",
     "whale_signal": "COMPRAR NO"
   }
 ]
