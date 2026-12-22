@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "id": "7735654",
+    "pregunta": "Will Japan\u2019s November 2026 unemployment rate be 2.5%?",
+    "ts": "2026-12-22T01:09:30.366233",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd7e52fcc07840400652ff9bbb404f996d7584c4a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7937026",
+    "pregunta": "Will the lowest temperature in New York City be between 38\u00b0F and 39\u00b0F on December 22?",
+    "ts": "2026-12-22T01:09:31.547917",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd7e52fcc07840400652ff9bbb404f996d7584c4a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7340307",
+    "pregunta": "Magdalena Andersson announced resignation or removal by March 31, 2027?",
+    "ts": "2026-12-22T01:09:32.728764",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd7e52fcc07840400652ff9bbb404f996d7584c4a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7935986",
+    "pregunta": "Will the highest temperature in Moscow be 4\u00b0C on December 22?",
+    "ts": "2026-12-22T01:09:33.908800",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd7e52fcc07840400652ff9bbb404f996d7584c4a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7935640",
+    "pregunta": "Will the highest temperature in Warsaw be 7\u00b0C on December 22?",
+    "ts": "2026-12-22T01:09:36.053942",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x389fffb8d93abf7aeebed476f4a6a707ee53480a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7794321",
+    "pregunta": "Will Raphael Warnock not announce a run for the Democratic nomination before 2028?",
+    "ts": "2026-12-22T01:09:37.233577",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x389fffb8d93abf7aeebed476f4a6a707ee53480a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7794322",
+    "pregunta": "Will Raphael Warnock run but lose the 2028 Democratic nomination?",
+    "ts": "2026-12-22T01:09:38.262570",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x389fffb8d93abf7aeebed476f4a6a707ee53480a",
+    "whale_signal": "COMPRAR NO"
+  }
+]
