@@ -1,58 +1,34 @@
 [
   {
-    "id": "7978173",
-    "pregunta": "Will Ethereum reach $1,550 on December 22?",
-    "ts": "2026-12-22T16:09:14.217121",
+    "id": "7612115",
+    "pregunta": "Will Ethereum dip to $1,300 in December?",
+    "ts": "2026-12-22T16:20:41.734390",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x6f96470acb0cb1a3b0bb610ca7523c11f8d5be3e",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7866417",
-    "pregunta": "Will the price of Solana be above $60 on December 23?",
-    "ts": "2026-12-22T16:09:15.426186",
+    "id": "1339768",
+    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "ts": "2026-12-22T16:20:42.827723",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x6f96470acb0cb1a3b0bb610ca7523c11f8d5be3e",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7978125",
-    "pregunta": "Will Bitcoin reach $48,000 on December 22?",
-    "ts": "2026-12-22T16:09:16.446266",
+    "id": "7704689",
+    "pregunta": "Will Ethereum reach $1,750 by December 31, 2026?",
+    "ts": "2026-12-22T16:20:44.019707",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x6f96470acb0cb1a3b0bb610ca7523c11f8d5be3e",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7866397",
-    "pregunta": "Will the price of Bitcoin be above $48,000 on December 23?",
-    "ts": "2026-12-22T16:09:17.466714",
+    "id": "7494928",
+    "pregunta": "Will Solana dip to $50 in December?",
+    "ts": "2026-12-22T16:20:45.115643",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x6f96470acb0cb1a3b0bb610ca7523c11f8d5be3e",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7866369",
-    "pregunta": "Will the price of Bitcoin be between $44,000 and $46,000 on December 23?",
-    "ts": "2026-12-22T16:09:20.309633",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7866371",
-    "pregunta": "Will the price of Bitcoin be between $46,000 and $48,000 on December 23?",
-    "ts": "2026-12-22T16:09:21.329814",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7866395",
-    "pregunta": "Will the price of Bitcoin be above $46,000 on December 23?",
-    "ts": "2026-12-22T16:09:22.535370",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
   }
 ]
