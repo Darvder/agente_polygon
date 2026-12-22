@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": "7362373",
+    "pregunta": "Will the average Ornn H200 rental price in June 2027 be above $4.00?",
+    "ts": "2026-12-22T00:16:12.576629",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277655",
+    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $10.50?",
+    "ts": "2026-12-22T00:16:13.610910",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277467",
+    "pregunta": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
+    "ts": "2026-12-22T00:16:14.643090",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7729422",
+    "pregunta": "Will Bitcoin reach $50,000 in December?",
+    "ts": "2026-12-22T00:16:16.307274",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  }
+]
