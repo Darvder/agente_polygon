@@ -1,26 +1,18 @@
 [
   {
-    "id": "7523814",
-    "pregunta": "Will Applied Digital default before 2028?",
-    "ts": "2026-12-22T07:38:24.335781",
+    "id": "7277951",
+    "pregunta": "Will the average Ornn B200 rental price in March 2027 be above $8.50?",
+    "ts": "2026-12-22T07:48:32.832288",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7523812",
-    "pregunta": "Will Nscale default before 2028?",
-    "ts": "2026-12-22T07:38:25.366773",
+    "id": "7278018",
+    "pregunta": "Will the average Ornn H100 rental price in February 2027 be above $2.60?",
+    "ts": "2026-12-22T07:48:33.855541",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7523815",
-    "pregunta": "Will Core Scientific default before 2028?",
-    "ts": "2026-12-22T07:38:26.384947",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_wallet": "0x748ac19f73c96312e98227f49f65699542943c56",
     "whale_signal": "COMPRAR NO"
   }
 ]
