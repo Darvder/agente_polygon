@@ -1,26 +1,10 @@
 [
   {
-    "id": "2431413",
-    "pregunta": "Will Anthropic have the best AI model at the end of December 2026?",
-    "ts": "2026-12-22T06:38:39.903560",
+    "id": "7729422",
+    "pregunta": "Will Bitcoin reach $50,000 in December?",
+    "ts": "2026-12-22T06:43:49.043303",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x3f3bfc6d754e416699793901ffb12ddeee9f1d77",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7029711",
-    "pregunta": "Will Marco Rubio leave the Trump administration before 2028?",
-    "ts": "2026-12-22T06:38:43.080413",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x3f3bfc6d754e416699793901ffb12ddeee9f1d77",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "2431414",
-    "pregunta": "Will OpenAI have the best AI model at the end of December 2026?",
-    "ts": "2026-12-22T06:38:44.099587",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x3f3bfc6d754e416699793901ffb12ddeee9f1d77",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   }
 ]
