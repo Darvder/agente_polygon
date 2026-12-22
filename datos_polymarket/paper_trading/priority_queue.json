@@ -1,10 +1,18 @@
 [
   {
-    "id": "7978137",
-    "pregunta": "Will Bitcoin dip to $44,000 on December 22?",
-    "ts": "2026-12-22T00:39:11.006187",
+    "id": "3215012",
+    "pregunta": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+    "ts": "2026-12-22T00:50:32.685308",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x096f5aa775c6f9904508625a5c3836ffedb9194d",
+    "whale_wallet": "0x74471a007ddcc488f6d57b5e86dfb35a8d48a16d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6328829",
+    "pregunta": "Next Muse Spark (1.4+) released by December 31, 2026?",
+    "ts": "2026-12-22T00:50:35.654085",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xfc7612db87dc5d3b234fb673eda2858f9de00ad0",
     "whale_signal": "COMPRAR NO"
   }
 ]
