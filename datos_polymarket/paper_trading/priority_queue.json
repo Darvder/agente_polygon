@@ -1,10 +1,18 @@
 [
   {
-    "id": "7978122",
-    "pregunta": "Will Bitcoin reach $49,000 on December 22?",
-    "ts": "2026-12-22T16:58:00.328090",
+    "id": "7523815",
+    "pregunta": "Will Core Scientific default before 2028?",
+    "ts": "2026-12-22T17:17:09.965995",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7991258",
+    "pregunta": "Will Anthropic's market cap hit $3T before 2028?",
+    "ts": "2026-12-22T17:17:11.068942",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
     "whale_signal": "COMPRAR NO"
   }
 ]
