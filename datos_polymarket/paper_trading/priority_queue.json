@@ -1,10 +1,50 @@
 [
   {
-    "id": "690683",
-    "pregunta": "Will Variational launch a token by December 31, 2026?",
-    "ts": "2026-12-22T11:29:36.422528",
+    "id": "7523886",
+    "pregunta": "US-Iran Nuclear Deal by December 31, 2027?",
+    "ts": "2026-12-22T11:34:05.043568",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x02dfecb4f59e6440b7a64774a465d1197c43b85a",
+    "whale_wallet": "0x5c29b2ca441c040f0f637d0a852594bb65b8358e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2431413",
+    "pregunta": "Will Anthropic have the best AI model at the end of December 2026?",
+    "ts": "2026-12-22T11:34:06.084432",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5c29b2ca441c040f0f637d0a852594bb65b8358e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6355332",
+    "pregunta": "Will the US birth rate in 2026 be 52.5 or higher?",
+    "ts": "2026-12-22T11:34:07.240039",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5c29b2ca441c040f0f637d0a852594bb65b8358e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7390308",
+    "pregunta": "Jensen Huang announced resignation or removal again by June 30, 2027?",
+    "ts": "2026-12-22T11:34:08.295365",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5c29b2ca441c040f0f637d0a852594bb65b8358e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7729422",
+    "pregunta": "Will Bitcoin reach $50,000 in December?",
+    "ts": "2026-12-22T11:34:13.046660",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbb8e35c58195397ee29beee3f2bd3bb326e82bee",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5998480",
+    "pregunta": "Russia x Ukraine ceasefire by December 31, 2027?",
+    "ts": "2026-12-22T11:34:14.906440",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x48eec168fba4eb296ef39c57a009c43dc646008c",
     "whale_signal": "COMPRAR NO"
   }
 ]
