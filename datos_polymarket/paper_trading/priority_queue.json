@@ -1,106 +1,42 @@
 [
   {
-    "id": "7962263",
-    "pregunta": "Will Google (GOOGL) close above $285 on December 22?",
-    "ts": "2026-12-22T09:55:23.019874",
+    "id": "1345233",
+    "pregunta": "Will OpenAI\u2019s market cap be between $1.25T and $1.5T at market close on IPO day by December 31, 2027?",
+    "ts": "2026-12-22T10:06:43.828143",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_wallet": "0xd5d823826f0c454cca44940f195916c8e1439536",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7966825",
-    "pregunta": "Will Alphabet Inc. (GOOGL) hit (LOW) $285 Week of December 21 2026?",
-    "ts": "2026-12-22T09:55:24.051099",
+    "id": "1345235",
+    "pregunta": "Will OpenAI not IPO by December 31, 2027?",
+    "ts": "2026-12-22T10:06:44.990563",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_wallet": "0xd5d823826f0c454cca44940f195916c8e1439536",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7962251",
-    "pregunta": "Will Microsoft (MSFT) close above $460 on December 22?",
-    "ts": "2026-12-22T09:55:25.081002",
+    "id": "1345232",
+    "pregunta": "Will OpenAI\u2019s market cap be between $1T and $1.25T at market close on IPO day by December 31, 2027?",
+    "ts": "2026-12-22T10:06:46.030871",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_wallet": "0xd5d823826f0c454cca44940f195916c8e1439536",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7962264",
-    "pregunta": "Will Google (GOOGL) close above $290 on December 22?",
-    "ts": "2026-12-22T09:55:26.110558",
+    "id": "7559110",
+    "pregunta": "Will Satoshi move any Bitcoin by December 31, 2027?",
+    "ts": "2026-12-22T10:06:48.023604",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_wallet": "0x66e7ce01c6831b8a2503d09edd6167152ee68bcd",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7913062",
-    "pregunta": "Will Robinhood Markets, Inc. (HOOD) hit (HIGH) $77.50 Week of December 21 2026?",
-    "ts": "2026-12-22T09:55:27.140630",
+    "id": "7360130",
+    "pregunta": "Will NVIDIA (NVDA) Q4 Data Center revenue be above $125B?",
+    "ts": "2026-12-22T10:06:52.430317",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7913017",
-    "pregunta": "Will Rocket Lab USA, Inc. (RKLB) hit (LOW) $54 Week of December 21 2026?",
-    "ts": "2026-12-22T09:55:28.170701",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7913151",
-    "pregunta": "Will South Korea ETF (EWY) hit (LOW) $122 Week of December 21 2026?",
-    "ts": "2026-12-22T09:55:29.200316",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7913152",
-    "pregunta": "Will South Korea ETF (EWY) hit (LOW) $121 Week of December 21 2026?",
-    "ts": "2026-12-22T09:55:31.069920",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x17559efac103ac7f361be37ec0b93888d4c55aac",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7913015",
-    "pregunta": "Will Rocket Lab USA, Inc. (RKLB) hit (LOW) $56 Week of December 21 2026?",
-    "ts": "2026-12-22T09:55:32.139804",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x17559efac103ac7f361be37ec0b93888d4c55aac",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7962287",
-    "pregunta": "Will NVIDIA (NVDA) close above $135 on December 22?",
-    "ts": "2026-12-22T09:55:33.187697",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x17559efac103ac7f361be37ec0b93888d4c55aac",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7912634",
-    "pregunta": "Will Microsoft Corporation (MSFT) hit (LOW) $450 Week of December 21 2026?",
-    "ts": "2026-12-22T09:55:34.230883",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x17559efac103ac7f361be37ec0b93888d4c55aac",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7966877",
-    "pregunta": "Will Rocket Lab USA, Inc. (RKLB) hit (HIGH) $64 in December?",
-    "ts": "2026-12-22T09:55:35.272988",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x17559efac103ac7f361be37ec0b93888d4c55aac",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7912633",
-    "pregunta": "Will Microsoft (MSFT) finish week of December 21 above $460?",
-    "ts": "2026-12-22T09:55:38.169663",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x38d812aff0b79f3bf5da2a477f780bcc163eea7c",
+    "whale_wallet": "0x66e7ce01c6831b8a2503d09edd6167152ee68bcd",
     "whale_signal": "COMPRAR NO"
   }
 ]
