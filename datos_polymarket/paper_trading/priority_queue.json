@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "2431414",
+    "pregunta": "Will OpenAI have the best AI model at the end of December 2026?",
+    "ts": "2026-12-22T06:02:35.533385",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe95e726d0ca927874f3998d815bfec51d19261f2",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7589016",
+    "pregunta": "Will Azerbaijan join the Abraham Accords before 2028?",
+    "ts": "2026-12-22T06:02:38.981100",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x975bc0e368b7f1771d4a559f637ecaabd41f149b",
+    "whale_signal": "COMPRAR NO"
+  }
+]
