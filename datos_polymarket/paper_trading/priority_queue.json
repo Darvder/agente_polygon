@@ -1,10 +1,26 @@
 [
   {
-    "id": "4906129",
-    "pregunta": "US announces end of Iranian blockade by March 31, 2027?",
-    "ts": "2026-12-21T22:13:27.337878",
+    "id": "7929930",
+    "pregunta": "Next Gemini Helium released by February 28, 2027?",
+    "ts": "2026-12-21T22:19:13.550445",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x1fb5d3ba3e6a72f098fb9cf5fe5e08ff1f4ccabd",
+    "whale_wallet": "0xa7d2ec6680f4e5f6ab0da244d8006eec3e20f954",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7929931",
+    "pregunta": "Next Gemini Helium released by March 31, 2027?",
+    "ts": "2026-12-21T22:19:14.578022",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa7d2ec6680f4e5f6ab0da244d8006eec3e20f954",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7506658",
+    "pregunta": "Will Sheikh Hasina return to Bangladesh by December 31?",
+    "ts": "2026-12-21T22:19:16.295748",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x150d33e5f78ace785719c7fc7901b0254e39e174",
     "whale_signal": "COMPRAR NO"
   }
 ]
