@@ -1,10 +1,26 @@
 [
   {
-    "id": "1087074",
-    "pregunta": "Will any AI model reach a Chatbot Arena score of at least 1550 by December 31?",
-    "ts": "2026-12-22T06:55:52.329445",
+    "id": "7277467",
+    "pregunta": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
+    "ts": "2026-12-22T07:11:28.614643",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
+    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7276619",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
+    "ts": "2026-12-22T07:11:29.694381",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1339768",
+    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "ts": "2026-12-22T07:11:35.036943",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xae834d50aebb7dedba18903d134804d6c1262baf",
     "whale_signal": "COMPRAR NO"
   }
 ]
