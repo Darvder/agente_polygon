@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7612069",
+    "pregunta": "Will Bitcoin dip to $42,500 in December?",
+    "ts": "2026-12-21T20:59:45.430451",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa42dcbd880f9b32ad8ea06ef78d3323295f12e9a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7494893",
+    "pregunta": "Will Bitcoin dip to $40,000 in December?",
+    "ts": "2026-12-21T20:59:46.473567",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa42dcbd880f9b32ad8ea06ef78d3323295f12e9a",
+    "whale_signal": "COMPRAR NO"
+  }
+]
