@@ -1,18 +1,26 @@
 [
   {
-    "id": "7362358",
-    "pregunta": "Will the average Ornn H200 rental price in March 2027 be above $5.00?",
-    "ts": "2026-12-21T22:58:37.995618",
+    "id": "7277948",
+    "pregunta": "Will the average Ornn B200 rental price in March 2027 be above $10.00?",
+    "ts": "2026-12-21T23:10:45.682056",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xcce2b7c71f21e358b8e5e797e586cbc03160d58b",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7866395",
-    "pregunta": "Will the price of Bitcoin be above $46,000 on December 23?",
-    "ts": "2026-12-21T22:58:39.808416",
+    "id": "690683",
+    "pregunta": "Will Variational launch a token by December 31, 2026?",
+    "ts": "2026-12-21T23:10:49.719674",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xe392d6cc6a012f306cef646f79114eb6f351c023",
+    "whale_wallet": "0xa3e9a711841e655def080044768452b60f4263d0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7957367",
+    "pregunta": "Will Bitcoin reach $50,000 December 21-27?",
+    "ts": "2026-12-21T23:10:52.353642",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   }
 ]
