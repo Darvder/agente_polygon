@@ -1,26 +1,10 @@
 [
   {
-    "id": "7403818",
-    "pregunta": "Another NVIDIA board member announced resignation or removal by December 31, 2027?",
-    "ts": "2026-12-21T20:09:06.955084",
+    "id": "7957367",
+    "pregunta": "Will Bitcoin reach $50,000 December 21-27?",
+    "ts": "2026-12-21T20:13:46.988764",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "561974",
-    "pregunta": "Will J.D. Vance win the 2028 Republican presidential nomination?",
-    "ts": "2026-12-21T20:09:07.996989",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7277785",
-    "pregunta": "Will the average Ornn B300 rental price in June 2027 be above $11.00?",
-    "ts": "2026-12-21T20:09:09.153271",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
+    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
     "whale_signal": "COMPRAR NO"
   }
 ]
