@@ -1,18 +1,26 @@
 [
   {
-    "id": "7523815",
-    "pregunta": "Will Core Scientific default before 2028?",
-    "ts": "2026-12-22T17:17:09.965995",
+    "id": "7018612",
+    "pregunta": "Aleksandar Vu\u010di\u0107 arrested by June 30, 2027?",
+    "ts": "2026-12-22T17:22:25.250339",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_wallet": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7991258",
-    "pregunta": "Will Anthropic's market cap hit $3T before 2028?",
-    "ts": "2026-12-22T17:17:11.068942",
+    "id": "2977727",
+    "pregunta": "Will someone else be the #1 searched actor on Google this year?",
+    "ts": "2026-12-22T17:22:26.465672",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_wallet": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7978119",
+    "pregunta": "Will Bitcoin reach $50,000 on December 22?",
+    "ts": "2026-12-22T17:22:29.538779",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   }
 ]
