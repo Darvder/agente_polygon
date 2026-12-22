@@ -1,10 +1,26 @@
 [
   {
-    "id": "690683",
-    "pregunta": "Will Variational launch a token by December 31, 2026?",
-    "ts": "2026-12-22T07:23:39.038110",
+    "id": "7523814",
+    "pregunta": "Will Applied Digital default before 2028?",
+    "ts": "2026-12-22T07:38:24.335781",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9ff2cc6a3529b7a8baad7ecbe9a397e2f754d02b",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7523812",
+    "pregunta": "Will Nscale default before 2028?",
+    "ts": "2026-12-22T07:38:25.366773",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7523815",
+    "pregunta": "Will Core Scientific default before 2028?",
+    "ts": "2026-12-22T07:38:26.384947",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
     "whale_signal": "COMPRAR NO"
   }
 ]
