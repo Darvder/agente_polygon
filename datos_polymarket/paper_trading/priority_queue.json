@@ -1,10 +1,42 @@
 [
   {
-    "id": "4906129",
-    "pregunta": "US announces end of Iranian blockade by March 31, 2027?",
-    "ts": "2026-12-23T10:27:26.053704",
+    "id": "7982571",
+    "pregunta": "Will NVIDIA (NVDA) close above $135 on December 23?",
+    "ts": "2026-12-23T10:39:44.217601",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x4e617ec97e179213f7b4b751d706713453fb82ee",
+    "whale_wallet": "0x17559efac103ac7f361be37ec0b93888d4c55aac",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7988451",
+    "pregunta": "Will South Korea ETF (EWY) hit (HIGH) $127 Week of December 21 2026?",
+    "ts": "2026-12-23T10:39:45.403241",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17559efac103ac7f361be37ec0b93888d4c55aac",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7913145",
+    "pregunta": "Will South Korea ETF (EWY) hit (HIGH) $128 Week of December 21 2026?",
+    "ts": "2026-12-23T10:39:46.499937",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17559efac103ac7f361be37ec0b93888d4c55aac",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7913144",
+    "pregunta": "Will South Korea ETF (EWY) hit (HIGH) $129 Week of December 21 2026?",
+    "ts": "2026-12-23T10:39:47.550074",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17559efac103ac7f361be37ec0b93888d4c55aac",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7913143",
+    "pregunta": "Will South Korea ETF (EWY) hit (HIGH) $130 Week of December 21 2026?",
+    "ts": "2026-12-23T10:39:48.641976",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17559efac103ac7f361be37ec0b93888d4c55aac",
     "whale_signal": "COMPRAR NO"
   }
 ]
