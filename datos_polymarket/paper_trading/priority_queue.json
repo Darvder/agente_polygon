@@ -1,10 +1,66 @@
 [
   {
-    "id": "7278007",
-    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.70?",
-    "ts": "2026-12-23T01:18:32.134140",
+    "id": "7362375",
+    "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $5.50?",
+    "ts": "2026-12-23T01:30:09.708428",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
+    "whale_wallet": "0xf3fa24ccca4b2eb320eed99828cdec812eb87be3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278008",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.60?",
+    "ts": "2026-12-23T01:30:10.743378",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf3fa24ccca4b2eb320eed99828cdec812eb87be3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278004",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $3.00?",
+    "ts": "2026-12-23T01:30:11.778900",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf3fa24ccca4b2eb320eed99828cdec812eb87be3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277733",
+    "pregunta": "Will the average Ornn B300 rental price in March 2027 be above $10.00?",
+    "ts": "2026-12-23T01:30:12.836238",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf3fa24ccca4b2eb320eed99828cdec812eb87be3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277951",
+    "pregunta": "Will the average Ornn B200 rental price in March 2027 be above $8.50?",
+    "ts": "2026-12-23T01:30:14.020887",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf3fa24ccca4b2eb320eed99828cdec812eb87be3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277952",
+    "pregunta": "Will the average Ornn B200 rental price in March 2027 be above $8.00?",
+    "ts": "2026-12-23T01:30:15.232226",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf3fa24ccca4b2eb320eed99828cdec812eb87be3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "690683",
+    "pregunta": "Will Variational launch a token by December 31, 2026?",
+    "ts": "2026-12-23T01:30:17.068747",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2216c46f0aeae50285b9d363f17e8675f6d90430",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7403821",
+    "pregunta": "Another NVIDIA board member announced resignation or removal by March 31, 2027?",
+    "ts": "2026-12-23T01:30:25.723127",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc0f6ecc51a1cee18cd3a872d08ccef7487bbc24f",
     "whale_signal": "COMPRAR NO"
   }
 ]
