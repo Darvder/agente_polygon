@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "8000645",
+    "pregunta": "Will Bitcoin dip to $46,000 on December 23?",
+    "ts": "2026-12-23T13:14:26.915798",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1390948",
+    "pregunta": "Will Tesla sell a Cybercab for 30k or less in 2026?",
+    "ts": "2026-12-23T13:14:29.734984",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe840cc6602e01ff74a413036f0afd8e3c91e53d4",
+    "whale_signal": "COMPRAR NO"
+  }
+]
