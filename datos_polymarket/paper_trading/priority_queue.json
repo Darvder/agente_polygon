@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "id": "8000645",
+    "pregunta": "Will Bitcoin dip to $46,000 on December 23?",
+    "ts": "2026-12-23T00:24:42.202698",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x096f5aa775c6f9904508625a5c3836ffedb9194d",
+    "whale_signal": "COMPRAR NO"
+  }
+]
