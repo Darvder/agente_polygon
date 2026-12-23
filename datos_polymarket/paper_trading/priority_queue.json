@@ -1,10 +1,18 @@
 [
   {
-    "id": "7669265",
-    "pregunta": "Will the U.S. invade Iran by June 30, 2027?",
-    "ts": "2026-12-23T00:01:27.501260",
+    "id": "7278005",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.90?",
+    "ts": "2026-12-23T00:08:33.622408",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xdd1db2f6caa04a8bc5c7b86b340ff7a64ceebbf0",
+    "whale_wallet": "0xf3fa24ccca4b2eb320eed99828cdec812eb87be3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362370",
+    "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $6.00?",
+    "ts": "2026-12-23T00:08:34.658338",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf3fa24ccca4b2eb320eed99828cdec812eb87be3",
     "whale_signal": "COMPRAR NO"
   }
 ]
