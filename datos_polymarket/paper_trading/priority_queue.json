@@ -1,10 +1,90 @@
 [
   {
-    "id": "1339768",
-    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-    "ts": "2026-12-23T08:59:09.678079",
+    "id": "7565335",
+    "pregunta": "Will Luke Littler win the 2027 PDC World Darts Championship?",
+    "ts": "2026-12-23T09:09:51.269239",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x914eee11dafaafdae647fa3c9d1537a92348dea4",
+    "whale_wallet": "0xdebbe89ceb32828a99648bca497684f5209ceedb",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7978796",
+    "pregunta": "Will the highest temperature in Wuhan be 7\u00b0C on December 24?",
+    "ts": "2026-12-23T09:09:54.149890",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeb1b3ef2729ab7be83e1337ec81f24467c7f87c0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8003911",
+    "pregunta": "Will the highest temperature in New York City be between 52\u00b0F and 53\u00b0F on December 25?",
+    "ts": "2026-12-23T09:09:55.206459",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeb1b3ef2729ab7be83e1337ec81f24467c7f87c0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8001229",
+    "pregunta": "Will the highest temperature in Ankara be 12\u00b0C on December 25?",
+    "ts": "2026-12-23T09:09:56.249469",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeb1b3ef2729ab7be83e1337ec81f24467c7f87c0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7978990",
+    "pregunta": "Will the highest temperature in Karachi be 25\u00b0C on December 24?",
+    "ts": "2026-12-23T09:09:57.294142",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeb1b3ef2729ab7be83e1337ec81f24467c7f87c0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7980217",
+    "pregunta": "Will the highest temperature in Houston be between 50\u00b0F and 51\u00b0F on December 24?",
+    "ts": "2026-12-23T09:09:58.339472",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeb1b3ef2729ab7be83e1337ec81f24467c7f87c0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8001313",
+    "pregunta": "Will the highest temperature in Shanghai be 10\u00b0C on December 25?",
+    "ts": "2026-12-23T09:09:59.386280",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeb1b3ef2729ab7be83e1337ec81f24467c7f87c0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7980207",
+    "pregunta": "Will the highest temperature in Austin be between 56\u00b0F and 57\u00b0F on December 24?",
+    "ts": "2026-12-23T09:10:00.432167",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeb1b3ef2729ab7be83e1337ec81f24467c7f87c0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7960093",
+    "pregunta": "Will the highest temperature in Atlanta be between 64\u00b0F and 65\u00b0F on December 23?",
+    "ts": "2026-12-23T09:10:01.473483",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeb1b3ef2729ab7be83e1337ec81f24467c7f87c0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8003977",
+    "pregunta": "Will the highest temperature in Houston be between 60\u00b0F and 61\u00b0F on December 25?",
+    "ts": "2026-12-23T09:10:02.511203",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeb1b3ef2729ab7be83e1337ec81f24467c7f87c0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8001228",
+    "pregunta": "Will the highest temperature in Ankara be 11\u00b0C on December 25?",
+    "ts": "2026-12-23T09:10:03.558643",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeb1b3ef2729ab7be83e1337ec81f24467c7f87c0",
     "whale_signal": "COMPRAR NO"
   }
 ]
