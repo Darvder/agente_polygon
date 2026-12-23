@@ -1,18 +1,26 @@
 [
   {
-    "id": "7829911",
-    "pregunta": "Will Elon Musk post 380-399 tweets from December 18 to December 25, 2026?",
-    "ts": "2026-12-23T13:56:22.346556",
+    "id": "7950552",
+    "pregunta": "Exact Score: Olympiacos Piraeus 1 - 0 AEK Athens?",
+    "ts": "2026-12-23T14:17:36.231715",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x5116ee15e86bc8878b90ac8a8514e38511eb58c4",
+    "whale_wallet": "0xbb6418f9db6d1c765965dc4c9d48cd5b4d2bdb86",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7929024",
-    "pregunta": "Exact Score: Smouha SC 0 - 0 Pyramids FC?",
-    "ts": "2026-12-23T13:56:26.654957",
+    "id": "7513110",
+    "pregunta": "Will the total domestic gross for \"Dune: Part Three\" be between $275M and $300M by January 31?",
+    "ts": "2026-12-23T14:17:38.120020",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xce967a4a6980a79a71642896296e61df703e1bd1",
+    "whale_wallet": "0xe2b1fc269d0c2e27da11fadd1d9596fe28227d2a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7967468",
+    "pregunta": "Will \"Avengers: Doomsday\" gross at least $140M on its 2nd weekend?",
+    "ts": "2026-12-23T14:17:39.164920",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe2b1fc269d0c2e27da11fadd1d9596fe28227d2a",
     "whale_signal": "COMPRAR NO"
   }
 ]
