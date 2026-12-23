@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "7929862",
+    "pregunta": "U.S. anti-cartel operation outside of the U.S. by January 31, 2027?",
+    "ts": "2026-12-22T22:50:01.702753",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x38f50488b14a87769e0c5cd6c514b6c2e8ec6824",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6280952",
+    "pregunta": "Ukraine election called by December 31, 2027?",
+    "ts": "2026-12-22T22:50:02.856273",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x38f50488b14a87769e0c5cd6c514b6c2e8ec6824",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7872209",
+    "pregunta": "Russia x Ukraine major prisoner exchange by December 31, 2026?",
+    "ts": "2026-12-22T22:50:04.013482",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x38f50488b14a87769e0c5cd6c514b6c2e8ec6824",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7703284",
+    "pregunta": "Next Russia-Ukraine senior diplomatic meeting by January 15, 2027?",
+    "ts": "2026-12-22T22:50:05.173334",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x38f50488b14a87769e0c5cd6c514b6c2e8ec6824",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7523775",
+    "pregunta": "US x Cuba diplomatic meeting by January 31, 2027?",
+    "ts": "2026-12-22T22:50:06.336471",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x38f50488b14a87769e0c5cd6c514b6c2e8ec6824",
+    "whale_signal": "COMPRAR NO"
+  }
+]
