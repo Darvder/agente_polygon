@@ -1,10 +1,74 @@
 [
   {
-    "id": "7866373",
-    "pregunta": "Will the price of Bitcoin be between $48,000 and $50,000 on December 23?",
-    "ts": "2026-12-23T04:53:09.574007",
+    "id": "1339768",
+    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "ts": "2026-12-23T05:20:37.692150",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
+    "whale_wallet": "0xb24a0112b04c09dc2a21955e33ad66af01dc3fde",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6322992",
+    "pregunta": "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?",
+    "ts": "2026-12-23T05:20:39.613175",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x74e8ca4e8d9502b8740402d902b92dfe129e438f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3377511",
+    "pregunta": "Will Amanda Seyfried win Best Supporting Actress at the 99th Academy Awards?",
+    "ts": "2026-12-23T05:20:41.553541",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5285317299793f2be34cb7b98240f17e3492bd80",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7988675",
+    "pregunta": "Will Jensen Huang say \"Elon\" or \"Musk\" during his CES 2027 keynote?",
+    "ts": "2026-12-23T05:20:42.597233",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5285317299793f2be34cb7b98240f17e3492bd80",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7929941",
+    "pregunta": "Will the next Gemini model family be named Gemini Cobalt?",
+    "ts": "2026-12-23T05:20:43.639543",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5285317299793f2be34cb7b98240f17e3492bd80",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7984285",
+    "pregunta": "Will SpaceX have between 100-119 launches in 2027?",
+    "ts": "2026-12-23T05:20:44.846118",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5285317299793f2be34cb7b98240f17e3492bd80",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7359095",
+    "pregunta": "Will Broadcom (AVGO) get a credit rating downgrade before 2028?",
+    "ts": "2026-12-23T05:20:45.889195",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5285317299793f2be34cb7b98240f17e3492bd80",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7891794",
+    "pregunta": "Will Waymo launch in Madrid, Spain by December 31, 2027?",
+    "ts": "2026-12-23T05:20:47.097531",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5285317299793f2be34cb7b98240f17e3492bd80",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7891800",
+    "pregunta": "Will Waymo launch in Pittsburgh, PA by December 31, 2027?",
+    "ts": "2026-12-23T05:20:48.303540",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5285317299793f2be34cb7b98240f17e3492bd80",
     "whale_signal": "COMPRAR NO"
   }
 ]
