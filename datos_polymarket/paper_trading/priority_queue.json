@@ -1,18 +1,10 @@
 [
   {
-    "id": "7926733",
-    "pregunta": "Will Elon Musk post 165-189 tweets from December 21 to December 23, 2026?",
-    "ts": "2026-12-23T10:59:25.101139",
+    "id": "7882170",
+    "pregunta": "Will the price of Bitcoin be above $46,000 on December 24?",
+    "ts": "2026-12-23T11:12:11.944453",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xdcaa2cf1ee2132a9f53ef3b95eb69ab60f88eeeb",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7926732",
-    "pregunta": "Will Elon Musk post 140-164 tweets from December 21 to December 23, 2026?",
-    "ts": "2026-12-23T10:59:26.145497",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xdcaa2cf1ee2132a9f53ef3b95eb69ab60f88eeeb",
+    "whale_wallet": "0x55be7aa03ecfbe37aa5460db791205f7ac9ddca3",
     "whale_signal": "COMPRAR NO"
   }
 ]
