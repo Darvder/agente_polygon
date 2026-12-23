@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "2923400",
+    "pregunta": "Will Nikos Dendias be the next Prime Minister of Greece?",
+    "ts": "2026-12-23T17:34:54.634446",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2605084391e0ae0847e13c94e91a2b2f40e40934",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5419411",
+    "pregunta": "Zelenskyy out as Ukraine president by June 30, 2027?",
+    "ts": "2026-12-23T17:34:56.337570",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0dde1b35552efae5aa3759aedb6fa7b2d6f594c3",
+    "whale_signal": "COMPRAR NO"
+  }
+]
