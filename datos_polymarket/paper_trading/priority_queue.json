@@ -1,10 +1,26 @@
 [
   {
-    "id": "7277657",
-    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $9.50?",
-    "ts": "2026-12-23T15:29:40.989493",
+    "id": "7565335",
+    "pregunta": "Will Luke Littler win the 2027 PDC World Darts Championship?",
+    "ts": "2026-12-23T15:42:58.394533",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_wallet": "0x970998da056e60c707d9b1fc55cfdf3d68c252ab",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1390948",
+    "pregunta": "Will Tesla sell a Cybercab for 30k or less in 2026?",
+    "ts": "2026-12-23T15:43:00.403768",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x99518fa0d201e7542ea2b852809da5a5c8d811bd",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2127309",
+    "pregunta": "Will Javier Milei win the 2027 Argentina presidential election?",
+    "ts": "2026-12-23T15:43:03.292294",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5e9ffe7473eba7fa54ff7ec5032f70310b3991db",
     "whale_signal": "COMPRAR NO"
   }
 ]
