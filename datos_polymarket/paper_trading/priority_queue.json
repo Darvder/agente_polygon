@@ -1,10 +1,42 @@
 [
   {
-    "id": "7560183",
-    "pregunta": "Pete Hegseth out as Secretary of Defense by June 30, 2027?",
-    "ts": "2026-12-23T14:39:19.443234",
+    "id": "7669610",
+    "pregunta": "Israel x Iran ceasefire continues through January 31, 2027?",
+    "ts": "2026-12-23T14:49:28.448430",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x17b8dd10eb8657c495fe04a469c956fcc301d5d1",
+    "whale_wallet": "0x6bab66c4bb24c96ed14dcca0f0979b38a6830fe5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7669611",
+    "pregunta": "Israel x Iran ceasefire continues through March 31, 2027?",
+    "ts": "2026-12-23T14:49:29.484709",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6bab66c4bb24c96ed14dcca0f0979b38a6830fe5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7675499",
+    "pregunta": "Israel x Iran ceasefire continues through February 28, 2027?",
+    "ts": "2026-12-23T14:49:30.517444",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6bab66c4bb24c96ed14dcca0f0979b38a6830fe5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7506891",
+    "pregunta": "Russia x Ukraine ceasefire by June 30, 2027?",
+    "ts": "2026-12-23T14:49:32.694931",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe8dc200c0e3c71d0d96957d5488d2426e0cc3e53",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "690683",
+    "pregunta": "Will Variational launch a token by December 31, 2026?",
+    "ts": "2026-12-23T14:49:34.616173",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9faf6ad69ca18d39d8245a512f94e028a4ee856d",
     "whale_signal": "COMPRAR NO"
   }
 ]
