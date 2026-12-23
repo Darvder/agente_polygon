@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7829911",
+    "pregunta": "Will Elon Musk post 380-399 tweets from December 18 to December 25, 2026?",
+    "ts": "2026-12-23T13:56:22.346556",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5116ee15e86bc8878b90ac8a8514e38511eb58c4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7929024",
+    "pregunta": "Exact Score: Smouha SC 0 - 0 Pyramids FC?",
+    "ts": "2026-12-23T13:56:26.654957",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xce967a4a6980a79a71642896296e61df703e1bd1",
+    "whale_signal": "COMPRAR NO"
+  }
+]
