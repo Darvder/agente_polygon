@@ -1,18 +1,42 @@
 [
   {
-    "id": "7957367",
-    "pregunta": "Will Bitcoin reach $50,000 December 21-27?",
-    "ts": "2026-12-23T12:27:24.887119",
+    "id": "690683",
+    "pregunta": "Will Variational launch a token by December 31, 2026?",
+    "ts": "2026-12-23T12:41:03.642626",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x10d1621578a6986ebbf4b12701df3ce5c6fad66d",
+    "whale_wallet": "0x03755e6557ea48255f0a99c0022eea52455ea565",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8000645",
-    "pregunta": "Will Bitcoin dip to $46,000 on December 23?",
-    "ts": "2026-12-23T12:27:25.923444",
+    "id": "716942",
+    "pregunta": "Will there be at least 10000 measles cases in the U.S. in 2026?",
+    "ts": "2026-12-23T12:41:05.377822",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x10d1621578a6986ebbf4b12701df3ce5c6fad66d",
+    "whale_wallet": "0x3c46ad7364f7f9bdb424516987c1ae0f91dd7893",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7746098",
+    "pregunta": "Will there be at least 10500 measles cases in the U.S. in 2026?",
+    "ts": "2026-12-23T12:41:06.399846",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3c46ad7364f7f9bdb424516987c1ae0f91dd7893",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7957375",
+    "pregunta": "Will Bitcoin dip to $44,000 December 21-27?",
+    "ts": "2026-12-23T12:41:08.033406",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7957367",
+    "pregunta": "Will Bitcoin reach $50,000 December 21-27?",
+    "ts": "2026-12-23T12:41:09.061345",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
   }
 ]
