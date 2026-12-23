@@ -1,42 +1,26 @@
 [
   {
-    "id": "7982571",
-    "pregunta": "Will NVIDIA (NVDA) close above $135 on December 23?",
-    "ts": "2026-12-23T10:39:44.217601",
+    "id": "1339768",
+    "pregunta": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "ts": "2026-12-23T10:51:04.344898",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x17559efac103ac7f361be37ec0b93888d4c55aac",
+    "whale_wallet": "0x3f3bfc6d754e416699793901ffb12ddeee9f1d77",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7988451",
-    "pregunta": "Will South Korea ETF (EWY) hit (HIGH) $127 Week of December 21 2026?",
-    "ts": "2026-12-23T10:39:45.403241",
+    "id": "2431414",
+    "pregunta": "Will OpenAI have the best AI model at the end of December 2026?",
+    "ts": "2026-12-23T10:51:05.384563",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x17559efac103ac7f361be37ec0b93888d4c55aac",
+    "whale_wallet": "0x3f3bfc6d754e416699793901ffb12ddeee9f1d77",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7913145",
-    "pregunta": "Will South Korea ETF (EWY) hit (HIGH) $128 Week of December 21 2026?",
-    "ts": "2026-12-23T10:39:46.499937",
+    "id": "7519908",
+    "pregunta": "Will Russia target Kyiv on December 24, 2026?",
+    "ts": "2026-12-23T10:51:07.226905",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x17559efac103ac7f361be37ec0b93888d4c55aac",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7913144",
-    "pregunta": "Will South Korea ETF (EWY) hit (HIGH) $129 Week of December 21 2026?",
-    "ts": "2026-12-23T10:39:47.550074",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x17559efac103ac7f361be37ec0b93888d4c55aac",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7913143",
-    "pregunta": "Will South Korea ETF (EWY) hit (HIGH) $130 Week of December 21 2026?",
-    "ts": "2026-12-23T10:39:48.641976",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x17559efac103ac7f361be37ec0b93888d4c55aac",
+    "whale_wallet": "0xc4c1246af95cf0cfe70448f08a1a3655b6e77324",
     "whale_signal": "COMPRAR NO"
   }
 ]
