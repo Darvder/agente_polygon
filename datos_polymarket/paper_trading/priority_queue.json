@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "7978619",
+    "pregunta": "Will the highest temperature in Seoul (Incheon) be 6\u00b0C on December 24?",
+    "ts": "2026-12-23T13:24:04.493171",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x881713021866ab84467b2b552b6cd7a51ac9cda8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7978618",
+    "pregunta": "Will the highest temperature in Seoul (Incheon) be 5\u00b0C on December 24?",
+    "ts": "2026-12-23T13:24:05.545142",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x881713021866ab84467b2b552b6cd7a51ac9cda8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8000645",
+    "pregunta": "Will Bitcoin dip to $46,000 on December 23?",
+    "ts": "2026-12-23T13:24:07.484822",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc6a2910714d2febe8730f8386277641f7c1fc9b7",
+    "whale_signal": "COMPRAR NO"
+  }
+]
