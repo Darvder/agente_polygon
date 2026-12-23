@@ -1,34 +1,10 @@
 [
   {
-    "id": "7960126",
-    "pregunta": "Will the highest temperature in Austin be between 58\u00b0F and 59\u00b0F on December 23?",
-    "ts": "2026-12-22T23:49:37.229512",
+    "id": "7669265",
+    "pregunta": "Will the U.S. invade Iran by June 30, 2027?",
+    "ts": "2026-12-23T00:01:27.501260",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x77f069c3233901628c89d0e8ea5bb510a2822b1f",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7978664",
-    "pregunta": "Will the highest temperature in Munich be 8\u00b0C on December 24?",
-    "ts": "2026-12-22T23:49:38.409133",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x77f069c3233901628c89d0e8ea5bb510a2822b1f",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7978738",
-    "pregunta": "Will the highest temperature in Milan be 10\u00b0C on December 24?",
-    "ts": "2026-12-22T23:49:39.446504",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x77f069c3233901628c89d0e8ea5bb510a2822b1f",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7957938",
-    "pregunta": "Will the highest temperature in Madrid be 12\u00b0C on December 23?",
-    "ts": "2026-12-22T23:49:40.487509",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x77f069c3233901628c89d0e8ea5bb510a2822b1f",
+    "whale_wallet": "0xdd1db2f6caa04a8bc5c7b86b340ff7a64ceebbf0",
     "whale_signal": "COMPRAR NO"
   }
 ]
