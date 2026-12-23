@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "7277467",
+    "pregunta": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
+    "ts": "2026-12-23T04:03:12.605676",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5a0d0c6eee71b96db16e5e271e0fa724be8dfa97",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3145037",
+    "pregunta": "Will You Can See Everything win Best Picture at the 99th Academy Awards?",
+    "ts": "2026-12-23T04:03:13.797508",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5a0d0c6eee71b96db16e5e271e0fa724be8dfa97",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7929932",
+    "pregunta": "Next general-purpose Gemini model released by December 31, 2026?",
+    "ts": "2026-12-23T04:03:14.841044",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5a0d0c6eee71b96db16e5e271e0fa724be8dfa97",
+    "whale_signal": "COMPRAR NO"
+  }
+]
