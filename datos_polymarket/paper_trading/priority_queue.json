@@ -1,10 +1,18 @@
 [
   {
-    "id": "7276619",
-    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
-    "ts": "2026-12-23T09:43:21.667471",
+    "id": "7179282",
+    "pregunta": "Will Anthropic\u2019s market capitalization be between $1.50T and $1.75T at the end of December 2026?",
+    "ts": "2026-12-23T10:01:58.008931",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x264cbb7263b0c336c58fb5a5de1773896e6bbaca",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6999516",
+    "pregunta": "Will 4 Jensen Huang affairs be reported by December 31?",
+    "ts": "2026-12-23T10:02:01.668110",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8958c64bd64d05f907eebde17b44e36c830ae945",
     "whale_signal": "COMPRAR NO"
   }
 ]
