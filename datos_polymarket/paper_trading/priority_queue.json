@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "6404251",
+    "pregunta": "Will the Bank of Russia increase the key rate by 50+ bps at the February meeting?",
+    "ts": "2026-12-24T18:23:32.749350",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9fba7e50516445d0e4a40a715db791b7645c8a1c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7987134",
+    "pregunta": "Will Trump sign the chip export bill on or before December 24?",
+    "ts": "2026-12-24T18:23:37.145572",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x34dabb463594b4de13cc583c33d83d5a46bdc155",
+    "whale_signal": "COMPRAR NO"
+  }
+]
