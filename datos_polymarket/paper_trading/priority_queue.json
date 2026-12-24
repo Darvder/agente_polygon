@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "id": "7882172",
+    "pregunta": "Will the price of Bitcoin be above $48,000 on December 24?",
+    "ts": "2026-12-24T08:48:56.667316",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd815fdafaf2670074f89a4ac60a55d5a99d97ca8",
+    "whale_signal": "COMPRAR NO"
+  }
+]
