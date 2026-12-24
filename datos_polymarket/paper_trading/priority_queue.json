@@ -1,10 +1,34 @@
 [
   {
-    "id": "7278018",
-    "pregunta": "Will the average Ornn H100 rental price in February 2027 be above $2.60?",
-    "ts": "2026-12-23T19:09:15.703871",
+    "id": "7277467",
+    "pregunta": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
+    "ts": "2026-12-23T19:20:48.211098",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6072056",
+    "pregunta": "Will Anthropic's valuation hit (HIGH) $2.25T by December 31?",
+    "ts": "2026-12-23T19:20:49.251283",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278007",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.70?",
+    "ts": "2026-12-23T19:20:51.341587",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7559111",
+    "pregunta": "Will Satoshi move any Bitcoin by June 30, 2027?",
+    "ts": "2026-12-23T19:20:57.340611",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe9523e5059c436d9a8a3a1f2f08fa977a2b11964",
     "whale_signal": "COMPRAR NO"
   }
 ]
