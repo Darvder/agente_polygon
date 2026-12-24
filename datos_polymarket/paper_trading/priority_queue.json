@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "5730983",
+    "pregunta": "Pedro S\u00e1nchez out as PM of Spain by January 15, 2027?",
+    "ts": "2026-12-24T00:06:07.029850",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd6321c049c527e8a622d6aa35f514ae74f798afb",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7835496",
+    "pregunta": "Will the total domestic gross for \"Avengers: Doomsday\" be less than $800M by December 31?",
+    "ts": "2026-12-24T00:06:08.800617",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe2b1fc269d0c2e27da11fadd1d9596fe28227d2a",
+    "whale_signal": "COMPRAR NO"
+  }
+]
