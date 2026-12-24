@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "6999516",
+    "pregunta": "Will 4 Jensen Huang affairs be reported by December 31?",
+    "ts": "2026-12-24T04:33:29.984125",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa2ac9772ec9477f2afc0ead7454014cc6cfc7f76",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7872209",
+    "pregunta": "Russia x Ukraine major prisoner exchange by December 31, 2026?",
+    "ts": "2026-12-24T04:33:31.187193",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa2ac9772ec9477f2afc0ead7454014cc6cfc7f76",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7488575",
+    "pregunta": "US x Iran effective ceasefire continues through December 31, 2026?",
+    "ts": "2026-12-24T04:33:32.228943",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa2ac9772ec9477f2afc0ead7454014cc6cfc7f76",
+    "whale_signal": "COMPRAR NO"
+  }
+]
