@@ -1,10 +1,18 @@
 [
   {
-    "id": "7704689",
-    "pregunta": "Will Ethereum reach $1,750 by December 31, 2026?",
-    "ts": "2026-12-24T02:56:14.857469",
+    "id": "7829912",
+    "pregunta": "Will Elon Musk post 400-419 tweets from December 18 to December 25, 2026?",
+    "ts": "2026-12-24T03:08:18.706753",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xd4f5ccac4ab4c1280b0d6c28549792216efdb743",
+    "whale_wallet": "0x047cd5ac17f54f0bf903078a3a7eb2dc35cffe7e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7155684",
+    "pregunta": "Cuban regime falls by June 30, 2027?",
+    "ts": "2026-12-24T03:08:19.827718",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x047cd5ac17f54f0bf903078a3a7eb2dc35cffe7e",
     "whale_signal": "COMPRAR NO"
   }
 ]
