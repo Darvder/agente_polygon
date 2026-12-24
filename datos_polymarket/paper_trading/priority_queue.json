@@ -1,10 +1,34 @@
 [
   {
-    "id": "7882172",
-    "pregunta": "Will the price of Bitcoin be above $48,000 on December 24?",
-    "ts": "2026-12-24T08:48:56.667316",
+    "id": "7277952",
+    "pregunta": "Will the average Ornn B200 rental price in March 2027 be above $8.00?",
+    "ts": "2026-12-24T08:59:31.356485",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xd815fdafaf2670074f89a4ac60a55d5a99d97ca8",
+    "whale_wallet": "0xf3fa24ccca4b2eb320eed99828cdec812eb87be3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277657",
+    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $9.50?",
+    "ts": "2026-12-24T08:59:32.375897",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf3fa24ccca4b2eb320eed99828cdec812eb87be3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277656",
+    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $10.00?",
+    "ts": "2026-12-24T08:59:33.395481",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf3fa24ccca4b2eb320eed99828cdec812eb87be3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4906129",
+    "pregunta": "US announces end of Iranian blockade by March 31, 2027?",
+    "ts": "2026-12-24T08:59:34.526554",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf3fa24ccca4b2eb320eed99828cdec812eb87be3",
     "whale_signal": "COMPRAR NO"
   }
 ]
