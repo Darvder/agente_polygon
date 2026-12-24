@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": "7957367",
+    "pregunta": "Will Bitcoin reach $50,000 December 21-27?",
+    "ts": "2026-12-24T13:58:32.781731",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7905910",
+    "pregunta": "Will the price of Bitcoin be above $48,000 on December 25?",
+    "ts": "2026-12-24T13:58:33.829488",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1426259",
+    "pregunta": "Will Export-control chip security become law this year?",
+    "ts": "2026-12-24T13:58:38.134747",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17b8dd10eb8657c495fe04a469c956fcc301d5d1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3566247",
+    "pregunta": "Livvy Dunne and Paul Skenes engaged in 2026?",
+    "ts": "2026-12-24T13:58:41.406186",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17b8dd10eb8657c495fe04a469c956fcc301d5d1",
+    "whale_signal": "COMPRAR NO"
+  }
+]
