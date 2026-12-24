@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7729422",
+    "pregunta": "Will Bitcoin reach $50,000 in December?",
+    "ts": "2026-12-24T14:13:02.505861",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0b698bb07ddbbd61b0f044e3bb1ef54667139a41",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8024604",
+    "pregunta": "Will Bitcoin dip to $47,500 in December?",
+    "ts": "2026-12-24T14:13:05.766125",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0b698bb07ddbbd61b0f044e3bb1ef54667139a41",
+    "whale_signal": "COMPRAR NO"
+  }
+]
