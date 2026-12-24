@@ -1,34 +1,18 @@
 [
   {
-    "id": "8013605",
-    "pregunta": "Will the price of Bitcoin be above $46,000 on December 30?",
-    "ts": "2026-12-24T03:28:57.706451",
+    "id": "2431414",
+    "pregunta": "Will OpenAI have the best AI model at the end of December 2026?",
+    "ts": "2026-12-24T03:34:18.962376",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xd19a89752cd5dd978c25db68158e210faf56be97",
+    "whale_wallet": "0xa17c835ebfdf047b3fac932609846ea3b9b0c1f4",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7278009",
-    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.50?",
-    "ts": "2026-12-24T03:28:59.345519",
+    "id": "8013825",
+    "pregunta": "Will Bitcoin dip to $45,000 in December?",
+    "ts": "2026-12-24T03:34:21.044475",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7277955",
-    "pregunta": "Will the average Ornn B200 rental price in March 2027 be above $6.50?",
-    "ts": "2026-12-24T03:29:00.366482",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7277905",
-    "pregunta": "Will the average Ornn B200 rental price in January 2027 be above $8.00?",
-    "ts": "2026-12-24T03:29:01.387096",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
+    "whale_wallet": "0x5f4e89e9a7e8b18e260c74e5e1b2e071ad46848c",
     "whale_signal": "COMPRAR NO"
   }
 ]
