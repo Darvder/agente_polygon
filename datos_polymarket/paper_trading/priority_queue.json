@@ -1,26 +1,10 @@
 [
   {
-    "id": "7559111",
-    "pregunta": "Will Satoshi move any Bitcoin by June 30, 2027?",
-    "ts": "2026-12-24T02:34:31.000716",
+    "id": "690683",
+    "pregunta": "Will Variational launch a token by December 31, 2026?",
+    "ts": "2026-12-24T02:38:44.520592",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb8a76dd32290ca2e36c657ade1eca5cad86ff655",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "6392759",
-    "pregunta": "Will the Republican Party control the House after the 2028 elections?",
-    "ts": "2026-12-24T02:34:32.020527",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xb8a76dd32290ca2e36c657ade1eca5cad86ff655",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "6392758",
-    "pregunta": "Will the Democratic Party control the House after the 2028 elections?",
-    "ts": "2026-12-24T02:34:33.042136",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xb8a76dd32290ca2e36c657ade1eca5cad86ff655",
+    "whale_wallet": "0xf866adc4abc1a0b46fa927a22f323268f8a7eb17",
     "whale_signal": "COMPRAR NO"
   }
 ]
