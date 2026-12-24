@@ -1,18 +1,26 @@
 [
   {
-    "id": "2431414",
-    "pregunta": "Will OpenAI have the best AI model at the end of December 2026?",
-    "ts": "2026-12-24T09:47:29.342962",
+    "id": "7704664",
+    "pregunta": "Will Bitcoin reach $55,000 by December 31, 2026?",
+    "ts": "2026-12-24T10:06:18.054453",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x836960eba14bb3dec013fc50d2be66808db2f584",
+    "whale_wallet": "0x36625d44b2dc4c12a7da717da2a13af383fbd710",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7978994",
-    "pregunta": "Will the highest temperature in Karachi be 27\u00b0C on December 24?",
-    "ts": "2026-12-24T09:47:32.062258",
+    "id": "7580708",
+    "pregunta": "Will Bitcoin reach $52,500 in December?",
+    "ts": "2026-12-24T10:06:33.553723",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9ceb4d2992766f7d11f0280499ae125b9a1dafcf",
+    "whale_wallet": "0xc2e6fcc15a1f255f3be43df64cc025f3fdedcc3a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7561663",
+    "pregunta": "Will Bitcoin reach $55,000 in December?",
+    "ts": "2026-12-24T10:06:34.623420",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc2e6fcc15a1f255f3be43df64cc025f3fdedcc3a",
     "whale_signal": "COMPRAR NO"
   }
 ]
