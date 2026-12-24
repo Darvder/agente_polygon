@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "7987396",
+    "pregunta": "Will Trump veto the chip export bill?",
+    "ts": "2026-12-24T02:17:17.517192",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf8b9f7aa9586aaf86d2a71265d31c0a1677e5411",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7872212",
+    "pregunta": "Russia x Ukraine prisoner exchange by December 31, 2026?",
+    "ts": "2026-12-24T02:17:18.549483",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf8b9f7aa9586aaf86d2a71265d31c0a1677e5411",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7872198",
+    "pregunta": "Will Russia and Ukraine hold any diplomatic meeting by December 31, 2026?",
+    "ts": "2026-12-24T02:17:19.582263",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf8b9f7aa9586aaf86d2a71265d31c0a1677e5411",
+    "whale_signal": "COMPRAR NO"
+  }
+]
