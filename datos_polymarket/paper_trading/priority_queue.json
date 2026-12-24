@@ -1,10 +1,18 @@
 [
   {
-    "id": "7966116",
-    "pregunta": "Will Doumbe win by KO/TKO/DQ?",
-    "ts": "2026-12-24T05:48:53.030138",
+    "id": "7988650",
+    "pregunta": "Will Trump say \"Love\" 4+ times during his NORAD Santa calls?",
+    "ts": "2026-12-24T05:59:16.555995",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x37a42bd47eb73f4b6f63b6bf8cd383188a0180f4",
+    "whale_wallet": "0xde18162d38cd41fd8c27872584d9451120427ca8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7829910",
+    "pregunta": "Will Elon Musk post 360-379 tweets from December 18 to December 25, 2026?",
+    "ts": "2026-12-24T05:59:17.688924",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xde18162d38cd41fd8c27872584d9451120427ca8",
     "whale_signal": "COMPRAR NO"
   }
 ]
