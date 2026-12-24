@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "7882174",
+    "pregunta": "Will the price of Bitcoin be above $50,000 on December 24?",
+    "ts": "2026-12-24T10:14:06.245837",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7580708",
+    "pregunta": "Will Bitcoin reach $52,500 in December?",
+    "ts": "2026-12-24T10:14:10.233347",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc2e6fcc15a1f255f3be43df64cc025f3fdedcc3a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7561663",
+    "pregunta": "Will Bitcoin reach $55,000 in December?",
+    "ts": "2026-12-24T10:14:11.282029",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc2e6fcc15a1f255f3be43df64cc025f3fdedcc3a",
+    "whale_signal": "COMPRAR NO"
+  }
+]
