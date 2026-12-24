@@ -1,1 +1,74 @@
-[]
+[
+  {
+    "id": "3359139",
+    "pregunta": "Will Apple\u2019s market capitalization be between $4.50T and $5.00T at the end of 2026?",
+    "ts": "2026-12-24T09:38:49.093770",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x38d812aff0b79f3bf5da2a477f780bcc163eea7c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7912771",
+    "pregunta": "Will Meta (META) finish week of December 21 above $730?",
+    "ts": "2026-12-24T09:38:50.314642",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x38d812aff0b79f3bf5da2a477f780bcc163eea7c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7581067",
+    "pregunta": "Will S&P 500 (SPY) hit (HIGH) $740 in December?",
+    "ts": "2026-12-24T09:38:51.532358",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x38d812aff0b79f3bf5da2a477f780bcc163eea7c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7912591",
+    "pregunta": "Will Apple (AAPL) close at $340-$345 on the final day of trading of the week of Dec 21 \u2013 Dec 25?",
+    "ts": "2026-12-24T09:38:52.575018",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x38d812aff0b79f3bf5da2a477f780bcc163eea7c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7912716",
+    "pregunta": "Will Google (GOOGL) close at $290-$295 on the final day of trading of the week of Dec 21 \u2013 Dec 25?",
+    "ts": "2026-12-24T09:38:53.618670",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x38d812aff0b79f3bf5da2a477f780bcc163eea7c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "690683",
+    "pregunta": "Will Variational launch a token by December 31, 2026?",
+    "ts": "2026-12-24T09:38:55.524981",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1e91193fd5af37e966c7a038dab304127de9b6d2",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7912887",
+    "pregunta": "Will Palantir (PLTR) close at $208-$210 on the final day of trading of the week of Dec 21 \u2013 Dec 25?",
+    "ts": "2026-12-24T09:38:58.327792",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7912654",
+    "pregunta": "Will Amazon (AMZN) close at $270-$275 on the final day of trading of the week of Dec 21 \u2013 Dec 25?",
+    "ts": "2026-12-24T09:38:59.396062",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7912978",
+    "pregunta": "Will Micron (MU) finish week of December 21 above $770?",
+    "ts": "2026-12-24T09:39:00.439813",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  }
+]
