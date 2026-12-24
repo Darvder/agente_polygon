@@ -1,10 +1,34 @@
 [
   {
+    "id": "690683",
+    "pregunta": "Will Variational launch a token by December 31, 2026?",
+    "ts": "2026-12-24T16:49:44.808854",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xcea6c977884de51bc1709560e66be626f5023cfd",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7559111",
+    "pregunta": "Will Satoshi move any Bitcoin by June 30, 2027?",
+    "ts": "2026-12-24T16:49:46.606093",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x51dfa0828c1049e4eeaa09dd2c4af5a8ea55458f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5203096",
+    "pregunta": "Russia military action against an EU country by December 31, 2027?",
+    "ts": "2026-12-24T16:49:47.626898",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x51dfa0828c1049e4eeaa09dd2c4af5a8ea55458f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
     "id": "7966116",
     "pregunta": "Will Doumbe win by KO/TKO/DQ?",
-    "ts": "2026-12-24T16:39:17.721099",
+    "ts": "2026-12-24T16:49:50.272423",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x765e6a480ae3f05c3f2e6c50f4575f17f9cd36dd",
+    "whale_wallet": "0xea60da1e766bcf7c3839364d84e5038fff32cfaf",
     "whale_signal": "COMPRAR NO"
   }
 ]
