@@ -1,18 +1,42 @@
 [
   {
-    "id": "7780692",
-    "pregunta": "US announces end of Iranian blockade by June 30, 2027?",
-    "ts": "2026-12-24T12:58:56.581516",
+    "id": "5203112",
+    "pregunta": "Will Russia invade another country by December 31, 2027?",
+    "ts": "2026-12-24T13:03:26.688822",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x21064fd320bfd5a86f8c92a94d3209edf4154dea",
+    "whale_wallet": "0x8b71010f8d18ccce16a37434778117ee2d6b8044",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7155711",
-    "pregunta": "US announces end of Iranian blockade by February 28, 2027?",
-    "ts": "2026-12-24T12:58:57.610839",
+    "id": "561974",
+    "pregunta": "Will J.D. Vance win the 2028 Republican presidential nomination?",
+    "ts": "2026-12-24T13:03:27.837247",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x21064fd320bfd5a86f8c92a94d3209edf4154dea",
+    "whale_wallet": "0x8b71010f8d18ccce16a37434778117ee2d6b8044",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5998480",
+    "pregunta": "Russia x Ukraine ceasefire by December 31, 2027?",
+    "ts": "2026-12-24T13:03:28.885507",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8b71010f8d18ccce16a37434778117ee2d6b8044",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5194535",
+    "pregunta": "Will the Iranian regime fall before 2028?",
+    "ts": "2026-12-24T13:03:29.939772",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8b71010f8d18ccce16a37434778117ee2d6b8044",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7957363",
+    "pregunta": "Will Bitcoin reach $52,000 December 21-27?",
+    "ts": "2026-12-24T13:03:31.798360",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   }
 ]
