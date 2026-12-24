@@ -1,26 +1,10 @@
 [
   {
-    "id": "690683",
-    "pregunta": "Will Variational launch a token by December 31, 2026?",
-    "ts": "2026-12-24T15:21:29.307360",
+    "id": "920402",
+    "pregunta": "Variational FDV above $800M one day after launch?",
+    "ts": "2026-12-24T15:28:38.260429",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x44dabe09f4c0d31435be1df63ed299e5207fe225",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8014227",
-    "pregunta": "Will Bitcoin dip to $46,000 December 21-27?",
-    "ts": "2026-12-24T15:21:31.327149",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7929933",
-    "pregunta": "Next general-purpose Gemini model released by January 15, 2027?",
-    "ts": "2026-12-24T15:21:33.339015",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x1713994e7f85988d5ff8f3dd4087baf31dc8cf11",
+    "whale_wallet": "0x9e629e1a537b41146b748cea7fc4e24808be65de",
     "whale_signal": "COMPRAR NO"
   }
 ]
