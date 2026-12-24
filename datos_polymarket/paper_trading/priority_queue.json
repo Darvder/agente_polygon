@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7492519",
+    "pregunta": "Will Anthropic (ANT) 2027 revenue be above $120B?",
+    "ts": "2026-12-24T08:06:31.949241",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x05ab749a8554fb7c852238c271d384bae6798145",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7891789",
+    "pregunta": "Will Waymo launch in Boston, MA by December 31, 2027?",
+    "ts": "2026-12-24T08:06:34.581305",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc808e7855e3ff6baebcfe9aec6965d86eafefffe",
+    "whale_signal": "COMPRAR NO"
+  }
+]
