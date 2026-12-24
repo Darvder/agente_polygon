@@ -1,42 +1,58 @@
 [
   {
-    "id": "7882172",
-    "pregunta": "Will the price of Bitcoin be above $48,000 on December 24?",
-    "ts": "2026-12-23T21:19:51.659206",
+    "id": "7729383",
+    "pregunta": "Will December 2026 Core CPI MoM be 0.1%?",
+    "ts": "2026-12-23T21:29:17.922209",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x19e60d23a8fba10bba4459eac669e129c64b3d37",
+    "whale_wallet": "0x1c3e24224559bf9cc0f8b895a305f2f30372176d",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8014149",
-    "pregunta": "Will Donald Trump publicly insult Kevin Warsh by June 30, 2027?",
-    "ts": "2026-12-23T21:19:53.326472",
+    "id": "7729384",
+    "pregunta": "Will December 2026 Core CPI MoM be 0.2%?",
+    "ts": "2026-12-23T21:29:20.092348",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x38f50488b14a87769e0c5cd6c514b6c2e8ec6824",
+    "whale_wallet": "0x1c3e24224559bf9cc0f8b895a305f2f30372176d",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8014158",
-    "pregunta": "Will Jessica Tisch be out as New York City Police Commissioner by December 31, 2027?",
-    "ts": "2026-12-23T21:19:54.366526",
+    "id": "7729385",
+    "pregunta": "Will December 2026 Core CPI MoM be 0.3%?",
+    "ts": "2026-12-23T21:29:21.134377",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x38f50488b14a87769e0c5cd6c514b6c2e8ec6824",
+    "whale_wallet": "0x1c3e24224559bf9cc0f8b895a305f2f30372176d",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8014132",
-    "pregunta": "Rahul Gandhi arrested by June 30, 2027?",
-    "ts": "2026-12-23T21:19:55.408831",
+    "id": "5194659",
+    "pregunta": "Will the median home value in the US be less than $403,000 on December 31?",
+    "ts": "2026-12-23T21:29:22.932068",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x38f50488b14a87769e0c5cd6c514b6c2e8ec6824",
+    "whale_wallet": "0x23679ad688b8a568110d2218350a76980de44be4",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277666",
-    "pregunta": "Will the average Ornn B300 rental price in February 2027 be above $10.00?",
-    "ts": "2026-12-23T21:19:57.248964",
+    "id": "7891459",
+    "pregunta": "Will open-weight models take between 75% and 80% of OpenRouter tokens the week of December 20, 2027?",
+    "ts": "2026-12-23T21:29:23.970517",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x05ab749a8554fb7c852238c271d384bae6798145",
+    "whale_wallet": "0x23679ad688b8a568110d2218350a76980de44be4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7988674",
+    "pregunta": "Will Jensen Huang say \"Mercedes-Benz\" during his CES 2027 keynote?",
+    "ts": "2026-12-23T21:29:26.463887",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x23679ad688b8a568110d2218350a76980de44be4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7988668",
+    "pregunta": "Will Jensen Huang say \"Robot\", \"Robotic\" or \"Robotics\" 10+ times during his CES 2027 keynote?",
+    "ts": "2026-12-23T21:29:28.628807",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x23679ad688b8a568110d2218350a76980de44be4",
     "whale_signal": "COMPRAR NO"
   }
 ]
