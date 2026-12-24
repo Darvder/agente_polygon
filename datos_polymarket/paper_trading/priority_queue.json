@@ -1,26 +1,10 @@
 [
   {
-    "id": "8013595",
-    "pregunta": "Will the price of Bitcoin be above $44,000 on December 30?",
-    "ts": "2026-12-24T01:06:35.424993",
+    "id": "7872185",
+    "pregunta": "Will Ra\u00fal Castro visit T\u00fcrkiye by June 30, 2027?",
+    "ts": "2026-12-24T01:19:35.680477",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xd19a89752cd5dd978c25db68158e210faf56be97",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8013605",
-    "pregunta": "Will the price of Bitcoin be above $46,000 on December 30?",
-    "ts": "2026-12-24T01:06:36.575059",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xd19a89752cd5dd978c25db68158e210faf56be97",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8013825",
-    "pregunta": "Will Bitcoin dip to $45,000 in December?",
-    "ts": "2026-12-24T01:06:37.631212",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xd19a89752cd5dd978c25db68158e210faf56be97",
+    "whale_wallet": "0xd7c731ec388099b2d65f1201e80a2fb721a0d14f",
     "whale_signal": "COMPRAR NO"
   }
 ]
