@@ -1,10 +1,18 @@
 [
   {
-    "id": "7277918",
-    "pregunta": "Will the average Ornn B200 rental price in February 2027 be above $9.00?",
-    "ts": "2026-12-24T17:32:18.238972",
+    "id": "920402",
+    "pregunta": "Variational FDV above $800M one day after launch?",
+    "ts": "2026-12-24T17:34:48.730975",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_wallet": "0x6a678ca367432d28cb6aa55bb6bc57d8f53bdf6f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "920403",
+    "pregunta": "Variational FDV above $1B one day after launch?",
+    "ts": "2026-12-24T17:34:49.947102",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6a678ca367432d28cb6aa55bb6bc57d8f53bdf6f",
     "whale_signal": "COMPRAR NO"
   }
 ]
