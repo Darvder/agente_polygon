@@ -1,26 +1,10 @@
 [
   {
-    "id": "7545731",
-    "pregunta": "Will the Bank of Brazil make no change to the target for the Selic rate at the April meeting?",
-    "ts": "2026-12-25T06:10:07.523871",
+    "id": "7126288",
+    "pregunta": "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?",
+    "ts": "2026-12-25T06:14:04.878185",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x1229233bad2fd7462955c6383448904b5432df38",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7872186",
-    "pregunta": "Will Miguel D\u00edaz-Canel visit T\u00fcrkiye by June 30, 2027?",
-    "ts": "2026-12-25T06:10:11.430710",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xdb698af5ab2d892e2de12a649d4de63b1899c773",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7155685",
-    "pregunta": "Cuban regime falls by December 31, 2027?",
-    "ts": "2026-12-25T06:10:12.525059",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xdb698af5ab2d892e2de12a649d4de63b1899c773",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
     "whale_signal": "COMPRAR NO"
   }
 ]
