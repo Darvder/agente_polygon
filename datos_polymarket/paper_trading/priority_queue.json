@@ -1,10 +1,18 @@
 [
   {
-    "id": "7891794",
-    "pregunta": "Will Waymo launch in Madrid, Spain by December 31, 2027?",
-    "ts": "2026-12-24T22:33:32.199370",
+    "id": "8019725",
+    "pregunta": "Will Bitcoin reach $50,000 on December 24?",
+    "ts": "2026-12-24T22:47:32.799194",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x52ebca459280966f4a56240a05e38df8527067ac",
+    "whale_wallet": "0x8eeb7381fbdf0ca19e84a3dc138e8d16cb1fa4d1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7506658",
+    "pregunta": "Will Sheikh Hasina return to Bangladesh by December 31?",
+    "ts": "2026-12-24T22:47:34.545229",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0ceddde3485c8d903ff2066a60eb3c8265a08192",
     "whale_signal": "COMPRAR NO"
   }
 ]
