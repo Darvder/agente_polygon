@@ -1,18 +1,34 @@
 [
   {
-    "id": "6435755",
-    "pregunta": "Will JetBlue announce bankruptcy by June 30, 2027?",
-    "ts": "2026-12-25T07:09:28.144929",
+    "id": "7957363",
+    "pregunta": "Will Bitcoin reach $52,000 December 21-27?",
+    "ts": "2026-12-25T07:19:31.565958",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
+    "whale_wallet": "0x0a26054fe174697bf6be759c4b600fdb830d1851",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "920402",
-    "pregunta": "Variational FDV above $800M one day after launch?",
-    "ts": "2026-12-25T07:09:30.929593",
+    "id": "5194535",
+    "pregunta": "Will the Iranian regime fall before 2028?",
+    "ts": "2026-12-25T07:19:34.006265",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9f140ccf5ed00fce6bcfd212896c0cf71b017328",
+    "whale_wallet": "0x410aa391edffa58af64517ec579af5def62b2643",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7559111",
+    "pregunta": "Will Satoshi move any Bitcoin by June 30, 2027?",
+    "ts": "2026-12-25T07:19:35.027997",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x410aa391edffa58af64517ec579af5def62b2643",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7559110",
+    "pregunta": "Will Satoshi move any Bitcoin by December 31, 2027?",
+    "ts": "2026-12-25T07:19:36.048990",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x410aa391edffa58af64517ec579af5def62b2643",
     "whale_signal": "COMPRAR NO"
   }
 ]
