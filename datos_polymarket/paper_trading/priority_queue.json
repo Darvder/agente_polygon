@@ -1,10 +1,42 @@
 [
   {
-    "id": "7206242",
-    "pregunta": "Will the S&P 500 close in a bear market by March 31, 2027?",
-    "ts": "2026-12-25T16:56:56.541996",
+    "id": "7278009",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.50?",
+    "ts": "2026-12-25T17:08:53.426739",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x08c95f70b0565ee01fbb30705b61aa641616a2ef",
+    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278006",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.80?",
+    "ts": "2026-12-25T17:08:54.443336",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278007",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.70?",
+    "ts": "2026-12-25T17:08:55.623662",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362379",
+    "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $5.00?",
+    "ts": "2026-12-25T17:08:56.641285",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278008",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.60?",
+    "ts": "2026-12-25T17:08:57.822341",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
     "whale_signal": "COMPRAR NO"
   }
 ]
