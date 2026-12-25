@@ -1,26 +1,66 @@
 [
   {
-    "id": "7398143",
-    "pregunta": "Houthis capture Taiz city by January 31, 2027?",
-    "ts": "2026-12-25T17:52:23.343025",
+    "id": "8020628",
+    "pregunta": "Will the lowest temperature in Chengdu be 3\u00b0C on December 26?",
+    "ts": "2026-12-25T18:07:15.295317",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x28a67a806c3a8606e0916cc359420e33555410c8",
+    "whale_wallet": "0x1bd1c05d0ec5256479ec8e1a83783edb9b4720bc",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7398142",
-    "pregunta": "Houthis capture Taiz city by March 31, 2027?",
-    "ts": "2026-12-25T17:52:24.516909",
+    "id": "7916815",
+    "pregunta": "Will Elon Musk post 360-379 tweets from December 22 to December 29, 2026?",
+    "ts": "2026-12-25T18:07:17.307489",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x28a67a806c3a8606e0916cc359420e33555410c8",
+    "whale_wallet": "0x0f7f9903f46c24ba66900ceb4a427873129c6450",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7916779",
-    "pregunta": "Will Donald Trump post 80-99 Truth Social posts from December 22 to December 29, 2026?",
-    "ts": "2026-12-25T17:52:26.565787",
+    "id": "8000362",
+    "pregunta": "McEntee's Republican nomination odds hit 12% by March 31?",
+    "ts": "2026-12-25T18:07:20.255904",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb7cb5fbcbe1b9f1b64126d6cfc0bd69a0a7b83a5",
+    "whale_wallet": "0x38f50488b14a87769e0c5cd6c514b6c2e8ec6824",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8000361",
+    "pregunta": "McEntee's Republican nomination odds hit 15% by March 31?",
+    "ts": "2026-12-25T18:07:21.440135",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x38f50488b14a87769e0c5cd6c514b6c2e8ec6824",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8000360",
+    "pregunta": "McEntee's Republican nomination odds hit 20% by March 31?",
+    "ts": "2026-12-25T18:07:22.463254",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x38f50488b14a87769e0c5cd6c514b6c2e8ec6824",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8000363",
+    "pregunta": "McEntee's Republican nomination odds dip to 5% by March 31?",
+    "ts": "2026-12-25T18:07:23.649536",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x38f50488b14a87769e0c5cd6c514b6c2e8ec6824",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7826624",
+    "pregunta": "Ex-Cuba leader Raul Castro in US custody by December 31, 2027?",
+    "ts": "2026-12-25T18:07:26.028240",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x38f50488b14a87769e0c5cd6c514b6c2e8ec6824",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7826623",
+    "pregunta": "Ex-Cuba leader Raul Castro in US custody by June 30, 2027?",
+    "ts": "2026-12-25T18:07:27.047242",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x38f50488b14a87769e0c5cd6c514b6c2e8ec6824",
     "whale_signal": "COMPRAR NO"
   }
 ]
