@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7390308",
+    "pregunta": "Jensen Huang announced resignation or removal again by June 30, 2027?",
+    "ts": "2026-12-25T02:25:05.539697",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xecef7a84f071df83cd6a8c40561ac2f8f28275fa",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7737767",
+    "pregunta": "Will no Fed rate cuts happen in 2027?",
+    "ts": "2026-12-25T02:25:06.555482",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xecef7a84f071df83cd6a8c40561ac2f8f28275fa",
+    "whale_signal": "COMPRAR NO"
+  }
+]
