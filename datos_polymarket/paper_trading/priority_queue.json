@@ -1,10 +1,18 @@
 [
   {
-    "id": "7967747",
-    "pregunta": "Will \"Dune: Part Three\" gross at least $45M on its 2nd weekend?",
-    "ts": "2026-12-24T21:39:50.639047",
+    "id": "7967466",
+    "pregunta": "Will \"Avengers: Doomsday\" gross at least $135M on its 2nd weekend?",
+    "ts": "2026-12-24T21:49:15.005590",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x1c3e24224559bf9cc0f8b895a305f2f30372176d",
+    "whale_wallet": "0x99518fa0d201e7542ea2b852809da5a5c8d811bd",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277952",
+    "pregunta": "Will the average Ornn B200 rental price in March 2027 be above $8.00?",
+    "ts": "2026-12-24T21:49:16.800138",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf3fa24ccca4b2eb320eed99828cdec812eb87be3",
     "whale_signal": "COMPRAR NO"
   }
 ]
