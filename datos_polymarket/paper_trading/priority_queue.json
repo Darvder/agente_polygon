@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "679018",
+    "pregunta": "Will Marine Le Pen win the 2027 French presidential election?",
+    "ts": "2026-12-25T05:59:20.212614",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x629bc4a1e53e1d475beb7ea3d388791e96dd995a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7559111",
+    "pregunta": "Will Satoshi move any Bitcoin by June 30, 2027?",
+    "ts": "2026-12-25T05:59:23.444732",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x495e26cff8a21b843043c7c4217c13ad5c319a96",
+    "whale_signal": "COMPRAR NO"
+  }
+]
