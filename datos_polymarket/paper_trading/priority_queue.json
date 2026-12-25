@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7503885",
+    "pregunta": "US x Iran effective ceasefire continues through January 15, 2027?",
+    "ts": "2026-12-25T08:24:37.925889",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x21064fd320bfd5a86f8c92a94d3209edf4154dea",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7559111",
+    "pregunta": "Will Satoshi move any Bitcoin by June 30, 2027?",
+    "ts": "2026-12-25T08:24:40.105898",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6009ccc8cd43cad5f87e0584945d4fb9947dacf9",
+    "whale_signal": "COMPRAR NO"
+  }
+]
