@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "7277666",
+    "pregunta": "Will the average Ornn B300 rental price in February 2027 be above $10.00?",
+    "ts": "2026-12-24T21:19:34.186428",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa45fd80cebd05390a9155c7f61b8b7b91890d6cb",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7506658",
+    "pregunta": "Will Sheikh Hasina return to Bangladesh by December 31?",
+    "ts": "2026-12-24T21:19:35.372035",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa45fd80cebd05390a9155c7f61b8b7b91890d6cb",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8019725",
+    "pregunta": "Will Bitcoin reach $50,000 on December 24?",
+    "ts": "2026-12-24T21:19:37.194980",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd815fdafaf2670074f89a4ac60a55d5a99d97ca8",
+    "whale_signal": "COMPRAR NO"
+  }
+]
