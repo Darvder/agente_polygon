@@ -2,25 +2,9 @@
   {
     "id": "8024604",
     "pregunta": "Will Bitcoin dip to $47,500 in December?",
-    "ts": "2026-12-24T23:37:08.848689",
+    "ts": "2026-12-24T23:44:32.519784",
     "origen": "whale_copytrader",
     "whale_wallet": "0x19e60d23a8fba10bba4459eac669e129c64b3d37",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7508651",
-    "pregunta": "Will Ethereum reach $1,700 in December?",
-    "ts": "2026-12-24T23:37:11.539301",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7957367",
-    "pregunta": "Will Bitcoin reach $50,000 December 21-27?",
-    "ts": "2026-12-24T23:37:12.572498",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   }
 ]
