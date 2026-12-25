@@ -1,10 +1,50 @@
 [
   {
-    "id": "7704664",
-    "pregunta": "Will Bitcoin reach $55,000 by December 31, 2026?",
-    "ts": "2026-12-25T03:09:54.481236",
+    "id": "7967460",
+    "pregunta": "Will \"Avengers: Doomsday\" gross at least $120M on its 2nd weekend?",
+    "ts": "2026-12-25T03:17:03.080842",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8ac5587343a63a2b0df2ba8e70489bbaeb85c897",
+    "whale_wallet": "0xb028b82a80c2d1e855ab4f3cd3a18ecf76838686",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7967464",
+    "pregunta": "Will \"Avengers: Doomsday\" gross at least $130M on its 2nd weekend?",
+    "ts": "2026-12-25T03:17:04.111101",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb028b82a80c2d1e855ab4f3cd3a18ecf76838686",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7985378",
+    "pregunta": "Will \"The Hunger Games: Sunrise on the Reaping\" gross at least $6M on its 6th weekend?",
+    "ts": "2026-12-25T03:17:05.238771",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb028b82a80c2d1e855ab4f3cd3a18ecf76838686",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7985368",
+    "pregunta": "Will \"The Hunger Games: Sunrise on the Reaping\" gross at least $5M on its 6th weekend?",
+    "ts": "2026-12-25T03:17:06.269642",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb028b82a80c2d1e855ab4f3cd3a18ecf76838686",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7589956",
+    "pregunta": "Will \"The Angry Birds Movie 3\" 5-Day Opening Weekend Box Office be between 14m and 18m?",
+    "ts": "2026-12-25T03:17:07.303114",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb028b82a80c2d1e855ab4f3cd3a18ecf76838686",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7985373",
+    "pregunta": "Will \"The Hunger Games: Sunrise on the Reaping\" gross at least $5.5M on its 6th weekend?",
+    "ts": "2026-12-25T03:17:08.436296",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb028b82a80c2d1e855ab4f3cd3a18ecf76838686",
     "whale_signal": "COMPRAR NO"
   }
 ]
