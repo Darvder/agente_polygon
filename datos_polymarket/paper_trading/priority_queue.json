@@ -1,10 +1,26 @@
 [
   {
-    "id": "7277921",
-    "pregunta": "Will the average Ornn B200 rental price in February 2027 be above $7.50?",
-    "ts": "2026-12-25T04:15:26.645708",
+    "id": "7276619",
+    "pregunta": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
+    "ts": "2026-12-25T04:27:16.838218",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x264cbb7263b0c336c58fb5a5de1773896e6bbaca",
+    "whale_wallet": "0x3c46ad7364f7f9bdb424516987c1ae0f91dd7893",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277467",
+    "pregunta": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
+    "ts": "2026-12-25T04:27:17.877156",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3c46ad7364f7f9bdb424516987c1ae0f91dd7893",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7745901",
+    "pregunta": "US x Iran effective ceasefire continues through January 8, 2027?",
+    "ts": "2026-12-25T04:27:19.788464",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5fbf72d3dee75b24d8e60a2c2329603b0c128925",
     "whale_signal": "COMPRAR NO"
   }
 ]
