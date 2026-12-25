@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7985520",
+    "pregunta": "Will the price of Bitcoin be between $48,000 and $50,000 on December 29?",
+    "ts": "2026-12-25T11:44:16.496394",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7745901",
+    "pregunta": "US x Iran effective ceasefire continues through January 8, 2027?",
+    "ts": "2026-12-25T11:44:18.351229",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x43386c6cbe981289adbc38e5384b34ff7f48a30b",
+    "whale_signal": "COMPRAR NO"
+  }
+]
