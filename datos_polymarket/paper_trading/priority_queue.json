@@ -1,74 +1,26 @@
 [
   {
-    "id": "7362369",
-    "pregunta": "Will the average Ornn H200 rental price in February 2027 be above $5.00?",
-    "ts": "2026-12-24T23:29:38.557002",
+    "id": "8024604",
+    "pregunta": "Will Bitcoin dip to $47,500 in December?",
+    "ts": "2026-12-24T23:37:08.848689",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x80a4552cdcde3b861b8adc146ab1fbd4711022cc",
+    "whale_wallet": "0x19e60d23a8fba10bba4459eac669e129c64b3d37",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7362381",
-    "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $4.00?",
-    "ts": "2026-12-24T23:29:41.671424",
+    "id": "7508651",
+    "pregunta": "Will Ethereum reach $1,700 in December?",
+    "ts": "2026-12-24T23:37:11.539301",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8775e7a30a0504dadad345119a3370257e1e5266",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7362372",
-    "pregunta": "Will the average Ornn H200 rental price in February 2027 be above $4.00?",
-    "ts": "2026-12-24T23:29:42.754216",
+    "id": "7957367",
+    "pregunta": "Will Bitcoin reach $50,000 December 21-27?",
+    "ts": "2026-12-24T23:37:12.572498",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8775e7a30a0504dadad345119a3370257e1e5266",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7362348",
-    "pregunta": "Will the average Ornn H200 rental price in March 2027 be above $7.00?",
-    "ts": "2026-12-24T23:29:44.165824",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x8775e7a30a0504dadad345119a3370257e1e5266",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7278028",
-    "pregunta": "Will the average Ornn H100 rental price in March 2027 be above $2.60?",
-    "ts": "2026-12-24T23:29:45.343468",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x8775e7a30a0504dadad345119a3370257e1e5266",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7277656",
-    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $10.00?",
-    "ts": "2026-12-24T23:29:46.529163",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x8775e7a30a0504dadad345119a3370257e1e5266",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7362358",
-    "pregunta": "Will the average Ornn H200 rental price in March 2027 be above $5.00?",
-    "ts": "2026-12-24T23:29:47.718170",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x8775e7a30a0504dadad345119a3370257e1e5266",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7278018",
-    "pregunta": "Will the average Ornn H100 rental price in February 2027 be above $2.60?",
-    "ts": "2026-12-24T23:29:49.574982",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7362366",
-    "pregunta": "Will the average Ornn H200 rental price in February 2027 be above $6.00?",
-    "ts": "2026-12-24T23:29:50.626102",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   }
 ]
