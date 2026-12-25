@@ -1,26 +1,34 @@
 [
   {
-    "id": "7578195",
-    "pregunta": "Next Grok Model (4.8+) released by January 15, 2027?",
-    "ts": "2026-12-24T22:12:55.862971",
+    "id": "7829131",
+    "pregunta": "Will Marco Rubio visit Cuba by June 30, 2027?",
+    "ts": "2026-12-24T22:15:46.993604",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x38f50488b14a87769e0c5cd6c514b6c2e8ec6824",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "6280952",
-    "pregunta": "Ukraine election called by December 31, 2027?",
-    "ts": "2026-12-24T22:12:57.046806",
+    "id": "7523812",
+    "pregunta": "Will Nscale default before 2028?",
+    "ts": "2026-12-24T22:15:48.177768",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x38f50488b14a87769e0c5cd6c514b6c2e8ec6824",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7709577",
-    "pregunta": "Next Russia-Ukraine-EU Trilateral Diplomatic Meeting by March 31, 2027?",
-    "ts": "2026-12-24T22:12:59.091111",
+    "id": "7126288",
+    "pregunta": "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?",
+    "ts": "2026-12-24T22:15:49.214038",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x38f50488b14a87769e0c5cd6c514b6c2e8ec6824",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7371933",
+    "pregunta": "Will Zhang Guoqing be the next member of China\u2019s Politburo Standing Committee?",
+    "ts": "2026-12-24T22:15:52.228936",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
     "whale_signal": "COMPRAR NO"
   }
 ]
