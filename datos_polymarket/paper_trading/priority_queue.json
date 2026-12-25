@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "2316999",
+    "pregunta": "Will OpenAI's IPO valuation be between $1.0T and $1.25T?",
+    "ts": "2026-12-25T15:32:09.245324",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd5d823826f0c454cca44940f195916c8e1439536",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1345234",
+    "pregunta": "Will OpenAI\u2019s market cap be $1.5T or greater at market close on IPO day by December 31, 2027?",
+    "ts": "2026-12-25T15:32:10.262392",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd5d823826f0c454cca44940f195916c8e1439536",
+    "whale_signal": "COMPRAR NO"
+  }
+]
