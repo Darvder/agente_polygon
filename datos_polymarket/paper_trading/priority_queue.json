@@ -1,10 +1,18 @@
 [
   {
-    "id": "7397287",
-    "pregunta": "NATO downs another Russian drone by December 31?",
-    "ts": "2026-12-25T17:21:17.121537",
+    "id": "7397654",
+    "pregunta": "Will Trump speak to Abelardo de la Espriella by December 31?",
+    "ts": "2026-12-25T17:30:08.170210",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x92d0cb81e6c891b835c8e0272e8c323095bd269e",
+    "whale_wallet": "0xb5e83a636f2d77c0c25e2d2abaca753ea204a5f9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7344191",
+    "pregunta": "Will Trump speak to Ahmed al-Sharaa by December 31?",
+    "ts": "2026-12-25T17:30:09.417104",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb5e83a636f2d77c0c25e2d2abaca753ea204a5f9",
     "whale_signal": "COMPRAR NO"
   }
 ]
