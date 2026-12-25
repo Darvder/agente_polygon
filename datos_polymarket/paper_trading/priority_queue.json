@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "6435755",
+    "pregunta": "Will JetBlue announce bankruptcy by June 30, 2027?",
+    "ts": "2026-12-25T07:09:28.144929",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "920402",
+    "pregunta": "Variational FDV above $800M one day after launch?",
+    "ts": "2026-12-25T07:09:30.929593",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9f140ccf5ed00fce6bcfd212896c0cf71b017328",
+    "whale_signal": "COMPRAR NO"
+  }
+]
