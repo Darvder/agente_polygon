@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "7535827",
+    "pregunta": "Will voter turnout in the first round of the 2027 France presidential election be 78% or more?",
+    "ts": "2026-12-25T09:33:23.102094",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1c4cd350bce3cb791daf88ce2034de9b03318d85",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277904",
+    "pregunta": "Will the average Ornn B200 rental price in January 2027 be above $8.50?",
+    "ts": "2026-12-25T09:33:25.971118",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4462e46cf0d31466693058893f4913e2411fbfdf",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7975614",
+    "pregunta": "Military action against Crimean Bridge by January 31, 2027?",
+    "ts": "2026-12-25T09:33:28.103395",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x524db836890e08aceb3abcdee98d44240e324495",
+    "whale_signal": "COMPRAR NO"
+  }
+]
