@@ -1,18 +1,26 @@
 [
   {
-    "id": "7397654",
-    "pregunta": "Will Trump speak to Abelardo de la Espriella by December 31?",
-    "ts": "2026-12-25T17:30:08.170210",
+    "id": "1107582",
+    "pregunta": "US strike on Cuba by December 31?",
+    "ts": "2026-12-25T17:37:49.625345",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb5e83a636f2d77c0c25e2d2abaca753ea204a5f9",
+    "whale_wallet": "0xfb5148fc7223630e0967dbfa8cd920d83ab4742d",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7344191",
-    "pregunta": "Will Trump speak to Ahmed al-Sharaa by December 31?",
-    "ts": "2026-12-25T17:30:09.417104",
+    "id": "1117222",
+    "pregunta": "Miguel D\u00edaz-Canel out as leader of Cuba by December 31?",
+    "ts": "2026-12-25T17:37:50.658083",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb5e83a636f2d77c0c25e2d2abaca753ea204a5f9",
+    "whale_wallet": "0xfb5148fc7223630e0967dbfa8cd920d83ab4742d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5203112",
+    "pregunta": "Will Russia invade another country by December 31, 2027?",
+    "ts": "2026-12-25T17:37:52.422342",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc04327210c95d1addf43285c39fe43406759eb1b",
     "whale_signal": "COMPRAR NO"
   }
 ]
