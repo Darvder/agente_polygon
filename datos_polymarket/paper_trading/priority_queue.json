@@ -1,18 +1,26 @@
 [
   {
-    "id": "679018",
-    "pregunta": "Will Marine Le Pen win the 2027 French presidential election?",
-    "ts": "2026-12-25T05:59:20.212614",
+    "id": "7545731",
+    "pregunta": "Will the Bank of Brazil make no change to the target for the Selic rate at the April meeting?",
+    "ts": "2026-12-25T06:10:07.523871",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x629bc4a1e53e1d475beb7ea3d388791e96dd995a",
+    "whale_wallet": "0x1229233bad2fd7462955c6383448904b5432df38",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7559111",
-    "pregunta": "Will Satoshi move any Bitcoin by June 30, 2027?",
-    "ts": "2026-12-25T05:59:23.444732",
+    "id": "7872186",
+    "pregunta": "Will Miguel D\u00edaz-Canel visit T\u00fcrkiye by June 30, 2027?",
+    "ts": "2026-12-25T06:10:11.430710",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x495e26cff8a21b843043c7c4217c13ad5c319a96",
+    "whale_wallet": "0xdb698af5ab2d892e2de12a649d4de63b1899c773",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7155685",
+    "pregunta": "Cuban regime falls by December 31, 2027?",
+    "ts": "2026-12-25T06:10:12.525059",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xdb698af5ab2d892e2de12a649d4de63b1899c773",
     "whale_signal": "COMPRAR NO"
   }
 ]
