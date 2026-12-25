@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "8030075",
+    "pregunta": "Will China\u2019s CPI increase by \u22640.4% over the 12 month period ending in December 2026?",
+    "ts": "2026-12-25T03:58:50.017147",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc808e7855e3ff6baebcfe9aec6965d86eafefffe",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7891789",
+    "pregunta": "Will Waymo launch in Boston, MA by December 31, 2027?",
+    "ts": "2026-12-25T03:58:51.170196",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc808e7855e3ff6baebcfe9aec6965d86eafefffe",
+    "whale_signal": "COMPRAR NO"
+  }
+]
