@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "8001651",
+    "pregunta": "Will the lowest temperature in Tokyo be 6\u00b0C on December 25?",
+    "ts": "2026-12-24T19:05:29.342620",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3b22f9851d5e70162d8f66f096792b7ecdb56f69",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8020522",
+    "pregunta": "Will the lowest temperature in Tokyo be 4\u00b0C on December 26?",
+    "ts": "2026-12-24T19:05:30.363282",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3b22f9851d5e70162d8f66f096792b7ecdb56f69",
+    "whale_signal": "COMPRAR NO"
+  }
+]
