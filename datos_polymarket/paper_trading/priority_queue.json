@@ -1,10 +1,26 @@
 [
   {
-    "id": "7580708",
-    "pregunta": "Will Bitcoin reach $52,500 in December?",
-    "ts": "2026-12-26T00:37:08.319641",
+    "id": "8033353",
+    "pregunta": "Will the highest temperature in Buenos Aires be 29\u00b0C on December 27?",
+    "ts": "2026-12-26T00:49:55.633356",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x0a26054fe174697bf6be759c4b600fdb830d1851",
+    "whale_wallet": "0x77f069c3233901628c89d0e8ea5bb510a2822b1f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8021395",
+    "pregunta": "Will the highest temperature in Houston be between 70\u00b0F and 71\u00b0F on December 26?",
+    "ts": "2026-12-26T00:49:56.665235",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x77f069c3233901628c89d0e8ea5bb510a2822b1f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8031706",
+    "pregunta": "Will the highest temperature in Milan be 9\u00b0C on December 27?",
+    "ts": "2026-12-26T00:49:57.697868",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x77f069c3233901628c89d0e8ea5bb510a2822b1f",
     "whale_signal": "COMPRAR NO"
   }
 ]
