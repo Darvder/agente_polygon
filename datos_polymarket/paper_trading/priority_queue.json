@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7829135",
+    "pregunta": "Will Pete Hegseth visit Cuba by December 31, 2027?",
+    "ts": "2026-12-25T19:43:47.288286",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1298648",
+    "pregunta": "OpenAI IPO closing market cap above $800B?",
+    "ts": "2026-12-25T19:43:48.493432",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
+    "whale_signal": "COMPRAR NO"
+  }
+]
