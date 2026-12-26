@@ -1,10 +1,98 @@
 [
   {
-    "id": "1107878",
-    "pregunta": "Will the U.S. invade Cuba in 2026?",
-    "ts": "2026-12-26T04:29:24.002509",
+    "id": "8046452",
+    "pregunta": "Will Bitcoin dip to $48,000 on December 26?",
+    "ts": "2026-12-26T04:39:36.312389",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x6a678ca367432d28cb6aa55bb6bc57d8f53bdf6f",
+    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7592447",
+    "pregunta": "Will it snow in Chicago on New Year's Eve 2026?",
+    "ts": "2026-12-26T04:39:38.433613",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3b891937cab6ec81366eba8139c3c9dd1d15fe5b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7592449",
+    "pregunta": "Will it snow in Milwaukee on New Year's Eve 2026?",
+    "ts": "2026-12-26T04:39:39.560866",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3b891937cab6ec81366eba8139c3c9dd1d15fe5b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8021395",
+    "pregunta": "Will the highest temperature in Houston be between 70\u00b0F and 71\u00b0F on December 26?",
+    "ts": "2026-12-26T04:39:40.594918",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3b891937cab6ec81366eba8139c3c9dd1d15fe5b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8021938",
+    "pregunta": "Will the highest temperature in Denver be between 42\u00b0F and 43\u00b0F on December 26?",
+    "ts": "2026-12-26T04:39:41.725234",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3b891937cab6ec81366eba8139c3c9dd1d15fe5b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8021951",
+    "pregunta": "Will the highest temperature in Los Angeles be between 70\u00b0F and 71\u00b0F on December 26?",
+    "ts": "2026-12-26T04:39:42.756464",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3b891937cab6ec81366eba8139c3c9dd1d15fe5b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7729377",
+    "pregunta": "Will December 2026 CPI MoM be -0.1% (negative)?",
+    "ts": "2026-12-26T04:39:43.881844",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3b891937cab6ec81366eba8139c3c9dd1d15fe5b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7589957",
+    "pregunta": "Will \"The Angry Birds Movie 3\" 5-Day Opening Weekend Box Office be between 18m and 22m?",
+    "ts": "2026-12-26T04:39:45.010589",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3b891937cab6ec81366eba8139c3c9dd1d15fe5b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8021930",
+    "pregunta": "Will the highest temperature in Seattle be between 48\u00b0F and 49\u00b0F on December 26?",
+    "ts": "2026-12-26T04:39:46.154687",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3b891937cab6ec81366eba8139c3c9dd1d15fe5b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8032649",
+    "pregunta": "Will the highest temperature in Houston be between 62\u00b0F and 63\u00b0F on December 27?",
+    "ts": "2026-12-26T04:39:47.291360",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3b891937cab6ec81366eba8139c3c9dd1d15fe5b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8033387",
+    "pregunta": "Will the highest temperature in Denver be between 52\u00b0F and 53\u00b0F on December 27?",
+    "ts": "2026-12-26T04:39:48.429123",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3b891937cab6ec81366eba8139c3c9dd1d15fe5b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8048470",
+    "pregunta": "Will the highest temperature in Miami be between 70\u00b0F and 71\u00b0F on December 28?",
+    "ts": "2026-12-26T04:39:49.563044",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3b891937cab6ec81366eba8139c3c9dd1d15fe5b",
     "whale_signal": "COMPRAR NO"
   }
 ]
