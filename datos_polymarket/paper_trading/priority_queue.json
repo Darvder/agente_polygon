@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7729377",
+    "pregunta": "Will December 2026 CPI MoM be -0.1% (negative)?",
+    "ts": "2026-12-26T01:49:14.467805",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd056d2e765630ee61850a7c743a30e20d2e2f1be",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1107582",
+    "pregunta": "US strike on Cuba by December 31?",
+    "ts": "2026-12-26T01:49:15.510498",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd056d2e765630ee61850a7c743a30e20d2e2f1be",
+    "whale_signal": "COMPRAR NO"
+  }
+]
