@@ -1,10 +1,58 @@
 [
   {
-    "id": "8057672",
-    "pregunta": "Will Bitcoin reach $50,000 in December?",
-    "ts": "2026-12-26T17:33:03.030022",
+    "id": "7565335",
+    "pregunta": "Will Luke Littler win the 2027 PDC World Darts Championship?",
+    "ts": "2026-12-26T17:53:53.660591",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0x970998da056e60c707d9b1fc55cfdf3d68c252ab",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4595915",
+    "pregunta": "Will Trump be impeached by December 31, 2027?",
+    "ts": "2026-12-26T17:53:55.645013",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc6f81bf3fa13529b978ca0b9b1ad7faf265d8efb",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7849900",
+    "pregunta": "Will Trump be impeached by March 31, 2027?",
+    "ts": "2026-12-26T17:53:56.836690",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc6f81bf3fa13529b978ca0b9b1ad7faf265d8efb",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7592068",
+    "pregunta": "Will Amazon guide 2027 capex above $285B?",
+    "ts": "2026-12-26T17:53:58.016578",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc6f81bf3fa13529b978ca0b9b1ad7faf265d8efb",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7589957",
+    "pregunta": "Will \"The Angry Birds Movie 3\" 5-Day Opening Weekend Box Office be between 18m and 22m?",
+    "ts": "2026-12-26T17:54:00.063719",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3c46ad7364f7f9bdb424516987c1ae0f91dd7893",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7506658",
+    "pregunta": "Will Sheikh Hasina return to Bangladesh by December 31?",
+    "ts": "2026-12-26T17:54:01.247903",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3c46ad7364f7f9bdb424516987c1ae0f91dd7893",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7506656",
+    "pregunta": "Will Sheikh Hasina return to Bangladesh by March 31, 2027?",
+    "ts": "2026-12-26T17:54:02.429361",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3c46ad7364f7f9bdb424516987c1ae0f91dd7893",
     "whale_signal": "COMPRAR NO"
   }
 ]
