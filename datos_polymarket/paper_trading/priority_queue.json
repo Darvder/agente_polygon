@@ -1,10 +1,18 @@
 [
   {
-    "id": "1370614",
-    "pregunta": "Will no company have an AI model hit 1550 on Chatbot Arena in 2026?",
-    "ts": "2026-12-26T06:05:50.841409",
+    "id": "7559111",
+    "pregunta": "Will Satoshi move any Bitcoin by June 30, 2027?",
+    "ts": "2026-12-26T06:20:48.196853",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xe95e726d0ca927874f3998d815bfec51d19261f2",
+    "whale_wallet": "0xcc792a28d90f3c5d8fe91e48a184913a65031c2a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "1107582",
+    "pregunta": "US strike on Cuba by December 31?",
+    "ts": "2026-12-26T06:20:54.504180",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x047cd5ac17f54f0bf903078a3a7eb2dc35cffe7e",
     "whale_signal": "COMPRAR NO"
   }
 ]
