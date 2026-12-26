@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "716942",
+    "pregunta": "Will there be at least 10000 measles cases in the U.S. in 2026?",
+    "ts": "2026-12-25T19:09:48.166650",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xed3adf8df3688e9a1c6629a430cc5c5a831fb147",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277657",
+    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $9.50?",
+    "ts": "2026-12-25T19:09:49.213723",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xed3adf8df3688e9a1c6629a430cc5c5a831fb147",
+    "whale_signal": "COMPRAR NO"
+  }
+]
