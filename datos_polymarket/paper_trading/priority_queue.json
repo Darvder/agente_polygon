@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7404277",
+    "pregunta": "Will Hezbollah target Israel by December 31, 2026?",
+    "ts": "2026-12-26T14:56:32.171764",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x871099b2fd8f04a835070691ef137f7274be49d5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6753654",
+    "pregunta": "Israel military action against Greater Beirut by December 31?",
+    "ts": "2026-12-26T14:56:33.881965",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6bab66c4bb24c96ed14dcca0f0979b38a6830fe5",
+    "whale_signal": "COMPRAR NO"
+  }
+]
