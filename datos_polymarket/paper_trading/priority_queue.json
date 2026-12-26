@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "7506658",
+    "pregunta": "Will Sheikh Hasina return to Bangladesh by December 31?",
+    "ts": "2026-12-26T14:07:47.406909",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3e4e004b8b5789b3a413eb1daca3d6a27bb7501c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7506656",
+    "pregunta": "Will Sheikh Hasina return to Bangladesh by March 31, 2027?",
+    "ts": "2026-12-26T14:07:48.565832",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3e4e004b8b5789b3a413eb1daca3d6a27bb7501c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "561261",
+    "pregunta": "Will Jon Ossoff win the 2028 US Presidential Election?",
+    "ts": "2026-12-26T14:07:50.433579",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7131c1679ce19caf12bc42e94e71ddfcd7deb3a6",
+    "whale_signal": "COMPRAR NO"
+  }
+]
