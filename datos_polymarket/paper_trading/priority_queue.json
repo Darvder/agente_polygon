@@ -2,33 +2,9 @@
   {
     "id": "1107582",
     "pregunta": "US strike on Cuba by December 31?",
-    "ts": "2026-12-25T23:09:56.427552",
+    "ts": "2026-12-25T23:18:36.443611",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x00d1bfdb216e363bdb1a04dc02865a4dd99ec8a4",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8024785",
-    "pregunta": "Will Bitcoin dip to $48,000 December 21-27?",
-    "ts": "2026-12-25T23:09:58.089386",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7957363",
-    "pregunta": "Will Bitcoin reach $52,000 December 21-27?",
-    "ts": "2026-12-25T23:09:59.222882",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7926578",
-    "pregunta": "Will the price of Bitcoin be above $48,000 on December 26?",
-    "ts": "2026-12-25T23:10:01.040829",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0x13a48926f82e26dc799674b6f289d4368f2eea52",
     "whale_signal": "COMPRAR NO"
   }
 ]
