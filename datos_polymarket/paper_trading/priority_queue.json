@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "8000363",
+    "pregunta": "McEntee's Republican nomination odds dip to 5% by March 31?",
+    "ts": "2026-12-25T21:28:17.247259",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x38f50488b14a87769e0c5cd6c514b6c2e8ec6824",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8000362",
+    "pregunta": "McEntee's Republican nomination odds hit 12% by March 31?",
+    "ts": "2026-12-25T21:28:18.424051",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x38f50488b14a87769e0c5cd6c514b6c2e8ec6824",
+    "whale_signal": "COMPRAR NO"
+  }
+]
