@@ -1,10 +1,18 @@
 [
   {
-    "id": "3722614",
-    "pregunta": "Will Flop launch a token by June 30, 2027?",
-    "ts": "2026-12-26T16:47:31.473772",
+    "id": "7669610",
+    "pregunta": "Israel x Iran ceasefire continues through January 31, 2027?",
+    "ts": "2026-12-26T17:00:17.672959",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xc4567fe2a835b23f40db07f567ba0efbbdc98996",
+    "whale_wallet": "0x73f75e45e0fbd67f64072346a791329f575f6099",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7675499",
+    "pregunta": "Israel x Iran ceasefire continues through February 28, 2027?",
+    "ts": "2026-12-26T17:00:18.708290",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x73f75e45e0fbd67f64072346a791329f575f6099",
     "whale_signal": "COMPRAR NO"
   }
 ]
