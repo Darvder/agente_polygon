@@ -1,10 +1,58 @@
 [
   {
-    "id": "1107582",
-    "pregunta": "US strike on Cuba by December 31?",
-    "ts": "2026-12-26T10:50:55.954675",
+    "id": "7947603",
+    "pregunta": "Will the price of Bitcoin be above $50,000 on December 27?",
+    "ts": "2026-12-26T10:59:03.787658",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x603b1fa58fd730932e1d33b2f05e28523266ce5a",
+    "whale_wallet": "0x0cdff1e562faf5ece704ef15f6a9fc4232e7ec9e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7360381",
+    "pregunta": "Will Lambda IPO by December 31, 2027?",
+    "ts": "2026-12-26T10:59:05.784066",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8b92f291ebe788de0cc4d2bd2617336354e26866",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3566247",
+    "pregunta": "Livvy Dunne and Paul Skenes engaged in 2026?",
+    "ts": "2026-12-26T10:59:07.263657",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8b92f291ebe788de0cc4d2bd2617336354e26866",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7985368",
+    "pregunta": "Will \"The Hunger Games: Sunrise on the Reaping\" gross at least $5M on its 6th weekend?",
+    "ts": "2026-12-26T10:59:08.457603",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8b92f291ebe788de0cc4d2bd2617336354e26866",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8028090",
+    "pregunta": "Will UMich Consumer Sentiment be between 58.0 and 60.9 in January?",
+    "ts": "2026-12-26T10:59:09.638934",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8b92f291ebe788de0cc4d2bd2617336354e26866",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7975614",
+    "pregunta": "Military action against Crimean Bridge by January 31, 2027?",
+    "ts": "2026-12-26T10:59:10.819611",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8b92f291ebe788de0cc4d2bd2617336354e26866",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8021899",
+    "pregunta": "Will the highest temperature in Sao Paulo be 37\u00b0C on December 26?",
+    "ts": "2026-12-26T10:59:11.995812",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8b92f291ebe788de0cc4d2bd2617336354e26866",
     "whale_signal": "COMPRAR NO"
   }
 ]
