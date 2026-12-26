@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "1107582",
+    "pregunta": "US strike on Cuba by December 31?",
+    "ts": "2026-12-25T20:10:25.450238",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x882a5afa5cc685a5908dad6bc7c7ee600035f2b3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6264960",
+    "pregunta": "Will Rockstar release GTA VI on PC after March 2027?",
+    "ts": "2026-12-25T20:10:30.643683",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xed3adf8df3688e9a1c6629a430cc5c5a831fb147",
+    "whale_signal": "COMPRAR NO"
+  }
+]
