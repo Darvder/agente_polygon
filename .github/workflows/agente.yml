@@ -38,6 +38,7 @@ jobs:
           git checkout origin/datos -- datos_polymarket/copy_trading/estado_copy.json 2>/dev/null || echo "Estado copy no encontrado."
           git checkout origin/datos -- datos_polymarket/copy_trading/config_copy.json 2>/dev/null || echo "Config copy no encontrado."
           git checkout origin/datos -- datos_polymarket/copy_trading/trades_cache.json 2>/dev/null || echo "Cache copy no encontrado."
+          git checkout origin/datos -- datos_polymarket/copy_trading/telemetria_clob.csv 2>/dev/null || echo "Telemetria CLOB no encontrada (se creará en el próximo trade)."
           
           # 3. Extraer el modelo bayesiano (gestionando renombrado si es el modelo antiguo)
           if git checkout origin/datos -- datos_polymarket/paper_trading/bayesian_hibrido.json 2>/dev/null; then
@@ -91,6 +92,7 @@ jobs:
           cp datos_polymarket/copy_trading/estado_copy.json ${{ runner.temp }}/respaldo/datos_polymarket/copy_trading/ 2>/dev/null || true
           cp datos_polymarket/copy_trading/config_copy.json ${{ runner.temp }}/respaldo/datos_polymarket/copy_trading/ 2>/dev/null || true
           cp datos_polymarket/copy_trading/trades_cache.json ${{ runner.temp }}/respaldo/datos_polymarket/copy_trading/ 2>/dev/null || true
+          cp datos_polymarket/copy_trading/telemetria_clob.csv ${{ runner.temp }}/respaldo/datos_polymarket/copy_trading/ 2>/dev/null || true
           cp datos_polymarket/dashboard_hibrido.html ${{ runner.temp }}/respaldo/datos_polymarket/ 2>/dev/null || true
           cp datos_polymarket/dashboard_comparativo.html ${{ runner.temp }}/respaldo/datos_polymarket/ 2>/dev/null || true
           cp index.html ${{ runner.temp }}/respaldo/ 2>/dev/null || true

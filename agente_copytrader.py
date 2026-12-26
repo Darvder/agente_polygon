@@ -8,6 +8,7 @@ Implementa filtros de slippage y sincronización por posiciones abiertas (failsa
 import os
 import json
 import time
+import csv
 import copy
 import re
 import logging
@@ -43,6 +44,7 @@ FILE_CONFIG = os.path.join(DIR_COPY, "config_copy.json")
 FILE_ESTADO = os.path.join(DIR_COPY, "estado_copy.json")
 FILE_LIBRO = os.path.join(DIR_COPY, "libro_copy.csv")
 FILE_CACHE = os.path.join(DIR_COPY, "trades_cache.json")
+FILE_TELEMETRIA_CLOB = os.path.join(DIR_COPY, "telemetria_clob.csv")
 
 # Columnas oficiales para el libro de copy-trading
 COLUMNAS_LIBRO = [
@@ -50,6 +52,15 @@ COLUMNAS_LIBRO = [
     'token_id', 'pregunta', 'outcome', 'precio_token_entrada', 'precio_actual', 
     'precio_cierre', 'pct_cambio', 'monto_usdc', 'estado', 'fecha_cierre_real', 
     'pnl_realizado', 'razon_cierre', 'tx_hash'
+]
+
+# Columnas para telemetría pasiva del orderbook CLOB (solo lectura, no altera la estrategia)
+COLUMNAS_TELEMETRIA_CLOB = [
+    'timestamp', 'agente', 'tx_hash', 'market_id', 'condition_id', 'token_id',
+    'target_wallet', 'pregunta', 'outcome', 'target_price', 'precio_gamma',
+    'monto_usdc', 'shares_estimadas', 'cumple_min_5_shares', 'volume_num',
+    'best_bid', 'best_ask', 'bid_size', 'ask_size', 'spread_abs', 'spread_pct',
+    'slippage_ask_vs_gamma_pct'
 ]
 
 # Palabras clave para filtrado estricto de apuestas deportivas y esports
@@ -316,6 +327,10 @@ def cargar_config():
                             cfg[k] = v
         except Exception as e:
             log.warning(f"Error cargando config desde {FILE_CONFIG}: {e}")
+    # Asegurar que ninguna wallet en blacklist permanezca en wallets_to_copy
+    bl_set = set(w.lower() for w in cfg.get("blacklist_wallets", []))
+    cfg["wallets_to_copy"] = [w for w in cfg.get("wallets_to_copy", []) if w.lower() not in bl_set]
+
     # Guardar configuración consolidada en disco
     try:
         with open(FILE_CONFIG, "w") as f:
@@ -438,6 +453,93 @@ def obtener_datos_mercado_por_id(market_id):
     except Exception as e:
         log.warning(f"Error consultando Gamma API para market_id {mid_str}: {e}")
     return None
+
+def obtener_orderbook_clob(token_id):
+    """Consulta el orderbook público del CLOB de Polymarket (best bid/ask y tamaño) en modo solo lectura."""
+    if not token_id:
+        return {}
+    url = "https://clob.polymarket.com/book"
+    p = _get_proxies()
+    try:
+        r = requests.get(url, params={"token_id": str(token_id)}, headers=DEFAULT_HEADERS, proxies=p, timeout=5)
+        if r.status_code != 200:
+            return {}
+        data = r.json() or {}
+        bids = data.get("bids") or []
+        asks = data.get("asks") or []
+
+        best_bid, bid_size = None, None
+        best_ask, ask_size = None, None
+
+        if bids:
+            top_bid = max(bids, key=lambda x: float(x.get("price", 0) or 0))
+            best_bid = float(top_bid.get("price"))
+            bid_size = float(top_bid.get("size", 0) or 0)
+        if asks:
+            top_ask = min(asks, key=lambda x: float(x.get("price", 1) or 1))
+            best_ask = float(top_ask.get("price"))
+            ask_size = float(top_ask.get("size", 0) or 0)
+
+        spread_abs = round(best_ask - best_bid, 4) if (best_ask is not None and best_bid is not None) else None
+        mid = ((best_ask + best_bid) / 2.0) if (best_ask is not None and best_bid is not None) else None
+        spread_pct = round((spread_abs / mid) * 100.0, 2) if (spread_abs is not None and mid and mid > 0) else None
+
+        return {
+            "best_bid": round(best_bid, 4) if best_bid is not None else "",
+            "best_ask": round(best_ask, 4) if best_ask is not None else "",
+            "bid_size": round(bid_size, 2) if bid_size is not None else "",
+            "ask_size": round(ask_size, 2) if ask_size is not None else "",
+            "spread_abs": spread_abs if spread_abs is not None else "",
+            "spread_pct": spread_pct if spread_pct is not None else "",
+        }
+    except Exception as e:
+        log.warning(f"Telemetría CLOB omitida para token {str(token_id)[:10]}: {e}")
+        return {}
+
+def registrar_telemetria_clob(agente, tx_hash, market_id, condition_id, token_id, wallet,
+                              pregunta, outcome, target_price, precio_gamma, monto_usdc,
+                              volume_num, book_info):
+    """Registra telemetría pasiva de ejecución real en telemetria_clob.csv sin alterar ni bloquear trades."""
+    try:
+        os.makedirs(DIR_COPY, exist_ok=True)
+        archivo_nuevo = not os.path.exists(FILE_TELEMETRIA_CLOB) or os.path.getsize(FILE_TELEMETRIA_CLOB) == 0
+        shares_est = (float(monto_usdc) / float(precio_gamma)) if precio_gamma and float(precio_gamma) > 0 else 0.0
+        best_ask = book_info.get("best_ask", "") if book_info else ""
+        slip_ask_gamma = ""
+        if best_ask != "" and precio_gamma and float(precio_gamma) > 0:
+            slip_ask_gamma = round(((float(best_ask) - float(precio_gamma)) / float(precio_gamma)) * 100.0, 2)
+
+        row = {
+            "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M"),
+            "agente": agente,
+            "tx_hash": tx_hash,
+            "market_id": market_id,
+            "condition_id": condition_id,
+            "token_id": token_id,
+            "target_wallet": wallet,
+            "pregunta": str(pregunta)[:70],
+            "outcome": outcome,
+            "target_price": round(float(target_price), 4) if target_price is not None else "",
+            "precio_gamma": round(float(precio_gamma), 4) if precio_gamma is not None else "",
+            "monto_usdc": round(float(monto_usdc), 2),
+            "shares_estimadas": round(shares_est, 2),
+            "cumple_min_5_shares": shares_est >= 5.0,
+            "volume_num": round(float(volume_num), 2) if volume_num is not None else "",
+            "best_bid": book_info.get("best_bid", "") if book_info else "",
+            "best_ask": best_ask,
+            "bid_size": book_info.get("bid_size", "") if book_info else "",
+            "ask_size": book_info.get("ask_size", "") if book_info else "",
+            "spread_abs": book_info.get("spread_abs", "") if book_info else "",
+            "spread_pct": book_info.get("spread_pct", "") if book_info else "",
+            "slippage_ask_vs_gamma_pct": slip_ask_gamma,
+        }
+        with open(FILE_TELEMETRIA_CLOB, "a", newline="", encoding="utf-8") as f:
+            writer = csv.DictWriter(f, fieldnames=COLUMNAS_TELEMETRIA_CLOB)
+            if archivo_nuevo:
+                writer.writeheader()
+            writer.writerow(row)
+    except Exception as e:
+        log.warning(f"No se pudo guardar telemetría CLOB: {e}")
 
 def _get_proxies():
     proxy = os.environ.get("PROXY_URL", "").strip()
@@ -752,6 +854,8 @@ async def procesar_copy_trading():
                     cache.add(tx_hash)
                     continue
 
+                clob_book_info = None
+
                 # ── EVALUACIÓN APERTURA 1: CARTERA PRINCIPAL MACRO ($1,000) ──
                 if cupo > 0:
                     n_abiertas_wallet = len(df[(df["estado"] == "ABIERTA") & (df["target_wallet"] == wallet)]) if not df.empty else 0
@@ -799,6 +903,23 @@ async def procesar_copy_trading():
                                 estado["capital_actual"] = round(estado["capital_actual"] - monto_op, 2)
                                 estado["capital_en_riesgo"] = round(estado["capital_en_riesgo"] + monto_op, 2)
                                 cupo -= 1
+                                if clob_book_info is None:
+                                    clob_book_info = obtener_orderbook_clob(asset_id)
+                                registrar_telemetria_clob(
+                                    agente="MACRO",
+                                    tx_hash=tx_hash,
+                                    market_id=market.get("id"),
+                                    condition_id=condition_id,
+                                    token_id=asset_id,
+                                    wallet=wallet,
+                                    pregunta=pregunta,
+                                    outcome=outcome_trader,
+                                    target_price=target_price,
+                                    precio_gamma=precio_token_actual,
+                                    monto_usdc=monto_op,
+                                    volume_num=volumen_m,
+                                    book_info=clob_book_info
+                                )
                             else:
                                 log.warning(f"❌ [MACRO $1000] Saldo insuficiente (${estado['capital_actual']:.2f} < ${monto_op:.2f}) para abrir posición.")
 
@@ -842,6 +963,23 @@ async def procesar_copy_trading():
                                 nuevas_posiciones_micro.append(nueva_op_micro)
                                 micro["capital_actual"] = round(micro["capital_actual"] - monto_micro, 2)
                                 micro["capital_en_riesgo"] = round(micro["capital_en_riesgo"] + monto_micro, 2)
+                                if clob_book_info is None:
+                                    clob_book_info = obtener_orderbook_clob(asset_id)
+                                registrar_telemetria_clob(
+                                    agente="MICRO",
+                                    tx_hash=tx_hash,
+                                    market_id=market.get("id"),
+                                    condition_id=condition_id,
+                                    token_id=asset_id,
+                                    wallet=wallet,
+                                    pregunta=pregunta,
+                                    outcome=outcome_trader,
+                                    target_price=target_price,
+                                    precio_gamma=precio_token_actual,
+                                    monto_usdc=monto_micro,
+                                    volume_num=volumen_m,
+                                    book_info=clob_book_info
+                                )
                             else:
                                 log.warning(f"❌ [MICRO $70] Saldo insuficiente (${micro['capital_actual']:.2f} < ${monto_micro:.2f}) para abrir posición.")
 
