@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": "7580708",
+    "pregunta": "Will Bitcoin reach $52,500 in December?",
+    "ts": "2026-12-26T00:10:46.379174",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0100f1a36f952615e6e36e13ebe92d2b9929a303",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8046452",
+    "pregunta": "Will Bitcoin dip to $48,000 on December 26?",
+    "ts": "2026-12-26T00:10:47.400439",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0100f1a36f952615e6e36e13ebe92d2b9929a303",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8046446",
+    "pregunta": "Will Bitcoin reach $50,000 on December 26?",
+    "ts": "2026-12-26T00:10:48.426833",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0100f1a36f952615e6e36e13ebe92d2b9929a303",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7967460",
+    "pregunta": "Will \"Avengers: Doomsday\" gross at least $120M on its 2nd weekend?",
+    "ts": "2026-12-26T00:10:51.870255",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xecaa8806a9a05049d7d5260a33dc924220e377a9",
+    "whale_signal": "COMPRAR NO"
+  }
+]
