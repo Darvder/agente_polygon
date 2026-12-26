@@ -1,10 +1,26 @@
 [
   {
-    "id": "6018065",
-    "pregunta": "Houthis capture Taiz city by December 31?",
-    "ts": "2026-12-26T08:50:34.358242",
+    "id": "3957123",
+    "pregunta": "Will OpenAI IPO by June 30, 2027?",
+    "ts": "2026-12-26T08:59:15.324696",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xae7fceb5828ad56356283188b505939d057f31c9",
+    "whale_wallet": "0xa493fafa5a275c2480a0705a62618e1be7d66685",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7562429",
+    "pregunta": "Will secp256k1 be broken by December 31, 2027?",
+    "ts": "2026-12-26T08:59:20.371238",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x97d37d16d1774785197bfa23ffed625a8e493f3c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7562481",
+    "pregunta": "Will a Brainpool curve be broken by June 30, 2027?",
+    "ts": "2026-12-26T08:59:21.389696",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x97d37d16d1774785197bfa23ffed625a8e493f3c",
     "whale_signal": "COMPRAR NO"
   }
 ]
