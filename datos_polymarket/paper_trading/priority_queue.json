@@ -1,34 +1,18 @@
 [
   {
-    "id": "7277656",
-    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $10.00?",
-    "ts": "2026-12-26T08:00:23.494682",
+    "id": "1107582",
+    "pregunta": "US strike on Cuba by December 31?",
+    "ts": "2026-12-26T08:09:07.734871",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x388347b80c42a644fd5266171ee72d0440ef6bb0",
+    "whale_wallet": "0xa81eefec9c08fa157d855f1ac5caf8feab1903dc",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277655",
-    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $10.50?",
-    "ts": "2026-12-26T08:00:24.526521",
+    "id": "6530777",
+    "pregunta": "Will OpenAI have the best AI model on LiveBench (Coding) at the end of December 2026?",
+    "ts": "2026-12-26T08:09:10.615400",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x388347b80c42a644fd5266171ee72d0440ef6bb0",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7277654",
-    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $11.00?",
-    "ts": "2026-12-26T08:00:25.565050",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x388347b80c42a644fd5266171ee72d0440ef6bb0",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7277657",
-    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $9.50?",
-    "ts": "2026-12-26T08:00:26.601251",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x388347b80c42a644fd5266171ee72d0440ef6bb0",
+    "whale_wallet": "0x3c46ad7364f7f9bdb424516987c1ae0f91dd7893",
     "whale_signal": "COMPRAR NO"
   }
 ]
