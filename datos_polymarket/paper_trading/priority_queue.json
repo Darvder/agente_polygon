@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "7706422",
+    "pregunta": "Will AMI Labs be acquired or acquihired before 2028?",
+    "ts": "2026-12-26T09:14:36.724824",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7523815",
+    "pregunta": "Will Core Scientific default before 2028?",
+    "ts": "2026-12-26T09:14:37.776024",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7712332",
+    "pregunta": "Will Sierra be acquired or acquihired before 2028?",
+    "ts": "2026-12-26T09:14:40.090481",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_signal": "COMPRAR NO"
+  }
+]
