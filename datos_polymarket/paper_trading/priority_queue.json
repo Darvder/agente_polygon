@@ -1,18 +1,50 @@
 [
   {
-    "id": "7835208",
-    "pregunta": "Will voter turnout in the first round of the 2026 Serbia presidential election be 30-35%?",
-    "ts": "2026-12-27T13:15:38.045544",
+    "id": "7559111",
+    "pregunta": "Will Satoshi move any Bitcoin by June 30, 2027?",
+    "ts": "2026-12-27T13:30:49.590863",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x78ed8966161ea0a22f0719b9c04391c6ac22ab3a",
+    "whale_wallet": "0xa684e6a0913bd5f9d038d012e27e95f20c35a33f",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8065844",
-    "pregunta": "Will Bitcoin dip to $49,000 on December 27?",
-    "ts": "2026-12-27T13:15:48.024112",
+    "id": "7503885",
+    "pregunta": "US x Iran effective ceasefire continues through January 15, 2027?",
+    "ts": "2026-12-27T13:30:51.319337",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0x19bb8bf4bd5cc5cdbc43d2745e14e525fafe8070",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7488576",
+    "pregunta": "US x Iran effective ceasefire continues through January 31, 2027?",
+    "ts": "2026-12-27T13:30:52.447759",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x19bb8bf4bd5cc5cdbc43d2745e14e525fafe8070",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7675499",
+    "pregunta": "Israel x Iran ceasefire continues through February 28, 2027?",
+    "ts": "2026-12-27T13:30:53.473040",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x19bb8bf4bd5cc5cdbc43d2745e14e525fafe8070",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7675498",
+    "pregunta": "Israel x Iran ceasefire continues through June 30, 2027?",
+    "ts": "2026-12-27T13:30:54.597264",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x19bb8bf4bd5cc5cdbc43d2745e14e525fafe8070",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7745901",
+    "pregunta": "US x Iran effective ceasefire continues through January 8, 2027?",
+    "ts": "2026-12-27T13:30:55.618511",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x19bb8bf4bd5cc5cdbc43d2745e14e525fafe8070",
     "whale_signal": "COMPRAR NO"
   }
 ]
