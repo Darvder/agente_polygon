@@ -1,42 +1,10 @@
 [
   {
-    "id": "8047197",
-    "pregunta": "Will the highest temperature in Busan be 7\u00b0C on December 28?",
-    "ts": "2026-12-27T02:58:25.180818",
+    "id": "8058256",
+    "pregunta": "Will Bitcoin reach $50,000 December 21-27?",
+    "ts": "2026-12-27T03:12:42.562753",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb571f1a38b4325dbd5e231f2385fda1f4c68faf0",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8047409",
-    "pregunta": "Will the highest temperature in Manila be 31\u00b0C on December 28?",
-    "ts": "2026-12-27T02:58:26.362962",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xb571f1a38b4325dbd5e231f2385fda1f4c68faf0",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8047182",
-    "pregunta": "Will the highest temperature in Istanbul be 6\u00b0C on December 28?",
-    "ts": "2026-12-27T02:58:27.393105",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xb571f1a38b4325dbd5e231f2385fda1f4c68faf0",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8047121",
-    "pregunta": "Will the highest temperature in Wuhan be 13\u00b0C on December 28?",
-    "ts": "2026-12-27T02:58:28.581659",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xb571f1a38b4325dbd5e231f2385fda1f4c68faf0",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8046988",
-    "pregunta": "Will the highest temperature in Shanghai be 11\u00b0C on December 28?",
-    "ts": "2026-12-27T02:58:29.760249",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xb571f1a38b4325dbd5e231f2385fda1f4c68faf0",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   }
 ]
