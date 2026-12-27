@@ -1,42 +1,26 @@
 [
   {
-    "id": "8066343",
-    "pregunta": "Will the highest temperature in Warsaw be 6\u00b0C on December 29?",
-    "ts": "2026-12-27T06:45:41.311534",
+    "id": "7706419",
+    "pregunta": "Will Inception Labs be acquired or acquihired before 2028?",
+    "ts": "2026-12-27T07:00:02.420767",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x3b891937cab6ec81366eba8139c3c9dd1d15fe5b",
+    "whale_wallet": "0x1713994e7f85988d5ff8f3dd4087baf31dc8cf11",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8050151",
-    "pregunta": "Will the highest temperature in Seattle be between 54\u00b0F and 55\u00b0F on December 28?",
-    "ts": "2026-12-27T06:45:42.422005",
+    "id": "7706387",
+    "pregunta": "Will Amazon acquire or acquihire an AI lab before 2028?",
+    "ts": "2026-12-27T07:00:03.443277",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x3b891937cab6ec81366eba8139c3c9dd1d15fe5b",
+    "whale_wallet": "0x1713994e7f85988d5ff8f3dd4087baf31dc8cf11",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8066492",
-    "pregunta": "Will the highest temperature in Amsterdam be 11\u00b0C on December 29?",
-    "ts": "2026-12-27T06:45:43.548632",
+    "id": "7706412",
+    "pregunta": "Will Google acquire or acquihire an AI lab before 2028?",
+    "ts": "2026-12-27T07:00:04.466619",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x3b891937cab6ec81366eba8139c3c9dd1d15fe5b",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8048470",
-    "pregunta": "Will the highest temperature in Miami be between 70\u00b0F and 71\u00b0F on December 28?",
-    "ts": "2026-12-27T06:45:44.663140",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x3b891937cab6ec81366eba8139c3c9dd1d15fe5b",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8033375",
-    "pregunta": "Will the highest temperature in Seattle be between 52\u00b0F and 53\u00b0F on December 27?",
-    "ts": "2026-12-27T06:45:45.682693",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x3b891937cab6ec81366eba8139c3c9dd1d15fe5b",
+    "whale_wallet": "0x1713994e7f85988d5ff8f3dd4087baf31dc8cf11",
     "whale_signal": "COMPRAR NO"
   }
 ]
