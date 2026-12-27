@@ -1,10 +1,18 @@
 [
   {
-    "id": "4215003",
-    "pregunta": "Claude 6 released by March 31, 2027?",
-    "ts": "2026-12-27T11:38:10.178635",
+    "id": "7708898",
+    "pregunta": "Will Chen Chi-mai be the next Premier of Taiwan?",
+    "ts": "2026-12-27T11:50:38.084926",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x2bc7e939bf48259488c991b095977d1f3beee411",
+    "whale_wallet": "0xcb889a14fa7ec8cc18d35b71a1acef298cab7af2",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7720594",
+    "pregunta": "Cho Jung-tai announced resignation or removal by December 31, 2027?",
+    "ts": "2026-12-27T11:50:39.217085",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xcb889a14fa7ec8cc18d35b71a1acef298cab7af2",
     "whale_signal": "COMPRAR NO"
   }
 ]
