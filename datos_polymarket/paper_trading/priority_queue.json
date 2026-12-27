@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7681799",
+    "pregunta": "Will the Democrats win the Indiana governor race in 2028?",
+    "ts": "2026-12-27T05:39:47.397691",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x261fa50d06c17add1f93848dc16d710803991709",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5194535",
+    "pregunta": "Will the Iranian regime fall before 2028?",
+    "ts": "2026-12-27T05:39:49.183318",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2ee42afb041f0734f3f1dc3c64e529280c91fa88",
+    "whale_signal": "COMPRAR NO"
+  }
+]
