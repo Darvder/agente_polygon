@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7287079",
+    "pregunta": "Jensen Huang announced resignation or removal again by December 31, 2027?",
+    "ts": "2026-12-26T20:09:37.000968",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8b5a2a371de832fc1750c1e1e97fa5496c30b95d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7390308",
+    "pregunta": "Jensen Huang announced resignation or removal again by June 30, 2027?",
+    "ts": "2026-12-26T20:09:38.092846",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8b5a2a371de832fc1750c1e1e97fa5496c30b95d",
+    "whale_signal": "COMPRAR NO"
+  }
+]
