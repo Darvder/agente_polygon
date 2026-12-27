@@ -1,26 +1,26 @@
 [
   {
-    "id": "7947603",
-    "pregunta": "Will the price of Bitcoin be above $50,000 on December 27?",
-    "ts": "2026-12-27T12:04:05.407833",
+    "id": "6403184",
+    "pregunta": "Will the Central Bank of Chile make no change to the monetary policy rate at the January meeting?",
+    "ts": "2026-12-27T12:18:51.656703",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_wallet": "0xc0ec257ffa15b93e2102c29523b7175376556e3d",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7947577",
-    "pregunta": "Will the price of Ethereum be above $1,600 on December 27?",
-    "ts": "2026-12-27T12:04:06.455435",
+    "id": "6403185",
+    "pregunta": "Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the January meeting?",
+    "ts": "2026-12-27T12:18:52.841763",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_wallet": "0xc0ec257ffa15b93e2102c29523b7175376556e3d",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7947596",
-    "pregunta": "Will the price of Ethereum be between $1,500 and $1,600 on December 27?",
-    "ts": "2026-12-27T12:04:07.514084",
+    "id": "6986410",
+    "pregunta": "Will the South African Reserve Bank increase the repo rate by 25 bps at the May meeting?",
+    "ts": "2026-12-27T12:18:53.877669",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_wallet": "0xc0ec257ffa15b93e2102c29523b7175376556e3d",
     "whale_signal": "COMPRAR NO"
   }
 ]
