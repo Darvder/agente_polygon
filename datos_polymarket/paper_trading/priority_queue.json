@@ -1,10 +1,34 @@
 [
   {
-    "id": "8033363",
-    "pregunta": "Will the highest temperature in Toronto be 4\u00b0C on December 27?",
-    "ts": "2026-12-27T13:57:41.985159",
+    "id": "7278009",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.50?",
+    "ts": "2026-12-27T14:09:49.842914",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x881713021866ab84467b2b552b6cd7a51ac9cda8",
+    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278029",
+    "pregunta": "Will the average Ornn H100 rental price in March 2027 be above $2.40?",
+    "ts": "2026-12-27T14:09:50.880396",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8031576",
+    "pregunta": "Will the highest temperature in London be 12\u00b0C on December 27?",
+    "ts": "2026-12-27T14:09:58.075209",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x279c5de35108afc30b99f09e595555b428e92b82",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7916815",
+    "pregunta": "Will Elon Musk post 360-379 tweets from December 22 to December 29, 2026?",
+    "ts": "2026-12-27T14:09:59.105162",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x279c5de35108afc30b99f09e595555b428e92b82",
     "whale_signal": "COMPRAR NO"
   }
 ]
