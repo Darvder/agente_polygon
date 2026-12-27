@@ -1,66 +1,18 @@
 [
   {
-    "id": "8048471",
-    "pregunta": "Will the highest temperature in Miami be between 72\u00b0F and 73\u00b0F on December 28?",
-    "ts": "2026-12-27T01:46:12.004623",
+    "id": "7277656",
+    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $10.00?",
+    "ts": "2026-12-27T01:56:15.064241",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x3b891937cab6ec81366eba8139c3c9dd1d15fe5b",
+    "whale_wallet": "0x05ab749a8554fb7c852238c271d384bae6798145",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8048438",
-    "pregunta": "Will the highest temperature in New York City be between 46\u00b0F and 47\u00b0F on December 28?",
-    "ts": "2026-12-27T01:46:13.151121",
+    "id": "7277657",
+    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $9.50?",
+    "ts": "2026-12-27T01:56:16.138839",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x3b891937cab6ec81366eba8139c3c9dd1d15fe5b",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8050158",
-    "pregunta": "Will the highest temperature in Denver be between 46\u00b0F and 47\u00b0F on December 28?",
-    "ts": "2026-12-27T01:46:14.315655",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x3b891937cab6ec81366eba8139c3c9dd1d15fe5b",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8032582",
-    "pregunta": "Will the highest temperature in New York City be between 46\u00b0F and 47\u00b0F on December 27?",
-    "ts": "2026-12-27T01:46:15.512124",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x3b891937cab6ec81366eba8139c3c9dd1d15fe5b",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8066310",
-    "pregunta": "Will the highest temperature in Singapore be 32\u00b0C on December 29?",
-    "ts": "2026-12-27T01:46:16.660362",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x3b891937cab6ec81366eba8139c3c9dd1d15fe5b",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8066256",
-    "pregunta": "Will the highest temperature in Munich be 9\u00b0C on December 29?",
-    "ts": "2026-12-27T01:46:17.714285",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x3b891937cab6ec81366eba8139c3c9dd1d15fe5b",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8066211",
-    "pregunta": "Will the highest temperature in Seoul (Incheon) be 3\u00b0C on December 29?",
-    "ts": "2026-12-27T01:46:18.864209",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x3b891937cab6ec81366eba8139c3c9dd1d15fe5b",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7523813",
-    "pregunta": "Will IREN default before 2028?",
-    "ts": "2026-12-27T01:46:21.670034",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_wallet": "0x05ab749a8554fb7c852238c271d384bae6798145",
     "whale_signal": "COMPRAR NO"
   }
 ]
