@@ -1,1 +1,66 @@
-[]
+[
+  {
+    "id": "7947603",
+    "pregunta": "Will the price of Bitcoin be above $50,000 on December 27?",
+    "ts": "2026-12-26T21:22:37.281288",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x997cda7b31612e3c394bfb55440619f3f689251e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7966370",
+    "pregunta": "Will the price of Bitcoin be above $50,000 on December 28?",
+    "ts": "2026-12-26T21:22:38.444497",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x997cda7b31612e3c394bfb55440619f3f689251e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7966345",
+    "pregunta": "Will the price of Ethereum be above $1,600 on December 28?",
+    "ts": "2026-12-26T21:22:39.599122",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x997cda7b31612e3c394bfb55440619f3f689251e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7580708",
+    "pregunta": "Will Bitcoin reach $52,500 in December?",
+    "ts": "2026-12-26T21:22:40.643739",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x997cda7b31612e3c394bfb55440619f3f689251e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7966349",
+    "pregunta": "Will the price of Bitcoin be between $50,000 and $52,000 on December 28?",
+    "ts": "2026-12-26T21:22:41.820561",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x997cda7b31612e3c394bfb55440619f3f689251e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7947579",
+    "pregunta": "Will the price of Bitcoin be between $50,000 and $52,000 on December 27?",
+    "ts": "2026-12-26T21:22:42.976679",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x997cda7b31612e3c394bfb55440619f3f689251e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7947577",
+    "pregunta": "Will the price of Ethereum be above $1,600 on December 27?",
+    "ts": "2026-12-26T21:22:44.141304",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x997cda7b31612e3c394bfb55440619f3f689251e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7966368",
+    "pregunta": "Will the price of Bitcoin be above $48,000 on December 28?",
+    "ts": "2026-12-26T21:22:45.223699",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x997cda7b31612e3c394bfb55440619f3f689251e",
+    "whale_signal": "COMPRAR NO"
+  }
+]
