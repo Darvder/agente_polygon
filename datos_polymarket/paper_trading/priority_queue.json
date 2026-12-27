@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7853188",
+    "pregunta": "Will the Democrats win the Louisiana Senate race in 2028?",
+    "ts": "2026-12-27T04:59:48.382873",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x27719c4345baba6782f9bb5c62cb1c48447d6d24",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7836097",
+    "pregunta": "Will the Democrats win the Kentucky Senate race in 2028?",
+    "ts": "2026-12-27T04:59:49.403496",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x27719c4345baba6782f9bb5c62cb1c48447d6d24",
+    "whale_signal": "COMPRAR NO"
+  }
+]
