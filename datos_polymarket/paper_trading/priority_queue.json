@@ -1,50 +1,10 @@
 [
   {
-    "id": "1107582",
-    "pregunta": "US strike on Cuba by December 31?",
-    "ts": "2026-12-26T22:41:33.790523",
+    "id": "2054233",
+    "pregunta": "Will Fran\u00e7ois Hollande be on the ballot for the 2027 French presidential election?",
+    "ts": "2026-12-26T22:48:23.073913",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x59253f9a0cdf254fa4518fd3aae2541f9e0ab194",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8048495",
-    "pregunta": "Will the highest temperature in Austin be between 66\u00b0F and 67\u00b0F on December 28?",
-    "ts": "2026-12-26T22:41:37.457107",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x3b891937cab6ec81366eba8139c3c9dd1d15fe5b",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8048451",
-    "pregunta": "Will the highest temperature in Dallas be between 60\u00b0F and 61\u00b0F on December 28?",
-    "ts": "2026-12-26T22:41:38.514611",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x3b891937cab6ec81366eba8139c3c9dd1d15fe5b",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8032593",
-    "pregunta": "Will the highest temperature in Dallas be between 58\u00b0F and 59\u00b0F on December 27?",
-    "ts": "2026-12-26T22:41:39.562517",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x3b891937cab6ec81366eba8139c3c9dd1d15fe5b",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7729383",
-    "pregunta": "Will December 2026 Core CPI MoM be 0.1%?",
-    "ts": "2026-12-26T22:41:40.722080",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x3b891937cab6ec81366eba8139c3c9dd1d15fe5b",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7729384",
-    "pregunta": "Will December 2026 Core CPI MoM be 0.2%?",
-    "ts": "2026-12-26T22:41:41.772954",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x3b891937cab6ec81366eba8139c3c9dd1d15fe5b",
+    "whale_wallet": "0xa2aa44f7264f82400f44ea03ed045176b0063269",
     "whale_signal": "COMPRAR NO"
   }
 ]
