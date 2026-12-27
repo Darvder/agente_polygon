@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7947603",
+    "pregunta": "Will the price of Bitcoin be above $50,000 on December 27?",
+    "ts": "2026-12-27T11:07:31.035564",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7488576",
+    "pregunta": "US x Iran effective ceasefire continues through January 31, 2027?",
+    "ts": "2026-12-27T11:07:33.081033",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2137b6356f9f97f2cf3dbef45eb9ff8e6b43d1c9",
+    "whale_signal": "COMPRAR NO"
+  }
+]
