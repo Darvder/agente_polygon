@@ -1,10 +1,18 @@
 [
   {
-    "id": "7403864",
-    "pregunta": "Russian missile or drone impact in an EU country by December 31, 2026?",
-    "ts": "2026-12-27T10:21:14.820235",
+    "id": "7947603",
+    "pregunta": "Will the price of Bitcoin be above $50,000 on December 27?",
+    "ts": "2026-12-27T10:30:25.203625",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x75055168ad673470b1d80a6487a8c5e716059800",
+    "whale_wallet": "0xae834d50aebb7dedba18903d134804d6c1262baf",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7947671",
+    "pregunta": "Will the price of XRP be above $0.80 on December 27?",
+    "ts": "2026-12-27T10:30:26.933041",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
     "whale_signal": "COMPRAR NO"
   }
 ]
