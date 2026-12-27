@@ -1,50 +1,26 @@
 [
   {
-    "id": "8065842",
-    "pregunta": "Will Bitcoin reach $51,000 on December 27?",
-    "ts": "2026-12-27T16:01:00.964766",
+    "id": "8024486",
+    "pregunta": "Will Elon Musk post 40-64 tweets from December 26 to December 28, 2026?",
+    "ts": "2026-12-27T16:09:39.048515",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x10d1621578a6986ebbf4b12701df3ce5c6fad66d",
+    "whale_wallet": "0x581c18d6df2a8694395ed0b8e195cf2b74d57f94",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7985638",
-    "pregunta": "Will the price of Bitcoin be above $50,000 on December 29?",
-    "ts": "2026-12-27T16:01:03.965965",
+    "id": "7362380",
+    "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $4.50?",
+    "ts": "2026-12-27T16:09:47.013255",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x997cda7b31612e3c394bfb55440619f3f689251e",
+    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7966349",
-    "pregunta": "Will the price of Bitcoin be between $50,000 and $52,000 on December 28?",
-    "ts": "2026-12-27T16:01:05.005706",
+    "id": "7362366",
+    "pregunta": "Will the average Ornn H200 rental price in February 2027 be above $6.00?",
+    "ts": "2026-12-27T16:09:48.040069",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x997cda7b31612e3c394bfb55440619f3f689251e",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7580708",
-    "pregunta": "Will Bitcoin reach $52,500 in December?",
-    "ts": "2026-12-27T16:01:06.035649",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x997cda7b31612e3c394bfb55440619f3f689251e",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7985635",
-    "pregunta": "Will the price of Bitcoin be above $48,000 on December 29?",
-    "ts": "2026-12-27T16:01:07.134902",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x997cda7b31612e3c394bfb55440619f3f689251e",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7508651",
-    "pregunta": "Will Ethereum reach $1,700 in December?",
-    "ts": "2026-12-27T16:01:08.217602",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x997cda7b31612e3c394bfb55440619f3f689251e",
+    "whale_wallet": "0x839d7819d3bf4966bed998b7ed79f8d186bd5068",
     "whale_signal": "COMPRAR NO"
   }
 ]
