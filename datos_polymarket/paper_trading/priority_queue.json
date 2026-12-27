@@ -1,34 +1,18 @@
 [
   {
-    "id": "8024604",
-    "pregunta": "Will Bitcoin dip to $47,500 in December?",
-    "ts": "2026-12-27T14:15:06.265511",
+    "id": "7278029",
+    "pregunta": "Will the average Ornn H100 rental price in March 2027 be above $2.40?",
+    "ts": "2026-12-27T14:30:58.493299",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xdb5ad26b68d77ae966d29e7180147272ab7a3965",
+    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8065844",
-    "pregunta": "Will Bitcoin dip to $49,000 on December 27?",
-    "ts": "2026-12-27T14:15:09.424367",
+    "id": "7988673",
+    "pregunta": "Will Jensen Huang say \"Alpamayo\" during his CES 2027 keynote?",
+    "ts": "2026-12-27T14:30:59.529647",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xdb5ad26b68d77ae966d29e7180147272ab7a3965",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7966349",
-    "pregunta": "Will the price of Bitcoin be between $50,000 and $52,000 on December 28?",
-    "ts": "2026-12-27T14:15:10.606501",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xdb5ad26b68d77ae966d29e7180147272ab7a3965",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8065886",
-    "pregunta": "Will Ethereum reach $1,650 on December 27?",
-    "ts": "2026-12-27T14:15:11.860043",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xdb5ad26b68d77ae966d29e7180147272ab7a3965",
+    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
     "whale_signal": "COMPRAR NO"
   }
 ]
