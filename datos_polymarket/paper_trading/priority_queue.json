@@ -1,26 +1,42 @@
 [
   {
-    "id": "7397287",
-    "pregunta": "NATO downs another Russian drone by December 31?",
-    "ts": "2026-12-27T17:43:53.215900",
+    "id": "7987148",
+    "pregunta": "Will Trump not sign the chip export bill by January 8?",
+    "ts": "2026-12-27T18:00:33.323587",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x5ac814856b23eeb91c6ea1accf4ab50c031e6525",
+    "whale_wallet": "0x5203dcfc24775b0151e2649443a0f594b8f7f986",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7155684",
-    "pregunta": "Cuban regime falls by June 30, 2027?",
-    "ts": "2026-12-27T17:43:54.354423",
+    "id": "7987141",
+    "pregunta": "Will Trump sign the chip export bill from December 29 to 31?",
+    "ts": "2026-12-27T18:00:34.348264",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x5ac814856b23eeb91c6ea1accf4ab50c031e6525",
+    "whale_wallet": "0x5203dcfc24775b0151e2649443a0f594b8f7f986",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "679022",
-    "pregunta": "Will David Lisnard win the 2027 French presidential election?",
-    "ts": "2026-12-27T17:43:56.817915",
+    "id": "8024486",
+    "pregunta": "Will Elon Musk post 40-64 tweets from December 26 to December 28, 2026?",
+    "ts": "2026-12-27T18:00:39.268014",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb442a0b5f302b7a11ce9942743404253bbe053f7",
+    "whale_wallet": "0x279c5de35108afc30b99f09e595555b428e92b82",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8024487",
+    "pregunta": "Will Elon Musk post 65-89 tweets from December 26 to December 28, 2026?",
+    "ts": "2026-12-27T18:00:40.512457",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x279c5de35108afc30b99f09e595555b428e92b82",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7155711",
+    "pregunta": "US announces end of Iranian blockade by February 28, 2027?",
+    "ts": "2026-12-27T18:00:41.536051",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x279c5de35108afc30b99f09e595555b428e92b82",
     "whale_signal": "COMPRAR NO"
   }
 ]
