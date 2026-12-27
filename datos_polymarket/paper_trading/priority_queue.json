@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7835208",
+    "pregunta": "Will voter turnout in the first round of the 2026 Serbia presidential election be 30-35%?",
+    "ts": "2026-12-27T13:15:38.045544",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x78ed8966161ea0a22f0719b9c04391c6ac22ab3a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8065844",
+    "pregunta": "Will Bitcoin dip to $49,000 on December 27?",
+    "ts": "2026-12-27T13:15:48.024112",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  }
+]
