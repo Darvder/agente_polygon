@@ -1,10 +1,26 @@
 [
   {
-    "id": "7929941",
-    "pregunta": "Will the next Gemini model family be named Gemini Cobalt?",
-    "ts": "2026-12-27T04:24:08.043751",
+    "id": "7583910",
+    "pregunta": "Will Anthropic (ANT) Q1 revenue be above $25B?",
+    "ts": "2026-12-27T04:41:23.935228",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x23679ad688b8a568110d2218350a76980de44be4",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7583911",
+    "pregunta": "Will Anthropic (ANT) Q1 revenue be above $27B?",
+    "ts": "2026-12-27T04:41:25.117914",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8065843",
+    "pregunta": "Will Bitcoin reach $50,000 on December 27?",
+    "ts": "2026-12-27T04:41:26.964483",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x37d21b45758d7b691f160782de4928e3e23287c1",
     "whale_signal": "COMPRAR NO"
   }
 ]
