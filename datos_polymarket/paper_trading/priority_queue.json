@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "id": "8085128",
+    "pregunta": "Will Bitcoin reach $49,000 on December 28?",
+    "ts": "2026-12-28T18:30:23.268407",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x43eb2ba94d3b0ed1bc241174b4993b666285f17f",
+    "whale_signal": "COMPRAR NO"
+  }
+]
