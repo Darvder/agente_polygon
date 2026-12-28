@@ -1,50 +1,34 @@
 [
   {
+    "id": "7826627",
+    "pregunta": "Cuba leader Miguel Diaz-Canel in US custody by December 31, 2027?",
+    "ts": "2026-12-28T07:40:04.034488",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5188fa0e8a77e87bc6a58e6781fdfc4e165cc804",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7155685",
+    "pregunta": "Cuban regime falls by December 31, 2027?",
+    "ts": "2026-12-28T07:40:06.108431",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5188fa0e8a77e87bc6a58e6781fdfc4e165cc804",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
     "id": "679022",
     "pregunta": "Will David Lisnard win the 2027 French presidential election?",
-    "ts": "2026-12-28T07:28:00.146891",
+    "ts": "2026-12-28T07:40:07.980884",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x75055168ad673470b1d80a6487a8c5e716059800",
+    "whale_wallet": "0x012e689efca2a4084d7a89b46402cf5a90690613",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "679018",
-    "pregunta": "Will Marine Le Pen win the 2027 French presidential election?",
-    "ts": "2026-12-28T07:28:01.213880",
+    "id": "7583198",
+    "pregunta": "Will Microsoft be the 3rd largest company by market cap end of 2027?",
+    "ts": "2026-12-28T07:40:09.837955",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x75055168ad673470b1d80a6487a8c5e716059800",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "559661",
-    "pregunta": "Will Jon Ossoff win the 2028 Democratic presidential nomination?",
-    "ts": "2026-12-28T07:28:02.261097",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x75055168ad673470b1d80a6487a8c5e716059800",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "1245864",
-    "pregunta": "Will world GDP growth be 3.2% in 2026?",
-    "ts": "2026-12-28T07:28:04.234629",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xb5e83a636f2d77c0c25e2d2abaca753ea204a5f9",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7670703",
-    "pregunta": "Will Yemi Mobolade win the 2027 Colorado Springs mayoral election?",
-    "ts": "2026-12-28T07:28:05.390354",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xb5e83a636f2d77c0c25e2d2abaca753ea204a5f9",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "6404254",
-    "pregunta": "Will the Bank of Israel make no change to the Bank of Israel Interest Rate at the February meeting?",
-    "ts": "2026-12-28T07:28:06.555550",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xb5e83a636f2d77c0c25e2d2abaca753ea204a5f9",
+    "whale_wallet": "0xf0ca28d5b0141f0a8e7b251dea80fd881cb166ed",
     "whale_signal": "COMPRAR NO"
   }
 ]
