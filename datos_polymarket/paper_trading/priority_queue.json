@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "5203096",
+    "pregunta": "Russia military action against an EU country by December 31, 2027?",
+    "ts": "2026-12-28T12:06:53.805672",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x30c2770b1a43816fab5e757cca9fe423ce8306a5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7488576",
+    "pregunta": "US x Iran effective ceasefire continues through January 31, 2027?",
+    "ts": "2026-12-28T12:06:54.837894",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x30c2770b1a43816fab5e757cca9fe423ce8306a5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7503885",
+    "pregunta": "US x Iran effective ceasefire continues through January 15, 2027?",
+    "ts": "2026-12-28T12:06:55.869533",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x30c2770b1a43816fab5e757cca9fe423ce8306a5",
+    "whale_signal": "COMPRAR NO"
+  }
+]
