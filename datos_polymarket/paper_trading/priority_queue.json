@@ -1,18 +1,26 @@
 [
   {
-    "id": "7155685",
-    "pregunta": "Cuban regime falls by December 31, 2027?",
-    "ts": "2026-12-28T02:33:29.685196",
+    "id": "7735925",
+    "pregunta": "Will the Democrats win the South Carolina Senate race in 2028?",
+    "ts": "2026-12-28T02:40:32.892969",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x39d0f1dca6fb7e5514858c1a337724a426764fe8",
+    "whale_wallet": "0x27719c4345baba6782f9bb5c62cb1c48447d6d24",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7155684",
-    "pregunta": "Cuban regime falls by June 30, 2027?",
-    "ts": "2026-12-28T02:33:30.876610",
+    "id": "8085131",
+    "pregunta": "Will Bitcoin dip to $44,000 December 28-January 3?",
+    "ts": "2026-12-28T02:40:36.716482",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x39d0f1dca6fb7e5514858c1a337724a426764fe8",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8024604",
+    "pregunta": "Will Bitcoin dip to $47,500 in December?",
+    "ts": "2026-12-28T02:40:37.802562",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   }
 ]
