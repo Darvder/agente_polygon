@@ -1,18 +1,42 @@
 [
   {
-    "id": "6322991",
-    "pregunta": "Will there be no change in Fed interest rates after the March 2027 meeting?",
-    "ts": "2026-12-28T01:56:46.274707",
+    "id": "8069847",
+    "pregunta": "Will the highest temperature in Sao Paulo be 35\u00b0C on December 29?",
+    "ts": "2026-12-28T02:08:22.469824",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xde7cdcab3e0c5b0e8315da358e80c7d80a12c933",
+    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "6322992",
-    "pregunta": "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?",
-    "ts": "2026-12-28T01:56:47.313648",
+    "id": "8069867",
+    "pregunta": "Will the highest temperature in Toronto be 4\u00b0C on December 29?",
+    "ts": "2026-12-28T02:08:23.630767",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xde7cdcab3e0c5b0e8315da358e80c7d80a12c933",
+    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8066210",
+    "pregunta": "Will the highest temperature in Seoul (Incheon) be 2\u00b0C on December 29?",
+    "ts": "2026-12-28T02:08:24.793152",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8068349",
+    "pregunta": "Will the highest temperature in Houston be between 60\u00b0F and 61\u00b0F on December 29?",
+    "ts": "2026-12-28T02:08:26.159955",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8068304",
+    "pregunta": "Will the highest temperature in Atlanta be between 46\u00b0F and 47\u00b0F on December 29?",
+    "ts": "2026-12-28T02:08:27.313301",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
     "whale_signal": "COMPRAR NO"
   }
 ]
