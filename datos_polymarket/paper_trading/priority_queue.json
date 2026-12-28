@@ -1,10 +1,18 @@
 [
   {
-    "id": "7277733",
-    "pregunta": "Will the average Ornn B300 rental price in March 2027 be above $10.00?",
-    "ts": "2026-12-28T04:19:18.361408",
+    "id": "7155684",
+    "pregunta": "Cuban regime falls by June 30, 2027?",
+    "ts": "2026-12-28T04:26:09.583783",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x5a0d0c6eee71b96db16e5e271e0fa724be8dfa97",
+    "whale_wallet": "0x5188fa0e8a77e87bc6a58e6781fdfc4e165cc804",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8087890",
+    "pregunta": "Cuban regime falls by March 31, 2027?",
+    "ts": "2026-12-28T04:26:10.645602",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5188fa0e8a77e87bc6a58e6781fdfc4e165cc804",
     "whale_signal": "COMPRAR NO"
   }
 ]
