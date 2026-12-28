@@ -1,10 +1,18 @@
 [
   {
-    "id": "7565335",
-    "pregunta": "Will Luke Littler win the 2027 PDC World Darts Championship?",
-    "ts": "2026-12-28T17:46:39.656817",
+    "id": "7704879",
+    "pregunta": "Will XRP dip to $0.70 by December 31, 2026?",
+    "ts": "2026-12-28T17:59:29.662754",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9d75ea3a7fa4b62ba1b222f354eeb4be731fab74",
+    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "676992",
+    "pregunta": "Will Frank Ocean release a new song in 2026?",
+    "ts": "2026-12-28T17:59:33.440104",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x703194d3ba520d989b94b4f112a297914e863dc5",
     "whale_signal": "COMPRAR NO"
   }
 ]
