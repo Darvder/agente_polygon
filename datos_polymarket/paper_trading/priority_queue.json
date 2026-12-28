@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "2870572",
+    "pregunta": "Will the Ornn H100 Index be between $2.50 and $3.00 on December 31, 2026?",
+    "ts": "2026-12-27T19:00:29.472751",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7272c0d9478ef6447f48a20a7db2839a61a4a67d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7726301",
+    "pregunta": "Will December 2026 Core CPI YoY be 2.8%?",
+    "ts": "2026-12-27T19:00:30.637589",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7272c0d9478ef6447f48a20a7db2839a61a4a67d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7183273",
+    "pregunta": "EU country blames Russia for new sabotage attack by December 31, 2026?",
+    "ts": "2026-12-27T19:00:31.678831",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7272c0d9478ef6447f48a20a7db2839a61a4a67d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3392719",
+    "pregunta": "Will NVIDIA be the second-largest company in the world by market cap on December 31?",
+    "ts": "2026-12-27T19:00:32.863545",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7272c0d9478ef6447f48a20a7db2839a61a4a67d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8024486",
+    "pregunta": "Will Elon Musk post 40-64 tweets from December 26 to December 28, 2026?",
+    "ts": "2026-12-27T19:00:34.627510",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x279c5de35108afc30b99f09e595555b428e92b82",
+    "whale_signal": "COMPRAR NO"
+  }
+]
