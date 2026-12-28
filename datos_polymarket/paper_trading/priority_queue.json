@@ -1,50 +1,26 @@
 [
   {
-    "id": "7278029",
-    "pregunta": "Will the average Ornn H100 rental price in March 2027 be above $2.40?",
-    "ts": "2026-12-28T05:47:36.356054",
+    "id": "4841659",
+    "pregunta": "Will Jumper's FDV be greater than $100M one day after launch?",
+    "ts": "2026-12-28T06:01:58.125497",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x05ab749a8554fb7c852238c271d384bae6798145",
+    "whale_wallet": "0xe95e726d0ca927874f3998d815bfec51d19261f2",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7278019",
-    "pregunta": "Will the average Ornn H100 rental price in February 2027 be above $2.40?",
-    "ts": "2026-12-28T05:47:37.389561",
+    "id": "7518571",
+    "pregunta": "Will the next Grok model (4.8+) be released on December 29, 2026?",
+    "ts": "2026-12-28T06:01:59.218720",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x05ab749a8554fb7c852238c271d384bae6798145",
+    "whale_wallet": "0xe95e726d0ca927874f3998d815bfec51d19261f2",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277733",
-    "pregunta": "Will the average Ornn B300 rental price in March 2027 be above $10.00?",
-    "ts": "2026-12-28T05:47:38.420321",
+    "id": "7966365",
+    "pregunta": "Will the price of Ethereum be between $1,500 and $1,600 on December 28?",
+    "ts": "2026-12-28T06:02:03.190889",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x05ab749a8554fb7c852238c271d384bae6798145",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7277730",
-    "pregunta": "Will the average Ornn B300 rental price in March 2027 be above $11.00?",
-    "ts": "2026-12-28T05:47:39.545881",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x05ab749a8554fb7c852238c271d384bae6798145",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7477575",
-    "pregunta": "Will the RSA-1024 challenge number be factored by December 31, 2027?",
-    "ts": "2026-12-28T05:47:42.734504",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x05ab749a8554fb7c852238c271d384bae6798145",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7277728",
-    "pregunta": "Will the average Ornn B300 rental price in March 2027 be above $12.00?",
-    "ts": "2026-12-28T05:47:43.769225",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x05ab749a8554fb7c852238c271d384bae6798145",
+    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
     "whale_signal": "COMPRAR NO"
   }
 ]
