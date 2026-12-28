@@ -1,18 +1,42 @@
 [
   {
-    "id": "8004438",
-    "pregunta": "Will South Africa win?",
-    "ts": "2026-12-28T07:11:12.383026",
+    "id": "7580708",
+    "pregunta": "Will Bitcoin reach $52,500 in December?",
+    "ts": "2026-12-28T07:21:15.983429",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7557753a4ada9bb7d48a07ac41ff681d9b8b2a24",
+    "whale_wallet": "0x21c52a310ce110d58270e2d5a9676c217a5e3533",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7277733",
-    "pregunta": "Will the average Ornn B300 rental price in March 2027 be above $10.00?",
-    "ts": "2026-12-28T07:11:14.216795",
+    "id": "8013825",
+    "pregunta": "Will Bitcoin dip to $45,000 in December?",
+    "ts": "2026-12-28T07:21:17.180861",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
+    "whale_wallet": "0x21c52a310ce110d58270e2d5a9676c217a5e3533",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3957123",
+    "pregunta": "Will OpenAI IPO by June 30, 2027?",
+    "ts": "2026-12-28T07:21:20.359546",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7871856",
+    "pregunta": "Will NVIDIA close above its Jensen-return close by March 31, 2027?",
+    "ts": "2026-12-28T07:21:21.605032",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2317000",
+    "pregunta": "Will OpenAI's IPO valuation be between $1.25T and $1.5T?",
+    "ts": "2026-12-28T07:21:23.910851",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
     "whale_signal": "COMPRAR NO"
   }
 ]
