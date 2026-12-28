@@ -1,10 +1,18 @@
 [
   {
-    "id": "4662695",
-    "pregunta": "Will Anthropic announce bankruptcy by December 31, 2029?",
-    "ts": "2026-12-27T22:40:13.379050",
+    "id": "7706408",
+    "pregunta": "Will Meta acquire or acquihire an AI lab before 2028?",
+    "ts": "2026-12-27T22:46:19.560719",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x1229233bad2fd7462955c6383448904b5432df38",
+    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5999362",
+    "pregunta": "Will Tesla deliver between 500000 and 525000 vehicles in Q4 2026",
+    "ts": "2026-12-27T22:46:21.542538",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6a5121acdc5e4fc2980d177a0aa729315ce6006e",
     "whale_signal": "COMPRAR NO"
   }
 ]
