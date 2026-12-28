@@ -1,10 +1,18 @@
 [
   {
-    "id": "8087889",
-    "pregunta": "Miguel D\u00edaz-Canel out as leader of Cuba by January 31, 2027?",
-    "ts": "2026-12-28T04:40:31.769364",
+    "id": "7966368",
+    "pregunta": "Will the price of Bitcoin be above $48,000 on December 28?",
+    "ts": "2026-12-28T04:50:51.986079",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x4c681fbb7564d154e534feb9720fc63014106162",
+    "whale_wallet": "0x58636cfcab3c250b66f5a4683492d62f9949c6ad",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8085128",
+    "pregunta": "Will Bitcoin reach $49,000 on December 28?",
+    "ts": "2026-12-28T04:50:53.144878",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x58636cfcab3c250b66f5a4683492d62f9949c6ad",
     "whale_signal": "COMPRAR NO"
   }
 ]
