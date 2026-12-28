@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "8069849",
+    "pregunta": "Will the highest temperature in Sao Paulo be 37\u00b0C or higher on December 29?",
+    "ts": "2026-12-28T08:05:42.894955",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8085598",
+    "pregunta": "Will the highest temperature in Milan be 7\u00b0C on December 30?",
+    "ts": "2026-12-28T08:05:44.163079",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8066492",
+    "pregunta": "Will the highest temperature in Amsterdam be 11\u00b0C on December 29?",
+    "ts": "2026-12-28T08:05:45.188990",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8069913",
+    "pregunta": "Will the highest temperature in San Francisco be between 60\u00b0F and 61\u00b0F on December 29?",
+    "ts": "2026-12-28T08:05:46.303890",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8066190",
+    "pregunta": "Will the highest temperature in London be 12\u00b0C on December 29?",
+    "ts": "2026-12-28T08:05:47.437434",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2e3ecedec4b004c61670f0dcda382ec0da1f0f92",
+    "whale_signal": "COMPRAR NO"
+  }
+]

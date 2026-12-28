@@ -1,9 +1,9 @@
 {
   "capital_inicial": 1000.0,
-  "capital_actual": 1997.96,
-  "capital_en_riesgo": 576.34,
-  "n_ciclos": 51269,
-  "ultima_corrida": "2026-12-28 08:02",
+  "capital_actual": 1977.21,
+  "capital_en_riesgo": 597.09,
+  "n_ciclos": 51270,
+  "ultima_corrida": "2026-12-28 08:06",
   "n_tp": 1365,
   "n_sl": 908,
   "n_time": 0,
