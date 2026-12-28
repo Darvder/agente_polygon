@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "8085128",
+    "pregunta": "Will Bitcoin reach $49,000 on December 28?",
+    "ts": "2026-12-28T12:41:59.662552",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x37d21b45758d7b691f160782de4928e3e23287c1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8091060",
+    "pregunta": "Cuba expels U.S. diplomat by March 31, 2027?",
+    "ts": "2026-12-28T12:42:01.434127",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb087c846819e94acf2824540778e1d22c36967fb",
+    "whale_signal": "COMPRAR NO"
+  }
+]
