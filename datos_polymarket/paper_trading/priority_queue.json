@@ -1,58 +1,10 @@
 [
   {
-    "id": "7966389",
-    "pregunta": "Will the price of Solana be above $60 on December 28?",
-    "ts": "2026-12-28T00:40:01.167122",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7966384",
-    "pregunta": "Will the price of Solana be between $50 and $60 on December 28?",
-    "ts": "2026-12-28T00:40:02.278519",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8085128",
-    "pregunta": "Will Bitcoin reach $49,000 on December 28?",
-    "ts": "2026-12-28T00:40:04.121401",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x0100f1a36f952615e6e36e13ebe92d2b9929a303",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8085130",
-    "pregunta": "Will Bitcoin dip to $48,000 on December 28?",
-    "ts": "2026-12-28T00:40:05.147587",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x0100f1a36f952615e6e36e13ebe92d2b9929a303",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8085125",
-    "pregunta": "Will Bitcoin reach $50,000 December 28-January 3?",
-    "ts": "2026-12-28T00:40:06.172524",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x0100f1a36f952615e6e36e13ebe92d2b9929a303",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
     "id": "8085131",
     "pregunta": "Will Bitcoin dip to $44,000 December 28-January 3?",
-    "ts": "2026-12-28T00:40:07.193560",
+    "ts": "2026-12-28T00:41:05.583854",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x0100f1a36f952615e6e36e13ebe92d2b9929a303",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8085132",
-    "pregunta": "Will Bitcoin dip to $47,000 on December 28?",
-    "ts": "2026-12-28T00:40:08.315640",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x0100f1a36f952615e6e36e13ebe92d2b9929a303",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   }
 ]
