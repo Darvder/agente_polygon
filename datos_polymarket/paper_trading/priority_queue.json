@@ -1,10 +1,18 @@
 [
   {
-    "id": "8087889",
-    "pregunta": "Miguel D\u00edaz-Canel out as leader of Cuba by January 31, 2027?",
-    "ts": "2026-12-28T08:18:09.807345",
+    "id": "7398143",
+    "pregunta": "Houthis capture Taiz city by January 31, 2027?",
+    "ts": "2026-12-28T08:32:00.201679",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8e1f07007bd32d4df232e384df16f5ce8e981cbb",
+    "whale_wallet": "0xcecaeade076dafc88fdb955864da9d9c15693f67",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "676992",
+    "pregunta": "Will Frank Ocean release a new song in 2026?",
+    "ts": "2026-12-28T08:32:03.747496",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xecb1d3b9d240a8347415108882cb8fa1f7e2f1c4",
     "whale_signal": "COMPRAR NO"
   }
 ]
