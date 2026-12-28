@@ -1,26 +1,50 @@
 [
   {
-    "id": "3392758",
-    "pregunta": "Will Microsoft be the third-largest company in the world by market cap on December 31?",
-    "ts": "2026-12-28T02:53:32.839867",
+    "id": "8085131",
+    "pregunta": "Will Bitcoin dip to $44,000 December 28-January 3?",
+    "ts": "2026-12-28T03:10:28.706543",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf0ca28d5b0141f0a8e7b251dea80fd881cb166ed",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7583171",
-    "pregunta": "Will Apple be the largest company by market cap end of 2027?",
-    "ts": "2026-12-28T02:53:35.232727",
+    "id": "3358960",
+    "pregunta": "Will Amazon\u2019s market capitalization be between $2.50T and $3.00T at the end of 2026?",
+    "ts": "2026-12-28T03:10:31.175357",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf0ca28d5b0141f0a8e7b251dea80fd881cb166ed",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7583172",
-    "pregunta": "Will NVIDIA be the largest company by market cap end of 2027?",
-    "ts": "2026-12-28T02:53:36.426019",
+    "id": "6612126",
+    "pregunta": "Will Meta\u2019s market capitalization be between $1.75T and $1.875T at the end of December 2026?",
+    "ts": "2026-12-28T03:10:32.288048",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf0ca28d5b0141f0a8e7b251dea80fd881cb166ed",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3358961",
+    "pregunta": "Will Amazon\u2019s market capitalization be between $3.00T and $3.50T at the end of 2026?",
+    "ts": "2026-12-28T03:10:34.530831",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8023024",
+    "pregunta": "WTI Crude Oil (WTI) closes above $80 on December 28?",
+    "ts": "2026-12-28T03:10:35.643958",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "3359140",
+    "pregunta": "Will Apple\u2019s market capitalization be between $5.00T and $5.50T at the end of 2026?",
+    "ts": "2026-12-28T03:10:36.668525",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
     "whale_signal": "COMPRAR NO"
   }
 ]
