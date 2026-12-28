@@ -1,42 +1,50 @@
 [
   {
-    "id": "7580708",
-    "pregunta": "Will Bitcoin reach $52,500 in December?",
-    "ts": "2026-12-28T07:21:15.983429",
+    "id": "679022",
+    "pregunta": "Will David Lisnard win the 2027 French presidential election?",
+    "ts": "2026-12-28T07:28:00.146891",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x21c52a310ce110d58270e2d5a9676c217a5e3533",
+    "whale_wallet": "0x75055168ad673470b1d80a6487a8c5e716059800",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8013825",
-    "pregunta": "Will Bitcoin dip to $45,000 in December?",
-    "ts": "2026-12-28T07:21:17.180861",
+    "id": "679018",
+    "pregunta": "Will Marine Le Pen win the 2027 French presidential election?",
+    "ts": "2026-12-28T07:28:01.213880",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x21c52a310ce110d58270e2d5a9676c217a5e3533",
+    "whale_wallet": "0x75055168ad673470b1d80a6487a8c5e716059800",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "3957123",
-    "pregunta": "Will OpenAI IPO by June 30, 2027?",
-    "ts": "2026-12-28T07:21:20.359546",
+    "id": "559661",
+    "pregunta": "Will Jon Ossoff win the 2028 Democratic presidential nomination?",
+    "ts": "2026-12-28T07:28:02.261097",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
+    "whale_wallet": "0x75055168ad673470b1d80a6487a8c5e716059800",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7871856",
-    "pregunta": "Will NVIDIA close above its Jensen-return close by March 31, 2027?",
-    "ts": "2026-12-28T07:21:21.605032",
+    "id": "1245864",
+    "pregunta": "Will world GDP growth be 3.2% in 2026?",
+    "ts": "2026-12-28T07:28:04.234629",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
+    "whale_wallet": "0xb5e83a636f2d77c0c25e2d2abaca753ea204a5f9",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "2317000",
-    "pregunta": "Will OpenAI's IPO valuation be between $1.25T and $1.5T?",
-    "ts": "2026-12-28T07:21:23.910851",
+    "id": "7670703",
+    "pregunta": "Will Yemi Mobolade win the 2027 Colorado Springs mayoral election?",
+    "ts": "2026-12-28T07:28:05.390354",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
+    "whale_wallet": "0xb5e83a636f2d77c0c25e2d2abaca753ea204a5f9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6404254",
+    "pregunta": "Will the Bank of Israel make no change to the Bank of Israel Interest Rate at the February meeting?",
+    "ts": "2026-12-28T07:28:06.555550",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb5e83a636f2d77c0c25e2d2abaca753ea204a5f9",
     "whale_signal": "COMPRAR NO"
   }
 ]
