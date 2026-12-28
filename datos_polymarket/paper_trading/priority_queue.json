@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "7916814",
+    "pregunta": "Will Elon Musk post 340-359 tweets from December 22 to December 29, 2026?",
+    "ts": "2026-12-28T11:39:29.355947",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x13e89db30d7610f4c39c1d0ccebf1ffbf2959a08",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8085733",
+    "pregunta": "Will the highest temperature in Amsterdam be 10\u00b0C on December 30?",
+    "ts": "2026-12-28T11:39:31.203634",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd7e52fcc07840400652ff9bbb404f996d7584c4a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8015164",
+    "pregunta": "Will NYC have between 4.5 and 5.25 inches of precipitation in January?",
+    "ts": "2026-12-28T11:39:32.312823",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd7e52fcc07840400652ff9bbb404f996d7584c4a",
+    "whale_signal": "COMPRAR NO"
+  }
+]
