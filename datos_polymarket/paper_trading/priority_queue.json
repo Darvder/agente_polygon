@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "7498979",
+    "pregunta": "Will Elon Musk\u2019s net worth be between $900B and $1.00T on December 31, 2026?",
+    "ts": "2026-12-28T17:40:25.309978",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x13e89db30d7610f4c39c1d0ccebf1ffbf2959a08",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7745901",
+    "pregunta": "US x Iran effective ceasefire continues through January 8, 2027?",
+    "ts": "2026-12-28T17:40:27.271681",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6c104a31c105ab2573a42e0f178f961e4496df5c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7503885",
+    "pregunta": "US x Iran effective ceasefire continues through January 15, 2027?",
+    "ts": "2026-12-28T17:40:28.469064",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6c104a31c105ab2573a42e0f178f961e4496df5c",
+    "whale_signal": "COMPRAR NO"
+  }
+]
