@@ -1,34 +1,18 @@
 [
   {
-    "id": "6322992",
-    "pregunta": "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?",
-    "ts": "2026-12-28T07:00:39.729689",
+    "id": "8004438",
+    "pregunta": "Will South Africa win?",
+    "ts": "2026-12-28T07:11:12.383026",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x74b4f9447b14b12308963fc048ae363eb0756bea",
+    "whale_wallet": "0x7557753a4ada9bb7d48a07ac41ff681d9b8b2a24",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "6353938",
-    "pregunta": "Will the Fed increase interest rates by 25 bps after the April 2027 meeting?",
-    "ts": "2026-12-28T07:00:40.748987",
+    "id": "7277733",
+    "pregunta": "Will the average Ornn B300 rental price in March 2027 be above $10.00?",
+    "ts": "2026-12-28T07:11:14.216795",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x74b4f9447b14b12308963fc048ae363eb0756bea",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7826624",
-    "pregunta": "Ex-Cuba leader Raul Castro in US custody by December 31, 2027?",
-    "ts": "2026-12-28T07:00:45.482567",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x300c5e1ec9e4d6e8bd9617f0a44508170c5b6a92",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7826623",
-    "pregunta": "Ex-Cuba leader Raul Castro in US custody by June 30, 2027?",
-    "ts": "2026-12-28T07:00:46.503182",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x300c5e1ec9e4d6e8bd9617f0a44508170c5b6a92",
+    "whale_wallet": "0x8a4c788f043023b8b28a762216d037e9f148532b",
     "whale_signal": "COMPRAR NO"
   }
 ]
