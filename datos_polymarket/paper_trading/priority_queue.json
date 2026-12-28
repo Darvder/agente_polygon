@@ -1,10 +1,18 @@
 [
   {
-    "id": "7966368",
-    "pregunta": "Will the price of Bitcoin be above $48,000 on December 28?",
-    "ts": "2026-12-28T01:46:53.171183",
+    "id": "6322991",
+    "pregunta": "Will there be no change in Fed interest rates after the March 2027 meeting?",
+    "ts": "2026-12-28T01:56:46.274707",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8899f002e35e816c750dc71c4501434711579497",
+    "whale_wallet": "0xde7cdcab3e0c5b0e8315da358e80c7d80a12c933",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6322992",
+    "pregunta": "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?",
+    "ts": "2026-12-28T01:56:47.313648",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xde7cdcab3e0c5b0e8315da358e80c7d80a12c933",
     "whale_signal": "COMPRAR NO"
   }
 ]
