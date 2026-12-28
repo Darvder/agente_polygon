@@ -1,10 +1,18 @@
 [
   {
-    "id": "7504242",
-    "pregunta": "Next Grok Model (4.8+) released by December 31, 2026?",
-    "ts": "2026-12-28T05:18:37.924753",
+    "id": "8004438",
+    "pregunta": "Will South Africa win?",
+    "ts": "2026-12-28T05:34:22.654054",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7e94c003adde4516c6bdffe6c790009c90f54c34",
+    "whale_wallet": "0x33287eae7e55b86c9b4cf4c53444f062d2dbe6b8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7826626",
+    "pregunta": "Cuba leader Miguel Diaz-Canel in US custody by March 31, 2027?",
+    "ts": "2026-12-28T05:34:24.490922",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xcaab19659b995951a44cc992447cb2ad5be324dd",
     "whale_signal": "COMPRAR NO"
   }
 ]
