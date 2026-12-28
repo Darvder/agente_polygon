@@ -1,10 +1,18 @@
 [
   {
-    "id": "7736009",
-    "pregunta": "Will Cory Booker win the Michigan Democratic primary?",
-    "ts": "2026-12-28T15:50:37.912327",
+    "id": "7278008",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.60?",
+    "ts": "2026-12-28T16:00:24.721353",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf26cb3076afc6c6644d882a92fe44584538bd5c5",
+    "whale_wallet": "0x9908053b605b55c48c3b45cb269033091056062c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "676992",
+    "pregunta": "Will Frank Ocean release a new song in 2026?",
+    "ts": "2026-12-28T16:00:29.611127",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9cfc66173755601ac591aff9d9d79a0c31273671",
     "whale_signal": "COMPRAR NO"
   }
 ]
