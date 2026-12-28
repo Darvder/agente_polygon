@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7155685",
+    "pregunta": "Cuban regime falls by December 31, 2027?",
+    "ts": "2026-12-28T02:33:29.685196",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x39d0f1dca6fb7e5514858c1a337724a426764fe8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7155684",
+    "pregunta": "Cuban regime falls by June 30, 2027?",
+    "ts": "2026-12-28T02:33:30.876610",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x39d0f1dca6fb7e5514858c1a337724a426764fe8",
+    "whale_signal": "COMPRAR NO"
+  }
+]
