@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "8013842",
+    "pregunta": "Will Ethereum dip to $1,500 in December?",
+    "ts": "2026-12-28T19:24:59.979978",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x219c349703b01028da99bf99d2dffcd631bb55e8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7508651",
+    "pregunta": "Will Ethereum reach $1,700 in December?",
+    "ts": "2026-12-28T19:25:01.018126",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x219c349703b01028da99bf99d2dffcd631bb55e8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "676992",
+    "pregunta": "Will Frank Ocean release a new song in 2026?",
+    "ts": "2026-12-28T19:25:05.452564",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xecb1d3b9d240a8347415108882cb8fa1f7e2f1c4",
+    "whale_signal": "COMPRAR NO"
+  }
+]
