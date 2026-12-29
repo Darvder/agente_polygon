@@ -1,10 +1,26 @@
 [
   {
-    "id": "7405507",
-    "pregunta": "Will Micron (MU) close above $740 end of December?",
-    "ts": "2026-12-29T12:24:08.033657",
+    "id": "7155685",
+    "pregunta": "Cuban regime falls by December 31, 2027?",
+    "ts": "2026-12-29T12:42:29.902726",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x17dbae6fecba1c02bd673887b3cd94b75529c1e8",
+    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7975614",
+    "pregunta": "Military action against Crimean Bridge by January 31, 2027?",
+    "ts": "2026-12-29T12:42:33.357774",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8104018",
+    "pregunta": "US announces evacuation of Havana Embassy by January 15, 2027?",
+    "ts": "2026-12-29T12:42:37.521151",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0084eab717f58902c1c95819ae2bf0847c932ecf",
     "whale_signal": "COMPRAR NO"
   }
 ]
