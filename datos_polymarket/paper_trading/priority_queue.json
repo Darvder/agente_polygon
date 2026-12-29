@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7532675",
+    "pregunta": "Bernard Cazeneuve drops out of French presidential election by December 31?",
+    "ts": "2026-12-29T09:35:04.168475",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x15d1e0476012dc9ae28060da02ddfc3129a6ec0f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7504242",
+    "pregunta": "Next Grok Model (4.8+) released by December 31, 2026?",
+    "ts": "2026-12-29T09:35:05.361555",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x15d1e0476012dc9ae28060da02ddfc3129a6ec0f",
+    "whale_signal": "COMPRAR NO"
+  }
+]
