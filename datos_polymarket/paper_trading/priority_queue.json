@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "7362369",
+    "pregunta": "Will the average Ornn H200 rental price in February 2027 be above $5.00?",
+    "ts": "2026-12-29T09:10:26.876306",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362379",
+    "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $5.00?",
+    "ts": "2026-12-29T09:10:27.916608",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8104019",
+    "pregunta": "US announces evacuation of Havana Embassy by January 31, 2027?",
+    "ts": "2026-12-29T09:10:41.107293",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8085131",
+    "pregunta": "Will Bitcoin dip to $44,000 December 28-January 3?",
+    "ts": "2026-12-29T09:10:44.040694",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0100f1a36f952615e6e36e13ebe92d2b9929a303",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8085125",
+    "pregunta": "Will Bitcoin reach $50,000 December 28-January 3?",
+    "ts": "2026-12-29T09:10:45.230786",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0100f1a36f952615e6e36e13ebe92d2b9929a303",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8106976",
+    "pregunta": "Will Bitcoin dip to $47,000 on December 29?",
+    "ts": "2026-12-29T09:10:46.260519",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0100f1a36f952615e6e36e13ebe92d2b9929a303",
+    "whale_signal": "COMPRAR NO"
+  }
+]
