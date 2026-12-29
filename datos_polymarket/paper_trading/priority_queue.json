@@ -1,10 +1,18 @@
 [
   {
-    "id": "5203096",
-    "pregunta": "Russia military action against an EU country by December 31, 2027?",
-    "ts": "2026-12-29T14:00:46.121180",
+    "id": "8087889",
+    "pregunta": "Miguel D\u00edaz-Canel out as leader of Cuba by January 31, 2027?",
+    "ts": "2026-12-29T14:05:39.942772",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x5ff7455790cd4a08ce14eb5887e6b12279e0f7f0",
+    "whale_wallet": "0x41716fb10cf4226d9724657e58935ce690cb0d53",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8088051",
+    "pregunta": "Cuban airspace closed by January 31, 2027?",
+    "ts": "2026-12-29T14:05:41.053186",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x41716fb10cf4226d9724657e58935ce690cb0d53",
     "whale_signal": "COMPRAR NO"
   }
 ]
