@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7916814",
+    "pregunta": "Will Elon Musk post 340-359 tweets from December 22 to December 29, 2026?",
+    "ts": "2026-12-29T02:10:16.031091",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x69645cea639e7a19cbde6c126a197bc1abafef53",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "679018",
+    "pregunta": "Will Marine Le Pen win the 2027 French presidential election?",
+    "ts": "2026-12-29T02:10:21.576974",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x614dc8d3542c12103d2c6a3553fd761e391d1546",
+    "whale_signal": "COMPRAR NO"
+  }
+]
