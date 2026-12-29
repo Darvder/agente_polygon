@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "3748067",
+    "pregunta": "Will Bitcoin hit $100k by December 31, 2027?",
+    "ts": "2026-12-29T05:58:59.454884",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4abe3959db1f4172a2e3c9c7f5108217cb847057",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8013825",
+    "pregunta": "Will Bitcoin dip to $45,000 in December?",
+    "ts": "2026-12-29T05:59:01.144815",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc2e6fcc15a1f255f3be43df64cc025f3fdedcc3a",
+    "whale_signal": "COMPRAR NO"
+  }
+]
