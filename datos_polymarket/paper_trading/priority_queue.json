@@ -1,1 +1,66 @@
-[]
+[
+  {
+    "id": "8087167",
+    "pregunta": "Will the highest temperature in Miami be between 68\u00b0F and 69\u00b0F on December 30?",
+    "ts": "2026-12-29T11:10:39.776176",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4676402c899cf5bd1eee5230380a446e7f3de808",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8085466",
+    "pregunta": "Will the highest temperature in London be 11\u00b0C on December 30?",
+    "ts": "2026-12-29T11:10:40.805057",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4676402c899cf5bd1eee5230380a446e7f3de808",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8107411",
+    "pregunta": "Will the highest temperature in Tokyo be 9\u00b0C on December 31?",
+    "ts": "2026-12-29T11:10:41.828732",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4676402c899cf5bd1eee5230380a446e7f3de808",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8087165",
+    "pregunta": "Will the highest temperature in Miami be between 64\u00b0F and 65\u00b0F on December 30?",
+    "ts": "2026-12-29T11:10:42.849958",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4676402c899cf5bd1eee5230380a446e7f3de808",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8107303",
+    "pregunta": "Will the highest temperature in London be 7\u00b0C on December 31?",
+    "ts": "2026-12-29T11:10:43.876645",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4676402c899cf5bd1eee5230380a446e7f3de808",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8107497",
+    "pregunta": "Will the highest temperature in Singapore be 31\u00b0C on December 31?",
+    "ts": "2026-12-29T11:10:44.900476",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4676402c899cf5bd1eee5230380a446e7f3de808",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8107573",
+    "pregunta": "Will the highest temperature in Beijing be 0\u00b0C on December 31?",
+    "ts": "2026-12-29T11:10:45.924467",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4676402c899cf5bd1eee5230380a446e7f3de808",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8087178",
+    "pregunta": "Will the highest temperature in Chicago be between 42\u00b0F and 43\u00b0F on December 30?",
+    "ts": "2026-12-29T11:10:46.947642",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4676402c899cf5bd1eee5230380a446e7f3de808",
+    "whale_signal": "COMPRAR NO"
+  }
+]
