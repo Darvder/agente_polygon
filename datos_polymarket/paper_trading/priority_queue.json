@@ -1,58 +1,26 @@
 [
   {
-    "id": "8092343",
-    "pregunta": "Will \"Avengers: Doomsday\" gross at least $65M on its 3rd weekend?",
-    "ts": "2026-12-29T14:53:48.729137",
+    "id": "8081371",
+    "pregunta": "Erling Haaland: 2+ goals",
+    "ts": "2026-12-29T15:10:41.858470",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7056f248c5098cce2fb0a062cdd2ab0f8318c95c",
+    "whale_wallet": "0x502ee5cc07cbd08d0981a45f87a77d0fafe55442",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8092338",
-    "pregunta": "Will \"Avengers: Doomsday\" gross at least $60M on its 3rd weekend?",
-    "ts": "2026-12-29T14:53:49.879870",
+    "id": "8081364",
+    "pregunta": "Erling Haaland: Anytime Goalscorer",
+    "ts": "2026-12-29T15:10:43.076381",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7056f248c5098cce2fb0a062cdd2ab0f8318c95c",
+    "whale_wallet": "0x502ee5cc07cbd08d0981a45f87a77d0fafe55442",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8092333",
-    "pregunta": "Will \"Avengers: Doomsday\" gross at least $55M on its 3rd weekend?",
-    "ts": "2026-12-29T14:53:51.046819",
+    "id": "8039292",
+    "pregunta": "Will the price of Bitcoin be above $46,000 on January 1?",
+    "ts": "2026-12-29T15:10:44.828876",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7056f248c5098cce2fb0a062cdd2ab0f8318c95c",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8085209",
-    "pregunta": "Will Ethereum dip to $1,400 December 28-January 3?",
-    "ts": "2026-12-29T14:53:52.997297",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xb07d67b4f8c5b760e8b8f0ea7a77a6af7310ef84",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8088221",
-    "pregunta": "Will the highest temperature in Buenos Aires be 26\u00b0C on December 30?",
-    "ts": "2026-12-29T14:54:00.730745",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xbc0242268cc02d536b897deb2fa84dd8f739b311",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8107574",
-    "pregunta": "Will the highest temperature in Beijing be 1\u00b0C on December 31?",
-    "ts": "2026-12-29T14:54:01.897945",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xbc0242268cc02d536b897deb2fa84dd8f739b311",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8107575",
-    "pregunta": "Will the highest temperature in Beijing be 2\u00b0C on December 31?",
-    "ts": "2026-12-29T14:54:03.312003",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xbc0242268cc02d536b897deb2fa84dd8f739b311",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
   }
 ]
