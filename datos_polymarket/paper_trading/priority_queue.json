@@ -1,10 +1,26 @@
 [
   {
-    "id": "7712332",
-    "pregunta": "Will Sierra be acquired or acquihired before 2028?",
-    "ts": "2026-12-28T21:11:15.517633",
+    "id": "8085129",
+    "pregunta": "Will Bitcoin dip to $46,000 December 28-January 3?",
+    "ts": "2026-12-28T21:20:26.990388",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x76bc114e3e04cfc7925fd7b1317d986d944c9106",
+    "whale_wallet": "0x10d1621578a6986ebbf4b12701df3ce5c6fad66d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8085124",
+    "pregunta": "Will Bitcoin reach $50,000 on December 28?",
+    "ts": "2026-12-28T21:20:28.119308",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x10d1621578a6986ebbf4b12701df3ce5c6fad66d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7985635",
+    "pregunta": "Will the price of Bitcoin be above $48,000 on December 29?",
+    "ts": "2026-12-28T21:20:30.272326",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x10d1621578a6986ebbf4b12701df3ce5c6fad66d",
     "whale_signal": "COMPRAR NO"
   }
 ]
