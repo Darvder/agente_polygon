@@ -1,18 +1,26 @@
 [
   {
-    "id": "7916814",
-    "pregunta": "Will Elon Musk post 340-359 tweets from December 22 to December 29, 2026?",
-    "ts": "2026-12-29T04:54:27.938559",
+    "id": "7126288",
+    "pregunta": "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?",
+    "ts": "2026-12-29T05:04:43.118987",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9b2d1bd7eb424e9c39b69c1b4a7470497c38ff5b",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8100998",
-    "pregunta": "Will Neuralink's valuation hit (HIGH) $90B by June 30, 2027?",
-    "ts": "2026-12-29T04:54:30.955561",
+    "id": "7918202",
+    "pregunta": "Will PPI YoY be 5.2% or less in December?",
+    "ts": "2026-12-29T05:04:44.269944",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x27719c4345baba6782f9bb5c62cb1c48447d6d24",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8102123",
+    "pregunta": "Cuba declares state of emergency by January 31?",
+    "ts": "2026-12-29T05:04:46.356707",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
     "whale_signal": "COMPRAR NO"
   }
 ]
