@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "8106973",
+    "pregunta": "Will Bitcoin dip to $48,000 on December 29?",
+    "ts": "2026-12-29T00:06:29.172183",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x38e598961dd0456a7fb2e758bd433d3e59fb8a4a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8106967",
+    "pregunta": "Will Bitcoin reach $50,000 on December 29?",
+    "ts": "2026-12-29T00:06:30.193534",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x38e598961dd0456a7fb2e758bd433d3e59fb8a4a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8106964",
+    "pregunta": "Will Bitcoin reach $51,000 on December 29?",
+    "ts": "2026-12-29T00:06:31.316113",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x38e598961dd0456a7fb2e758bd433d3e59fb8a4a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8102656",
+    "pregunta": "US x Cuba effective ceasefire continues through January 31, 2027?",
+    "ts": "2026-12-29T00:06:35.424672",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7028074",
+    "pregunta": "Will Denmark be 2nd in the World Happiness Report 2027?",
+    "ts": "2026-12-29T00:06:38.578627",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
+    "whale_signal": "COMPRAR NO"
+  }
+]
