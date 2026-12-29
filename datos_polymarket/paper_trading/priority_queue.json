@@ -1,34 +1,50 @@
 [
   {
-    "id": "8085776",
-    "pregunta": "Will the lowest temperature in Paris be 7\u00b0C on December 30?",
-    "ts": "2026-12-29T07:18:44.407067",
+    "id": "8025434",
+    "pregunta": "Will Canada's GDP growth rate MoM in November 2026 be between 0.0% and 0.1%?",
+    "ts": "2026-12-29T07:29:43.281477",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7568f63fd9e70ef6923f413b601b71d5ee91aa93",
+    "whale_wallet": "0x9fba7e50516445d0e4a40a715db791b7645c8a1c",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8107394",
-    "pregunta": "Will the highest temperature in Tel Aviv be 19\u00b0C on December 31?",
-    "ts": "2026-12-29T07:18:45.592998",
+    "id": "4663537",
+    "pregunta": "Will Moonshot AI be added to the Chinese Military Companies list by June 30, 2027?",
+    "ts": "2026-12-29T07:29:44.303836",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7568f63fd9e70ef6923f413b601b71d5ee91aa93",
+    "whale_wallet": "0x9fba7e50516445d0e4a40a715db791b7645c8a1c",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8107662",
-    "pregunta": "Will the highest temperature in Helsinki be 5\u00b0C on December 31?",
-    "ts": "2026-12-29T07:18:46.778862",
+    "id": "7155711",
+    "pregunta": "US announces end of Iranian blockade by February 28, 2027?",
+    "ts": "2026-12-29T07:29:46.019834",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7568f63fd9e70ef6923f413b601b71d5ee91aa93",
+    "whale_wallet": "0x71abe97b83eaba3f06cb04fd4d9a03ee37d2f015",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8094315",
-    "pregunta": "Will Bitcoin reach $50,000 in December?",
-    "ts": "2026-12-29T07:18:48.629482",
+    "id": "8088504",
+    "pregunta": "Miguel D\u00edaz-Canel out as leader of Cuba by March 31, 2027?",
+    "ts": "2026-12-29T07:29:48.443187",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x0a26054fe174697bf6be759c4b600fdb830d1851",
+    "whale_wallet": "0xe2cbf5c728f9bd2a5d561cd350c5f04128ca6e8f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2431414",
+    "pregunta": "Will OpenAI have the best AI model at the end of December 2026?",
+    "ts": "2026-12-29T07:29:49.462550",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe2cbf5c728f9bd2a5d561cd350c5f04128ca6e8f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7397287",
+    "pregunta": "NATO downs another Russian drone by December 31?",
+    "ts": "2026-12-29T07:29:50.483519",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe2cbf5c728f9bd2a5d561cd350c5f04128ca6e8f",
     "whale_signal": "COMPRAR NO"
   }
 ]
