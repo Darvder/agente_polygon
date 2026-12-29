@@ -1,10 +1,26 @@
 [
   {
-    "id": "8029865",
-    "pregunta": "Will SpaceX report more than 23 rocket launches in Q1 2027?",
-    "ts": "2026-12-29T04:16:43.087033",
+    "id": "8102654",
+    "pregunta": "US x Cuba effective ceasefire continues through December 31, 2026?",
+    "ts": "2026-12-29T04:25:42.962197",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf92a950992181e21874dd1b36c7e5666c443a517",
+    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7126288",
+    "pregunta": "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?",
+    "ts": "2026-12-29T04:25:44.008535",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7126287",
+    "pregunta": "Will the US Section 232 tariff rate on Canadian primary aluminum be >20-40% on December 31, 2027?",
+    "ts": "2026-12-29T04:25:45.054295",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
     "whale_signal": "COMPRAR NO"
   }
 ]
