@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "8104032",
+    "pregunta": "Will Japan\u2019s December 2026 unemployment rate be 2.4%?",
+    "ts": "2026-12-28T22:03:33.222513",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x34cb173d34b6c8de809399dae2a595a525827588",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8104033",
+    "pregunta": "Will Japan\u2019s December 2026 unemployment rate be 2.5%?",
+    "ts": "2026-12-28T22:03:34.288133",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x34cb173d34b6c8de809399dae2a595a525827588",
+    "whale_signal": "COMPRAR NO"
+  }
+]
