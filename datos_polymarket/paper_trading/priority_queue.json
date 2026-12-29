@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "7985520",
+    "pregunta": "Will the price of Bitcoin be between $48,000 and $50,000 on December 29?",
+    "ts": "2026-12-29T09:59:39.150945",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd7e52fcc07840400652ff9bbb404f996d7584c4a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8090533",
+    "pregunta": "UN General Assembly condemns US strikes on Cuba by January 31, 2027?",
+    "ts": "2026-12-29T09:59:40.329322",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd7e52fcc07840400652ff9bbb404f996d7584c4a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8056081",
+    "pregunta": "Will there be 0 earthquakes of 6.5 or above magnitude worldwide?",
+    "ts": "2026-12-29T09:59:41.519163",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd7e52fcc07840400652ff9bbb404f996d7584c4a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7916815",
+    "pregunta": "Will Elon Musk post 360-379 tweets from December 22 to December 29, 2026?",
+    "ts": "2026-12-29T09:59:42.549045",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd7e52fcc07840400652ff9bbb404f996d7584c4a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7916814",
+    "pregunta": "Will Elon Musk post 340-359 tweets from December 22 to December 29, 2026?",
+    "ts": "2026-12-29T09:59:43.730804",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd7e52fcc07840400652ff9bbb404f996d7584c4a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7556060",
+    "pregunta": "Will Aleksandar Baucal be the next Serbian Minister of Foreign Affairs?",
+    "ts": "2026-12-29T09:59:44.765504",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd7e52fcc07840400652ff9bbb404f996d7584c4a",
+    "whale_signal": "COMPRAR NO"
+  }
+]
