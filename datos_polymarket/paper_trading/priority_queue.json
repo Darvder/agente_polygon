@@ -1,10 +1,26 @@
 [
   {
-    "id": "7916815",
-    "pregunta": "Will Elon Musk post 360-379 tweets from December 22 to December 29, 2026?",
-    "ts": "2026-12-28T20:04:24.972569",
+    "id": "3156930",
+    "pregunta": "Will John Malkovich win Best Actor at the 99th Academy Awards?",
+    "ts": "2026-12-28T20:21:19.382105",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xdb03e5d9194793aa323af888d9f3de232747eb4f",
+    "whale_wallet": "0xf07fd219adb8eec50136f24a5eb6576a8ea0d791",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7504242",
+    "pregunta": "Next Grok Model (4.8+) released by December 31, 2026?",
+    "ts": "2026-12-28T20:21:22.259450",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf7236bfa111b5c6e951b26e410f6793dfd0cca3a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7518574",
+    "pregunta": "Will there be no next Grok model (4.8+) release by December 31, 2026?",
+    "ts": "2026-12-28T20:21:23.306436",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf7236bfa111b5c6e951b26e410f6793dfd0cca3a",
     "whale_signal": "COMPRAR NO"
   }
 ]
