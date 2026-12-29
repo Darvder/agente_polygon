@@ -1,10 +1,18 @@
 [
   {
-    "id": "7516197",
-    "pregunta": "Will between 186 and 187 Deputies vote \u201cYes\u201d in Feij\u00f3o\u2019s first investiture vote?",
-    "ts": "2026-12-29T04:37:57.919512",
+    "id": "7916815",
+    "pregunta": "Will Elon Musk post 360-379 tweets from December 22 to December 29, 2026?",
+    "ts": "2026-12-29T04:48:46.090278",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x01deeb15d7b1ea42eebfa454c8362d2077110f83",
+    "whale_wallet": "0xde18162d38cd41fd8c27872584d9451120427ca8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7916777",
+    "pregunta": "Will Donald Trump post 60-79 Truth Social posts from December 22 to December 29, 2026?",
+    "ts": "2026-12-29T04:48:47.123610",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xde18162d38cd41fd8c27872584d9451120427ca8",
     "whale_signal": "COMPRAR NO"
   }
 ]
