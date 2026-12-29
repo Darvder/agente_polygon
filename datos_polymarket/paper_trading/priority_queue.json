@@ -1,34 +1,10 @@
 [
   {
-    "id": "8107413",
-    "pregunta": "Will the highest temperature in Tokyo be 10\u00b0C on December 31?",
-    "ts": "2026-12-29T12:53:23.183349",
+    "id": "8013607",
+    "pregunta": "Will the price of Bitcoin be above $48,000 on December 30?",
+    "ts": "2026-12-29T12:55:58.098124",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x3b22f9851d5e70162d8f66f096792b7ecdb56f69",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8107411",
-    "pregunta": "Will the highest temperature in Tokyo be 9\u00b0C on December 31?",
-    "ts": "2026-12-29T12:53:24.389634",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x3b22f9851d5e70162d8f66f096792b7ecdb56f69",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8114743",
-    "pregunta": "Will John Leguizamo be nominated for Best Supporting Actor at the 2027 BAFTA Awards?",
-    "ts": "2026-12-29T12:53:26.989616",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8114713",
-    "pregunta": "Will Olivia Wilde be nominated for Best Actress at the 2027 BAFTA Awards?",
-    "ts": "2026-12-29T12:53:28.009720",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xbe74297ff19030f104ce1d538709f43b30eca70e",
+    "whale_wallet": "0xc0e4eac75334ce2686391feeeb1df182ae7e4ec7",
     "whale_signal": "COMPRAR NO"
   }
 ]
