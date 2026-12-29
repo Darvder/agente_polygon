@@ -1,16 +1,16 @@
 {
   "capital_inicial": 1000.0,
-  "capital_actual": 1899.3,
-  "capital_en_riesgo": 617.12,
-  "n_ciclos": 51399,
-  "ultima_corrida": "2026-12-29 07:38",
-  "n_tp": 1367,
+  "capital_actual": 1942.19,
+  "capital_en_riesgo": 587.12,
+  "n_ciclos": 51400,
+  "ultima_corrida": "2026-12-29 07:58",
+  "n_tp": 1368,
   "n_sl": 911,
   "n_time": 0,
   "simulacion_micro": {
     "capital_inicial": 70.0,
-    "capital_actual": 46.58,
-    "capital_en_riesgo": 133.69,
+    "capital_actual": 57.63,
+    "capital_en_riesgo": 125.96,
     "max_positions": 18,
     "max_positions_per_wallet": 3,
     "min_capital_per_trade": 7.73,
@@ -18,7 +18,7 @@
     "risk_pct_per_trade": 0.05,
     "take_profit_pct": 0.6,
     "stop_loss_pct": -0.5,
-    "n_tp": 811,
+    "n_tp": 812,
     "n_sl": 543,
     "posiciones_abiertas": [
       {
@@ -31,7 +31,7 @@
         "pregunta": "Will AI solve the twin prime conjecture in 2026?",
         "outcome": "No",
         "precio_token_entrada": 0.82,
-        "precio_actual": 0.9735,
+        "precio_actual": 0.973,
         "precio_cierre": "",
         "pct_cambio": 0.0,
         "monto_usdc": 5.25,
@@ -171,7 +171,7 @@
         "pregunta": "Will J.D. Vance win the 2028 Republican presidential nomination?",
         "outcome": "No",
         "precio_token_entrada": 0.6605,
-        "precio_actual": 0.6965,
+        "precio_actual": 0.6955,
         "precio_cierre": "",
         "pct_cambio": 0.0,
         "monto_usdc": 6.93,
@@ -351,7 +351,7 @@
         "pregunta": "Will Bitcoin reach $50,000 December 28-January 3?",
         "outcome": "Yes",
         "precio_token_entrada": 0.665,
-        "precio_actual": 0.625,
+        "precio_actual": 0.615,
         "precio_cierre": "",
         "pct_cambio": 0.0,
         "monto_usdc": 7.98,
@@ -360,26 +360,6 @@
         "pnl_realizado": 0.0,
         "razon_cierre": "",
         "tx_hash": "0x1c966aae25fe042fd4e1584dd00c88ecf97d5b29c1e485a2e6f3e0c27843de1a"
-      },
-      {
-        "fecha_entrada": "2026-12-28",
-        "fecha_entrada_dt": "2026-12-28 10:30",
-        "target_wallet": "0xe95e726d0ca927874f3998d815bfec51d19261f2",
-        "market_id": "676992",
-        "condition_id": "0xce92e2efdc13584f681266b443bbfe7671a11c5295234621eda97258207b894b",
-        "token_id": "71568785018202283796726664690591815839242033429237210582838331282778157253545",
-        "pregunta": "Will Frank Ocean release a new song in 2026?",
-        "outcome": "No",
-        "precio_token_entrada": 0.57,
-        "precio_actual": 0.81,
-        "precio_cierre": "",
-        "pct_cambio": 0.0,
-        "monto_usdc": 7.73,
-        "estado": "ABIERTA",
-        "fecha_cierre_real": "",
-        "pnl_realizado": 0.0,
-        "razon_cierre": "",
-        "tx_hash": "0x53e27e8c8b7c42cc3ae18f39bcf5beec287ee0a044d0e019df9d8f830b05a704"
       }
     ],
     "historial_cerradas": [
@@ -27462,6 +27442,26 @@
         "pnl_realizado": -5.93,
         "razon_cierre": "STOP_LOSS",
         "tx_hash": "0x861d9250eef225a4344598dca08b60708459fc3d6d47a9f3b3e42527702bba86"
+      },
+      {
+        "fecha_entrada": "2026-12-28",
+        "fecha_entrada_dt": "2026-12-28 10:30",
+        "target_wallet": "0xe95e726d0ca927874f3998d815bfec51d19261f2",
+        "market_id": "676992",
+        "condition_id": "0xce92e2efdc13584f681266b443bbfe7671a11c5295234621eda97258207b894b",
+        "token_id": "71568785018202283796726664690591815839242033429237210582838331282778157253545",
+        "pregunta": "Will Frank Ocean release a new song in 2026?",
+        "outcome": "No",
+        "precio_token_entrada": 0.57,
+        "precio_actual": 0.81,
+        "precio_cierre": 0.815,
+        "pct_cambio": 0.4298,
+        "monto_usdc": 7.73,
+        "estado": "CERRADA",
+        "fecha_cierre_real": "2026-12-29 07:58",
+        "pnl_realizado": 3.32,
+        "razon_cierre": "TARGET_SELL",
+        "tx_hash": "0x53e27e8c8b7c42cc3ae18f39bcf5beec287ee0a044d0e019df9d8f830b05a704"
       }
     ]
   }
