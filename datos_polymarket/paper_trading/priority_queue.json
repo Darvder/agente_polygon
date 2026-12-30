@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7559982",
+    "pregunta": "CIRG publishes a second statement by January 31, 2027?",
+    "ts": "2026-12-30T06:25:49.769364",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7f43ee30c9a8ac45b6ef37408bba4ba3bd8ff942",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8100686",
+    "pregunta": "Will SpaceX Starship Flight Test 17 launch by February 28, 2027?",
+    "ts": "2026-12-30T06:25:50.889777",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7f43ee30c9a8ac45b6ef37408bba4ba3bd8ff942",
+    "whale_signal": "COMPRAR NO"
+  }
+]
