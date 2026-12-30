@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7680281",
+    "pregunta": "Will Brian Fitzpatrick be the 2028 Republican nominee for Senate in Pennsylvania?",
+    "ts": "2026-12-30T08:23:51.734730",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa951006f1ce68498c1aef9b013880459e6e08a2f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7670508",
+    "pregunta": "Will Mike Johnston win the 2027 Denver mayoral election?",
+    "ts": "2026-12-30T08:23:52.889667",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa951006f1ce68498c1aef9b013880459e6e08a2f",
+    "whale_signal": "COMPRAR NO"
+  }
+]
