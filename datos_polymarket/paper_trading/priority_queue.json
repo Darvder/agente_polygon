@@ -1,26 +1,10 @@
 [
   {
-    "id": "8085121",
-    "pregunta": "Will Bitcoin reach $52,000 December 28-January 3?",
-    "ts": "2026-12-30T09:32:30.557997",
+    "id": "7287079",
+    "pregunta": "Jensen Huang announced resignation or removal again by December 31, 2027?",
+    "ts": "2026-12-30T09:40:47.774562",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8085205",
-    "pregunta": "Will Ethereum reach $1,700 December 28-January 3?",
-    "ts": "2026-12-30T09:32:31.605838",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7665493",
-    "pregunta": "Will Vanta IPO before 2028?",
-    "ts": "2026-12-30T09:32:33.658363",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x5c29b2ca441c040f0f637d0a852594bb65b8358e",
+    "whale_wallet": "0xc6f81bf3fa13529b978ca0b9b1ad7faf265d8efb",
     "whale_signal": "COMPRAR NO"
   }
 ]
