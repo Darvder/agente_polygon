@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "8100860",
+    "pregunta": "Will Trump meet with Recep Tayyip Erdo\u011fan by January 31, 2027?",
+    "ts": "2026-12-29T19:31:47.981386",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x836ffd95ef3cf3c7987612279b2152b11ce6906e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8100830",
+    "pregunta": "Will Trump meet with Giorgia Meloni by January 31, 2027?",
+    "ts": "2026-12-29T19:31:49.007809",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x836ffd95ef3cf3c7987612279b2152b11ce6906e",
+    "whale_signal": "COMPRAR NO"
+  }
+]
