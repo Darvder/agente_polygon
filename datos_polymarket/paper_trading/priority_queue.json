@@ -1,18 +1,34 @@
 [
   {
-    "id": "7680281",
-    "pregunta": "Will Brian Fitzpatrick be the 2028 Republican nominee for Senate in Pennsylvania?",
-    "ts": "2026-12-30T08:23:51.734730",
+    "id": "7126288",
+    "pregunta": "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?",
+    "ts": "2026-12-30T08:36:10.994660",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa951006f1ce68498c1aef9b013880459e6e08a2f",
+    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7670508",
-    "pregunta": "Will Mike Johnston win the 2027 Denver mayoral election?",
-    "ts": "2026-12-30T08:23:52.889667",
+    "id": "8028124",
+    "pregunta": "Will ISM Services PMI be between 54.0 and 54.9 in December?",
+    "ts": "2026-12-30T08:36:14.675684",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa951006f1ce68498c1aef9b013880459e6e08a2f",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8125307",
+    "pregunta": "Will StableRonaldo leave the white room by December 31, 11:55 PM ET?",
+    "ts": "2026-12-30T08:36:15.708655",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8123551",
+    "pregunta": "Will PCE MoM be 0.1% in December?",
+    "ts": "2026-12-30T08:36:16.828064",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
     "whale_signal": "COMPRAR NO"
   }
 ]
