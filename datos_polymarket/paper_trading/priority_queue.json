@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "8126326",
+    "pregunta": "Will the next Grok model (4.8+) debut with an HLE-Diamond score of 25% or higher?",
+    "ts": "2026-12-30T04:40:13.246063",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xde18162d38cd41fd8c27872584d9451120427ca8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7872244",
+    "pregunta": "Will Google be the best AI lab on the Vals RSI Index at the end of January 2027?",
+    "ts": "2026-12-30T04:40:14.363330",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xde18162d38cd41fd8c27872584d9451120427ca8",
+    "whale_signal": "COMPRAR NO"
+  }
+]
