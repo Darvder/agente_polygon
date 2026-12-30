@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7299795",
+    "pregunta": "U.S. diplomat expelled by December 31, 2026?",
+    "ts": "2026-12-29T20:38:20.595463",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9140cb3294681cc3d7b944124b87babd2c6c2449",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7299799",
+    "pregunta": "U.S. diplomat expelled by March 31, 2027?",
+    "ts": "2026-12-29T20:38:21.633056",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9140cb3294681cc3d7b944124b87babd2c6c2449",
+    "whale_signal": "COMPRAR NO"
+  }
+]
