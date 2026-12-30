@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "7891458",
+    "pregunta": "Will open-weight models take between 70% and 75% of OpenRouter tokens the week of December 20, 2027?",
+    "ts": "2026-12-30T04:17:15.577539",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x23679ad688b8a568110d2218350a76980de44be4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7891459",
+    "pregunta": "Will open-weight models take between 75% and 80% of OpenRouter tokens the week of December 20, 2027?",
+    "ts": "2026-12-30T04:17:16.763308",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x23679ad688b8a568110d2218350a76980de44be4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8125911",
+    "pregunta": "Google confirms Gemini model weights stolen by January 31, 2027?",
+    "ts": "2026-12-30T04:17:18.996746",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x23679ad688b8a568110d2218350a76980de44be4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8125910",
+    "pregunta": "Google confirms Gemini model weights stolen by January 15, 2027?",
+    "ts": "2026-12-30T04:17:20.190652",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x23679ad688b8a568110d2218350a76980de44be4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7872243",
+    "pregunta": "Will Anthropic be the best AI lab on the Vals RSI Index at the end of January 2027?",
+    "ts": "2026-12-30T04:17:21.387737",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x23679ad688b8a568110d2218350a76980de44be4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8100691",
+    "pregunta": "Will the chopsticks catch SpaceX Starship Flight Test 17 Super Heavy booster?",
+    "ts": "2026-12-30T04:17:22.566474",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x23679ad688b8a568110d2218350a76980de44be4",
+    "whale_signal": "COMPRAR NO"
+  }
+]
