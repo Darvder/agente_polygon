@@ -1,10 +1,18 @@
 [
   {
-    "id": "7277904",
-    "pregunta": "Will the average Ornn B200 rental price in January 2027 be above $8.50?",
-    "ts": "2026-12-30T07:17:46.754799",
+    "id": "8123290",
+    "pregunta": "US x Cuba effective ceasefire continues through February 28, 2027?",
+    "ts": "2026-12-30T07:28:40.885723",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf7aa193b1d7c880db7f8e2bde9177c4559a8ddd6",
+    "whale_wallet": "0x5188fa0e8a77e87bc6a58e6781fdfc4e165cc804",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8102656",
+    "pregunta": "US x Cuba effective ceasefire continues through January 31, 2027?",
+    "ts": "2026-12-30T07:28:42.942301",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5188fa0e8a77e87bc6a58e6781fdfc4e165cc804",
     "whale_signal": "COMPRAR NO"
   }
 ]
