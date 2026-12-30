@@ -1,10 +1,34 @@
 [
   {
-    "id": "7155685",
-    "pregunta": "Cuban regime falls by December 31, 2027?",
-    "ts": "2026-12-30T01:59:34.657714",
+    "id": "8123292",
+    "pregunta": "US x Cuba effective ceasefire continues through January 8, 2027?",
+    "ts": "2026-12-30T02:03:18.984771",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x6d9fc316c3b8377060a44b852ba664adbfd59790",
+    "whale_wallet": "0x65d0a73e62edf1a9f20342f998b4f872acd678e2",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7183274",
+    "pregunta": "EU country blames Russia for new sabotage attack by January 31, 2027?",
+    "ts": "2026-12-30T02:03:20.138279",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x65d0a73e62edf1a9f20342f998b4f872acd678e2",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8130163",
+    "pregunta": "U.S. anti-cartel operation in Mexico by June 30, 2027?",
+    "ts": "2026-12-30T02:03:21.306884",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x65d0a73e62edf1a9f20342f998b4f872acd678e2",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8123291",
+    "pregunta": "US x Cuba effective ceasefire continues through January 5, 2027?",
+    "ts": "2026-12-30T02:03:22.383640",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x65d0a73e62edf1a9f20342f998b4f872acd678e2",
     "whale_signal": "COMPRAR NO"
   }
 ]
