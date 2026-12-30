@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "8113831",
+    "pregunta": "Israel x Iran ceasefire continues through January 5, 2027?",
+    "ts": "2026-12-30T13:36:34.261238",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x41716fb10cf4226d9724657e58935ce690cb0d53",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8123293",
+    "pregunta": "US x Cuba effective ceasefire continues through January 22, 2027?",
+    "ts": "2026-12-30T13:36:36.270164",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xfe4689892521a3b7cdbb25d45c69512936646133",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2052649",
+    "pregunta": "Greta Thunberg arrested by December 31?",
+    "ts": "2026-12-30T13:36:39.995686",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5425b756b44c0e54ccd2a37ea3146a1d94693264",
+    "whale_signal": "COMPRAR NO"
+  }
+]
