@@ -1,50 +1,10 @@
 [
   {
-    "id": "8107705",
-    "pregunta": "Will the highest temperature in Guangzhou be 24\u00b0C on December 31?",
-    "ts": "2026-12-30T00:48:10.433071",
+    "id": "7995010",
+    "pregunta": "Will USD/JPY hit 177.5 (High) before 2028?",
+    "ts": "2026-12-30T00:58:37.661413",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xbc0242268cc02d536b897deb2fa84dd8f739b311",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8088276",
-    "pregunta": "Will the highest temperature in San Francisco be between 60\u00b0F and 61\u00b0F on December 30?",
-    "ts": "2026-12-30T00:48:11.629488",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xbc0242268cc02d536b897deb2fa84dd8f739b311",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8109182",
-    "pregunta": "Will the highest temperature in Chicago be between 42\u00b0F and 43\u00b0F on December 31?",
-    "ts": "2026-12-30T00:48:12.681887",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xbc0242268cc02d536b897deb2fa84dd8f739b311",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7362369",
-    "pregunta": "Will the average Ornn H200 rental price in February 2027 be above $5.00?",
-    "ts": "2026-12-30T00:48:14.563801",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x05ab749a8554fb7c852238c271d384bae6798145",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7362358",
-    "pregunta": "Will the average Ornn H200 rental price in March 2027 be above $5.00?",
-    "ts": "2026-12-30T00:48:15.611211",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x05ab749a8554fb7c852238c271d384bae6798145",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7362372",
-    "pregunta": "Will the average Ornn H200 rental price in February 2027 be above $4.00?",
-    "ts": "2026-12-30T00:48:16.656588",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x05ab749a8554fb7c852238c271d384bae6798145",
+    "whale_wallet": "0x8a7b576b7a53ef54876f9eca18bcd84f12d8782f",
     "whale_signal": "COMPRAR NO"
   }
 ]
