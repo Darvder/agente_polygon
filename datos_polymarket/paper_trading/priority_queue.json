@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": "7398143",
+    "pregunta": "Houthis capture Taiz city by January 31, 2027?",
+    "ts": "2026-12-30T09:07:35.276256",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x524db836890e08aceb3abcdee98d44240e324495",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7669610",
+    "pregunta": "Israel x Iran ceasefire continues through January 31, 2027?",
+    "ts": "2026-12-30T09:07:36.333633",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x524db836890e08aceb3abcdee98d44240e324495",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8113830",
+    "pregunta": "Israel x Iran ceasefire continues through January 22, 2027?",
+    "ts": "2026-12-30T09:07:37.517129",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x524db836890e08aceb3abcdee98d44240e324495",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7397287",
+    "pregunta": "NATO downs another Russian drone by December 31?",
+    "ts": "2026-12-30T09:07:38.565404",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x524db836890e08aceb3abcdee98d44240e324495",
+    "whale_signal": "COMPRAR NO"
+  }
+]
