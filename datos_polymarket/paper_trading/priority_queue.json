@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "7559111",
+    "pregunta": "Will Satoshi move any Bitcoin by June 30, 2027?",
+    "ts": "2026-12-30T05:47:38.855866",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5188fa0e8a77e87bc6a58e6781fdfc4e165cc804",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8133229",
+    "pregunta": "US imposes new sanctions on Cuba by March 31, 2027?",
+    "ts": "2026-12-30T05:47:39.894299",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5188fa0e8a77e87bc6a58e6781fdfc4e165cc804",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8030056",
+    "pregunta": "Will South Korea's SA Unemployment Rate increase between November and December 2026?",
+    "ts": "2026-12-30T05:47:41.856299",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x52ebca459280966f4a56240a05e38df8527067ac",
+    "whale_signal": "COMPRAR NO"
+  }
+]
