@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "4215004",
+    "pregunta": "Claude 6 released by June 30, 2027?",
+    "ts": "2026-12-30T03:20:03.353623",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9f83f83bdfc209c6fade8a2c77ea9667e9176cd9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8057467",
+    "pregunta": "Will Elon Musk post 65-89 tweets from December 28 to December 30, 2026?",
+    "ts": "2026-12-30T03:20:05.420129",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2a3a5ec2b6979faab43ee866e496c8f5da1c00b2",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8057466",
+    "pregunta": "Will Elon Musk post 40-64 tweets from December 28 to December 30, 2026?",
+    "ts": "2026-12-30T03:20:16.919746",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2a3a5ec2b6979faab43ee866e496c8f5da1c00b2",
+    "whale_signal": "COMPRAR NO"
+  }
+]
