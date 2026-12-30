@@ -1,10 +1,50 @@
 [
   {
-    "id": "6999516",
-    "pregunta": "Will 4 Jensen Huang affairs be reported by December 31?",
-    "ts": "2026-12-30T17:00:30.158525",
+    "id": "8094315",
+    "pregunta": "Will Bitcoin reach $50,000 in December?",
+    "ts": "2026-12-30T17:12:25.789676",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa2ac9772ec9477f2afc0ead7454014cc6cfc7f76",
+    "whale_wallet": "0x0100f1a36f952615e6e36e13ebe92d2b9929a303",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8134354",
+    "pregunta": "Will Bitcoin reach $50,000 on December 30?",
+    "ts": "2026-12-30T17:12:33.937498",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x76550ddc1217abd76b92b0327757ce2f58455661",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8024405",
+    "pregunta": "Will the price of Bitcoin be above $50,000 on December 31?",
+    "ts": "2026-12-30T17:12:36.060387",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x76550ddc1217abd76b92b0327757ce2f58455661",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8085121",
+    "pregunta": "Will Bitcoin reach $52,000 December 28-January 3?",
+    "ts": "2026-12-30T17:12:38.283007",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x76550ddc1217abd76b92b0327757ce2f58455661",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8057184",
+    "pregunta": "Will the price of Bitcoin be above $50,000 on January 2?",
+    "ts": "2026-12-30T17:12:40.516387",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x76550ddc1217abd76b92b0327757ce2f58455661",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2431412",
+    "pregunta": "Will Google have the best AI model at the end of December 2026?",
+    "ts": "2026-12-30T17:12:46.521611",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc2e5359b204c4296b7e1a07603fe0b657486b3a5",
     "whale_signal": "COMPRAR NO"
   }
 ]
