@@ -1,18 +1,26 @@
 [
   {
-    "id": "7559982",
-    "pregunta": "CIRG publishes a second statement by January 31, 2027?",
-    "ts": "2026-12-30T06:25:49.769364",
+    "id": "8123291",
+    "pregunta": "US x Cuba effective ceasefire continues through January 5, 2027?",
+    "ts": "2026-12-30T06:39:53.622287",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7f43ee30c9a8ac45b6ef37408bba4ba3bd8ff942",
+    "whale_wallet": "0xd34bf815245d5bcea098cb0ea17df360b5c50004",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8100686",
-    "pregunta": "Will SpaceX Starship Flight Test 17 launch by February 28, 2027?",
-    "ts": "2026-12-30T06:25:50.889777",
+    "id": "8102656",
+    "pregunta": "US x Cuba effective ceasefire continues through January 31, 2027?",
+    "ts": "2026-12-30T06:39:55.364125",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7f43ee30c9a8ac45b6ef37408bba4ba3bd8ff942",
+    "whale_wallet": "0x5188fa0e8a77e87bc6a58e6781fdfc4e165cc804",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8123293",
+    "pregunta": "US x Cuba effective ceasefire continues through January 22, 2027?",
+    "ts": "2026-12-30T06:39:56.402019",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5188fa0e8a77e87bc6a58e6781fdfc4e165cc804",
     "whale_signal": "COMPRAR NO"
   }
 ]
