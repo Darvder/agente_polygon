@@ -1,10 +1,138 @@
 [
   {
-    "id": "7675499",
-    "pregunta": "Israel x Iran ceasefire continues through February 28, 2027?",
-    "ts": "2026-12-31T06:13:20.648564",
+    "id": "6322992",
+    "pregunta": "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?",
+    "ts": "2026-12-31T06:21:31.888814",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9908053b605b55c48c3b45cb269033091056062c",
+    "whale_wallet": "0xe033e9d4a0e8b30c417f3f7abcb029bc695940a5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6322991",
+    "pregunta": "Will there be no change in Fed interest rates after the March 2027 meeting?",
+    "ts": "2026-12-31T06:21:33.662364",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x511f9c771449162349795d17becf8b37031acbe1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8134751",
+    "pregunta": "Will the highest temperature in Shanghai be 4\u00b0C on January 1?",
+    "ts": "2026-12-31T06:21:36.574323",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb41058db3a897bad890a9f46cfbce02bb403502f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6612131",
+    "pregunta": "Will OpenAI\u2019s valuation be between $1.15T and $1.30T at the end of December 2026?",
+    "ts": "2026-12-31T06:21:37.786239",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb41058db3a897bad890a9f46cfbce02bb403502f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8015158",
+    "pregunta": "Will NYC have between 1.75 and 2.5 inches of precipitation in January?",
+    "ts": "2026-12-31T06:21:39.021162",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb41058db3a897bad890a9f46cfbce02bb403502f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8139995",
+    "pregunta": "Israel x Iran ceasefire continues through January 4, 2027?",
+    "ts": "2026-12-31T06:21:40.063071",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb41058db3a897bad890a9f46cfbce02bb403502f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6530661",
+    "pregunta": "Will Xiaomi have the best Chinese AI model at the end of January 2027?",
+    "ts": "2026-12-31T06:21:41.248757",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb41058db3a897bad890a9f46cfbce02bb403502f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7121719",
+    "pregunta": "Will Michele Tafoya be the Republican nominee for the Minnesota Senate special election?",
+    "ts": "2026-12-31T06:21:42.432400",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb41058db3a897bad890a9f46cfbce02bb403502f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7889255",
+    "pregunta": "Will Jean-Luc M\u00e9lenchon win the most votes in the first round of the 2027 French presidential election from Yvelines?",
+    "ts": "2026-12-31T06:21:43.608532",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb41058db3a897bad890a9f46cfbce02bb403502f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8114070",
+    "pregunta": "Will Aris win Festival da Can\u00e7\u00e3o 2027?",
+    "ts": "2026-12-31T06:21:45.920086",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x389fffb8d93abf7aeebed476f4a6a707ee53480a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8126344",
+    "pregunta": "Will the next Grok model (4.8+) debut in the top 20 of the Text Arena leaderboard by June 30, 2027?",
+    "ts": "2026-12-31T06:21:47.114201",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x389fffb8d93abf7aeebed476f4a6a707ee53480a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7562426",
+    "pregunta": "Will Curve25519 be broken by December 31, 2027?",
+    "ts": "2026-12-31T06:21:48.299821",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x389fffb8d93abf7aeebed476f4a6a707ee53480a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7337988",
+    "pregunta": "Iraqi government forces clash with Kataib Hezbollah by December 31, 2026?",
+    "ts": "2026-12-31T06:21:49.483941",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x389fffb8d93abf7aeebed476f4a6a707ee53480a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8015164",
+    "pregunta": "Will NYC have between 4.5 and 5.25 inches of precipitation in January?",
+    "ts": "2026-12-31T06:21:50.685306",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x389fffb8d93abf7aeebed476f4a6a707ee53480a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7404161",
+    "pregunta": "Will Russia re-enter Dobropillia by January 31, 2027?",
+    "ts": "2026-12-31T06:21:51.881939",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x389fffb8d93abf7aeebed476f4a6a707ee53480a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8109162",
+    "pregunta": "Will the highest temperature in Atlanta be between 54\u00b0F and 55\u00b0F on December 31?",
+    "ts": "2026-12-31T06:21:52.920091",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x389fffb8d93abf7aeebed476f4a6a707ee53480a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8100931",
+    "pregunta": "Will OpenAI's valuation hit (LOW) $700B by December 31, 2027?",
+    "ts": "2026-12-31T06:21:54.158093",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x389fffb8d93abf7aeebed476f4a6a707ee53480a",
     "whale_signal": "COMPRAR NO"
   }
 ]
