@@ -1,18 +1,34 @@
 [
   {
-    "id": "7745901",
-    "pregunta": "US x Iran effective ceasefire continues through January 8, 2027?",
-    "ts": "2026-12-30T20:57:18.192018",
+    "id": "8123291",
+    "pregunta": "US x Cuba effective ceasefire continues through January 5, 2027?",
+    "ts": "2026-12-30T21:06:26.067391",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x29e7bfcd9ff6dc452db60ea4dc4c926f9b85fbbf",
+    "whale_wallet": "0x30c2770b1a43816fab5e757cca9fe423ce8306a5",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "5203096",
-    "pregunta": "Russia military action against an EU country by December 31, 2027?",
-    "ts": "2026-12-30T20:57:21.106743",
+    "id": "2737233",
+    "pregunta": "Iran leadership change by June 30, 2027?",
+    "ts": "2026-12-30T21:06:27.088833",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x38f50488b14a87769e0c5cd6c514b6c2e8ec6824",
+    "whale_wallet": "0x30c2770b1a43816fab5e757cca9fe423ce8306a5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7390030",
+    "pregunta": "Iran leadership change by December 31, 2027?",
+    "ts": "2026-12-30T21:06:28.109178",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x30c2770b1a43816fab5e757cca9fe423ce8306a5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7559110",
+    "pregunta": "Will Satoshi move any Bitcoin by December 31, 2027?",
+    "ts": "2026-12-30T21:06:30.148087",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x30c2770b1a43816fab5e757cca9fe423ce8306a5",
     "whale_signal": "COMPRAR NO"
   }
 ]
