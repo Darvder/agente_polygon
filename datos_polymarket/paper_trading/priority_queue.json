@@ -1,26 +1,18 @@
 [
   {
-    "id": "8142541",
-    "pregunta": "Will Bitcoin dip to $48,000 December 28-January 3?",
-    "ts": "2026-12-31T01:58:29.738818",
+    "id": "8123290",
+    "pregunta": "US x Cuba effective ceasefire continues through February 28, 2027?",
+    "ts": "2026-12-31T02:08:31.066606",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8152855",
-    "pregunta": "Will Bitcoin dip to $49,000 on December 31?",
-    "ts": "2026-12-31T01:58:33.422830",
+    "id": "7000401",
+    "pregunta": "Will UK GDP growth in Q4 2026 be between 0.2% and 0.3%?",
+    "ts": "2026-12-31T02:08:33.276712",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xc6a2910714d2febe8730f8386277641f7c1fc9b7",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8152852",
-    "pregunta": "Will Bitcoin reach $52,000 on December 31?",
-    "ts": "2026-12-31T01:58:34.455070",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xc6a2910714d2febe8730f8386277641f7c1fc9b7",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
     "whale_signal": "COMPRAR NO"
   }
 ]
