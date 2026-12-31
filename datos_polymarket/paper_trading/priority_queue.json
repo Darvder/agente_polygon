@@ -1,18 +1,26 @@
 [
   {
-    "id": "8123290",
-    "pregunta": "US x Cuba effective ceasefire continues through February 28, 2027?",
-    "ts": "2026-12-31T02:08:31.066606",
+    "id": "5194888",
+    "pregunta": "Will the 2-year Treasury yield hit 4.90% before 2027?",
+    "ts": "2026-12-31T02:15:31.513116",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_wallet": "0x6560abb717a8e5f3afaacd1a31e9c03eed71e164",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7000401",
-    "pregunta": "Will UK GDP growth in Q4 2026 be between 0.2% and 0.3%?",
-    "ts": "2026-12-31T02:08:33.276712",
+    "id": "6070879",
+    "pregunta": "Will the 30-year Treasury yield hit 5.50% before 2027?",
+    "ts": "2026-12-31T02:15:32.532587",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_wallet": "0x6560abb717a8e5f3afaacd1a31e9c03eed71e164",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4199438",
+    "pregunta": "Will USD be between 2.5M and 3.0M Iranian rials on December 31?",
+    "ts": "2026-12-31T02:15:33.556177",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6560abb717a8e5f3afaacd1a31e9c03eed71e164",
     "whale_signal": "COMPRAR NO"
   }
 ]
