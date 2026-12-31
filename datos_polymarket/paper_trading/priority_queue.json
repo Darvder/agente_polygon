@@ -1,50 +1,18 @@
 [
   {
+    "id": "6999517",
+    "pregunta": "Will 5 Jensen Huang affairs be reported by December 31?",
+    "ts": "2026-12-30T23:31:05.237337",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe234959595e01dacd391a9502a6ad0edf4e3304a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
     "id": "6999516",
     "pregunta": "Will 4 Jensen Huang affairs be reported by December 31?",
-    "ts": "2026-12-30T23:22:29.467158",
+    "ts": "2026-12-30T23:31:06.262572",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa2ac9772ec9477f2afc0ead7454014cc6cfc7f76",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8148169",
-    "pregunta": "US Enacts Congressional Stock Trading Ban by June 30, 2027?",
-    "ts": "2026-12-30T23:22:32.388488",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xe38144dd45632a9f59fe210038f8c0e99de13ba9",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7988674",
-    "pregunta": "Will Jensen Huang say \"Mercedes-Benz\" during his CES 2027 keynote?",
-    "ts": "2026-12-30T23:22:33.426641",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xe38144dd45632a9f59fe210038f8c0e99de13ba9",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7988668",
-    "pregunta": "Will Jensen Huang say \"Robot\", \"Robotic\" or \"Robotics\" 10+ times during his CES 2027 keynote?",
-    "ts": "2026-12-30T23:22:34.631230",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xe38144dd45632a9f59fe210038f8c0e99de13ba9",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8102654",
-    "pregunta": "US x Cuba effective ceasefire continues through December 31, 2026?",
-    "ts": "2026-12-30T23:22:36.647205",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x94a7b6908ca26c18547b7560bbc219f7a96dd0cb",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7277658",
-    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $9.00?",
-    "ts": "2026-12-30T23:22:37.673047",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x94a7b6908ca26c18547b7560bbc219f7a96dd0cb",
+    "whale_wallet": "0xe234959595e01dacd391a9502a6ad0edf4e3304a",
     "whale_signal": "COMPRAR NO"
   }
 ]
