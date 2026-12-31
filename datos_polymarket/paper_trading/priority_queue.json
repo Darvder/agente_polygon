@@ -1,34 +1,18 @@
 [
   {
-    "id": "8136697",
-    "pregunta": "Will the highest temperature in Miami be between 72\u00b0F and 73\u00b0F on January 1?",
-    "ts": "2026-12-30T19:09:06.913048",
+    "id": "5999362",
+    "pregunta": "Will Tesla deliver between 500000 and 525000 vehicles in Q4 2026",
+    "ts": "2026-12-30T19:22:33.804351",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x4676402c899cf5bd1eee5230380a446e7f3de808",
+    "whale_wallet": "0x6a5121acdc5e4fc2980d177a0aa729315ce6006e",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8137647",
-    "pregunta": "Will the highest temperature in Buenos Aires be 31\u00b0C on January 1?",
-    "ts": "2026-12-30T19:09:07.947414",
+    "id": "7488575",
+    "pregunta": "US x Iran effective ceasefire continues through December 31, 2026?",
+    "ts": "2026-12-30T19:22:38.311934",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x4676402c899cf5bd1eee5230380a446e7f3de808",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8134751",
-    "pregunta": "Will the highest temperature in Shanghai be 4\u00b0C on January 1?",
-    "ts": "2026-12-30T19:09:09.075720",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x4676402c899cf5bd1eee5230380a446e7f3de808",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8136720",
-    "pregunta": "Will the highest temperature in Austin be between 76\u00b0F and 77\u00b0F on January 1?",
-    "ts": "2026-12-30T19:09:10.210531",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x4676402c899cf5bd1eee5230380a446e7f3de808",
+    "whale_wallet": "0xcdb1f1ef8213c06911e4ba6a884176c5571e276c",
     "whale_signal": "COMPRAR NO"
   }
 ]
