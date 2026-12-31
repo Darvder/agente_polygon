@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "8039305",
+    "pregunta": "Will the price of Bitcoin be above $50,000 on January 1?",
+    "ts": "2026-12-31T11:48:34.421843",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0cdff1e562faf5ece704ef15f6a9fc4232e7ec9e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8039254",
+    "pregunta": "Will the price of Ethereum be above $1,600 on January 1?",
+    "ts": "2026-12-31T11:48:35.459511",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0cdff1e562faf5ece704ef15f6a9fc4232e7ec9e",
+    "whale_signal": "COMPRAR NO"
+  }
+]
