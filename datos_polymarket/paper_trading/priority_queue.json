@@ -1,10 +1,42 @@
 [
   {
-    "id": "7675499",
-    "pregunta": "Israel x Iran ceasefire continues through February 28, 2027?",
-    "ts": "2026-12-31T07:29:03.431561",
+    "id": "7559111",
+    "pregunta": "Will Satoshi move any Bitcoin by June 30, 2027?",
+    "ts": "2026-12-31T07:40:55.861993",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9908053b605b55c48c3b45cb269033091056062c",
+    "whale_wallet": "0xa684e6a0913bd5f9d038d012e27e95f20c35a33f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7155684",
+    "pregunta": "Cuban regime falls by June 30, 2027?",
+    "ts": "2026-12-31T07:40:56.888142",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa684e6a0913bd5f9d038d012e27e95f20c35a33f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7155685",
+    "pregunta": "Cuban regime falls by December 31, 2027?",
+    "ts": "2026-12-31T07:40:57.909577",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa684e6a0913bd5f9d038d012e27e95f20c35a33f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8024364",
+    "pregunta": "Will the price of Bitcoin be between $50,000 and $52,000 on December 31?",
+    "ts": "2026-12-31T07:41:00.514659",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8024415",
+    "pregunta": "Will the price of Bitcoin be above $52,000 on December 31?",
+    "ts": "2026-12-31T07:41:01.629449",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
     "whale_signal": "COMPRAR NO"
   }
 ]
