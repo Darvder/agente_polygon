@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7508651",
+    "pregunta": "Will Ethereum reach $1,700 in December?",
+    "ts": "2026-12-30T22:00:15.194812",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8142541",
+    "pregunta": "Will Bitcoin dip to $48,000 December 28-January 3?",
+    "ts": "2026-12-30T22:00:16.217741",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  }
+]
