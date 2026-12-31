@@ -1,26 +1,34 @@
 [
   {
-    "id": "8102655",
-    "pregunta": "US x Cuba effective ceasefire continues through January 15, 2027?",
-    "ts": "2026-12-30T22:26:15.269893",
+    "id": "7278007",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.70?",
+    "ts": "2026-12-30T22:41:09.118234",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8140020",
+    "pregunta": "US x Iran effective ceasefire continues through February 28, 2027?",
+    "ts": "2026-12-30T22:41:10.943657",
     "origen": "whale_copytrader",
     "whale_wallet": "0xad529df14c293d77984a0137990a1441b25211ac",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7508651",
-    "pregunta": "Will Ethereum reach $1,700 in December?",
-    "ts": "2026-12-30T22:26:17.331787",
+    "id": "7675499",
+    "pregunta": "Israel x Iran ceasefire continues through February 28, 2027?",
+    "ts": "2026-12-30T22:41:11.968282",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0xad529df14c293d77984a0137990a1441b25211ac",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8142541",
-    "pregunta": "Will Bitcoin dip to $48,000 December 28-January 3?",
-    "ts": "2026-12-30T22:26:18.363457",
+    "id": "2737233",
+    "pregunta": "Iran leadership change by June 30, 2027?",
+    "ts": "2026-12-30T22:41:12.994750",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0xad529df14c293d77984a0137990a1441b25211ac",
     "whale_signal": "COMPRAR NO"
   }
 ]
