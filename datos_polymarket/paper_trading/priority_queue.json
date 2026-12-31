@@ -1,26 +1,18 @@
 [
   {
-    "id": "6999517",
-    "pregunta": "Will 5 Jensen Huang affairs be reported by December 31?",
-    "ts": "2026-12-31T18:34:02.942724",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x2b5c2b778ae4e080ab2f64024ae9ad938d361df5",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
     "id": "6999516",
     "pregunta": "Will 4 Jensen Huang affairs be reported by December 31?",
-    "ts": "2026-12-31T18:34:03.995240",
+    "ts": "2026-12-31T18:48:15.539339",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x2b5c2b778ae4e080ab2f64024ae9ad938d361df5",
+    "whale_wallet": "0x2fadb352cf75ce18d8c7818d30f59821dda89d04",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "5203096",
-    "pregunta": "Russia military action against an EU country by December 31, 2027?",
-    "ts": "2026-12-31T18:34:05.802124",
+    "id": "2874991",
+    "pregunta": "Will Grok 5 be released by December 31, 2026?",
+    "ts": "2026-12-31T18:48:16.586404",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xffd3e7102ca12796bead452b06117e2100d27c75",
+    "whale_wallet": "0x2fadb352cf75ce18d8c7818d30f59821dda89d04",
     "whale_signal": "COMPRAR NO"
   }
 ]
