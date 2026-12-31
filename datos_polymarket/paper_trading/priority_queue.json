@@ -1,1 +1,66 @@
-[]
+[
+  {
+    "id": "8138638",
+    "pregunta": "Will Google (GOOGL) close above $280 on December 31?",
+    "ts": "2026-12-31T15:27:32.339332",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8043931",
+    "pregunta": "Will Google (GOOGL) finish week of December 28 above $280?",
+    "ts": "2026-12-31T15:27:33.477090",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8043908",
+    "pregunta": "Will Google (GOOGL) close at $275-$280 on the final day of trading of the week of Dec 28 \u2013 Jan 1?",
+    "ts": "2026-12-31T15:27:34.614224",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8043909",
+    "pregunta": "Will Google (GOOGL) close at $280-$285 on the final day of trading of the week of Dec 28 \u2013 Jan 1?",
+    "ts": "2026-12-31T15:27:35.744895",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8138645",
+    "pregunta": "Will Meta (META) close above $700 on December 31?",
+    "ts": "2026-12-31T15:27:36.871166",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7405146",
+    "pregunta": "Will Google (GOOGL) close above $280 end of December?",
+    "ts": "2026-12-31T15:27:38.001427",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8044128",
+    "pregunta": "Will Palantir (PLTR) close at $210-$212 on the final day of trading of the week of Dec 28 \u2013 Jan 1?",
+    "ts": "2026-12-31T15:27:39.122872",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8043972",
+    "pregunta": "Will Meta (META) finish week of December 28 above $700?",
+    "ts": "2026-12-31T15:27:40.254865",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x403f2471f8aaa1e8a224f1338b073bfa3fdb94f1",
+    "whale_signal": "COMPRAR NO"
+  }
+]
