@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": "6999516",
+    "pregunta": "Will 4 Jensen Huang affairs be reported by December 31?",
+    "ts": "2026-12-31T03:48:05.957705",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7580708",
+    "pregunta": "Will Bitcoin reach $52,500 in December?",
+    "ts": "2026-12-31T03:48:09.337848",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6656715",
+    "pregunta": "Will the Ornn H100 Index be between $2.50 and $2.75 on December 31, 2026?",
+    "ts": "2026-12-31T03:48:11.424043",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xfd59791f361f6aed2960d5923eed702887300231",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6656716",
+    "pregunta": "Will the Ornn H100 Index be between $2.75 and $3.00 on December 31, 2026?",
+    "ts": "2026-12-31T03:48:12.755076",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xfd59791f361f6aed2960d5923eed702887300231",
+    "whale_signal": "COMPRAR NO"
+  }
+]
