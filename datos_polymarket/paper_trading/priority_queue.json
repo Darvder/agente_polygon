@@ -1,10 +1,50 @@
 [
   {
+    "id": "7745901",
+    "pregunta": "US x Iran effective ceasefire continues through January 8, 2027?",
+    "ts": "2026-12-30T19:41:35.997896",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8140020",
+    "pregunta": "US x Iran effective ceasefire continues through February 28, 2027?",
+    "ts": "2026-12-30T19:41:37.685791",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x05aaeb23ff4d85c8b5eaff8360ddca40afba20f0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8085205",
+    "pregunta": "Will Ethereum reach $1,700 December 28-January 3?",
+    "ts": "2026-12-30T19:41:39.565646",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xdfa633fc711f49b6ede7d86a23a5322d1822779a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8085121",
+    "pregunta": "Will Bitcoin reach $52,000 December 28-January 3?",
+    "ts": "2026-12-30T19:41:40.599201",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xdfa633fc711f49b6ede7d86a23a5322d1822779a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8085117",
+    "pregunta": "Will Bitcoin reach $54,000 December 28-January 3?",
+    "ts": "2026-12-30T19:41:41.634549",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xdfa633fc711f49b6ede7d86a23a5322d1822779a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
     "id": "7488575",
     "pregunta": "US x Iran effective ceasefire continues through December 31, 2026?",
-    "ts": "2026-12-30T19:28:02.636489",
+    "ts": "2026-12-30T19:41:43.503782",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x81962d4b60e570db68de998ae77a35d07822ab69",
+    "whale_wallet": "0xf0edad999a2e64c9594d645f5dd83b09526c87b1",
     "whale_signal": "COMPRAR NO"
   }
 ]
