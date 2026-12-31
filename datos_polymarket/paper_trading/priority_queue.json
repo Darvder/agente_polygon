@@ -1,10 +1,26 @@
 [
   {
-    "id": "7519081",
-    "pregunta": "Will the US federal government take a stake in NVIDIA Corporation by December 31, 2027?",
-    "ts": "2026-12-30T22:20:46.719503",
+    "id": "8102655",
+    "pregunta": "US x Cuba effective ceasefire continues through January 15, 2027?",
+    "ts": "2026-12-30T22:26:15.269893",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
+    "whale_wallet": "0xad529df14c293d77984a0137990a1441b25211ac",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7508651",
+    "pregunta": "Will Ethereum reach $1,700 in December?",
+    "ts": "2026-12-30T22:26:17.331787",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8142541",
+    "pregunta": "Will Bitcoin dip to $48,000 December 28-January 3?",
+    "ts": "2026-12-30T22:26:18.363457",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   }
 ]
