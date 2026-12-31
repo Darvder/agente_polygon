@@ -1,18 +1,34 @@
 [
   {
-    "id": "8039305",
-    "pregunta": "Will the price of Bitcoin be above $50,000 on January 1?",
-    "ts": "2026-12-31T11:48:34.421843",
+    "id": "7871855",
+    "pregunta": "Will NVIDIA close above its Jensen-return close by February 26, 2027?",
+    "ts": "2026-12-31T12:10:56.404420",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x0cdff1e562faf5ece704ef15f6a9fc4232e7ec9e",
+    "whale_wallet": "0x039b08dc2cb66400f1d725821b1a38924f799b6c",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8039254",
-    "pregunta": "Will the price of Ethereum be above $1,600 on January 1?",
-    "ts": "2026-12-31T11:48:35.459511",
+    "id": "7346368",
+    "pregunta": "Will OpenAI be the best AI lab at the end of January 2027?",
+    "ts": "2026-12-31T12:11:00.024415",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x0cdff1e562faf5ece704ef15f6a9fc4232e7ec9e",
+    "whale_wallet": "0xedfbf97dee28c8600797959a1289648483b23c1c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7346348",
+    "pregunta": "Will OpenAI be the best AI lab on January 15, 2027?",
+    "ts": "2026-12-31T12:11:01.154089",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xedfbf97dee28c8600797959a1289648483b23c1c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8123904",
+    "pregunta": "Will the next Grok model (4.8+) debut at a score of at least 1480 by June 30, 2027?",
+    "ts": "2026-12-31T12:11:02.186097",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xedfbf97dee28c8600797959a1289648483b23c1c",
     "whale_signal": "COMPRAR NO"
   }
 ]
