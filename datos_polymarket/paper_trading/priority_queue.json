@@ -2,17 +2,41 @@
   {
     "id": "7745901",
     "pregunta": "US x Iran effective ceasefire continues through January 8, 2027?",
-    "ts": "2026-12-30T21:31:32.305174",
+    "ts": "2026-12-30T21:41:13.748709",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xd426adbc3c4461c86099c26221c877f20e42334a",
+    "whale_wallet": "0x05dfd81903aae6f5caa20e1c1dd1d472728a882d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8140344",
+    "pregunta": "China birth rate up in 2026?",
+    "ts": "2026-12-30T21:41:16.309195",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4ef30c964cfbfa5f97c48cc2c4f2f655a29fbb2f",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "8113831",
     "pregunta": "Israel x Iran ceasefire continues through January 5, 2027?",
-    "ts": "2026-12-30T21:31:33.343653",
+    "ts": "2026-12-30T21:41:18.045961",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xd426adbc3c4461c86099c26221c877f20e42334a",
+    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8102656",
+    "pregunta": "US x Cuba effective ceasefire continues through January 31, 2027?",
+    "ts": "2026-12-30T21:41:21.345178",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8123293",
+    "pregunta": "US x Cuba effective ceasefire continues through January 22, 2027?",
+    "ts": "2026-12-30T21:41:23.511822",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
     "whale_signal": "COMPRAR NO"
   }
 ]
