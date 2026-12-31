@@ -1,18 +1,26 @@
 [
   {
-    "id": "8113832",
-    "pregunta": "Israel x Iran ceasefire continues through January 8, 2027?",
-    "ts": "2026-12-31T10:17:50.371751",
+    "id": "8123291",
+    "pregunta": "US x Cuba effective ceasefire continues through January 5, 2027?",
+    "ts": "2026-12-31T10:27:53.551411",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xad86fa01224038a167699145211e78e3670ef533",
+    "whale_wallet": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8024405",
-    "pregunta": "Will the price of Bitcoin be above $50,000 on December 31?",
-    "ts": "2026-12-31T10:17:52.312494",
+    "id": "5203112",
+    "pregunta": "Will Russia invade another country by December 31, 2027?",
+    "ts": "2026-12-31T10:27:54.600513",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7675499",
+    "pregunta": "Israel x Iran ceasefire continues through February 28, 2027?",
+    "ts": "2026-12-31T10:27:55.760224",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
     "whale_signal": "COMPRAR NO"
   }
 ]
