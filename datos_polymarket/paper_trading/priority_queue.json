@@ -1,10 +1,18 @@
 [
   {
-    "id": "8087889",
-    "pregunta": "Miguel D\u00edaz-Canel out as leader of Cuba by January 31, 2027?",
-    "ts": "2026-12-31T05:44:58.655312",
+    "id": "8102656",
+    "pregunta": "US x Cuba effective ceasefire continues through January 31, 2027?",
+    "ts": "2026-12-31T06:02:58.534210",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa684e6a0913bd5f9d038d012e27e95f20c35a33f",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8123293",
+    "pregunta": "US x Cuba effective ceasefire continues through January 22, 2027?",
+    "ts": "2026-12-31T06:02:59.553964",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
     "whale_signal": "COMPRAR NO"
   }
 ]
