@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "8159407",
+    "pregunta": "Ethereum above 1,620 on December 31, 11AM ET?",
+    "ts": "2026-12-31T10:56:31.621508",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8159390",
+    "pregunta": "Bitcoin above 50,200 on December 31, 11AM ET?",
+    "ts": "2026-12-31T10:56:33.693141",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd8c0fe9829b06929fa2f712261aab6f2ba6915f3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7299795",
+    "pregunta": "U.S. diplomat expelled by December 31, 2026?",
+    "ts": "2026-12-31T10:56:35.589597",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5fbf72d3dee75b24d8e60a2c2329603b0c128925",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8104019",
+    "pregunta": "US announces evacuation of Havana Embassy by January 31, 2027?",
+    "ts": "2026-12-31T10:56:36.758536",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5fbf72d3dee75b24d8e60a2c2329603b0c128925",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8085121",
+    "pregunta": "Will Bitcoin reach $52,000 December 28-January 3?",
+    "ts": "2026-12-31T10:56:37.798858",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5fbf72d3dee75b24d8e60a2c2329603b0c128925",
+    "whale_signal": "COMPRAR NO"
+  }
+]
