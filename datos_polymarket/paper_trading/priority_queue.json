@@ -1,10 +1,18 @@
 [
   {
-    "id": "8121653",
-    "pregunta": "Will Gold (XAUUSD) hit (HIGH) $3,600 in December?",
-    "ts": "2026-12-31T10:08:27.907915",
+    "id": "8113832",
+    "pregunta": "Israel x Iran ceasefire continues through January 8, 2027?",
+    "ts": "2026-12-31T10:17:50.371751",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x40604cb1f958c03bea0b18aa43e4cb0d62f33ec3",
+    "whale_wallet": "0xad86fa01224038a167699145211e78e3670ef533",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8024405",
+    "pregunta": "Will the price of Bitcoin be above $50,000 on December 31?",
+    "ts": "2026-12-31T10:17:52.312494",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   }
 ]
