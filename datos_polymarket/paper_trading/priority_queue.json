@@ -1,10 +1,18 @@
 [
   {
+    "id": "7712332",
+    "pregunta": "Will Sierra be acquired or acquihired before 2028?",
+    "ts": "2026-12-31T17:56:56.201148",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4b8ae011176b76888949476d7fb7a56985faf4a4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
     "id": "6999516",
     "pregunta": "Will 4 Jensen Huang affairs be reported by December 31?",
-    "ts": "2026-12-31T17:52:04.260306",
+    "ts": "2026-12-31T17:57:00.830862",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7cfe9f1948a5cb3226abe53244a22c94134a74da",
+    "whale_wallet": "0xf0d5eb1cbe7350f1f896ade6c172e6700414c665",
     "whale_signal": "COMPRAR NO"
   }
 ]
