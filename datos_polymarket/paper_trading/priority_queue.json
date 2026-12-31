@@ -1,26 +1,18 @@
 [
   {
-    "id": "8076908",
-    "pregunta": "Will the price of Bitcoin be above $50,000 on January 3?",
-    "ts": "2026-12-31T13:23:45.023575",
+    "id": "8139994",
+    "pregunta": "Israel x Iran ceasefire continues through January 3, 2027?",
+    "ts": "2026-12-31T13:41:12.454824",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_wallet": "0xf767fa803ef11754c87175515f071eb487b261df",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8076899",
-    "pregunta": "Will the price of Bitcoin be above $48,000 on January 3?",
-    "ts": "2026-12-31T13:23:46.077691",
+    "id": "8139997",
+    "pregunta": "Israel x Iran ceasefire continues through January 2, 2027?",
+    "ts": "2026-12-31T13:41:13.496030",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7287079",
-    "pregunta": "Jensen Huang announced resignation or removal again by December 31, 2027?",
-    "ts": "2026-12-31T13:23:48.036695",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xc25427ea224b8f9fa2df801233f944006ed33f73",
+    "whale_wallet": "0xf767fa803ef11754c87175515f071eb487b261df",
     "whale_signal": "COMPRAR NO"
   }
 ]
