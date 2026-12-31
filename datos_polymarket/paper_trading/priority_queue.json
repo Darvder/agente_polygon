@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7559110",
+    "pregunta": "Will Satoshi move any Bitcoin by December 31, 2027?",
+    "ts": "2026-12-31T00:16:03.675444",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x95d5609631fd172f1447352a951be977384908bc",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277658",
+    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $9.00?",
+    "ts": "2026-12-31T00:16:05.531578",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x94a7b6908ca26c18547b7560bbc219f7a96dd0cb",
+    "whale_signal": "COMPRAR NO"
+  }
+]
