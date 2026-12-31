@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "8139994",
+    "pregunta": "Israel x Iran ceasefire continues through January 3, 2027?",
+    "ts": "2026-12-31T06:46:38.007214",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0deb8a2e993d4df1ba5c2d114324252d90ca3458",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5790763",
+    "pregunta": "Will Pete Hegseth be the first of these people impeached by December 31, 2027?",
+    "ts": "2026-12-31T06:46:45.210427",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17b8dd10eb8657c495fe04a469c956fcc301d5d1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4595916",
+    "pregunta": "Will Trump be impeached by June 30, 2027?",
+    "ts": "2026-12-31T06:46:46.239680",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x17b8dd10eb8657c495fe04a469c956fcc301d5d1",
+    "whale_signal": "COMPRAR NO"
+  }
+]
