@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "2874991",
+    "pregunta": "Will Grok 5 be released by December 31, 2026?",
+    "ts": "2026-12-31T17:20:21.639343",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x708dba576d798c24215e267413503269fe39ea78",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6999516",
+    "pregunta": "Will 4 Jensen Huang affairs be reported by December 31?",
+    "ts": "2026-12-31T17:20:22.666526",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x708dba576d798c24215e267413503269fe39ea78",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7669612",
+    "pregunta": "Israel x Iran ceasefire continues through December 31, 2027?",
+    "ts": "2026-12-31T17:20:26.230572",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x703194d3ba520d989b94b4f112a297914e863dc5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7669610",
+    "pregunta": "Israel x Iran ceasefire continues through January 31, 2027?",
+    "ts": "2026-12-31T17:20:28.012686",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8014147",
+    "pregunta": "Insurrection Act invoked by June 30, 2027?",
+    "ts": "2026-12-31T17:20:29.034550",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
+    "whale_signal": "COMPRAR NO"
+  }
+]
