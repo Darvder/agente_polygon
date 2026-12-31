@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "8142541",
+    "pregunta": "Will Bitcoin dip to $48,000 December 28-January 3?",
+    "ts": "2026-12-31T16:27:51.743708",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xdb5ad26b68d77ae966d29e7180147272ab7a3965",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8057182",
+    "pregunta": "Will the price of Bitcoin be above $48,000 on January 2?",
+    "ts": "2026-12-31T16:27:52.783868",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xdb5ad26b68d77ae966d29e7180147272ab7a3965",
+    "whale_signal": "COMPRAR NO"
+  }
+]
