@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "1959424",
+    "pregunta": "Will Magomed Ankalaev fight Carlos Ulberg next?",
+    "ts": "2026-12-31T05:25:18.147393",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x18e9cef9a862299b13dd946b23dda6b6de84cf64",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7001784",
+    "pregunta": "Will the Bank of Korea increase the base rate by 25 bps at the April meeting?",
+    "ts": "2026-12-31T05:25:21.430786",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x18e9cef9a862299b13dd946b23dda6b6de84cf64",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8088504",
+    "pregunta": "Miguel D\u00edaz-Canel out as leader of Cuba by March 31, 2027?",
+    "ts": "2026-12-31T05:25:23.191467",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0b9ee332cef4ace68b10a546475af5cbf331154a",
+    "whale_signal": "COMPRAR NO"
+  }
+]
