@@ -2,9 +2,25 @@
   {
     "id": "7745901",
     "pregunta": "US x Iran effective ceasefire continues through January 8, 2027?",
-    "ts": "2026-12-30T19:57:53.895466",
+    "ts": "2026-12-30T20:17:23.830181",
     "origen": "whale_copytrader",
     "whale_wallet": "0x6cb273aa20efc1bee3e14b8641917181d56d99a3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8024362",
+    "pregunta": "Will the price of Bitcoin be between $48,000 and $50,000 on December 31?",
+    "ts": "2026-12-30T20:17:25.892461",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8024405",
+    "pregunta": "Will the price of Bitcoin be above $50,000 on December 31?",
+    "ts": "2026-12-30T20:17:26.913102",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8970b56535153baadee991ca25a178ac085636b5",
     "whale_signal": "COMPRAR NO"
   }
 ]
