@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "1345233",
+    "pregunta": "Will OpenAI\u2019s market cap be between $1.25T and $1.5T at market close on IPO day by December 31, 2027?",
+    "ts": "2026-12-31T07:59:08.179410",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd5d823826f0c454cca44940f195916c8e1439536",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7403818",
+    "pregunta": "Another NVIDIA board member announced resignation or removal by December 31, 2027?",
+    "ts": "2026-12-31T07:59:09.910088",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd52b8dcb4b812c4056faf41164a6f6c73f4c5c72",
+    "whale_signal": "COMPRAR NO"
+  }
+]
