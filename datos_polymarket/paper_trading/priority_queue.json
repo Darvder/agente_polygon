@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7362379",
+    "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $5.00?",
+    "ts": "2026-12-31T03:11:26.619583",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362380",
+    "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $4.50?",
+    "ts": "2026-12-31T03:11:28.659574",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x88d9152ebea621540ac6ea9a90e118d7c6f935c7",
+    "whale_signal": "COMPRAR NO"
+  }
+]
