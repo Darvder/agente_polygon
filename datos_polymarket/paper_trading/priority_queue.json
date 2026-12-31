@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "7513108",
+    "pregunta": "Will the total domestic gross for \"Dune: Part Three\" be between $225M and $250M by January 31?",
+    "ts": "2026-12-31T01:31:28.615539",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe2b1fc269d0c2e27da11fadd1d9596fe28227d2a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8092333",
+    "pregunta": "Will \"Avengers: Doomsday\" gross at least $55M on its 3rd weekend?",
+    "ts": "2026-12-31T01:31:29.638653",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe2b1fc269d0c2e27da11fadd1d9596fe28227d2a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7580708",
+    "pregunta": "Will Bitcoin reach $52,500 in December?",
+    "ts": "2026-12-31T01:31:32.150869",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa49b7d399a3d7097c5185a8385c4e136336abfe0",
+    "whale_signal": "COMPRAR NO"
+  }
+]
