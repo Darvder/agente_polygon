@@ -1,26 +1,34 @@
 [
   {
-    "id": "1959424",
-    "pregunta": "Will Magomed Ankalaev fight Carlos Ulberg next?",
-    "ts": "2026-12-31T05:25:18.147393",
+    "id": "8024405",
+    "pregunta": "Will the price of Bitcoin be above $50,000 on December 31?",
+    "ts": "2026-12-31T05:39:31.947604",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x18e9cef9a862299b13dd946b23dda6b6de84cf64",
+    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7001784",
-    "pregunta": "Will the Bank of Korea increase the base rate by 25 bps at the April meeting?",
-    "ts": "2026-12-31T05:25:21.430786",
+    "id": "8024362",
+    "pregunta": "Will the price of Bitcoin be between $48,000 and $50,000 on December 31?",
+    "ts": "2026-12-31T05:39:32.976786",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x18e9cef9a862299b13dd946b23dda6b6de84cf64",
+    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8088504",
-    "pregunta": "Miguel D\u00edaz-Canel out as leader of Cuba by March 31, 2027?",
-    "ts": "2026-12-31T05:25:23.191467",
+    "id": "8024364",
+    "pregunta": "Will the price of Bitcoin be between $50,000 and $52,000 on December 31?",
+    "ts": "2026-12-31T05:39:34.006467",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x0b9ee332cef4ace68b10a546475af5cbf331154a",
+    "whale_wallet": "0x20f35464cb70c0a0b1c4baa512c119875b1737f8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6999516",
+    "pregunta": "Will 4 Jensen Huang affairs be reported by December 31?",
+    "ts": "2026-12-31T05:39:36.886620",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb2dcc7021ceaa78c55f42a1ea4cd75cfb16bb433",
     "whale_signal": "COMPRAR NO"
   }
 ]
