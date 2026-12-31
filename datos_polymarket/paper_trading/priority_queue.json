@@ -1,10 +1,18 @@
 [
   {
-    "id": "8126317",
-    "pregunta": "DeepSeek V5 released by January 31, 2027?",
-    "ts": "2026-12-31T04:23:04.737340",
+    "id": "8000363",
+    "pregunta": "McEntee's Republican nomination odds dip to 5% by March 31?",
+    "ts": "2026-12-31T04:31:28.375693",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb5e83a636f2d77c0c25e2d2abaca753ea204a5f9",
+    "whale_wallet": "0x5188fa0e8a77e87bc6a58e6781fdfc4e165cc804",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7826623",
+    "pregunta": "Ex-Cuba leader Raul Castro in US custody by June 30, 2027?",
+    "ts": "2026-12-31T04:31:29.397973",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5188fa0e8a77e87bc6a58e6781fdfc4e165cc804",
     "whale_signal": "COMPRAR NO"
   }
 ]
