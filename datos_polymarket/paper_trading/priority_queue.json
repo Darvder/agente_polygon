@@ -1,18 +1,82 @@
 [
   {
-    "id": "8168298",
-    "pregunta": "Will Bitcoin dip to $42,500 in January?",
-    "ts": "2027-01-01T16:50:12.014265",
+    "id": "8165524",
+    "pregunta": "US x Iran effective ceasefire continues through January 2, 2027?",
+    "ts": "2027-01-01T17:01:54.725499",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xd03bc280ca482ee48826b72aa435a331a04e042b",
+    "whale_wallet": "0xa9aca75fb5d8f04c2ec9eeb0eb0c30d2e526c5d1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8130513",
+    "pregunta": "US offers a reward for Diaz-Canel by June 30, 2027?",
+    "ts": "2027-01-01T17:01:56.425648",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3cfd774dcc6cff320d50439fe6a966db2b30d8db",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7826613",
+    "pregunta": "US federally charges Cuba leader Miguel Diaz-Canel by March 31, 2027?",
+    "ts": "2027-01-01T17:01:57.545473",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3cfd774dcc6cff320d50439fe6a966db2b30d8db",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8139994",
+    "pregunta": "Israel x Iran ceasefire continues through January 3, 2027?",
+    "ts": "2027-01-01T17:01:58.567966",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3cfd774dcc6cff320d50439fe6a966db2b30d8db",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8165525",
+    "pregunta": "US x Iran effective ceasefire continues through January 3, 2027?",
+    "ts": "2027-01-01T17:01:59.590878",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3cfd774dcc6cff320d50439fe6a966db2b30d8db",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "8139997",
     "pregunta": "Israel x Iran ceasefire continues through January 2, 2027?",
-    "ts": "2027-01-01T16:50:13.881795",
+    "ts": "2027-01-01T17:02:00.611536",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb66c2855ecdf8d41d6028b749fe7970f291ba0f5",
+    "whale_wallet": "0x3cfd774dcc6cff320d50439fe6a966db2b30d8db",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8130120",
+    "pregunta": "Israel military action against Syria by January 31, 2027?",
+    "ts": "2027-01-01T17:02:01.662782",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3cfd774dcc6cff320d50439fe6a966db2b30d8db",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8088052",
+    "pregunta": "Cuban airspace closed by March 31, 2027?",
+    "ts": "2027-01-01T17:02:02.774035",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3cfd774dcc6cff320d50439fe6a966db2b30d8db",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7519789",
+    "pregunta": "Will Iran target Jordan by January 31, 2027?",
+    "ts": "2027-01-01T17:02:03.892569",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3cfd774dcc6cff320d50439fe6a966db2b30d8db",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8158126",
+    "pregunta": "Iran full airspace closure by January 15, 2027?",
+    "ts": "2027-01-01T17:02:04.912367",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3cfd774dcc6cff320d50439fe6a966db2b30d8db",
     "whale_signal": "COMPRAR NO"
   }
 ]
