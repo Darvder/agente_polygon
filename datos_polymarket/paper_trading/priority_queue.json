@@ -1,26 +1,82 @@
 [
   {
+    "id": "7404163",
+    "pregunta": "Will Li Qiang be a member of China\u2019s 21st Politburo Standing Committee?",
+    "ts": "2027-01-01T17:14:54.656322",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x40047c2a7f97b6849ec2a665425c171dc4b6c40b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7404181",
+    "pregunta": "Will Zhang Guoqing be a member of China\u2019s 21st Politburo Standing Committee?",
+    "ts": "2027-01-01T17:14:55.834602",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x40047c2a7f97b6849ec2a665425c171dc4b6c40b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
     "id": "8139997",
     "pregunta": "Israel x Iran ceasefire continues through January 2, 2027?",
-    "ts": "2027-01-01T17:11:36.415048",
+    "ts": "2027-01-01T17:14:57.690568",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
+    "whale_wallet": "0xd426adbc3c4461c86099c26221c877f20e42334a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8139994",
+    "pregunta": "Israel x Iran ceasefire continues through January 3, 2027?",
+    "ts": "2027-01-01T17:14:58.731802",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd426adbc3c4461c86099c26221c877f20e42334a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8165526",
+    "pregunta": "US x Iran effective ceasefire continues through January 4, 2027?",
+    "ts": "2027-01-01T17:14:59.771914",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd426adbc3c4461c86099c26221c877f20e42334a",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "8165524",
     "pregunta": "US x Iran effective ceasefire continues through January 2, 2027?",
-    "ts": "2027-01-01T17:11:37.532356",
+    "ts": "2027-01-01T17:15:00.811100",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
+    "whale_wallet": "0xd426adbc3c4461c86099c26221c877f20e42334a",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8130306",
-    "pregunta": "Will Iran target Kuwait by January 15, 2027?",
-    "ts": "2027-01-01T17:11:43.964231",
+    "id": "7675499",
+    "pregunta": "Israel x Iran ceasefire continues through February 28, 2027?",
+    "ts": "2027-01-01T17:15:02.061244",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x3cfd774dcc6cff320d50439fe6a966db2b30d8db",
+    "whale_wallet": "0xd426adbc3c4461c86099c26221c877f20e42334a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8113832",
+    "pregunta": "Israel x Iran ceasefire continues through January 8, 2027?",
+    "ts": "2027-01-01T17:15:03.117022",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd426adbc3c4461c86099c26221c877f20e42334a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8139995",
+    "pregunta": "Israel x Iran ceasefire continues through January 4, 2027?",
+    "ts": "2027-01-01T17:15:04.171876",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd426adbc3c4461c86099c26221c877f20e42334a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8101794",
+    "pregunta": "Congress passes Cuba War Powers Resolution by January 31, 2027?",
+    "ts": "2027-01-01T17:15:06.299309",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
     "whale_signal": "COMPRAR NO"
   }
 ]
