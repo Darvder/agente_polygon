@@ -1,10 +1,34 @@
 [
   {
-    "id": "8123291",
-    "pregunta": "US x Cuba effective ceasefire continues through January 5, 2027?",
-    "ts": "2026-12-31T19:14:26.354458",
+    "id": "8165531",
+    "pregunta": "US x Iran effective ceasefire continues through March 31, 2027?",
+    "ts": "2026-12-31T19:35:23.957669",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa3c7578db2f51c3e2e69fc81c04feb36d7e7af62",
+    "whale_wallet": "0x97ead83eb0e6b7f142e63284791882f05ddf3363",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8157428",
+    "pregunta": "Next Grok Model (4.8+) released by January 5, 2027?",
+    "ts": "2026-12-31T19:35:26.235221",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x97ead83eb0e6b7f142e63284791882f05ddf3363",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8123948",
+    "pregunta": "Next Grok Model (4.8+) released by January 4, 2027?",
+    "ts": "2026-12-31T19:35:27.275165",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x97ead83eb0e6b7f142e63284791882f05ddf3363",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8157426",
+    "pregunta": "Next Grok Model (4.8+) released by January 6, 2027?",
+    "ts": "2026-12-31T19:35:28.316888",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x97ead83eb0e6b7f142e63284791882f05ddf3363",
     "whale_signal": "COMPRAR NO"
   }
 ]
