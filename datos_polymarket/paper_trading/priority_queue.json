@@ -1,10 +1,18 @@
 [
   {
-    "id": "8168291",
-    "pregunta": "Will Bitcoin reach $60,000 in January?",
-    "ts": "2027-01-01T02:38:08.845618",
+    "id": "7589377",
+    "pregunta": "Will Saudi Arabia recognize Israel by December 31, 2027?",
+    "ts": "2027-01-01T03:01:54.900052",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x56ad6bd05999e0f33ea9c05a48ccb1364a46f13e",
+    "whale_wallet": "0xb2dcc7021ceaa78c55f42a1ea4cd75cfb16bb433",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8139998",
+    "pregunta": "Israel x Iran ceasefire continues through January 10, 2027?",
+    "ts": "2027-01-01T03:01:55.975088",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb2dcc7021ceaa78c55f42a1ea4cd75cfb16bb433",
     "whale_signal": "COMPRAR NO"
   }
 ]
