@@ -1,42 +1,42 @@
 [
   {
-    "id": "8139997",
-    "pregunta": "Israel x Iran ceasefire continues through January 2, 2027?",
-    "ts": "2027-01-01T11:51:43.167031",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x118198f684bd3a6c2f4b40d97fd308141be29e90",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "679018",
-    "pregunta": "Will Marine Le Pen win the 2027 French presidential election?",
-    "ts": "2027-01-01T11:51:44.290442",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x118198f684bd3a6c2f4b40d97fd308141be29e90",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8139995",
-    "pregunta": "Israel x Iran ceasefire continues through January 4, 2027?",
-    "ts": "2027-01-01T11:51:45.313639",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x118198f684bd3a6c2f4b40d97fd308141be29e90",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
     "id": "8139994",
     "pregunta": "Israel x Iran ceasefire continues through January 3, 2027?",
-    "ts": "2027-01-01T11:51:46.334000",
+    "ts": "2027-01-01T11:58:36.713333",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x118198f684bd3a6c2f4b40d97fd308141be29e90",
+    "whale_wallet": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7559111",
-    "pregunta": "Will Satoshi move any Bitcoin by June 30, 2027?",
-    "ts": "2027-01-01T11:51:47.452152",
+    "id": "8139997",
+    "pregunta": "Israel x Iran ceasefire continues through January 2, 2027?",
+    "ts": "2027-01-01T11:58:37.754601",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x118198f684bd3a6c2f4b40d97fd308141be29e90",
+    "whale_wallet": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8136707",
+    "pregunta": "Will the highest temperature in Chicago be between 44\u00b0F and 45\u00b0F on January 1?",
+    "ts": "2027-01-01T11:58:42.306614",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1076773fc4639a7ad88bcfa5dbfee1dd3aa7c0aa",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8137669",
+    "pregunta": "Will the highest temperature in Seattle be between 48\u00b0F and 49\u00b0F on January 1?",
+    "ts": "2027-01-01T11:58:43.488136",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1076773fc4639a7ad88bcfa5dbfee1dd3aa7c0aa",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8136697",
+    "pregunta": "Will the highest temperature in Miami be between 72\u00b0F and 73\u00b0F on January 1?",
+    "ts": "2027-01-01T11:58:44.670283",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1076773fc4639a7ad88bcfa5dbfee1dd3aa7c0aa",
     "whale_signal": "COMPRAR NO"
   }
 ]
