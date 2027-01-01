@@ -1,26 +1,10 @@
 [
   {
-    "id": "8039305",
-    "pregunta": "Will the price of Bitcoin be above $50,000 on January 1?",
-    "ts": "2027-01-01T05:42:35.697501",
+    "id": "7559111",
+    "pregunta": "Will Satoshi move any Bitcoin by June 30, 2027?",
+    "ts": "2027-01-01T05:49:53.173131",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x10d1621578a6986ebbf4b12701df3ce5c6fad66d",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7592410",
-    "pregunta": "Will Trump pardon Joe Exotic \"The Tiger King\" before 2028?",
-    "ts": "2027-01-01T05:42:39.944055",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x689278c24701c071008a42ca4fe01ea2bb00a282",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8168297",
-    "pregunta": "Will Bitcoin dip to $45,000 in January?",
-    "ts": "2027-01-01T05:42:42.855974",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xcc500cbcc8b7cf5bd21975ebbea34f21b5644c82",
+    "whale_wallet": "0xf1afdd1f1fab0a7f42760c7b2169095eff17f9e8",
     "whale_signal": "COMPRAR NO"
   }
 ]
