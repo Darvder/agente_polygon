@@ -1,10 +1,42 @@
 [
   {
-    "id": "7675499",
-    "pregunta": "Israel x Iran ceasefire continues through February 28, 2027?",
-    "ts": "2027-01-01T04:40:53.329326",
+    "id": "2316999",
+    "pregunta": "Will OpenAI's IPO valuation be between $1.0T and $1.25T?",
+    "ts": "2027-01-01T04:53:30.099343",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xabe25bcd80752fe77a8eef1117f5614b2e6c648c",
+    "whale_wallet": "0x8ffc0893f66f69aecce344d05f02fd48347c9529",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8139997",
+    "pregunta": "Israel x Iran ceasefire continues through January 2, 2027?",
+    "ts": "2027-01-01T04:53:32.553214",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb6e0579a575e865ac714038727eb25894ab4e75b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8142541",
+    "pregunta": "Will Bitcoin dip to $48,000 December 28-January 3?",
+    "ts": "2027-01-01T04:53:34.247292",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8039254",
+    "pregunta": "Will the price of Ethereum be above $1,600 on January 1?",
+    "ts": "2027-01-01T04:53:35.265540",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8161768",
+    "pregunta": "Will Bitcoin reach $50,000 December 28-January 3?",
+    "ts": "2027-01-01T04:53:36.452730",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
     "whale_signal": "COMPRAR NO"
   }
 ]
