@@ -1,42 +1,26 @@
 [
   {
-    "id": "2316999",
-    "pregunta": "Will OpenAI's IPO valuation be between $1.0T and $1.25T?",
-    "ts": "2027-01-01T04:53:30.099343",
+    "id": "8039305",
+    "pregunta": "Will the price of Bitcoin be above $50,000 on January 1?",
+    "ts": "2027-01-01T04:53:57.114843",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8ffc0893f66f69aecce344d05f02fd48347c9529",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8139997",
-    "pregunta": "Israel x Iran ceasefire continues through January 2, 2027?",
-    "ts": "2027-01-01T04:53:32.553214",
+    "id": "8039336",
+    "pregunta": "Will the price of Solana be above $60 on January 1?",
+    "ts": "2027-01-01T04:53:58.150124",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb6e0579a575e865ac714038727eb25894ab4e75b",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8142541",
-    "pregunta": "Will Bitcoin dip to $48,000 December 28-January 3?",
-    "ts": "2027-01-01T04:53:34.247292",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "8039254",
     "pregunta": "Will the price of Ethereum be above $1,600 on January 1?",
-    "ts": "2027-01-01T04:53:35.265540",
+    "ts": "2027-01-01T04:53:59.177296",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8161768",
-    "pregunta": "Will Bitcoin reach $50,000 December 28-January 3?",
-    "ts": "2027-01-01T04:53:36.452730",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
   }
 ]
