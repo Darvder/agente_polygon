@@ -1,10 +1,26 @@
 [
   {
+    "id": "8158126",
+    "pregunta": "Iran full airspace closure by January 15, 2027?",
+    "ts": "2027-01-01T18:24:40.941316",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6413bd26ffa5fcca38b93e4e5b8f3303ca32ab24",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
     "id": "8114514",
     "pregunta": "Iran leadership change by January 31, 2027?",
-    "ts": "2027-01-01T18:05:11.385300",
+    "ts": "2027-01-01T18:24:41.961603",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xde7be6d489bce070a959e0cb813128ae659b5f4b",
+    "whale_wallet": "0x6413bd26ffa5fcca38b93e4e5b8f3303ca32ab24",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8173505",
+    "pregunta": "Israeli airspace closed by January 15, 2027?",
+    "ts": "2027-01-01T18:24:42.982557",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6413bd26ffa5fcca38b93e4e5b8f3303ca32ab24",
     "whale_signal": "COMPRAR NO"
   }
 ]
