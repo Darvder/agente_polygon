@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "id": "8096710",
+    "pregunta": "Will one person dissent the April Fed decision?",
+    "ts": "2026-12-31T21:54:07.565620",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8096712",
+    "pregunta": "Will three people dissent the April Fed decision?",
+    "ts": "2026-12-31T21:54:08.695677",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8165526",
+    "pregunta": "US x Iran effective ceasefire continues through January 4, 2027?",
+    "ts": "2026-12-31T21:54:09.749507",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8165524",
+    "pregunta": "US x Iran effective ceasefire continues through January 2, 2027?",
+    "ts": "2026-12-31T21:54:10.788347",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8165525",
+    "pregunta": "US x Iran effective ceasefire continues through January 3, 2027?",
+    "ts": "2026-12-31T21:54:11.925698",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7126287",
+    "pregunta": "Will the US Section 232 tariff rate on Canadian primary aluminum be >20-40% on December 31, 2027?",
+    "ts": "2026-12-31T21:54:12.943999",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7126288",
+    "pregunta": "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?",
+    "ts": "2026-12-31T21:54:13.979732",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa58d4f278d7953cd38eeb929f7e242bfc7c0b9b8",
+    "whale_signal": "COMPRAR NO"
+  }
+]
