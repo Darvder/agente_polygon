@@ -1,42 +1,50 @@
 [
   {
+    "id": "561974",
+    "pregunta": "Will J.D. Vance win the 2028 Republican presidential nomination?",
+    "ts": "2027-01-01T11:02:25.718531",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa8a9c7a2f1d8eca2c20b6dc58df52caa85cdbb81",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7726286",
+    "pregunta": "Will December 2026 CPI YoY be 3.3%?",
+    "ts": "2027-01-01T11:02:27.745604",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x66e7ce01c6831b8a2503d09edd6167152ee68bcd",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6322992",
+    "pregunta": "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?",
+    "ts": "2027-01-01T11:02:28.829658",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x66e7ce01c6831b8a2503d09edd6167152ee68bcd",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "679018",
+    "pregunta": "Will Marine Le Pen win the 2027 French presidential election?",
+    "ts": "2027-01-01T11:02:30.694910",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x118198f684bd3a6c2f4b40d97fd308141be29e90",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7669612",
+    "pregunta": "Israel x Iran ceasefire continues through December 31, 2027?",
+    "ts": "2027-01-01T11:02:31.774290",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x118198f684bd3a6c2f4b40d97fd308141be29e90",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
     "id": "8139994",
     "pregunta": "Israel x Iran ceasefire continues through January 3, 2027?",
-    "ts": "2027-01-01T10:52:28.215023",
+    "ts": "2027-01-01T11:02:33.680635",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x03efc77d6b0ad8f4420affc881eeffb95f5bf729",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8168299",
-    "pregunta": "Will Bitcoin dip to $40,000 in January?",
-    "ts": "2027-01-01T10:52:31.092065",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x0100f1a36f952615e6e36e13ebe92d2b9929a303",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8168298",
-    "pregunta": "Will Bitcoin dip to $42,500 in January?",
-    "ts": "2027-01-01T10:52:32.125456",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x0100f1a36f952615e6e36e13ebe92d2b9929a303",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8139997",
-    "pregunta": "Israel x Iran ceasefire continues through January 2, 2027?",
-    "ts": "2027-01-01T10:52:35.682684",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x0182de4cf995819a63f63800fb1d161e53365e6a",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8113829",
-    "pregunta": "Israel x Iran ceasefire continues through January 15, 2027?",
-    "ts": "2027-01-01T10:52:36.723120",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x0182de4cf995819a63f63800fb1d161e53365e6a",
+    "whale_wallet": "0x8b8201121538916734bd61b71b19c1f360501483",
     "whale_signal": "COMPRAR NO"
   }
 ]
