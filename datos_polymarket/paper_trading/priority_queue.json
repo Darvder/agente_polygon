@@ -1,26 +1,42 @@
 [
   {
+    "id": "8139994",
+    "pregunta": "Israel x Iran ceasefire continues through January 3, 2027?",
+    "ts": "2027-01-01T10:52:28.215023",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x03efc77d6b0ad8f4420affc881eeffb95f5bf729",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8168299",
+    "pregunta": "Will Bitcoin dip to $40,000 in January?",
+    "ts": "2027-01-01T10:52:31.092065",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0100f1a36f952615e6e36e13ebe92d2b9929a303",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8168298",
+    "pregunta": "Will Bitcoin dip to $42,500 in January?",
+    "ts": "2027-01-01T10:52:32.125456",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0100f1a36f952615e6e36e13ebe92d2b9929a303",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
     "id": "8139997",
     "pregunta": "Israel x Iran ceasefire continues through January 2, 2027?",
-    "ts": "2027-01-01T10:34:44.947156",
+    "ts": "2027-01-01T10:52:35.682684",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x19bb8bf4bd5cc5cdbc43d2745e14e525fafe8070",
+    "whale_wallet": "0x0182de4cf995819a63f63800fb1d161e53365e6a",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8165524",
-    "pregunta": "US x Iran effective ceasefire continues through January 2, 2027?",
-    "ts": "2027-01-01T10:34:46.747990",
+    "id": "8113829",
+    "pregunta": "Israel x Iran ceasefire continues through January 15, 2027?",
+    "ts": "2027-01-01T10:52:36.723120",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xca173b78185eb8ee18a9e7122b5a8c3eab12090c",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8039254",
-    "pregunta": "Will the price of Ethereum be above $1,600 on January 1?",
-    "ts": "2027-01-01T10:34:48.673263",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xfccd47a85b49fce98ab58b83217849973ced6126",
+    "whale_wallet": "0x0182de4cf995819a63f63800fb1d161e53365e6a",
     "whale_signal": "COMPRAR NO"
   }
 ]
