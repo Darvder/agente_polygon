@@ -1,10 +1,90 @@
 [
   {
-    "id": "7559111",
-    "pregunta": "Will Satoshi move any Bitcoin by June 30, 2027?",
-    "ts": "2027-01-01T05:49:53.173131",
+    "id": "7929933",
+    "pregunta": "Next general-purpose Gemini model released by January 15, 2027?",
+    "ts": "2027-01-01T06:01:11.925307",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf1afdd1f1fab0a7f42760c7b2169095eff17f9e8",
+    "whale_wallet": "0x5a0d0c6eee71b96db16e5e271e0fa724be8dfa97",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277658",
+    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $9.00?",
+    "ts": "2027-01-01T06:01:12.964894",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5a0d0c6eee71b96db16e5e271e0fa724be8dfa97",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7362379",
+    "pregunta": "Will the average Ornn H200 rental price in January 2027 be above $5.00?",
+    "ts": "2027-01-01T06:01:13.988267",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5a0d0c6eee71b96db16e5e271e0fa724be8dfa97",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278009",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.50?",
+    "ts": "2027-01-01T06:01:15.029301",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5a0d0c6eee71b96db16e5e271e0fa724be8dfa97",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8039336",
+    "pregunta": "Will the price of Solana be above $60 on January 1?",
+    "ts": "2027-01-01T06:01:18.468091",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8039254",
+    "pregunta": "Will the price of Ethereum be above $1,600 on January 1?",
+    "ts": "2027-01-01T06:01:23.605176",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8155040",
+    "pregunta": "Will the highest temperature in Austin be between 76\u00b0F and 77\u00b0F on January 2?",
+    "ts": "2027-01-01T06:01:25.358774",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4676402c899cf5bd1eee5230380a446e7f3de808",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8156121",
+    "pregunta": "Will the highest temperature in Mexico City be 25\u00b0C on January 2?",
+    "ts": "2027-01-01T06:01:26.393220",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4676402c899cf5bd1eee5230380a446e7f3de808",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8154987",
+    "pregunta": "Will the highest temperature in New York City be between 44\u00b0F and 45\u00b0F on January 2?",
+    "ts": "2027-01-01T06:01:27.429619",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4676402c899cf5bd1eee5230380a446e7f3de808",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8153454",
+    "pregunta": "Will the highest temperature in Moscow be -1\u00b0C on January 2?",
+    "ts": "2027-01-01T06:01:28.496520",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4676402c899cf5bd1eee5230380a446e7f3de808",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8153398",
+    "pregunta": "Will the highest temperature in Beijing be 4\u00b0C on January 2?",
+    "ts": "2027-01-01T06:01:29.630210",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4676402c899cf5bd1eee5230380a446e7f3de808",
     "whale_signal": "COMPRAR NO"
   }
 ]
