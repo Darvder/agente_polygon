@@ -1,11 +1,11 @@
 {
   "capital_inicial": 1000.0,
-  "capital_actual": 1870.48,
-  "capital_en_riesgo": 691.39,
-  "n_ciclos": 51847,
-  "ultima_corrida": "2027-01-01 15:35",
+  "capital_actual": 1859.24,
+  "capital_en_riesgo": 717.6699999999998,
+  "n_ciclos": 51848,
+  "ultima_corrida": "2027-01-01 15:37",
   "n_tp": 1378,
-  "n_sl": 916,
+  "n_sl": 915,
   "n_time": 0,
   "simulacion_micro": {
     "capital_inicial": 70.0,
@@ -27658,7 +27658,7 @@
         "pct_cambio": -0.5723,
         "monto_usdc": 8.65,
         "estado": "CERRADA",
-        "fecha_cierre_real": "2027-01-01 15:35",
+        "fecha_cierre_real": "2027-01-01 15:37",
         "pnl_realizado": -4.95,
         "razon_cierre": "STOP_LOSS",
         "tx_hash": "0x54543d8fd600162d2eae6dd5bf42a0741479d16a8d0ea7afeeff9c05d420ba2b"

@@ -1,10 +1,18 @@
 [
   {
-    "id": "8139995",
-    "pregunta": "Israel x Iran ceasefire continues through January 4, 2027?",
-    "ts": "2027-01-01T15:34:53.192690",
+    "id": "8139994",
+    "pregunta": "Israel x Iran ceasefire continues through January 3, 2027?",
+    "ts": "2027-01-01T15:36:35.178958",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xbe3d34441e4fd5f3c69c5a00e694376e37964dc6",
+    "whale_wallet": "0xfc44cdf21fce1ff4dd4d79633ca4d2bdc2c54db1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8139997",
+    "pregunta": "Israel x Iran ceasefire continues through January 2, 2027?",
+    "ts": "2027-01-01T15:36:36.196100",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xfc44cdf21fce1ff4dd4d79633ca4d2bdc2c54db1",
     "whale_signal": "COMPRAR NO"
   }
 ]
