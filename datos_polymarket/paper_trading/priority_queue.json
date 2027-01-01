@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "8085205",
+    "pregunta": "Will Ethereum reach $1,700 December 28-January 3?",
+    "ts": "2026-12-31T21:04:15.331310",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x0fadbe9d8f2b8fbf134ab3f96c95dd787e0669a8",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8139994",
+    "pregunta": "Israel x Iran ceasefire continues through January 3, 2027?",
+    "ts": "2026-12-31T21:04:25.816269",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xdb964db09c9c19e74061020931b79b2f97d61b38",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8139998",
+    "pregunta": "Israel x Iran ceasefire continues through January 10, 2027?",
+    "ts": "2026-12-31T21:04:26.832397",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xdb964db09c9c19e74061020931b79b2f97d61b38",
+    "whale_signal": "COMPRAR NO"
+  }
+]
