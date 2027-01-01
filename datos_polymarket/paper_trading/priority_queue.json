@@ -1,58 +1,18 @@
 [
   {
-    "id": "8168291",
-    "pregunta": "Will Bitcoin reach $60,000 in January?",
-    "ts": "2027-01-01T07:11:48.739390",
+    "id": "3407418",
+    "pregunta": "US recession by end of 2027?",
+    "ts": "2027-01-01T07:16:38.631899",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x56ad6bd05999e0f33ea9c05a48ccb1364a46f13e",
+    "whale_wallet": "0xf769c6390f6d564fe4859effbddb682c62660114",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8168299",
-    "pregunta": "Will Bitcoin dip to $40,000 in January?",
-    "ts": "2027-01-01T07:11:49.771435",
+    "id": "8039254",
+    "pregunta": "Will the price of Ethereum be above $1,600 on January 1?",
+    "ts": "2027-01-01T07:16:41.478542",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x56ad6bd05999e0f33ea9c05a48ccb1364a46f13e",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8139997",
-    "pregunta": "Israel x Iran ceasefire continues through January 2, 2027?",
-    "ts": "2027-01-01T07:11:52.262961",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xe2cbf5c728f9bd2a5d561cd350c5f04128ca6e8f",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8139996",
-    "pregunta": "Israel x Iran ceasefire continues through January 12, 2027?",
-    "ts": "2027-01-01T07:11:53.386615",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xe2cbf5c728f9bd2a5d561cd350c5f04128ca6e8f",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8088504",
-    "pregunta": "Miguel D\u00edaz-Canel out as leader of Cuba by March 31, 2027?",
-    "ts": "2027-01-01T07:11:55.200497",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x213cb92336a31ec1a584c37e10e71995969192ee",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8158126",
-    "pregunta": "Iran full airspace closure by January 15, 2027?",
-    "ts": "2027-01-01T07:11:56.232903",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x213cb92336a31ec1a584c37e10e71995969192ee",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7404245",
-    "pregunta": "Iran full airspace closure by January 31, 2027?",
-    "ts": "2027-01-01T07:11:57.359802",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x213cb92336a31ec1a584c37e10e71995969192ee",
+    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "whale_signal": "COMPRAR NO"
   }
 ]
