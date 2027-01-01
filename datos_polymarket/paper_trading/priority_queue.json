@@ -1,18 +1,58 @@
 [
   {
-    "id": "8129528",
-    "pregunta": "Saudi-Houthi ceasefire agreement announced by June 30, 2027?",
-    "ts": "2027-01-01T09:31:51.300903",
+    "id": "8139997",
+    "pregunta": "Israel x Iran ceasefire continues through January 2, 2027?",
+    "ts": "2027-01-01T09:41:14.489233",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9efda3d6354152901fc4706c3b1a9ce50b45ad00",
+    "whale_wallet": "0xdec6824267933e96849f49411c9d28dd7e785fb6",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8097638",
-    "pregunta": "Will Serbia be The Economist's Country of the Year for 2027?",
-    "ts": "2027-01-01T09:31:52.326413",
+    "id": "7370256",
+    "pregunta": "US-Iran Hormuz Agreement by March 31, 2027?",
+    "ts": "2027-01-01T09:41:16.192688",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x9efda3d6354152901fc4706c3b1a9ce50b45ad00",
+    "whale_wallet": "0xa139daa9e38c0b6d24443bede2d34bcdc4256f00",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8165529",
+    "pregunta": "US x Iran effective ceasefire continues through January 31, 2027?",
+    "ts": "2027-01-01T09:41:18.070902",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8165525",
+    "pregunta": "US x Iran effective ceasefire continues through January 3, 2027?",
+    "ts": "2027-01-01T09:41:20.123159",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7126288",
+    "pregunta": "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?",
+    "ts": "2027-01-01T09:41:25.246190",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8165531",
+    "pregunta": "US x Iran effective ceasefire continues through March 31, 2027?",
+    "ts": "2027-01-01T09:41:26.269824",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8165530",
+    "pregunta": "US x Iran effective ceasefire continues through February 28, 2027?",
+    "ts": "2027-01-01T09:41:27.305392",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x277989790d4a8c782d7a4992e13c2dcaa031239a",
     "whale_signal": "COMPRAR NO"
   }
 ]
