@@ -1,26 +1,18 @@
 [
   {
-    "id": "8039305",
-    "pregunta": "Will the price of Bitcoin be above $50,000 on January 1?",
-    "ts": "2027-01-01T04:53:57.114843",
+    "id": "8139997",
+    "pregunta": "Israel x Iran ceasefire continues through January 2, 2027?",
+    "ts": "2027-01-01T05:13:04.940212",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_wallet": "0x58482e1403ccb1c78b18bba26dd28d52ee1a6d5f",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8039336",
-    "pregunta": "Will the price of Solana be above $60 on January 1?",
-    "ts": "2027-01-01T04:53:58.150124",
+    "id": "8139994",
+    "pregunta": "Israel x Iran ceasefire continues through January 3, 2027?",
+    "ts": "2027-01-01T05:13:06.094034",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8039254",
-    "pregunta": "Will the price of Ethereum be above $1,600 on January 1?",
-    "ts": "2027-01-01T04:53:59.177296",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "whale_wallet": "0x58482e1403ccb1c78b18bba26dd28d52ee1a6d5f",
     "whale_signal": "COMPRAR NO"
   }
 ]
