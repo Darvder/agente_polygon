@@ -1,1 +1,122 @@
-[]
+[
+  {
+    "id": "8153233",
+    "pregunta": "Will the highest temperature in Tokyo be 10\u00b0C on January 2?",
+    "ts": "2026-12-31T23:29:40.227786",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbc0242268cc02d536b897deb2fa84dd8f739b311",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8153476",
+    "pregunta": "Will the highest temperature in Busan be 4\u00b0C on January 2?",
+    "ts": "2026-12-31T23:29:41.403556",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbc0242268cc02d536b897deb2fa84dd8f739b311",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8153444",
+    "pregunta": "Will the highest temperature in Shenzhen be 16\u00b0C on January 2?",
+    "ts": "2026-12-31T23:29:42.587365",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbc0242268cc02d536b897deb2fa84dd8f739b311",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8153209",
+    "pregunta": "Will the highest temperature in Tel Aviv be 21\u00b0C on January 2?",
+    "ts": "2026-12-31T23:29:43.766147",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbc0242268cc02d536b897deb2fa84dd8f739b311",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8153486",
+    "pregunta": "Will the highest temperature in Amsterdam be 5\u00b0C on January 2?",
+    "ts": "2026-12-31T23:29:44.948843",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbc0242268cc02d536b897deb2fa84dd8f739b311",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8153521",
+    "pregunta": "Will the highest temperature in Jeddah be 31\u00b0C on January 2?",
+    "ts": "2026-12-31T23:29:46.461499",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xbc0242268cc02d536b897deb2fa84dd8f739b311",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8153289",
+    "pregunta": "Will the highest temperature in Shanghai be 7\u00b0C on January 2?",
+    "ts": "2026-12-31T23:29:48.471891",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4676402c899cf5bd1eee5230380a446e7f3de808",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8153195",
+    "pregunta": "Will the highest temperature in Munich be 7\u00b0C on January 2?",
+    "ts": "2026-12-31T23:29:49.650250",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4676402c899cf5bd1eee5230380a446e7f3de808",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8153257",
+    "pregunta": "Will the highest temperature in Hong Kong be 17\u00b0C on January 2?",
+    "ts": "2026-12-31T23:29:50.830704",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4676402c899cf5bd1eee5230380a446e7f3de808",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8137657",
+    "pregunta": "Will the highest temperature in Toronto be 5\u00b0C on January 1?",
+    "ts": "2026-12-31T23:29:52.013088",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4676402c899cf5bd1eee5230380a446e7f3de808",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8153288",
+    "pregunta": "Will the highest temperature in Shanghai be 6\u00b0C on January 2?",
+    "ts": "2026-12-31T23:29:53.194505",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4676402c899cf5bd1eee5230380a446e7f3de808",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8153564",
+    "pregunta": "Will the highest temperature in Manila be 32\u00b0C on January 2?",
+    "ts": "2026-12-31T23:29:54.373304",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4676402c899cf5bd1eee5230380a446e7f3de808",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8153563",
+    "pregunta": "Will the highest temperature in Manila be 31\u00b0C on January 2?",
+    "ts": "2026-12-31T23:29:55.571635",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4676402c899cf5bd1eee5230380a446e7f3de808",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8136677",
+    "pregunta": "Will the highest temperature in Dallas be between 76\u00b0F and 77\u00b0F on January 1?",
+    "ts": "2026-12-31T23:29:56.673252",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4676402c899cf5bd1eee5230380a446e7f3de808",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8153301",
+    "pregunta": "Will the highest temperature in Singapore be 31\u00b0C on January 2?",
+    "ts": "2026-12-31T23:29:57.709006",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4676402c899cf5bd1eee5230380a446e7f3de808",
+    "whale_signal": "COMPRAR NO"
+  }
+]
