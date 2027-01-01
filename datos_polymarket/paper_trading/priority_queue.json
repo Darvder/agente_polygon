@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "id": "8168291",
+    "pregunta": "Will Bitcoin reach $60,000 in January?",
+    "ts": "2027-01-01T02:38:08.845618",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x56ad6bd05999e0f33ea9c05a48ccb1364a46f13e",
+    "whale_signal": "COMPRAR NO"
+  }
+]
