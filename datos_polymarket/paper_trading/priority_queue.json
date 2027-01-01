@@ -1,18 +1,1 @@
-[
-  {
-    "id": "8039255",
-    "pregunta": "Will the price of Bitcoin be between $48,000 and $50,000 on January 1?",
-    "ts": "2027-01-01T00:28:53.263244",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xc2e6fcc15a1f255f3be43df64cc025f3fdedcc3a",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8142541",
-    "pregunta": "Will Bitcoin dip to $48,000 December 28-January 3?",
-    "ts": "2027-01-01T00:28:56.024869",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xbf04301703cb03e5d021aeadaa1dd33cd13498c0",
-    "whale_signal": "COMPRAR NO"
-  }
-]
+[]
