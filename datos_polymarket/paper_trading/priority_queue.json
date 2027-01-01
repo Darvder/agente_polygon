@@ -1,50 +1,18 @@
 [
   {
-    "id": "7404247",
-    "pregunta": "Iran full airspace closure by February 28, 2027?",
-    "ts": "2027-01-01T16:35:47.862991",
+    "id": "8168298",
+    "pregunta": "Will Bitcoin dip to $42,500 in January?",
+    "ts": "2027-01-01T16:50:12.014265",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x75853f8e887aa1680c17c87239ac266e4b7d4883",
+    "whale_wallet": "0xd03bc280ca482ee48826b72aa435a331a04e042b",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7404245",
-    "pregunta": "Iran full airspace closure by January 31, 2027?",
-    "ts": "2027-01-01T16:35:49.927149",
+    "id": "8139997",
+    "pregunta": "Israel x Iran ceasefire continues through January 2, 2027?",
+    "ts": "2027-01-01T16:50:13.881795",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x75853f8e887aa1680c17c87239ac266e4b7d4883",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7404249",
-    "pregunta": "Iran full airspace closure by March 31, 2027?",
-    "ts": "2027-01-01T16:35:50.964641",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x75853f8e887aa1680c17c87239ac266e4b7d4883",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7390030",
-    "pregunta": "Iran leadership change by December 31, 2027?",
-    "ts": "2027-01-01T16:35:52.699309",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x5c08f27559956e9c4fa008c65f79017fe548eba9",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8114513",
-    "pregunta": "Iran leadership change by February 28, 2027?",
-    "ts": "2027-01-01T16:35:53.736563",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x5c08f27559956e9c4fa008c65f79017fe548eba9",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8057182",
-    "pregunta": "Will the price of Bitcoin be above $48,000 on January 2?",
-    "ts": "2027-01-01T16:36:09.681027",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xeeaa22258a562e751df086bf221d49df257e8ad0",
+    "whale_wallet": "0xb66c2855ecdf8d41d6028b749fe7970f291ba0f5",
     "whale_signal": "COMPRAR NO"
   }
 ]
