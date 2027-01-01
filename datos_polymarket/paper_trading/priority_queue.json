@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "8168299",
+    "pregunta": "Will Bitcoin dip to $40,000 in January?",
+    "ts": "2027-01-01T00:50:28.925520",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa813c68ff7ee4852d46b5f4e7565e741be9404fb",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8168297",
+    "pregunta": "Will Bitcoin dip to $45,000 in January?",
+    "ts": "2027-01-01T00:50:30.042625",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa813c68ff7ee4852d46b5f4e7565e741be9404fb",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8168298",
+    "pregunta": "Will Bitcoin dip to $42,500 in January?",
+    "ts": "2027-01-01T00:50:31.062189",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xa813c68ff7ee4852d46b5f4e7565e741be9404fb",
+    "whale_signal": "COMPRAR NO"
+  }
+]
