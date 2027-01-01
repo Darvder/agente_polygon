@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "id": "7155685",
+    "pregunta": "Cuban regime falls by December 31, 2027?",
+    "ts": "2027-01-01T14:11:27.213028",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5685bf6758facce7d1221d3cc3ab0fdb836a62e2",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8165527",
+    "pregunta": "US x Iran effective ceasefire continues through January 8, 2027?",
+    "ts": "2027-01-01T14:11:29.081475",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd426adbc3c4461c86099c26221c877f20e42334a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8165524",
+    "pregunta": "US x Iran effective ceasefire continues through January 2, 2027?",
+    "ts": "2027-01-01T14:11:30.174011",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd426adbc3c4461c86099c26221c877f20e42334a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8113831",
+    "pregunta": "Israel x Iran ceasefire continues through January 5, 2027?",
+    "ts": "2027-01-01T14:11:31.220714",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd426adbc3c4461c86099c26221c877f20e42334a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8165526",
+    "pregunta": "US x Iran effective ceasefire continues through January 4, 2027?",
+    "ts": "2027-01-01T14:11:32.268106",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd426adbc3c4461c86099c26221c877f20e42334a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7725732",
+    "pregunta": "Government shutdown by March 20, 2027?",
+    "ts": "2027-01-01T14:11:35.575393",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2437e974e106e1d47f4bccb07958d4a1d0d06f03",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7745718",
+    "pregunta": "Will \"Resident Evil Requiem\" win Game of the Year at the 2026 Steam Awards?",
+    "ts": "2027-01-01T14:11:36.812906",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2437e974e106e1d47f4bccb07958d4a1d0d06f03",
+    "whale_signal": "COMPRAR NO"
+  }
+]
