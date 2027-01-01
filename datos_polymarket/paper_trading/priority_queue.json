@@ -1,26 +1,34 @@
 [
   {
-    "id": "8168297",
-    "pregunta": "Will Bitcoin dip to $45,000 in January?",
-    "ts": "2027-01-01T13:30:41.497853",
+    "id": "8139995",
+    "pregunta": "Israel x Iran ceasefire continues through January 4, 2027?",
+    "ts": "2027-01-01T13:35:57.792918",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x4d6e3a0404b4c2455090d2a2f05d816edcedf977",
+    "whale_wallet": "0xe1a1b68c45ebdd1a60ae7348ef61e3bcd9ddfeea",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8113830",
-    "pregunta": "Israel x Iran ceasefire continues through January 22, 2027?",
-    "ts": "2027-01-01T13:30:43.329979",
+    "id": "8031331",
+    "pregunta": "Will Silver (XAGUSD) hit (LOW) $38 in January?",
+    "ts": "2027-01-01T13:35:59.742530",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xed49defb36f77e74912c0ff38d2667317bad8783",
+    "whale_wallet": "0x6f7a91f6928529490e23a4c9349fd0519aff75cb",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7669610",
-    "pregunta": "Israel x Iran ceasefire continues through January 31, 2027?",
-    "ts": "2027-01-01T13:30:44.356098",
+    "id": "8031332",
+    "pregunta": "Will Silver (XAGUSD) hit (LOW) $36 in January?",
+    "ts": "2027-01-01T13:36:00.914930",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xed49defb36f77e74912c0ff38d2667317bad8783",
+    "whale_wallet": "0x6f7a91f6928529490e23a4c9349fd0519aff75cb",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8031344",
+    "pregunta": "Will WTI Crude Oil (WTI) hit (LOW) $70 in January?",
+    "ts": "2027-01-01T13:36:02.088986",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6f7a91f6928529490e23a4c9349fd0519aff75cb",
     "whale_signal": "COMPRAR NO"
   }
 ]
