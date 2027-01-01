@@ -1,42 +1,50 @@
 [
   {
-    "id": "8139994",
-    "pregunta": "Israel x Iran ceasefire continues through January 3, 2027?",
-    "ts": "2027-01-01T11:58:36.713333",
+    "id": "8165527",
+    "pregunta": "US x Iran effective ceasefire continues through January 8, 2027?",
+    "ts": "2027-01-01T12:13:26.290921",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
+    "whale_wallet": "0xf3fa24ccca4b2eb320eed99828cdec812eb87be3",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8139997",
-    "pregunta": "Israel x Iran ceasefire continues through January 2, 2027?",
-    "ts": "2027-01-01T11:58:37.754601",
+    "id": "8165526",
+    "pregunta": "US x Iran effective ceasefire continues through January 4, 2027?",
+    "ts": "2027-01-01T12:13:27.433527",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
+    "whale_wallet": "0xf3fa24ccca4b2eb320eed99828cdec812eb87be3",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8136707",
-    "pregunta": "Will the highest temperature in Chicago be between 44\u00b0F and 45\u00b0F on January 1?",
-    "ts": "2027-01-01T11:58:42.306614",
+    "id": "8165530",
+    "pregunta": "US x Iran effective ceasefire continues through February 28, 2027?",
+    "ts": "2027-01-01T12:13:28.642770",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x1076773fc4639a7ad88bcfa5dbfee1dd3aa7c0aa",
+    "whale_wallet": "0xf3fa24ccca4b2eb320eed99828cdec812eb87be3",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8137669",
-    "pregunta": "Will the highest temperature in Seattle be between 48\u00b0F and 49\u00b0F on January 1?",
-    "ts": "2027-01-01T11:58:43.488136",
+    "id": "8165524",
+    "pregunta": "US x Iran effective ceasefire continues through January 2, 2027?",
+    "ts": "2027-01-01T12:13:33.076021",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x1076773fc4639a7ad88bcfa5dbfee1dd3aa7c0aa",
+    "whale_wallet": "0xf3fa24ccca4b2eb320eed99828cdec812eb87be3",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8136697",
-    "pregunta": "Will the highest temperature in Miami be between 72\u00b0F and 73\u00b0F on January 1?",
-    "ts": "2027-01-01T11:58:44.670283",
+    "id": "7277655",
+    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $10.50?",
+    "ts": "2027-01-01T12:13:34.147171",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x1076773fc4639a7ad88bcfa5dbfee1dd3aa7c0aa",
+    "whale_wallet": "0xf3fa24ccca4b2eb320eed99828cdec812eb87be3",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278007",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.70?",
+    "ts": "2027-01-01T12:13:35.217204",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xf3fa24ccca4b2eb320eed99828cdec812eb87be3",
     "whale_signal": "COMPRAR NO"
   }
 ]
