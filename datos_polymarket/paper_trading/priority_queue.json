@@ -1,18 +1,34 @@
 [
   {
-    "id": "8139997",
-    "pregunta": "Israel x Iran ceasefire continues through January 2, 2027?",
-    "ts": "2027-01-01T15:58:48.202171",
+    "id": "7390030",
+    "pregunta": "Iran leadership change by December 31, 2027?",
+    "ts": "2027-01-01T16:12:15.925226",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8f42ae0a01c0383c7ca8bd060b86a645ee74b88f",
+    "whale_wallet": "0x19bb8bf4bd5cc5cdbc43d2745e14e525fafe8070",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7669610",
-    "pregunta": "Israel x Iran ceasefire continues through January 31, 2027?",
-    "ts": "2027-01-01T15:58:49.328016",
+    "id": "8102656",
+    "pregunta": "US x Cuba effective ceasefire continues through January 31, 2027?",
+    "ts": "2027-01-01T16:12:24.408141",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8f42ae0a01c0383c7ca8bd060b86a645ee74b88f",
+    "whale_wallet": "0x19bb8bf4bd5cc5cdbc43d2745e14e525fafe8070",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8123291",
+    "pregunta": "US x Cuba effective ceasefire continues through January 5, 2027?",
+    "ts": "2027-01-01T16:12:25.463557",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x19bb8bf4bd5cc5cdbc43d2745e14e525fafe8070",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8139997",
+    "pregunta": "Israel x Iran ceasefire continues through January 2, 2027?",
+    "ts": "2027-01-01T16:12:27.336153",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x4d70984ff9a047d283888fceb207df3e76782698",
     "whale_signal": "COMPRAR NO"
   }
 ]
