@@ -1,34 +1,50 @@
 [
   {
-    "id": "8168207",
-    "pregunta": "Will Bitcoin dip to $47,000 on January 1?",
-    "ts": "2027-01-01T16:32:29.743341",
+    "id": "7404247",
+    "pregunta": "Iran full airspace closure by February 28, 2027?",
+    "ts": "2027-01-01T16:35:47.862991",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xc1440e48bc3fb0467a746457ac390be1575c6bd2",
+    "whale_wallet": "0x75853f8e887aa1680c17c87239ac266e4b7d4883",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7658217",
-    "pregunta": "Israeli airspace closed by January 31, 2027?",
-    "ts": "2027-01-01T16:32:31.763861",
+    "id": "7404245",
+    "pregunta": "Iran full airspace closure by January 31, 2027?",
+    "ts": "2027-01-01T16:35:49.927149",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb1fea3922a1998248cf2ae51f740b9be2bb7423a",
+    "whale_wallet": "0x75853f8e887aa1680c17c87239ac266e4b7d4883",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8173505",
-    "pregunta": "Israeli airspace closed by January 15, 2027?",
-    "ts": "2027-01-01T16:32:32.962364",
+    "id": "7404249",
+    "pregunta": "Iran full airspace closure by March 31, 2027?",
+    "ts": "2027-01-01T16:35:50.964641",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb1fea3922a1998248cf2ae51f740b9be2bb7423a",
+    "whale_wallet": "0x75853f8e887aa1680c17c87239ac266e4b7d4883",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8139997",
-    "pregunta": "Israel x Iran ceasefire continues through January 2, 2027?",
-    "ts": "2027-01-01T16:32:34.044119",
+    "id": "7390030",
+    "pregunta": "Iran leadership change by December 31, 2027?",
+    "ts": "2027-01-01T16:35:52.699309",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb1fea3922a1998248cf2ae51f740b9be2bb7423a",
+    "whale_wallet": "0x5c08f27559956e9c4fa008c65f79017fe548eba9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8114513",
+    "pregunta": "Iran leadership change by February 28, 2027?",
+    "ts": "2027-01-01T16:35:53.736563",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5c08f27559956e9c4fa008c65f79017fe548eba9",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8057182",
+    "pregunta": "Will the price of Bitcoin be above $48,000 on January 2?",
+    "ts": "2027-01-01T16:36:09.681027",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xeeaa22258a562e751df086bf221d49df257e8ad0",
     "whale_signal": "COMPRAR NO"
   }
 ]
