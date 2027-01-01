@@ -1,50 +1,58 @@
 [
   {
-    "id": "8114514",
-    "pregunta": "Iran leadership change by January 31, 2027?",
-    "ts": "2027-01-01T17:33:44.376814",
+    "id": "8139997",
+    "pregunta": "Israel x Iran ceasefire continues through January 2, 2027?",
+    "ts": "2027-01-01T17:38:41.179111",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xdef6f7b147246e2bab5422c7363cdebbfd54f69a",
+    "whale_wallet": "0x97947cc8578293603af40ca0948293aba15301c8",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8139997",
-    "pregunta": "Israel x Iran ceasefire continues through January 2, 2027?",
-    "ts": "2027-01-01T17:33:47.219264",
+    "id": "7675499",
+    "pregunta": "Israel x Iran ceasefire continues through February 28, 2027?",
+    "ts": "2027-01-01T17:38:44.049280",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x62190ccf6b1092db88c806af5896773c37f490a7",
+    "whale_wallet": "0x5188fa0e8a77e87bc6a58e6781fdfc4e165cc804",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8114514",
+    "pregunta": "Iran leadership change by January 31, 2027?",
+    "ts": "2027-01-01T17:38:45.088387",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5188fa0e8a77e87bc6a58e6781fdfc4e165cc804",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8139999",
+    "pregunta": "Israel x Iran ceasefire continues through January 1, 2027?",
+    "ts": "2027-01-01T17:38:46.128175",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5188fa0e8a77e87bc6a58e6781fdfc4e165cc804",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "7390030",
     "pregunta": "Iran leadership change by December 31, 2027?",
-    "ts": "2027-01-01T17:33:49.167383",
+    "ts": "2027-01-01T17:38:47.980805",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xe234959595e01dacd391a9502a6ad0edf4e3304a",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8114513",
-    "pregunta": "Iran leadership change by February 28, 2027?",
-    "ts": "2027-01-01T17:33:50.186993",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xe234959595e01dacd391a9502a6ad0edf4e3304a",
+    "whale_wallet": "0xcc3e87226912d35893b678eaa8a39d57b6fe37ef",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "2737233",
     "pregunta": "Iran leadership change by June 30, 2027?",
-    "ts": "2027-01-01T17:33:51.207012",
+    "ts": "2027-01-01T17:38:49.138104",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xe234959595e01dacd391a9502a6ad0edf4e3304a",
+    "whale_wallet": "0xcc3e87226912d35893b678eaa8a39d57b6fe37ef",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "5194535",
-    "pregunta": "Will the Iranian regime fall before 2028?",
-    "ts": "2027-01-01T17:33:52.392665",
+    "id": "8114513",
+    "pregunta": "Iran leadership change by February 28, 2027?",
+    "ts": "2027-01-01T17:38:50.184422",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xe234959595e01dacd391a9502a6ad0edf4e3304a",
+    "whale_wallet": "0xcc3e87226912d35893b678eaa8a39d57b6fe37ef",
     "whale_signal": "COMPRAR NO"
   }
 ]
