@@ -1,50 +1,26 @@
 [
   {
-    "id": "5234653",
-    "pregunta": "Will Russia capture all of Kostyantynivka by June 30, 2027?",
-    "ts": "2027-01-01T12:49:01.152935",
+    "id": "4411916",
+    "pregunta": "Will Cristiano Ronaldo join the Saudi Pro League next?",
+    "ts": "2027-01-01T13:04:17.430267",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8e5c0cc55cda93d6cae14becb3b738a44dcaa68a",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "6017719",
-    "pregunta": "Will Russia enter Druzkhivka by June 30, 2027?",
-    "ts": "2027-01-01T12:49:02.309717",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x8e5c0cc55cda93d6cae14becb3b738a44dcaa68a",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8139995",
-    "pregunta": "Israel x Iran ceasefire continues through January 4, 2027?",
-    "ts": "2027-01-01T12:49:05.112878",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x19bb8bf4bd5cc5cdbc43d2745e14e525fafe8070",
+    "whale_wallet": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "8139997",
     "pregunta": "Israel x Iran ceasefire continues through January 2, 2027?",
-    "ts": "2027-01-01T12:49:06.144550",
+    "ts": "2027-01-01T13:04:18.451447",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x19bb8bf4bd5cc5cdbc43d2745e14e525fafe8070",
+    "whale_wallet": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "8113831",
     "pregunta": "Israel x Iran ceasefire continues through January 5, 2027?",
-    "ts": "2027-01-01T12:49:10.707857",
+    "ts": "2027-01-01T13:04:20.155381",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8165529",
-    "pregunta": "US x Iran effective ceasefire continues through January 31, 2027?",
-    "ts": "2027-01-01T12:49:14.942637",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
+    "whale_wallet": "0x01c06d8b1ee926a0aab6aff505f6ae51ad0eb979",
     "whale_signal": "COMPRAR NO"
   }
 ]
