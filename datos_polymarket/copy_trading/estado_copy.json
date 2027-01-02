@@ -1,16 +1,16 @@
 {
   "capital_inicial": 1000.0,
-  "capital_actual": 1883.0,
-  "capital_en_riesgo": 664.01,
-  "n_ciclos": 51889,
-  "ultima_corrida": "2027-01-01 22:49",
-  "n_tp": 1381,
+  "capital_actual": 1865.9,
+  "capital_en_riesgo": 682.2,
+  "n_ciclos": 51890,
+  "ultima_corrida": "2027-01-01 23:02",
+  "n_tp": 1382,
   "n_sl": 917,
   "n_time": 0,
   "simulacion_micro": {
     "capital_inicial": 70.0,
-    "capital_actual": 46.31,
-    "capital_en_riesgo": 149.66,
+    "capital_actual": 55.09,
+    "capital_en_riesgo": 141.26,
     "max_positions": 18,
     "max_positions_per_wallet": 3,
     "min_capital_per_trade": 8.4,
@@ -18,7 +18,7 @@
     "risk_pct_per_trade": 0.05,
     "take_profit_pct": 0.6,
     "stop_loss_pct": -0.5,
-    "n_tp": 821,
+    "n_tp": 822,
     "n_sl": 546,
     "posiciones_abiertas": [
       {
@@ -51,7 +51,7 @@
         "pregunta": "Will Russia capture Orikhiv by June 30, 2027?",
         "outcome": "No",
         "precio_token_entrada": 0.715,
-        "precio_actual": 0.75,
+        "precio_actual": 0.74,
         "precio_cierre": "",
         "pct_cambio": 0.0,
         "monto_usdc": 5.38,
@@ -131,7 +131,7 @@
         "pregunta": "Cuban regime falls by December 31, 2027?",
         "outcome": "No",
         "precio_token_entrada": 0.695,
-        "precio_actual": 0.685,
+        "precio_actual": 0.66,
         "precio_cierre": "",
         "pct_cambio": 0.0,
         "monto_usdc": 7.89,
@@ -360,26 +360,6 @@
         "pnl_realizado": 0.0,
         "razon_cierre": "",
         "tx_hash": "0xc57d7295727d35d196690adc370e14e759748edd2c465a3a98846fb77748ca32"
-      },
-      {
-        "fecha_entrada": "2027-01-01",
-        "fecha_entrada_dt": "2027-01-01 22:11",
-        "target_wallet": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
-        "market_id": "8114514",
-        "condition_id": "0x47f30de9cdccf767c0e521b10045eb7411055f7806a6255443ad7e78acf14f0a",
-        "token_id": "87270796715477925887098380279379278517958542401875957075534581495976704118976",
-        "pregunta": "Iran leadership change by January 31, 2027?",
-        "outcome": "Yes",
-        "precio_token_entrada": 0.7,
-        "precio_actual": 0.7235,
-        "precio_cierre": "",
-        "pct_cambio": 0.0,
-        "monto_usdc": 8.4,
-        "estado": "ABIERTA",
-        "fecha_cierre_real": "",
-        "pnl_realizado": 0.0,
-        "razon_cierre": "",
-        "tx_hash": "0x4c4b929f045cdbf32554e08e6b310e3c92b98d4c8fcda6dfbf4d132515ec20b0"
       }
     ],
     "historial_cerradas": [
@@ -27722,6 +27702,26 @@
         "pnl_realizado": -0.91,
         "razon_cierre": "TARGET_SELL",
         "tx_hash": "0x7a2d05ef4a726acab9b66f40f214766f3ffcba16948e4c196ee54a9a0f8bf89f"
+      },
+      {
+        "fecha_entrada": "2027-01-01",
+        "fecha_entrada_dt": "2027-01-01 22:11",
+        "target_wallet": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
+        "market_id": "8114514",
+        "condition_id": "0x47f30de9cdccf767c0e521b10045eb7411055f7806a6255443ad7e78acf14f0a",
+        "token_id": "87270796715477925887098380279379278517958542401875957075534581495976704118976",
+        "pregunta": "Iran leadership change by January 31, 2027?",
+        "outcome": "Yes",
+        "precio_token_entrada": 0.7,
+        "precio_actual": 0.7315,
+        "precio_cierre": 0.7315,
+        "pct_cambio": 0.045,
+        "monto_usdc": 8.4,
+        "estado": "CERRADA",
+        "fecha_cierre_real": "2027-01-01 23:02",
+        "pnl_realizado": 0.38,
+        "razon_cierre": "FAILSAFE_SYNC_EXIT",
+        "tx_hash": "0x4c4b929f045cdbf32554e08e6b310e3c92b98d4c8fcda6dfbf4d132515ec20b0"
       }
     ]
   }
