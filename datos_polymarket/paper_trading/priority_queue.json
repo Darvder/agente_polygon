@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "8168312",
+    "pregunta": "Will Ethereum reach $1,900 in January?",
+    "ts": "2027-01-02T01:37:22.592661",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xfccd47a85b49fce98ab58b83217849973ced6126",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8189826",
+    "pregunta": "Will Trump say \"Fentanyl\" during his Iran strikes press conference?",
+    "ts": "2027-01-02T01:37:24.549039",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8964b58c08b784ecfe1d9344223692263d130bec",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8189827",
+    "pregunta": "Will Trump say \"MOAB\" or \"Mother of All Bombs\" during his Iran strikes press conference?",
+    "ts": "2027-01-02T01:37:25.601020",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8964b58c08b784ecfe1d9344223692263d130bec",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7390030",
+    "pregunta": "Iran leadership change by December 31, 2027?",
+    "ts": "2027-01-02T01:37:26.645668",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8964b58c08b784ecfe1d9344223692263d130bec",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8189825",
+    "pregunta": "Will Trump say \"Chemical Weapon\" during his Iran strikes press conference?",
+    "ts": "2027-01-02T01:37:27.703061",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8964b58c08b784ecfe1d9344223692263d130bec",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4662701",
+    "pregunta": "Will CoreWeave announce bankruptcy by December 31, 2029?",
+    "ts": "2027-01-02T01:37:28.870401",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8964b58c08b784ecfe1d9344223692263d130bec",
+    "whale_signal": "COMPRAR NO"
+  }
+]
