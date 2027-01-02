@@ -1,58 +1,10 @@
 [
   {
-    "id": "8085207",
-    "pregunta": "Will Ethereum dip to $1,500 December 28-January 3?",
-    "ts": "2027-01-02T04:54:11.401007",
+    "id": "8114514",
+    "pregunta": "Iran leadership change by January 31, 2027?",
+    "ts": "2027-01-02T05:11:34.451188",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xdfa633fc711f49b6ede7d86a23a5322d1822779a",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8168298",
-    "pregunta": "Will Bitcoin dip to $42,500 in January?",
-    "ts": "2027-01-02T04:54:12.561554",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xdfa633fc711f49b6ede7d86a23a5322d1822779a",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8030027",
-    "pregunta": "Will the 30-year Treasury yield hit 6.00% in 2027?",
-    "ts": "2027-01-02T04:54:15.295947",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x4abe3959db1f4172a2e3c9c7f5108217cb847057",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8029999",
-    "pregunta": "Will the 5-year Treasury yield hit 5.40% in 2027?",
-    "ts": "2027-01-02T04:54:16.463821",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x4abe3959db1f4172a2e3c9c7f5108217cb847057",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8030026",
-    "pregunta": "Will the 30-year Treasury yield hit 5.90% in 2027?",
-    "ts": "2027-01-02T04:54:17.623399",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x4abe3959db1f4172a2e3c9c7f5108217cb847057",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8039585",
-    "pregunta": "Will WTI Crude Oil (WTI) hit (HIGH) $95 in January?",
-    "ts": "2027-01-02T04:54:18.770733",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x4abe3959db1f4172a2e3c9c7f5108217cb847057",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "2737233",
-    "pregunta": "Iran leadership change by June 30, 2027?",
-    "ts": "2027-01-02T04:54:21.589905",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xc75fc2cf0ff66e5a8a907124a2411eaeb12c7a8d",
+    "whale_wallet": "0xe234959595e01dacd391a9502a6ad0edf4e3304a",
     "whale_signal": "COMPRAR NO"
   }
 ]
