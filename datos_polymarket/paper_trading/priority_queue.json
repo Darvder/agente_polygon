@@ -1,18 +1,26 @@
 [
   {
-    "id": "8092338",
-    "pregunta": "Will \"Avengers: Doomsday\" gross at least $60M on its 3rd weekend?",
-    "ts": "2027-01-02T05:27:58.371817",
+    "id": "8114514",
+    "pregunta": "Iran leadership change by January 31, 2027?",
+    "ts": "2027-01-02T05:37:41.662142",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xecef7a84f071df83cd6a8c40561ac2f8f28275fa",
+    "whale_wallet": "0x70206b375d931aaaf99392187d89d0e2735cfd20",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7029327",
-    "pregunta": "Strait of Hormuz traffic returns to normal by December 31, 2027?",
-    "ts": "2027-01-02T05:28:00.418787",
+    "id": "8114513",
+    "pregunta": "Iran leadership change by February 28, 2027?",
+    "ts": "2027-01-02T05:37:43.664504",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xecef7a84f071df83cd6a8c40561ac2f8f28275fa",
+    "whale_wallet": "0xb37aa8834f9baefc6fb3312f59df8ddf0348f1b1",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2737233",
+    "pregunta": "Iran leadership change by June 30, 2027?",
+    "ts": "2027-01-02T05:37:45.507255",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x212f7fc77c18c6ce34bb1dae43e9198ab19b7fd2",
     "whale_signal": "COMPRAR NO"
   }
 ]
