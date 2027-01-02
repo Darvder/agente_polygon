@@ -1,10 +1,50 @@
 [
   {
-    "id": "8168295",
-    "pregunta": "Will Bitcoin reach $50,000 in January?",
-    "ts": "2027-01-02T04:12:18.293184",
+    "id": "7390031",
+    "pregunta": "Iran leadership change by March 31, 2027?",
+    "ts": "2027-01-02T04:15:10.205664",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8b2df62a3a0d675053cfc671f72ac059851f67b3",
+    "whale_wallet": "0xfffadf38a520cd5a0035ff52d7fceb436a08864b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8114513",
+    "pregunta": "Iran leadership change by February 28, 2027?",
+    "ts": "2027-01-02T04:15:11.260573",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xfffadf38a520cd5a0035ff52d7fceb436a08864b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5194535",
+    "pregunta": "Will the Iranian regime fall before 2028?",
+    "ts": "2027-01-02T04:15:12.334287",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xfffadf38a520cd5a0035ff52d7fceb436a08864b",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7991321",
+    "pregunta": "Will Anthropic (ANT) hit (HIGH) $220 before 2028?",
+    "ts": "2027-01-02T04:15:14.316346",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd5e3226b2d399b64063c3659ac93a670cbb6e379",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7991322",
+    "pregunta": "Will Anthropic (ANT) hit (HIGH) $200 before 2028?",
+    "ts": "2027-01-02T04:15:15.481603",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xd5e3226b2d399b64063c3659ac93a670cbb6e379",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7278009",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.50?",
+    "ts": "2027-01-02T04:15:17.366945",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x047cd5ac17f54f0bf903078a3a7eb2dc35cffe7e",
     "whale_signal": "COMPRAR NO"
   }
 ]
