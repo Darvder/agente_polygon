@@ -1,26 +1,74 @@
 [
   {
-    "id": "8114514",
-    "pregunta": "Iran leadership change by January 31, 2027?",
-    "ts": "2027-01-01T20:13:00.310053",
+    "id": "7390030",
+    "pregunta": "Iran leadership change by December 31, 2027?",
+    "ts": "2027-01-01T20:20:15.457738",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x834a2c2cc6bfcc5652ed2a893b4aecedfd647e77",
+    "whale_wallet": "0x6110023a759d3c6e0d035c0d32d06d21d433713e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8102655",
+    "pregunta": "US x Cuba effective ceasefire continues through January 15, 2027?",
+    "ts": "2027-01-01T20:20:17.526760",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6110023a759d3c6e0d035c0d32d06d21d433713e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8123292",
+    "pregunta": "US x Cuba effective ceasefire continues through January 8, 2027?",
+    "ts": "2027-01-01T20:20:18.566620",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x6110023a759d3c6e0d035c0d32d06d21d433713e",
     "whale_signal": "COMPRAR NO"
   },
   {
     "id": "8123291",
     "pregunta": "US x Cuba effective ceasefire continues through January 5, 2027?",
-    "ts": "2027-01-01T20:13:03.260538",
+    "ts": "2027-01-01T20:20:20.638289",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xcf6a714618a328c608a1c70cb62a31a6bef3f9d0",
+    "whale_wallet": "0x6110023a759d3c6e0d035c0d32d06d21d433713e",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7780692",
-    "pregunta": "US announces end of Iranian blockade by June 30, 2027?",
-    "ts": "2027-01-01T20:13:06.128429",
+    "id": "8114514",
+    "pregunta": "Iran leadership change by January 31, 2027?",
+    "ts": "2027-01-01T20:20:21.674541",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x352febdf76e5f675089180f6106d4ce7919a67e1",
+    "whale_wallet": "0x6110023a759d3c6e0d035c0d32d06d21d433713e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7390031",
+    "pregunta": "Iran leadership change by March 31, 2027?",
+    "ts": "2027-01-01T20:20:23.526308",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc3db6a07351313cc684759dee1722d2bb1e90f98",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7155713",
+    "pregunta": "US announces end of Iranian blockade by January 31, 2027?",
+    "ts": "2027-01-01T20:20:26.571481",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x19bb8bf4bd5cc5cdbc43d2745e14e525fafe8070",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2737233",
+    "pregunta": "Iran leadership change by June 30, 2027?",
+    "ts": "2027-01-01T20:20:29.423281",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe234959595e01dacd391a9502a6ad0edf4e3304a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8114513",
+    "pregunta": "Iran leadership change by February 28, 2027?",
+    "ts": "2027-01-01T20:20:31.490595",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe234959595e01dacd391a9502a6ad0edf4e3304a",
     "whale_signal": "COMPRAR NO"
   }
 ]
