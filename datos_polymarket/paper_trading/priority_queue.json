@@ -2,9 +2,65 @@
   {
     "id": "8114514",
     "pregunta": "Iran leadership change by January 31, 2027?",
-    "ts": "2027-01-02T05:11:34.451188",
+    "ts": "2027-01-02T05:21:26.864579",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xe234959595e01dacd391a9502a6ad0edf4e3304a",
+    "whale_wallet": "0x51236eb9b7fe20507f8f1038a6f710531fb80278",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8114513",
+    "pregunta": "Iran leadership change by February 28, 2027?",
+    "ts": "2027-01-02T05:21:29.406585",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3504755541dfe2a3ffd844ecb6ba2ca25bf5a832",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8168942",
+    "pregunta": "Will the lowest temperature in Tokyo be 3\u00b0C on January 3?",
+    "ts": "2027-01-02T05:21:30.440822",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3504755541dfe2a3ffd844ecb6ba2ca25bf5a832",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7390031",
+    "pregunta": "Iran leadership change by March 31, 2027?",
+    "ts": "2027-01-02T05:21:31.472630",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3504755541dfe2a3ffd844ecb6ba2ca25bf5a832",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2127312",
+    "pregunta": "Will Axel Kicillof win the 2027 Argentina presidential election?",
+    "ts": "2027-01-02T05:21:32.504003",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3504755541dfe2a3ffd844ecb6ba2ca25bf5a832",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2127309",
+    "pregunta": "Will Javier Milei win the 2027 Argentina presidential election?",
+    "ts": "2027-01-02T05:21:33.535447",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3504755541dfe2a3ffd844ecb6ba2ca25bf5a832",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8171945",
+    "pregunta": "Democratic 2028 presidential odds 68-70% on January 8?",
+    "ts": "2027-01-02T05:21:34.567019",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3504755541dfe2a3ffd844ecb6ba2ca25bf5a832",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7670619",
+    "pregunta": "Will Vop Osili win the 2027 Indianapolis mayoral election?",
+    "ts": "2027-01-02T05:21:35.600243",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3504755541dfe2a3ffd844ecb6ba2ca25bf5a832",
     "whale_signal": "COMPRAR NO"
   }
 ]
