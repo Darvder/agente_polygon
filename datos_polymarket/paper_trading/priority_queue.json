@@ -1,10 +1,58 @@
 [
   {
-    "id": "565065",
-    "pregunta": "Will the Democrats win the 2028 US Presidential Election?",
-    "ts": "2027-01-01T21:30:03.070570",
+    "id": "8031341",
+    "pregunta": "Will WTI Crude Oil (WTI) hit (HIGH) $100 in January?",
+    "ts": "2027-01-01T21:37:53.956973",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x3d84c9478f783c950b6e3259072fa706cc66086b",
+    "whale_wallet": "0x3cfd774dcc6cff320d50439fe6a966db2b30d8db",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8114514",
+    "pregunta": "Iran leadership change by January 31, 2027?",
+    "ts": "2027-01-01T21:37:56.025518",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3cfd774dcc6cff320d50439fe6a966db2b30d8db",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7390030",
+    "pregunta": "Iran leadership change by December 31, 2027?",
+    "ts": "2027-01-01T21:38:00.164902",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x3cfd774dcc6cff320d50439fe6a966db2b30d8db",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2737233",
+    "pregunta": "Iran leadership change by June 30, 2027?",
+    "ts": "2027-01-01T21:38:01.904575",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x67d657e52db60591b27b411f0ed1dbde811c245e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7390031",
+    "pregunta": "Iran leadership change by March 31, 2027?",
+    "ts": "2027-01-01T21:38:02.938291",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x67d657e52db60591b27b411f0ed1dbde811c245e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4595916",
+    "pregunta": "Will Trump be impeached by June 30, 2027?",
+    "ts": "2027-01-01T21:38:04.072683",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x67d657e52db60591b27b411f0ed1dbde811c245e",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7155684",
+    "pregunta": "Cuban regime falls by June 30, 2027?",
+    "ts": "2027-01-01T21:38:05.892999",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xcf6a714618a328c608a1c70cb62a31a6bef3f9d0",
     "whale_signal": "COMPRAR NO"
   }
 ]
