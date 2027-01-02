@@ -1,18 +1,10 @@
 [
   {
-    "id": "7278007",
-    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.70?",
-    "ts": "2027-01-02T06:30:23.163891",
+    "id": "8155019",
+    "pregunta": "Will the highest temperature in Miami be between 72\u00b0F and 73\u00b0F on January 2?",
+    "ts": "2027-01-02T06:37:05.907734",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x31cfff24e67216f38d2f5908d4114ae9a4114cd0",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "5998480",
-    "pregunta": "Russia x Ukraine ceasefire by December 31, 2027?",
-    "ts": "2027-01-02T06:30:24.989257",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x46a121e4df5fdd6cf042a4ede1e90672583e2736",
+    "whale_wallet": "0x279c5de35108afc30b99f09e595555b428e92b82",
     "whale_signal": "COMPRAR NO"
   }
 ]
