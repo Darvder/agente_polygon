@@ -1,26 +1,42 @@
 [
   {
-    "id": "7737798",
-    "pregunta": "Will 3 Fed rate hikes happen in 2027?",
-    "ts": "2027-01-01T23:48:05.027430",
+    "id": "7720592",
+    "pregunta": "Cho Jung-tai announced resignation or removal by March 31, 2027?",
+    "ts": "2027-01-02T00:01:07.358668",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x74ffbd4f47c11ebcdeba9ff26c68567ca2267926",
+    "whale_wallet": "0x2b5c2b778ae4e080ab2f64024ae9ad938d361df5",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8016030",
-    "pregunta": "Will 1 Bank of England rate hike happen in 2027?",
-    "ts": "2027-01-01T23:48:06.218768",
+    "id": "8123291",
+    "pregunta": "US x Cuba effective ceasefire continues through January 5, 2027?",
+    "ts": "2027-01-02T00:01:08.380056",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x74ffbd4f47c11ebcdeba9ff26c68567ca2267926",
+    "whale_wallet": "0x2b5c2b778ae4e080ab2f64024ae9ad938d361df5",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8016045",
-    "pregunta": "Will 1 ECB rate hike happen in 2027?",
-    "ts": "2027-01-01T23:48:07.289196",
+    "id": "8123290",
+    "pregunta": "US x Cuba effective ceasefire continues through February 28, 2027?",
+    "ts": "2027-01-02T00:01:09.400452",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x74ffbd4f47c11ebcdeba9ff26c68567ca2267926",
+    "whale_wallet": "0x2b5c2b778ae4e080ab2f64024ae9ad938d361df5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7398143",
+    "pregunta": "Houthis capture Taiz city by January 31, 2027?",
+    "ts": "2027-01-02T00:01:10.423273",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2b5c2b778ae4e080ab2f64024ae9ad938d361df5",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6723102",
+    "pregunta": "Marco Rubio out as Secretary of State by March 31, 2027?",
+    "ts": "2027-01-02T00:01:11.445581",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2b5c2b778ae4e080ab2f64024ae9ad938d361df5",
     "whale_signal": "COMPRAR NO"
   }
 ]
