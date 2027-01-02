@@ -1,10 +1,58 @@
 [
   {
+    "id": "7394133",
+    "pregunta": "US-Iran Hormuz Agreement by December 31, 2027?",
+    "ts": "2027-01-01T19:13:48.481465",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x279c5de35108afc30b99f09e595555b428e92b82",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7370256",
+    "pregunta": "US-Iran Hormuz Agreement by March 31, 2027?",
+    "ts": "2027-01-01T19:13:49.510999",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x279c5de35108afc30b99f09e595555b428e92b82",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7780692",
+    "pregunta": "US announces end of Iranian blockade by June 30, 2027?",
+    "ts": "2027-01-01T19:13:52.742822",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x279c5de35108afc30b99f09e595555b428e92b82",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2737233",
+    "pregunta": "Iran leadership change by June 30, 2027?",
+    "ts": "2027-01-01T19:13:57.202378",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8c0b637b43ccbd2069b0f789b8439777fdb4f0fb",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7390030",
+    "pregunta": "Iran leadership change by December 31, 2027?",
+    "ts": "2027-01-01T19:13:58.221535",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8c0b637b43ccbd2069b0f789b8439777fdb4f0fb",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
     "id": "8114514",
     "pregunta": "Iran leadership change by January 31, 2027?",
-    "ts": "2027-01-01T19:01:44.020803",
+    "ts": "2027-01-01T19:13:59.240054",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x6139c42e48cf190e67a0a85d492413b499336b7a",
+    "whale_wallet": "0x8c0b637b43ccbd2069b0f789b8439777fdb4f0fb",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7390031",
+    "pregunta": "Iran leadership change by March 31, 2027?",
+    "ts": "2027-01-01T19:14:00.259775",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x8c0b637b43ccbd2069b0f789b8439777fdb4f0fb",
     "whale_signal": "COMPRAR NO"
   }
 ]
