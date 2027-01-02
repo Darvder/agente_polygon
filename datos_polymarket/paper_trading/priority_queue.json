@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "7535505",
+    "pregunta": "Will CDU win the most seats in the 2027 North Rhine-Westphalia parliamentary elections?",
+    "ts": "2027-01-01T22:48:41.554261",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x808aee7fddb14ca58f4358c94fe9c194fc2def3f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "6947989",
+    "pregunta": "Will the Democrats win the Mississippi governor race in 2027?",
+    "ts": "2027-01-01T22:48:42.763930",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x808aee7fddb14ca58f4358c94fe9c194fc2def3f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "5608146",
+    "pregunta": "Pete Hegseth impeached by March 31, 2027?",
+    "ts": "2027-01-01T22:48:45.050442",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x808aee7fddb14ca58f4358c94fe9c194fc2def3f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4595915",
+    "pregunta": "Will Trump be impeached by December 31, 2027?",
+    "ts": "2027-01-01T22:48:46.118415",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x808aee7fddb14ca58f4358c94fe9c194fc2def3f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8092591",
+    "pregunta": "Will \"Dune: Part Three\" gross at least $27M on its 3rd weekend?",
+    "ts": "2027-01-01T22:48:48.918624",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb028b82a80c2d1e855ab4f3cd3a18ecf76838686",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8092333",
+    "pregunta": "Will \"Avengers: Doomsday\" gross at least $55M on its 3rd weekend?",
+    "ts": "2027-01-01T22:48:50.010604",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb028b82a80c2d1e855ab4f3cd3a18ecf76838686",
+    "whale_signal": "COMPRAR NO"
+  }
+]
