@@ -1,58 +1,18 @@
 [
   {
-    "id": "8101186",
-    "pregunta": "House votes on Trump impeachment by January 31, 2027?",
-    "ts": "2027-01-02T06:57:37.918788",
+    "id": "8039589",
+    "pregunta": "Will WTI Crude Oil (WTI) hit (HIGH) $105 in January?",
+    "ts": "2027-01-02T07:05:00.771969",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x3c46ad7364f7f9bdb424516987c1ae0f91dd7893",
+    "whale_wallet": "0xbab61261c15b53e6a0caa2cd21e0098c725650a2",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8101187",
-    "pregunta": "House votes on Trump impeachment by February 15, 2027?",
-    "ts": "2027-01-02T06:57:38.960883",
+    "id": "8031340",
+    "pregunta": "Will WTI Crude Oil (WTI) hit (HIGH) $110 in January?",
+    "ts": "2027-01-02T07:05:01.839218",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x3c46ad7364f7f9bdb424516987c1ae0f91dd7893",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7849900",
-    "pregunta": "Will Trump be impeached by March 31, 2027?",
-    "ts": "2027-01-02T06:57:39.993516",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x3c46ad7364f7f9bdb424516987c1ae0f91dd7893",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "4595916",
-    "pregunta": "Will Trump be impeached by June 30, 2027?",
-    "ts": "2027-01-02T06:57:41.128958",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x3c46ad7364f7f9bdb424516987c1ae0f91dd7893",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8189837",
-    "pregunta": "Will Trump say \"Biden\" during his Iran strikes press conference?",
-    "ts": "2027-01-02T06:57:42.158337",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x3c46ad7364f7f9bdb424516987c1ae0f91dd7893",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8114514",
-    "pregunta": "Iran leadership change by January 31, 2027?",
-    "ts": "2027-01-02T06:57:43.994519",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x41165b0064f7e7bae879dd1c379d8cde6569f0c2",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "7737798",
-    "pregunta": "Will 3 Fed rate hikes happen in 2027?",
-    "ts": "2027-01-02T06:57:45.787353",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xbbca3e86a17c383ac291890d56359e75eaa2c369",
+    "whale_wallet": "0xbab61261c15b53e6a0caa2cd21e0098c725650a2",
     "whale_signal": "COMPRAR NO"
   }
 ]
