@@ -1,10 +1,26 @@
 [
   {
-    "id": "8114514",
-    "pregunta": "Iran leadership change by January 31, 2027?",
-    "ts": "2027-01-02T00:55:44.196079",
+    "id": "7278006",
+    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.80?",
+    "ts": "2027-01-02T01:08:25.183636",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xd56c9395721a8fea623c3038395863697de4ac60",
+    "whale_wallet": "0x62090f59cb5980cd22efcf910128aa77c54c6767",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277657",
+    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $9.50?",
+    "ts": "2027-01-02T01:08:27.267041",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x62090f59cb5980cd22efcf910128aa77c54c6767",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7277656",
+    "pregunta": "Will the average Ornn B300 rental price in January 2027 be above $10.00?",
+    "ts": "2027-01-02T01:08:28.317884",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x62090f59cb5980cd22efcf910128aa77c54c6767",
     "whale_signal": "COMPRAR NO"
   }
 ]
