@@ -1,10 +1,50 @@
 [
   {
+    "id": "7670709",
+    "pregunta": "Will Andrew Ginther win the 2027 Columbus mayoral election?",
+    "ts": "2027-01-02T06:03:36.582815",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x27719c4345baba6782f9bb5c62cb1c48447d6d24",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7735920",
+    "pregunta": "Will the Republicans win the Alaska Senate race in 2028?",
+    "ts": "2027-01-02T06:03:37.730692",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x27719c4345baba6782f9bb5c62cb1c48447d6d24",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7835454",
+    "pregunta": "Will no Politburo member be purged by June 30, 2027?",
+    "ts": "2027-01-02T06:03:38.786813",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x27719c4345baba6782f9bb5c62cb1c48447d6d24",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8114514",
+    "pregunta": "Iran leadership change by January 31, 2027?",
+    "ts": "2027-01-02T06:03:40.568089",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xc376af12a3d6b3be299e34e5729ed5da587c4a1c",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2737233",
+    "pregunta": "Iran leadership change by June 30, 2027?",
+    "ts": "2027-01-02T06:03:43.164290",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xe234959595e01dacd391a9502a6ad0edf4e3304a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
     "id": "7390031",
     "pregunta": "Iran leadership change by March 31, 2027?",
-    "ts": "2027-01-02T05:58:10.942967",
+    "ts": "2027-01-02T06:03:44.216636",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x67d657e52db60591b27b411f0ed1dbde811c245e",
+    "whale_wallet": "0xe234959595e01dacd391a9502a6ad0edf4e3304a",
     "whale_signal": "COMPRAR NO"
   }
 ]
