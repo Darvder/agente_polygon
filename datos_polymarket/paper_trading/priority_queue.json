@@ -2,17 +2,41 @@
   {
     "id": "8114514",
     "pregunta": "Iran leadership change by January 31, 2027?",
-    "ts": "2027-01-02T07:22:34.613278",
+    "ts": "2027-01-02T07:39:21.589729",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xde0fad1980739f66313d213f15bce7bddac178bb",
+    "whale_wallet": "0x29fbc00d42eb329ab050a50503d4b42dd65509e8",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8094171",
-    "pregunta": "Will Elon Musk post 215-239 tweets from December 31 to January 2, 2027?",
-    "ts": "2027-01-02T07:22:38.483937",
+    "id": "6404291",
+    "pregunta": "Will the Bank of England increase the Bank Rate by 25 bps at the March meeting?",
+    "ts": "2027-01-02T07:39:25.157856",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x8f660b4dc3fe1526b49d289946f13009e2c7b986",
+    "whale_wallet": "0x2ed8f7a10686dbb0fb15f5c3335f30e0043793d4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7737768",
+    "pregunta": "Will 1 Fed rate cut happen in 2027?",
+    "ts": "2027-01-02T07:39:26.191225",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2ed8f7a10686dbb0fb15f5c3335f30e0043793d4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7737767",
+    "pregunta": "Will no Fed rate cuts happen in 2027?",
+    "ts": "2027-01-02T07:39:27.224794",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2ed8f7a10686dbb0fb15f5c3335f30e0043793d4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7737769",
+    "pregunta": "Will 2 Fed rate cuts happen in 2027?",
+    "ts": "2027-01-02T07:39:28.254888",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2ed8f7a10686dbb0fb15f5c3335f30e0043793d4",
     "whale_signal": "COMPRAR NO"
   }
 ]
