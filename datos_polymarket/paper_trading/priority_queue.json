@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "id": "8153434",
+    "pregunta": "Will the highest temperature in Chengdu be 13\u00b0C on January 2?",
+    "ts": "2027-01-02T03:10:39.552725",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1076773fc4639a7ad88bcfa5dbfee1dd3aa7c0aa",
+    "whale_signal": "COMPRAR NO"
+  }
+]
