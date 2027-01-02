@@ -1,26 +1,26 @@
 [
   {
+    "id": "7849900",
+    "pregunta": "Will Trump be impeached by March 31, 2027?",
+    "ts": "2027-01-01T21:09:44.243855",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x58563b1ddbcd6acc58c57b647952eded125e090d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "2737233",
+    "pregunta": "Iran leadership change by June 30, 2027?",
+    "ts": "2027-01-01T21:09:45.283837",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x58563b1ddbcd6acc58c57b647952eded125e090d",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
     "id": "8114514",
     "pregunta": "Iran leadership change by January 31, 2027?",
-    "ts": "2027-01-01T21:01:26.896470",
+    "ts": "2027-01-01T21:09:46.313304",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xdef6f7b147246e2bab5422c7363cdebbfd54f69a",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8114513",
-    "pregunta": "Iran leadership change by February 28, 2027?",
-    "ts": "2027-01-01T21:01:28.735268",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0x6f6154c732739ec11065c30a8748234e79fda35a",
-    "whale_signal": "COMPRAR NO"
-  },
-  {
-    "id": "8168301",
-    "pregunta": "Will Bitcoin dip to $35,000 in January?",
-    "ts": "2027-01-01T21:01:30.665698",
-    "origen": "whale_copytrader",
-    "whale_wallet": "0xeee864f3b001f901f84c85c7e9667dacc5b37e06",
+    "whale_wallet": "0x58563b1ddbcd6acc58c57b647952eded125e090d",
     "whale_signal": "COMPRAR NO"
   }
 ]
