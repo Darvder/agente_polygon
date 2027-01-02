@@ -1,10 +1,42 @@
 [
   {
-    "id": "7560183",
-    "pregunta": "Pete Hegseth out as Secretary of Defense by June 30, 2027?",
-    "ts": "2027-01-01T19:50:37.454993",
+    "id": "7492520",
+    "pregunta": "Will Anthropic (ANT) 2027 revenue be above $140B?",
+    "ts": "2027-01-01T20:02:34.805725",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x54b56146656e7eef9da02b3a030c18e06e924b31",
+    "whale_wallet": "0xadaf137fbfe5e20ed662fa72bb69a4ab6fce3da0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7492519",
+    "pregunta": "Will Anthropic (ANT) 2027 revenue be above $120B?",
+    "ts": "2027-01-01T20:02:35.845885",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xadaf137fbfe5e20ed662fa72bb69a4ab6fce3da0",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8114514",
+    "pregunta": "Iran leadership change by January 31, 2027?",
+    "ts": "2027-01-01T20:02:37.727898",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x483bae82675eab8a42cff45029ad3b4612869d6a",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7330476",
+    "pregunta": "Will the Fear & Greed Index be 76 or above on March 31?",
+    "ts": "2027-01-01T20:02:39.849927",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xaee811b7c7e5d961b545ac0e3f62f5f1cb181154",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7559111",
+    "pregunta": "Will Satoshi move any Bitcoin by June 30, 2027?",
+    "ts": "2027-01-01T20:02:41.744666",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xcaab19659b995951a44cc992447cb2ad5be324dd",
     "whale_signal": "COMPRAR NO"
   }
 ]
