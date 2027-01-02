@@ -1,18 +1,26 @@
 [
   {
-    "id": "7029326",
-    "pregunta": "Strait of Hormuz traffic returns to normal by June 30, 2027?",
-    "ts": "2027-01-01T23:31:42.206870",
+    "id": "8126344",
+    "pregunta": "Will the next Grok model (4.8+) debut in the top 20 of the Text Arena leaderboard by June 30, 2027?",
+    "ts": "2027-01-01T23:41:24.998085",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xc42f49919bfb2f735a7d4580200e6ad7d2cb78a0",
+    "whale_wallet": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8114514",
-    "pregunta": "Iran leadership change by January 31, 2027?",
-    "ts": "2027-01-01T23:31:43.230142",
+    "id": "7029788",
+    "pregunta": "Will Oman join the Mecca Agreement by December 31, 2027?",
+    "ts": "2027-01-01T23:41:26.196739",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xc42f49919bfb2f735a7d4580200e6ad7d2cb78a0",
+    "whale_wallet": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7029786",
+    "pregunta": "Will Lebanon join the Mecca Agreement by December 31, 2027?",
+    "ts": "2027-01-01T23:41:27.268719",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
     "whale_signal": "COMPRAR NO"
   }
 ]
