@@ -1,26 +1,42 @@
 [
   {
-    "id": "7390031",
-    "pregunta": "Iran leadership change by March 31, 2027?",
-    "ts": "2027-01-02T00:28:26.727999",
+    "id": "7706414",
+    "pregunta": "Will Microsoft acquire or acquihire an AI lab before 2028?",
+    "ts": "2027-01-02T00:40:39.706996",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x58563b1ddbcd6acc58c57b647952eded125e090d",
+    "whale_wallet": "0xd2055f7d1c3fea76fc6363c5e5ae481bc78e53cc",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "8168318",
-    "pregunta": "Will Ethereum dip to $1,300 in January?",
-    "ts": "2027-01-02T00:28:27.910165",
+    "id": "7155711",
+    "pregunta": "US announces end of Iranian blockade by February 28, 2027?",
+    "ts": "2027-01-02T00:40:41.708497",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x58563b1ddbcd6acc58c57b647952eded125e090d",
+    "whale_wallet": "0xecb1d3b9d240a8347415108882cb8fa1f7e2f1c4",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7278008",
-    "pregunta": "Will the average Ornn H100 rental price in January 2027 be above $2.60?",
-    "ts": "2027-01-02T00:28:28.948681",
+    "id": "4906129",
+    "pregunta": "US announces end of Iranian blockade by March 31, 2027?",
+    "ts": "2027-01-02T00:40:42.901141",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x58563b1ddbcd6acc58c57b647952eded125e090d",
+    "whale_wallet": "0xecb1d3b9d240a8347415108882cb8fa1f7e2f1c4",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8092591",
+    "pregunta": "Will \"Dune: Part Three\" gross at least $27M on its 3rd weekend?",
+    "ts": "2027-01-02T00:40:45.025268",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb028b82a80c2d1e855ab4f3cd3a18ecf76838686",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8092890",
+    "pregunta": "Will \"Jumanji: Open World\" gross at least $33M on its 2nd weekend?",
+    "ts": "2027-01-02T00:40:46.060786",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb028b82a80c2d1e855ab4f3cd3a18ecf76838686",
     "whale_signal": "COMPRAR NO"
   }
 ]
