@@ -1,18 +1,26 @@
 [
   {
-    "id": "8114513",
-    "pregunta": "Iran leadership change by February 28, 2027?",
-    "ts": "2027-01-02T08:40:47.279624",
+    "id": "4906129",
+    "pregunta": "US announces end of Iranian blockade by March 31, 2027?",
+    "ts": "2027-01-02T08:49:44.275836",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x5662a089a747257c6bc62d81274b53549f380b10",
+    "whale_wallet": "0x1fb5d3ba3e6a72f098fb9cf5fe5e08ff1f4ccabd",
     "whale_signal": "COMPRAR NO"
   },
   {
-    "id": "7390031",
-    "pregunta": "Iran leadership change by March 31, 2027?",
-    "ts": "2027-01-02T08:40:51.370100",
+    "id": "7559111",
+    "pregunta": "Will Satoshi move any Bitcoin by June 30, 2027?",
+    "ts": "2027-01-02T08:49:47.066457",
     "origen": "whale_copytrader",
-    "whale_wallet": "0x5662a089a747257c6bc62d81274b53549f380b10",
+    "whale_wallet": "0xee8b7a807b0268ded4f8b6626f07f5c2d50164e7",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8076894",
+    "pregunta": "Will the price of Bitcoin be above $46,000 on January 3?",
+    "ts": "2027-01-02T08:49:49.108564",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x03805a13a0b3e058f55f6c6af95389d4f431073d",
     "whale_signal": "COMPRAR NO"
   }
 ]
