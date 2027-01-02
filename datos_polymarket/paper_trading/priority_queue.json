@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "8114513",
+    "pregunta": "Iran leadership change by February 28, 2027?",
+    "ts": "2027-01-02T08:40:47.279624",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5662a089a747257c6bc62d81274b53549f380b10",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "7390031",
+    "pregunta": "Iran leadership change by March 31, 2027?",
+    "ts": "2027-01-02T08:40:51.370100",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x5662a089a747257c6bc62d81274b53549f380b10",
+    "whale_signal": "COMPRAR NO"
+  }
+]
