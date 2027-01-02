@@ -1,16 +1,16 @@
 {
   "capital_inicial": 1000.0,
-  "capital_actual": 1818.27,
-  "capital_en_riesgo": 752.7299999999999,
-  "n_ciclos": 51882,
-  "ultima_corrida": "2027-01-01 21:38",
+  "capital_actual": 1847.7,
+  "capital_en_riesgo": 691.39,
+  "n_ciclos": 51883,
+  "ultima_corrida": "2027-01-01 21:49",
   "n_tp": 1380,
-  "n_sl": 916,
+  "n_sl": 917,
   "n_time": 0,
   "simulacion_micro": {
     "capital_inicial": 70.0,
-    "capital_actual": 47.18,
-    "capital_en_riesgo": 149.7,
+    "capital_actual": 54.71,
+    "capital_en_riesgo": 141.26,
     "max_positions": 18,
     "max_positions_per_wallet": 3,
     "min_capital_per_trade": 8.44,
@@ -19,7 +19,7 @@
     "take_profit_pct": 0.6,
     "stop_loss_pct": -0.5,
     "n_tp": 821,
-    "n_sl": 545,
+    "n_sl": 546,
     "posiciones_abiertas": [
       {
         "fecha_entrada": "2026-11-24",
@@ -71,7 +71,7 @@
         "pregunta": "Will J.D. Vance win the 2028 Republican presidential nomination?",
         "outcome": "No",
         "precio_token_entrada": 0.6605,
-        "precio_actual": 0.6705,
+        "precio_actual": 0.6685,
         "precio_cierre": "",
         "pct_cambio": 0.0,
         "monto_usdc": 6.93,
@@ -131,7 +131,7 @@
         "pregunta": "Cuban regime falls by December 31, 2027?",
         "outcome": "No",
         "precio_token_entrada": 0.695,
-        "precio_actual": 0.675,
+        "precio_actual": 0.665,
         "precio_cierre": "",
         "pct_cambio": 0.0,
         "monto_usdc": 7.89,
@@ -360,26 +360,6 @@
         "pnl_realizado": 0.0,
         "razon_cierre": "",
         "tx_hash": "0xc57d7295727d35d196690adc370e14e759748edd2c465a3a98846fb77748ca32"
-      },
-      {
-        "fecha_entrada": "2027-01-01",
-        "fecha_entrada_dt": "2027-01-01 20:13",
-        "target_wallet": "0x834a2c2cc6bfcc5652ed2a893b4aecedfd647e77",
-        "market_id": "8114514",
-        "condition_id": "0x47f30de9cdccf767c0e521b10045eb7411055f7806a6255443ad7e78acf14f0a",
-        "token_id": "87270796715477925887098380279379278517958542401875957075534581495976704118976",
-        "pregunta": "Iran leadership change by January 31, 2027?",
-        "outcome": "Yes",
-        "precio_token_entrada": 0.675,
-        "precio_actual": 0.6045,
-        "precio_cierre": "",
-        "pct_cambio": 0.0,
-        "monto_usdc": 8.44,
-        "estado": "ABIERTA",
-        "fecha_cierre_real": "",
-        "pnl_realizado": 0.0,
-        "razon_cierre": "",
-        "tx_hash": "0x7a2d05ef4a726acab9b66f40f214766f3ffcba16948e4c196ee54a9a0f8bf89f"
       }
     ],
     "historial_cerradas": [
@@ -27702,6 +27682,26 @@
         "pnl_realizado": 4.26,
         "razon_cierre": "RESOLVED_EXIT",
         "tx_hash": "0x8b1933a42aedca3a78aa46426d47d1cca02a6155722881bd72262a8fbe4b9cae"
+      },
+      {
+        "fecha_entrada": "2027-01-01",
+        "fecha_entrada_dt": "2027-01-01 20:13",
+        "target_wallet": "0x834a2c2cc6bfcc5652ed2a893b4aecedfd647e77",
+        "market_id": "8114514",
+        "condition_id": "0x47f30de9cdccf767c0e521b10045eb7411055f7806a6255443ad7e78acf14f0a",
+        "token_id": "87270796715477925887098380279379278517958542401875957075534581495976704118976",
+        "pregunta": "Iran leadership change by January 31, 2027?",
+        "outcome": "Yes",
+        "precio_token_entrada": 0.675,
+        "precio_actual": 0.6045,
+        "precio_cierre": 0.6025,
+        "pct_cambio": -0.1074,
+        "monto_usdc": 8.44,
+        "estado": "CERRADA",
+        "fecha_cierre_real": "2027-01-01 21:48",
+        "pnl_realizado": -0.91,
+        "razon_cierre": "TARGET_SELL",
+        "tx_hash": "0x7a2d05ef4a726acab9b66f40f214766f3ffcba16948e4c196ee54a9a0f8bf89f"
       }
     ]
   }
