@@ -1,10 +1,18 @@
 [
   {
-    "id": "8168297",
-    "pregunta": "Will Bitcoin dip to $45,000 in January?",
-    "ts": "2027-01-02T03:50:48.016906",
+    "id": "8094171",
+    "pregunta": "Will Elon Musk post 215-239 tweets from December 31 to January 2, 2027?",
+    "ts": "2027-01-02T03:58:25.692281",
     "origen": "whale_copytrader",
-    "whale_wallet": "0xb1a190be02cafacb6c30b98beb621503d5e2d308",
+    "whale_wallet": "0xb07526682e5ef2f284bace1eb8ca5ed70743cfe6",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "8123291",
+    "pregunta": "US x Cuba effective ceasefire continues through January 5, 2027?",
+    "ts": "2027-01-02T03:58:27.855757",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0xb07526682e5ef2f284bace1eb8ca5ed70743cfe6",
     "whale_signal": "COMPRAR NO"
   }
 ]
