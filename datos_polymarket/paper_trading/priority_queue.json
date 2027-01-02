@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "7780692",
+    "pregunta": "US announces end of Iranian blockade by June 30, 2027?",
+    "ts": "2027-01-01T23:23:54.867977",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2b670a311561dcaf741d8155451774d3fa7fb814",
+    "whale_signal": "COMPRAR NO"
+  },
+  {
+    "id": "4906129",
+    "pregunta": "US announces end of Iranian blockade by March 31, 2027?",
+    "ts": "2027-01-01T23:23:56.144059",
+    "origen": "whale_copytrader",
+    "whale_wallet": "0x2b670a311561dcaf741d8155451774d3fa7fb814",
+    "whale_signal": "COMPRAR NO"
+  }
+]
